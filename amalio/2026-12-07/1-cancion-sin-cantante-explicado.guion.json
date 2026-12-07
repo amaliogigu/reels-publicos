@@ -1,0 +1,129 @@
+{
+  "titulo": "Canción sin cantante (explicado) 🎤",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "Si una canción suena en YouTube es que alguien la ha cantado y cobra por ella; y si fuera de IA, tú lo notarías.",
+  "hueco": "«Yo sí noto una canción de IA» (97 de cada 100 no la notaron a ciegas, Deezer/Ipsos) y que YouTube no explica dónde está la raya de «hecha del todo con IA»: con los anuncios siguen cobrando.",
+  "primera_imagen": "Un micrófono plateado en el centro, en negro, que canta (ondas amarillas que salen de él) y detrás solo el contorno discontinuo de una persona que no está; a su lado un muñeco con auriculares mueve la cabeza al ritmo.",
+  "solucion": "Antes de poner una canción en bucle, mira la etiqueta: YouTube Music marca en la pantalla de la canción si está hecha con IA (desde el 14/10/2026) y Deezer marca los álbumes hechos del todo con IA.",
+  "solucion_fuente": "https://techcrunch.com/2026/10/14/youtube-music-launches-new-labels-as-ai-generated-music-floods-streaming-platforms/ https://www.techrepublic.com/article/news-youtube-music-ai-generated-song-labels/ https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/",
+  "frases": [
+    {
+      "texto": "Te cuelan canciones que no canta nadie.",
+      "clave": "nadie",
+      "hook": true
+    },
+    {
+      "texto": "Suenan de maravilla, sí. Pero detrás no hay nadie: las hace una IA.",
+      "clave": "IA",
+      "dicho": "Suenan de maravilla, sí. Pero detrás no hay nadie: las hace una i a."
+    },
+    {
+      "texto": "¿Y crees que tú lo notarías? En una prueba a ciegas, 97 de cada 100 personas no lo notaron.",
+      "clave": "97",
+      "dicho": "¿Y crees que tú lo notarías? En una prueba a ciegas, noventa y siete de cada cien personas no lo notaron."
+    },
+    {
+      "texto": "¿Por qué hay tantas? Porque cada escucha le da un poquito de dinero a quien la sube.",
+      "clave": "dinero"
+    },
+    {
+      "texto": "Y con una IA, hacer mil cuesta casi nada: es como comprar mil boletos de lotería.",
+      "clave": "lotería",
+      "dicho": "Y con una i a, hacer mil cuesta casi nada: es como comprar mil boletos de lotería."
+    },
+    {
+      "texto": "Solo a Deezer, otra app de música, le llegan 90.000 canciones de IA al día.",
+      "clave": "90.000",
+      "dicho": "Solo a Díser, otra app de música, le llegan noventa mil canciones de i a al día."
+    },
+    {
+      "texto": "Y hasta 85 de cada 100 escuchas de esas canciones eran de robots, para cobrar más.",
+      "clave": "robots",
+      "dicho": "Y hasta ochenta y cinco de cada cien escuchas de esas canciones eran de robots, para cobrar más."
+    },
+    {
+      "texto": "El viernes YouTube dijo basta: las canciones hechas del todo con IA ya no cobran de tu suscripción.",
+      "clave": "basta",
+      "dicho": "El viernes YouTube dijo basta: las canciones hechas del todo con i a ya no cobran de tu suscripción."
+    },
+    {
+      "texto": "Pero de los anuncios siguen cobrando. Y no explica cuándo una canción está hecha del todo con IA.",
+      "clave": "anuncios",
+      "dicho": "Pero de los anuncios siguen cobrando. Y no explica cuándo una canción está hecha del todo con i a."
+    },
+    {
+      "texto": "Antes de darle a repetir, busca la etiqueta de IA: YouTube Music la pone en cada canción, y Deezer en el álbum.",
+      "clave": "etiqueta",
+      "solucion": true,
+      "dicho": "Antes de darle a repetir, busca la etiqueta de i a: YouTube Music la pone en cada canción, y Díser en el álbum."
+    },
+    {
+      "texto": "No es tu cantante favorito: es una fábrica de canciones. Y mientras no mires, te las siguen colando.",
+      "clave": "fábrica"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Te cuelan canciones que no canta nadie.",
+        "media": 4.5
+      },
+      {
+        "g": "Te han mentido: esa voz no existe.",
+        "media": 4.2
+      },
+      {
+        "g": "Te cuelan voces que no existen.",
+        "media": 4.0
+      },
+      {
+        "g": "Te engañan: esa canción no la canta nadie.",
+        "media": 4.2
+      },
+      {
+        "g": "Pagas canciones sin cantante.",
+        "media": 3.5
+      },
+      {
+        "g": "Tarareas canciones que no canta nadie.",
+        "media": 3.7
+      },
+      {
+        "g": "Tu canción favorita no la canta nadie.",
+        "media": 4.3,
+        "nota": "descartado: falso para la mayoría"
+      },
+      {
+        "g": "Escuchas canciones de robots y no lo notas",
+        "media": null,
+        "nota": "descartado: palabra floja"
+      },
+      {
+        "g": "Haz esto antes de poner una canción en bucle",
+        "media": null,
+        "nota": "descartado: 9 palabras, sin tesis"
+      },
+      {
+        "g": "97 de cada 100 no lo notáis",
+        "media": null,
+        "nota": "descartado: no es de tú"
+      },
+      {
+        "g": "No es tu cantante: es una máquina",
+        "media": null,
+        "nota": "descartado: arranque flojo"
+      },
+      {
+        "g": "Esa voz que tarareas no existe",
+        "media": null,
+        "nota": "descartado: arranque flojo"
+      }
+    ],
+    "elegido": "Te cuelan canciones que no canta nadie.",
+    "motivo": "«cuelan» carga las dos mitades de la creencia (te llegan muchas y no lo notas) y nombra el objeto que todos conocen; encaja con el micro que canta ante un contorno vacío y el muñeco que mueve la cabeza."
+  }
+}
