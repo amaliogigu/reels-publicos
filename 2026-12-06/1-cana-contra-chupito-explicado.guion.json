@@ -1,0 +1,44 @@
+{
+  "titulo": "Caña contra chupito (explicado) 🤔",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que la cerveza es lo flojito, lo que menos emborracha, y que el chupito es lo fuerte.",
+  "hueco": "El chupito te sube antes porque entra de golpe (cierto), pero lleva los mismos gramos; y el chupito de 30 ml de Sanidad («en mi bar lo ponen de 50»). Defendible con el folleto de Sanidad 2022.",
+  "primera_imagen": "Una caña y un chupito golpean la barra a la vez; el líquido se escurre y en cada vaso queda una bola de alcohol dorado idéntica, con un «=» enorme entre las dos.",
+  "solucion": "Contar con los dedos en la cena: cada caña un dedo, cada cubata dos (unidades de Sanidad), y por cada dedo un vaso de agua (alternar con agua, NHS).",
+  "solucion_fuente": "Ministerio de Sanidad, «Conoce cuánto alcohol consumes» (abril 2022): 1 UBE = caña 250 ml = chupito 30 ml = medio combinado; NHS, «Tips on cutting down alcohol»: alternate alcoholic drinks with water; NHS Tayside, igual.",
+  "voz": { "id": "eNqrhDDH9t4nGNnYiwnk" },
+  "frases": [
+    { "texto": "Te han mentido: tu caña es un chupito.", "clave": "chupito", "hook": true },
+    { "texto": "Sabe a agüita, vale, pero lleva el mismo alcohol dentro.", "clave": "mismo" },
+    { "texto": "Tu caña: 250 mililitros al 5 %. 10 gramos de alcohol puro.", "dicho": "Tu caña: doscientos cincuenta mililitros al cinco por ciento. Diez gramos de alcohol puro.", "clave": "gramos" },
+    { "texto": "Tu chupito: 30 mililitros al 40 %. Otros 10 gramos.", "dicho": "Tu chupito: treinta mililitros al cuarenta por ciento. Otros diez gramos.", "clave": "otros" },
+    { "texto": "Es casi una cucharada sopera de alcohol en cada vaso.", "clave": "cucharada" },
+    { "texto": "Y tu cubata no es una copa: son dos chupitos, 20 gramos.", "dicho": "Y tu cubata no es una copa: son dos chupitos, veinte gramos.", "clave": "dos" },
+    { "texto": "Tu hígado no ve vasos ni colores: solo ve gramos.", "clave": "gramos" },
+    { "texto": "El chupito te sube antes porque entra de golpe, pero no lleva más.", "clave": "golpe" },
+    { "texto": "Por eso Sanidad cuenta igual una caña, media copa de vino o un chupito: una unidad.", "clave": "unidad" },
+    { "texto": "Y tu copa de tinto de 14 grados, bien llena, pasa de 16 gramos: más que tu caña.", "dicho": "Y tu copa de tinto de catorce grados, bien llena, pasa de dieciséis gramos: más que tu caña.", "clave": "16" },
+    { "texto": "En tu cena de Navidad, cuenta con los dedos: cada caña uno, cada cubata dos, y por cada dedo, un vaso de agua.", "clave": "agua", "solucion": true },
+    { "texto": "No es una caña flojita: es otro chupito que te tragas.", "clave": "chupito" }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      { "gancho": "Te han mentido: tu caña es un chupito.", "media": 4.5 },
+      { "gancho": "Bébete esta caña: es un chupito entero.", "media": 4.33 },
+      { "gancho": "Cuidado: tu caña pega como un chupito.", "media": 4.0 },
+      { "gancho": "Bebiste chupitos toda la noche: eran tus cañas.", "media": 3.83 },
+      { "gancho": "Tu hígado cuenta tu caña como un chupito.", "media": 3.5 },
+      { "gancho": "Diez gramos: tu caña emborracha como un chupito.", "media": 3.33 },
+      { "gancho": "Tu caña te emborracha igual que un chupito.", "media": null, "descartado": "tres primeras palabras flojas" },
+      { "gancho": "Emborrachas igual con una caña que con un chupito.", "media": null, "descartado": "9 palabras" },
+      { "gancho": "Tu caña lleva el mismo alcohol que un chupito.", "media": null, "descartado": "9 palabras, arranque flojo" },
+      { "gancho": "Tu caña no es flojita: es un chupito.", "media": null, "descartado": "arranque flojo" },
+      { "gancho": "Cada caña que bebes es un chupito.", "media": null, "descartado": "«que» flojo" },
+      { "gancho": "Caña o chupito: te tragas el mismo alcohol.", "media": null, "descartado": "«o» flojo" },
+      { "gancho": "Bébete una caña: acabas de tragarte un chupito.", "media": null, "descartado": "artículo entre las tres primeras" }
+    ],
+    "elegido": "Te han mentido: tu caña es un chupito.",
+    "motivo": "Las tres primeras palabras son una acusación pura; tesis entera en unos 2 s; dan ganas de mandárselo al amigo que pide «solo cañas» (patrón de «Lo más sano de fumar»). El «No es X: es Y» va en el remate."
+  }
+}
