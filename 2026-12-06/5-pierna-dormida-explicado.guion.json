@@ -1,0 +1,124 @@
+{
+  "titulo": "Pierna dormida (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Se te duerme la pierna (y luego pincha) porque se le corta la circulación: la pierna se queda sin sangre.",
+  "hueco": "La sangre sí falta, pero solo la del propio nervio: sus vasitos (vasa nervorum) también se aplastan y el nervio se queda sin oxígeno (The Scientist, Shepherd, MD Anderson; NBC/Daroff). Muchos dirán «¡es la circulación!» y tendrán media razón: la pierna sigue regada; lo que se apaga es el cable.",
+  "primera_imagen": "Primer plano de un pie descalzo que se vuelve azul-violeta y se llena de chispas: decenas de agujas eléctricas amarillas se clavan desde dentro de la planta, el pie se encoge.",
+  "solucion": "Quita el peso, cambia de postura y mueve los dedos y el tobillo; no te levantes ni camines hasta volver a notar el suelo (te puedes torcer el tobillo). Si te pasa a menudo sin apoyarte, al médico.",
+  "solucion_fuente": "NHS «Pins and needles» (ver al médico si se repite o dura); HSE Irlanda «Pins and needles» (cambiar de postura, mover la zona); Healthline «How to wake up your foot» (no ponerse de pie ni cargar el pie dormido); MedlinePlus «Common peroneal nerve dysfunction» (no cruzar las piernas ni apoyar el lado de la rodilla).",
+  "frases": [
+    {
+      "texto": "Agujas: tu nervio aplastado, no tu sangre.",
+      "clave": "agujas",
+      "hook": true
+    },
+    {
+      "texto": "Sí, en el váter con el móvil se te duerme siempre, pero la sangre te sigue llegando.",
+      "clave": "sangre",
+      "hook": true
+    },
+    {
+      "texto": "Lo que aplastas es un cable: el nervio que baja por tu pierna.",
+      "clave": "nervio"
+    },
+    {
+      "texto": "Al cruzar las piernas, tu rodilla lo pisa donde solo lo tapa la piel.",
+      "clave": "rodilla"
+    },
+    {
+      "texto": "Es como pisar una manguera: el mensaje deja de pasar y el pie se apaga.",
+      "clave": "manguera"
+    },
+    {
+      "texto": "Tu nervio manda el tacto a setenta metros por segundo. Aplastado, a cero.",
+      "clave": "cero"
+    },
+    {
+      "texto": "Y al soltarlo no se enciende poco a poco: se vuelve loco y dispara solo.",
+      "clave": "dispara"
+    },
+    {
+      "texto": "Esas agujas son tu nervio gritando señales que nadie le ha pedido.",
+      "clave": "gritando"
+    },
+    {
+      "texto": "¿La sangre? Solo falta la del propio nervio: sus vasitos, más finos que un pelo, también se aplastan.",
+      "clave": "pelo"
+    },
+    {
+      "texto": "Así que descruza, mueve los dedos y no te levantes hasta notar el suelo: con el pie apagado te tuerces el tobillo.",
+      "clave": "suelo",
+      "solucion": true
+    },
+    {
+      "texto": "Esas agujas no son tu sangre volviendo: son tu cable encendiéndose de golpe.",
+      "clave": "cable"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Agujas: tu nervio aplastado, no tu sangre.",
+        "media": 4.67
+      },
+      {
+        "g": "Tu nervio aplastado pincha, no tu sangre.",
+        "media": 4.33
+      },
+      {
+        "g": "Te mintieron: no es sangre, es tu nervio.",
+        "media": 3.83
+      },
+      {
+        "g": "Te mintieron: tu pie dormido es nervio aplastado.",
+        "media": 3.83
+      },
+      {
+        "g": "No culpes a la sangre: aplastas tu nervio.",
+        "media": 3.67
+      },
+      {
+        "g": "Tu pie dormido no es sangre: es nervio.",
+        "media": 3.5
+      },
+      {
+        "g": "Agujas en tu pie, y no es la sangre.",
+        "media": null,
+        "descartado": "9 palabras, «en» floja, tesis a medias"
+      },
+      {
+        "g": "Setenta metros por segundo a cero: tu nervio.",
+        "media": null,
+        "descartado": "sin tesis"
+      },
+      {
+        "g": "Váter, móvil, pie dormido: no es sangre, es nervio.",
+        "media": null,
+        "descartado": "9 palabras, no habla de tú"
+      },
+      {
+        "g": "Pinchazos en tu pie: no es sangre, es nervio.",
+        "media": null,
+        "descartado": "9 palabras"
+      },
+      {
+        "g": "Tu pie no se queda sin sangre: aplastas un nervio.",
+        "media": null,
+        "descartado": "10 palabras"
+      },
+      {
+        "g": "Aplastas tu propio nervio: eso son las agujas.",
+        "media": null,
+        "descartado": "no niega la sangre"
+      },
+      {
+        "g": "Tu pie no se duerme: aplastas un nervio.",
+        "media": null,
+        "descartado": "choca con dormirse, no con la sangre"
+      }
+    ],
+    "elegido": "Agujas: tu nervio aplastado, no tu sangre.",
+    "motivo": "Arranca con la palabra más física, «Agujas», justo cuando las agujas se clavan en la imagen; lleva la tesis entera en 7 palabras. Primera imagen: el pie con agujas y, en «nervio aplastado», el cable amarillo que se estrangula bajo la rodilla; en «no tu sangre», el vaso rojo que sigue fluyendo."
+  }
+}
