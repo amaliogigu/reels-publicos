@@ -1,0 +1,87 @@
+{
+  "titulo": "Rodillas que comen (explicado) 😯",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que correr destroza las rodillas: que cada zancada gasta el cartílago como la suela de una zapatilla y acabas con artrosis.",
+  "hueco": "Los corredores de élite sí tienen más artrosis de cadera y rodilla (13,3 %) que los sedentarios (10,2 %), y los que corren por gusto, el 3,5 % (Alentorn-Geli et al., JOSPT 2017): unos dirán «¿ves? sí destroza» y otros que el sofá es peor.",
+  "primera_imagen": "La rodilla por dentro, de lado y enorme, con el fémur ya cayendo: el cartílago azul se aplasta de golpe y el líquido dorado salpica; al levantar, lo vuelve a chupar.",
+  "solucion": "Si te molesta al correr: contar los pasos de un minuto y dar un 5 % más, más cortos (la rodilla absorbe un ~20 % menos de energía); si sigue doliendo, al médico.",
+  "solucion_fuente": "Heiderscheit et al., Med Sci Sports Exerc 2011 (PMC3022995: +5 % de pasos, ~20 % menos energía absorbida en la rodilla; +10 %, ~34 %); Lenhart et al., Med Sci Sports Exerc 2014 (más pasos por minuto bajan la fuerza en la articulación femoropatelar).",
+  "frases": [
+    {
+      "texto": "Cada zancada aplasta y alimenta tu rodilla.",
+      "clave": "alimenta",
+      "hook": true
+    },
+    {
+      "texto": "Sí, corriendo pisas con el triple de fuerza. Pero tu cartílago no es una suela: es una esponja.",
+      "clave": "esponja"
+    },
+    {
+      "texto": "Tu rodilla está forrada de cartílago, y no tiene ni una sola vena.",
+      "clave": "vena"
+    },
+    {
+      "texto": "No le llega sangre: come apretándose, como la esponja de fregar.",
+      "clave": "fregar"
+    },
+    {
+      "texto": "Al pisar, la aprietas y escupe lo viejo; al levantar el pie, chupa líquido nuevo.",
+      "clave": "chupa"
+    },
+    {
+      "texto": "Si no la aprietas nunca, se seca y se adelgaza.",
+      "clave": "seca"
+    },
+    {
+      "texto": "Pero das muchos menos pasos: por kilómetro, tu rodilla carga lo mismo que andando.",
+      "clave": "mismo"
+    },
+    {
+      "texto": "En 17 estudios y cien mil personas, solo el 3‚5% de los que corren por gusto tenía artrosis.",
+      "dicho": "En diecisiete estudios y cien mil personas, solo el tres coma cinco por ciento de los que corren por gusto tenía artrosis.",
+      "clave": "3‚5%"
+    },
+    {
+      "texto": "De los que no hacen deporte, el 10‚2%: casi el triple.",
+      "dicho": "De los que no hacen deporte, el diez coma dos por ciento: casi el triple.",
+      "clave": "triple"
+    },
+    {
+      "texto": "Eso sí: los de élite, el 13‚3%. Correr muchísimo sí pasa factura.",
+      "dicho": "Eso sí: los de élite, el trece coma tres por ciento. Correr muchísimo sí pasa factura.",
+      "clave": "factura"
+    },
+    {
+      "texto": "Si te molesta, cuenta tus pasos en un minuto y da un 5% más, más cortos: tu rodilla absorbe un 20% menos. Y si sigue, al médico.",
+      "dicho": "Si te molesta, cuenta tus pasos en un minuto y da un cinco por ciento más, más cortos: tu rodilla absorbe un veinte por ciento menos. Y si sigue, al médico.",
+      "clave": "cortos",
+      "solucion": true
+    },
+    {
+      "texto": "No es la zancada lo que te gasta la rodilla: es el sofá.",
+      "clave": "sofá"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Cada zancada aplasta tu rodilla. Y la alimenta. — 4,8",
+      "Correr no gasta tus rodillas: las alimenta. — 4,2",
+      "Corriendo, tus rodillas no se gastan: comen. — 4,2",
+      "Tus rodillas no son suelas: son esponjas. — 4,0",
+      "Machaca tus rodillas: así no se gastan. — 3,8",
+      "Te han mentido: correr alimenta tus rodillas. — 3,5",
+      "Tu sofá destroza tus rodillas, no correr. — descartado (falso, gasta el remate)",
+      "Corre: tus rodillas se mueren de hambre. — descartado (exagera)",
+      "Deja de proteger tus rodillas: aplástalas. — descartado (exagera)",
+      "Corriendo, casi triple menos artrosis que sentado. — descartado (no es de tú)",
+      "¿Sabías que correr es bueno para las rodillas? — descartado (¿Sabías que…?)",
+      "Los científicos dicen que correr no daña rodillas. — descartado (no habla del espectador)"
+    ],
+    "elegido": "Cada zancada aplasta y alimenta tu rodilla.",
+    "motivo": "«Cada zancada aplasta» son tres palabras físicas que golpean con la imagen: «aplasta» cae cuando el fémur baja y «alimenta» cuando el cartílago chupa el líquido; concede lo que crees y le da la vuelta en dos palabras. (Una sola frase, «aplasta y alimenta», para que quepa en menos de 3 s con la voz.)"
+  },
+  "voz": {
+    "velocidad": 1.05
+  }
+}
