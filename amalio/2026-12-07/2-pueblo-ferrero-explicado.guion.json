@@ -1,0 +1,117 @@
+{
+  "titulo": "Pueblo Ferrero (explicado) ✨",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "Votar por tu pueblo en el concurso de Ferrero es un concurso de pueblos, un regalo de Navidad: tú solo ayudas a tu pueblo a ganar sus luces.",
+  "hueco": "El pueblo que gana tiene luces de verdad (¿qué más da que sea un anuncio?), pero las bases lo dicen claro: la promoción es «con la finalidad de promocionar la marca FERRERO ROCHER».",
+  "primera_imagen": "Fondo negro: un muñeco amarillo pulsa VOTAR en su móvil; por ondas finas viaja un bombón dorado diminuto a una fila de muñecos grises con móvil, y cada pantalla que toca se enciende con el bombón; arriba, un bombón dorado grande brilla más con cada voto.",
+  "solucion": "Antes de votar, reenviar o dar datos en un concurso, busca sus bases legales y lee el principio: quién lo organiza y para qué (y qué datos te pide).",
+  "solucion_fuente": "https://www.incibe.es/ciudadania/blog/sorteos-y-premios-online-un-reclamo-para-hacerse-con-nuestros https://maldita.es/malditatecnologia/20230815/sorteo-concurso-redes-sociales-real/",
+  "frases": [
+    {
+      "texto": "Tú no votas: repartes anuncios de Ferrero.",
+      "clave": "anuncios",
+      "hook": true
+    },
+    {
+      "texto": "Sí, ayudas a tu pueblo a ganar sus luces. Pero el que más gana es otro.",
+      "clave": "otro"
+    },
+    {
+      "texto": "Ferrero pone a competir a 34 pueblos, y cada uno pide el voto a sus vecinos.",
+      "clave": "34",
+      "dicho": "Ferrero pone a competir a treinta y cuatro pueblos, y cada uno pide el voto a sus vecinos."
+    },
+    {
+      "texto": "El ayuntamiento lo cuelga, los vecinos lo mandan por WhatsApp, y en cada móvil sale la marca. Gratis para Ferrero.",
+      "clave": "Gratis",
+      "dicho": "El ayuntamiento lo cuelga, los vecinos lo mandan por guasap, y en cada móvil sale la marca. Gratis para Ferrero."
+    },
+    {
+      "texto": "Como el bar que invita a la peña que más gente trae: el anuncio lo hacéis vosotros.",
+      "clave": "bar"
+    },
+    {
+      "texto": "Lleva trece Navidades así. Hoy quedan dos: Ciudad Rodrigo y Cazorla.",
+      "clave": "dos"
+    },
+    {
+      "texto": "Sí, el pueblo que gana tiene sus luces. Pero en las bases, Ferrero lo escribe claro: es para promocionar la marca.",
+      "clave": "promocionar"
+    },
+    {
+      "texto": "Antes de votar o reenviar un concurso, busca sus bases legales y lee quién lo organiza y para qué.",
+      "clave": "bases",
+      "solucion": true
+    },
+    {
+      "texto": "No es un concurso de pueblos: es un anuncio. Y el que lo reparte gratis eres tú.",
+      "clave": "tú"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "No votas pueblos: repartes anuncios de Ferrero.",
+        "media": 4.67,
+        "nota": "ganador del supervisor; sin «tú» no pasa el control y con «tú» pasaba de 3 s"
+      },
+      {
+        "g": "Trabajas gratis votando el concurso de Ferrero.",
+        "media": 4.17
+      },
+      {
+        "g": "Votando, regalas publicidad a Ferrero.",
+        "media": 4.0
+      },
+      {
+        "g": "Pulsas votar, Ferrero gana anuncio gratis.",
+        "media": 4.0
+      },
+      {
+        "g": "Anuncias Ferrero gratis cada vez que votas.",
+        "media": 3.67
+      },
+      {
+        "g": "Trabajas gratis para Ferrero Rocher.",
+        "media": null,
+        "nota": "descartado: «para» floja"
+      },
+      {
+        "g": "Tu voto navideño es publicidad gratis de Ferrero.",
+        "media": null,
+        "nota": "descartado: arranque flojo"
+      },
+      {
+        "g": "Compartes tu pueblo: Ferrero se anuncia gratis.",
+        "media": null,
+        "nota": "descartado"
+      },
+      {
+        "g": "Te han convertido en anuncio de Ferrero.",
+        "media": null,
+        "nota": "descartado: auxiliar flojo"
+      },
+      {
+        "g": "Eres el anuncio gratis de Ferrero Rocher.",
+        "media": null,
+        "nota": "descartado: artículo"
+      },
+      {
+        "g": "Deja de votar el concurso de Ferrero.",
+        "media": null,
+        "nota": "descartado: sin tesis"
+      },
+      {
+        "g": "Engañado: votas tu pueblo y anuncias Ferrero.",
+        "media": null,
+        "nota": "descartado: falso (las bases son públicas)"
+      }
+    ],
+    "elegido": "Tú no votas: repartes anuncios de Ferrero.",
+    "motivo": "Variante del ganador del supervisor («No votas pueblos: repartes anuncios de Ferrero») con «tú» delante para hablar al espectador y bajar de 3 s (2,62 s): lleva el No es X: es Y, «repartes» se ve en la imagen (tarjetas ANUNCIO que vuelan a los móviles) y cierra el bucle con el remate."
+  }
+}
