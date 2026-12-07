@@ -1,0 +1,41 @@
+{
+  "titulo": "Móvil es cárcel (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": { "pausa": 0.15 },
+  "creencia": "Que a los ladrones multirreincidentes los sueltan siempre: que robar sale gratis y a las horas están en la calle.",
+  "hueco": "90 antecedentes no son 90 condenas (firmes, unas 30, El País y 20minutos), y es prisión provisional, aún no condena: que lo discutan abajo.",
+  "primera_imagen": "Una mano saca un móvil de un bolsillo trasero y unos barrotes rojos caen de golpe delante, en «cárcel».",
+  "solucion": "Si te roban, denuncia siempre aunque sea poco: cada condena suma y, con tres, el siguiente robo ya es cárcel; robar un móvil ya es hurto agravado.",
+  "solucion_fuente": "BOE, LO 1/2026 de 8 de abril (arts. 234.2 y 235.1.10.º CP); CMS Albiñana & Suárez de Lezo, análisis de la LO 1/2026; Ayuntamiento de Barcelona vía 20minutos y El País (acusación municipal, 5 prisiones provisionales).",
+  "supervisor_gancho": {
+    "candidatos": [
+      {"g": "Robarte el móvil ya no es multa: es cárcel.", "media": 4.3, "nota": "artículo entre las 3 primeras"},
+      {"g": "Robarte tu móvil ya no es multa: es cárcel.", "media": 4.7},
+      {"g": "Tu móvil robado ya no es multa: es cárcel.", "media": 4.5},
+      {"g": "Tu móvil vale cárcel: de uno a tres años.", "media": 4.2},
+      {"g": "Tu ladrón ya no sale a las horas: entra.", "media": 3.8},
+      {"g": "Te roban el móvil: hasta tres años de cárcel.", "media": 3.9},
+      {"g": "Quien te robe el móvil, a prisión.", "media": 0, "nota": "descartado: promete de más"},
+      {"g": "Te roban 50 euros: ya no es multa.", "media": 0, "nota": "descartado: falso sin 3 condenas"},
+      {"g": "Hoy en Barcelona…", "media": 0, "nota": "descartado: arranque flojo"},
+      {"g": "Siempre los sueltan: este, no.", "media": 0, "nota": "descartado: no habla de tú"},
+      {"g": "¿Te roban el móvil? Ya no salen a las horas.", "media": 0, "nota": "descartado: pregunta floja"}
+    ],
+    "elegido": "Robarte tu móvil ya no es multa: es cárcel.",
+    "motivo": "Tesis entera en 8 palabras, verbo de acción que es lo que se ve (la mano robando), de tú y con «No es X: es Y»; gana al 3 porque «Robarte» se ve pasar."
+  },
+  "frases": [
+    { "texto": "Robarte tu móvil ya no es multa: es cárcel.", "clave": "cárcel", "hook": true },
+    { "texto": "Ya, siempre los sueltan. Pero al de los noventa antecedentes, hoy no.", "clave": "noventa" },
+    { "texto": "En la estación de Sants roba la mochila de un turista: cinco mil euros.", "clave": "mochila" },
+    { "texto": "Dos portátiles y un móvil, escondidos bajo la chaqueta.", "clave": "chaqueta" },
+    { "texto": "Antes salía: robarte menos de cuatrocientos euros era solo una multa.", "clave": "multa" },
+    { "texto": "Pero desde abril, con tres condenas, el siguiente robo ya es cárcel.", "clave": "tres" },
+    { "texto": "Y tu móvil cuenta aparte: robarlo ya es hurto agravado, de uno a tres años.", "clave": "agravado" },
+    { "texto": "Este acumula más de treinta condenas, y el juez lo manda a prisión provisional.", "clave": "prisión" },
+    { "texto": "Y quien le acusa es el Ayuntamiento de Barcelona: ya van cinco a prisión así.", "clave": "cinco" },
+    { "texto": "Si te roban, denuncia siempre, aunque sea poco: cada condena suma, y a la tercera es cárcel.", "clave": "denuncia", "solucion": true },
+    { "texto": "Y quien te quite el móvil, que lo sepa:", "clave": "sepa" }
+  ]
+}
