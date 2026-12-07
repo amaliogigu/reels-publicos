@@ -1,0 +1,109 @@
+{
+  "titulo": "Tu coche flota (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que un coche, con más de una tonelada, cruza sin problema una calle inundada: que un poco de agua no puede con él.",
+  "hueco": "Ni el todoterreno te salva: según el gráfico de la DGT (RACE, Diariomotor) con unos 75 centímetros también flota; y hay fuentes que bajan el umbral del utilitario a 30 cm (Motorpasión) y otras lo suben a 60 (Diariomotor).",
+  "primera_imagen": "Un coche rojo de noche bajo la lluvia y a su lado la silueta de una persona con el agua marrón justo por la rodilla; una línea discontinua une la rodilla con el agua en el borde de las puertas; el coche se levanta y se va de lado.",
+  "solucion": "Si el agua tapa la carretera, no la cruces: da la vuelta. Si te pilla dentro, llama al 112 y sal por la ventanilla.",
+  "solucion_fuente": "DGT, «Emergencias en carretera» (dar la vuelta, no forzar, 112, salir por la ventanilla mejor que por la puerta); RACE «Cómo actuar cuando te sorprende una riada» (evita las zonas inundadas, busca otro camino); Motorpasión (no cruzar, 112, ventanilla).",
+  "frases": [
+    {
+      "texto": "Tu coche flota con agua por la rodilla.",
+      "clave": "rodilla",
+      "hook": true
+    },
+    {
+      "texto": "Pesa más de una tonelada, sí, pero el agua lo levanta como a una barca.",
+      "clave": "barca"
+    },
+    {
+      "texto": "Esta noche la DANA ha soltado granizo en Málaga y ha mandado los aviones a Sevilla y a Faro.",
+      "clave": "granizo"
+    },
+    {
+      "texto": "Tu coche es una caja cerrada llena de aire, como un táper vacío en el fregadero.",
+      "clave": "táper"
+    },
+    {
+      "texto": "Con cuarenta y cinco centímetros, por debajo de tu rodilla, la corriente ya se lleva un utilitario.",
+      "clave": "utilitario"
+    },
+    {
+      "texto": "Y cada treinta centímetros más, te empuja con doscientos veinticinco kilos más.",
+      "clave": "kilos"
+    },
+    {
+      "texto": "Y no, tu todoterreno tampoco te salva: con setenta y cinco centímetros flota igual.",
+      "clave": "todoterreno"
+    },
+    {
+      "texto": "Si el agua tapa la carretera, da la vuelta. Si te pilla dentro: llama al 112 y sal por la ventanilla, no por la puerta.",
+      "clave": "vuelta",
+      "dicho": "Si el agua tapa la carretera, da la vuelta. Si te pilla dentro: llama al uno uno dos y sal por la ventanilla, no por la puerta.",
+      "solucion": true
+    },
+    {
+      "texto": "No es un charco: es agua por la rodilla, y tu coche ya flota.",
+      "clave": "flota"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Medio metro de agua arrastra tu coche.",
+        "nota": "descartado: «de» flojo"
+      },
+      {
+        "g": "Tu coche flota con agua por la rodilla.",
+        "nota": 4.8
+      },
+      {
+        "g": "Flota. Tu coche flota con medio metro.",
+        "nota": 4.5
+      },
+      {
+        "g": "Tu coche flota con cuarenta y cinco centímetros.",
+        "nota": "descartado: >3 s"
+      },
+      {
+        "g": "Te han mentido: tu coche flota.",
+        "nota": "descartado: sin cantidad"
+      },
+      {
+        "g": "No cruces: el agua arrastra tu coche.",
+        "nota": "descartado: artículo"
+      },
+      {
+        "g": "Sal ya: tu coche flota con medio metro.",
+        "nota": 4.0
+      },
+      {
+        "g": "Agua por la rodilla y tu coche flota.",
+        "nota": "descartado: palabras flojas"
+      },
+      {
+        "g": "No es un charco: tu coche flota.",
+        "nota": "descartado: arranque flojo"
+      },
+      {
+        "g": "Riada: tu coche es un táper flotando.",
+        "nota": "descartado: confuso"
+      },
+      {
+        "g": "Tu coche flota con un palmo de agua.",
+        "nota": "descartado: dato falso"
+      },
+      {
+        "g": "Ahogado en tu coche con medio metro de agua.",
+        "nota": "descartado: morboso, largo"
+      },
+      {
+        "g": "Tu todoterreno también flota.",
+        "nota": "descartado: es el hueco"
+      }
+    ],
+    "elegido": "Tu coche flota con agua por la rodilla.",
+    "motivo": "La rodilla es una medida que se siente en el cuerpo y hace increíble la poca agua; «Tu coche flota» mete al espectador desde la primera sílaba; tesis entera en ~2,3 s; encaja con la silueta con el agua por la rodilla junto al coche."
+  }
+}
