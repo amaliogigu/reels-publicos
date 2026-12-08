@@ -1,0 +1,40 @@
+{
+  "titulo": "Oído roto (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "El pitido después de un concierto es como un eco del ruido que se queda en el oído: mañana se pasa y no ha pasado nada.",
+  "hueco": "En ratones, con un ruido que solo deja sordera temporal, el oído parece curado en las pruebas pero se pierde para siempre más de la mitad de las conexiones con el nervio (Kujawa y Liberman, J Neurosci 2009; Liberman 2017). En humanos aún se discute: la gente dirá que a ella se le pasa y oye perfecto.",
+  "primera_imagen": "Una oreja enorme pegada a un altavoz de concierto que retumba; ondas rojas le entran y dentro los pelitos del oído se doblan y se parten, con una línea blanca de pitido vibrando.",
+  "solucion": "Llevar tapones (de espuma o de músico) a cada concierto y discoteca; si el pitido dura más de una semana o oyes menos, al médico.",
+  "solucion_fuente": "Ramakers et al., JAMA Otolaryngol Head Neck Surg 2016 (ensayo aleatorizado, festival de Ámsterdam, 51 personas, pitido nuevo 40 % sin tapones frente a 12 % con tapones); OMS, Norma mundial de escucha segura en locales de ocio 2022 (protección auditiva para el público); Cleveland Clinic y Healthline (al médico si dura más de una semana).",
+  "supervisor_gancho": {
+    "candidatos": [
+      {"texto": "Rompiste tu oído: ese pitido no es eco.", "nota": 4.5},
+      {"texto": "Pitan tus oídos porque los rompiste.", "nota": 4.0},
+      {"texto": "Rompiste tu oído, y ese pitido lo grita.", "nota": 4.0},
+      {"texto": "Tu pitido no es eco: es oído roto.", "nota": 3.83},
+      {"texto": "Tu oído grita porque lo rompiste.", "nota": 3.5},
+      {"texto": "Ese pitido no es eco: es tu oído roto.", "nota": null, "descartado": "9 palabras; 3 primeras flojas"},
+      {"texto": "Te han mentido: ese pitido no es eco.", "nota": null, "descartado": "sin tesis entera"},
+      {"texto": "Haz esto o el pitido será para siempre.", "nota": null, "descartado": "sin tesis; promesa no respaldada"},
+      {"texto": "Quince mil pelitos: cada concierto te parte unos cuantos.", "nota": null, "descartado": "9 palabras; no arranca de tú"},
+      {"texto": "Ese pitido es tu oído pidiendo socorro.", "nota": null, "descartado": "3 primeras flojas; sin choque con el eco"},
+      {"texto": "Revientas tu oído en cada concierto.", "nota": null, "descartado": "no conecta con el pitido"}
+    ],
+    "elegido": "Rompiste tu oído: ese pitido no es eco.",
+    "motivo": "Arranca con una acusación de tú («Rompiste tu oído»), 8 palabras, tesis entera y desmiente la creencia exacta (el eco). Gana a «Pitan tus oídos porque los rompiste» porque ese no nombra el eco y choca menos."
+  },
+  "frases": [
+    { "texto": "Rompiste tu oído: ese pitido no es eco.", "clave": "rompiste", "hook": true },
+    { "texto": "Mañana se te pasa, sí, pero lo que rompiste no vuelve.", "clave": "vuelve" },
+    { "texto": "Dentro tienes quince mil pelitos que se mecen con cada sonido, como hierba.", "clave": "pelitos" },
+    { "texto": "Un concierto a cien decibelios es pisotear ese césped durante horas.", "clave": "pisotear" },
+    { "texto": "Los pelitos se doblan y se parten, y esos no vuelven a crecer nunca.", "clave": "nunca" },
+    { "texto": "Tu cerebro nota que le llega menos señal y hace lo que harías con una radio floja: subir el volumen.", "clave": "volumen" },
+    { "texto": "Y a tope, oye el ruido de sus propios cables: eso es el pitido.", "clave": "pitido" },
+    { "texto": "Lo peor: en ratones, cuando el oído parecía curado, la mitad de los cables al cerebro ya estaban cortados.", "clave": "cortados" },
+    { "texto": "Lleva tapones a cada concierto y discoteca: la OMS lo recomienda, y en un festival bajaron el pitido de cuatro de cada diez a uno de cada ocho.", "clave": "tapones", "solucion": true },
+    { "texto": "Si te dura más de una semana, al médico.", "clave": "médico", "solucion": true },
+    { "texto": "Ese pitido no es el eco del concierto: es tu oído roto pidiendo socorro.", "clave": "socorro" }
+  ]
+}
