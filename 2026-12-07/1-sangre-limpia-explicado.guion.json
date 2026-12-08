@@ -1,0 +1,109 @@
+{
+  "titulo": "Sangre limpia (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que si friegas la sangre (y más con lejía) desaparece: suelo limpio, sangre borrada.",
+  "hueco": "La lejía no la borra: también hace brillar el luminol (falso positivo que delata que has limpiado), y la mancha vieja brilla más que la fresca. Wikipedia «Luminol»; Grispino 1990 (OJP); tesis BU 2144/42150.",
+  "primera_imagen": "Una baldosa blanca recién fregada, a oscuras, con un dedo con tirita en la esquina; cae el chorro de luminol y estallan en azul eléctrico unas gotas y el barrido en arco de la fregona, que no se veían.",
+  "solucion": "Si te manchas la ropa de sangre: agua fría al momento, por el revés de la tela; nunca caliente, ni secadora ni plancha, porque el calor cuece la proteína y la fija.",
+  "solucion_fuente": "CNN Underscored «How to remove blood stains»; Healthline «How to remove blood stains»; Persil UK «remove blood stains».",
+  "frases": [
+    {
+      "texto": "Te cortaste y fregaste: tu sangre sigue ahí.",
+      "clave": "sigue",
+      "hook": true
+    },
+    {
+      "texto": "Ya no se ve, sí, pero rocían esto y brilla entera.",
+      "clave": "brilla"
+    },
+    {
+      "texto": "No es magia: es el hierro de tu sangre.",
+      "clave": "hierro"
+    },
+    {
+      "texto": "Ese hierro enciende el luminol, como una pulsera de verbena que se ilumina sola.",
+      "clave": "pulsera"
+    },
+    {
+      "texto": "Treinta segundos de azul, a oscuras, en el suelo que tú creías limpio.",
+      "clave": "treinta"
+    },
+    {
+      "texto": "Y aunque pintes encima cuatro capas de pintura, sigue brillando.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "En 1937, un forense alemán dejó sangre dos semanas a la intemperie, en muros y jardines, y la hizo brillar.",
+      "clave": "1937",
+      "dicho": "En mil novecientos treinta y siete, un forense alemán dejó sangre dos semanas a la intemperie, en muros y jardines, y la hizo brillar."
+    },
+    {
+      "texto": "Lo más bestia: cuanto más vieja es la mancha, más brilla.",
+      "clave": "vieja"
+    },
+    {
+      "texto": "Y la lejía no la borra: también brilla, y te delata.",
+      "clave": "lejía"
+    },
+    {
+      "texto": "Si te manchas la ropa, agua fría al momento, por el revés; nunca caliente, que la cuece en la tela.",
+      "clave": "fría",
+      "solucion": true
+    },
+    {
+      "texto": "Porque tu sangre no se va: se queda ahí.",
+      "clave": "ahí"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Limpiaste tu sangre, y sigue ahí.",
+        "media": 3.83
+      },
+      {
+        "gancho": "Fregaste tu sangre: la policía aún la ve.",
+        "media": 3.67
+      },
+      {
+        "gancho": "No la borraste: tu sangre sigue brillando.",
+        "media": 3.5
+      },
+      {
+        "gancho": "Tu lejía no la borra: la delata.",
+        "media": 3.5
+      },
+      {
+        "gancho": "Friega tu sangre, apaga la luz: brilla.",
+        "media": 3.83
+      },
+      {
+        "gancho": "Te han mentido: la lejía no borra sangre.",
+        "media": 2.83
+      },
+      {
+        "gancho": "Cuatro capas de pintura no tapan tu sangre.",
+        "media": 3.33
+      },
+      {
+        "gancho": "Tu fregona no la borra: la esconde.",
+        "media": 3.67
+      },
+      {
+        "gancho": "Tu suelo brilla azul: está lleno de sangre.",
+        "media": 4
+      },
+      {
+        "gancho": "Te cortaste y fregaste: tu sangre sigue ahí.",
+        "media": 4.33
+      },
+      {
+        "gancho": "Tu suelo limpio guarda tu sangre. Toda.",
+        "media": 3.67
+      }
+    ],
+    "elegido": "Te cortaste y fregaste: tu sangre sigue ahí.",
+    "motivo": "Algo que todo el mundo ha vivido (cortarse y limpiar) contado como algo que nadie sabe; tres primeras palabras de dolor y acción, de tú; tesis entera y «sigue ahí» da ganas de corregir. Primera imagen: dedo con tirita y la fregona que brilla, no una escena de crimen."
+  }
+}
