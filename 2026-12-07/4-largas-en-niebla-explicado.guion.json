@@ -1,0 +1,116 @@
+{
+ "titulo": "Largas en niebla (explicado) 😧",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que con niebla hay que poner las largas para ver más lejos (y la antiniebla trasera siempre que haya niebla).",
+ "hueco": "La antiniebla trasera tampoco va con cualquier niebla: la DGT la reserva para visibilidad «especialmente desfavorable», menos de unos 25 metros, unos cuatro coches (RACE, Diariomotor); con más, deslumbras al de detrás.",
+ "primera_imagen": "Unos ojos al volante detrás del parabrisas; el coche enciende las largas y la niebla se vuelve de golpe un muro blanco cegador que le devuelve la luz a la cara.",
+ "solucion": "Esta noche, con niebla: luces cortas (de cruce), baja la velocidad y guíate por la línea blanca pintada en el suelo; la antiniebla trasera solo si no ves a 25 metros.",
+ "solucion_fuente": "112 Galicia (8-12-2026, vía La Voz de Galicia y Faro de Vigo): no usar las largas con niebla y adaptar la velocidad a la visibilidad; RACE «Cómo conducir con niebla» (largas no, guiarse por las líneas blancas, velocidad según visibilidad, antiniebla trasera < 25 m); Motorpasión/DGT (efecto espejo de las largas); Diariomotor (antiniebla trasera < 25 m).",
+ "frases": [
+  {
+   "texto": "Te ciegas tú solo: largas con niebla.",
+   "clave": "ciegas",
+   "hook": true
+  },
+  {
+   "texto": "Parece que alumbran más, sí, pero te devuelven un muro blanco.",
+   "clave": "muro",
+   "hook": true
+  },
+  {
+   "texto": "Y esta noche hay aviso por niebla densa en cinco comunidades: no verás a más de doscientos metros.",
+   "clave": "doscientos"
+  },
+  {
+   "texto": "Porque la niebla no es humo: son millones de gotitas de agua flotando delante de tu coche.",
+   "clave": "gotitas"
+  },
+  {
+   "texto": "Y cada gotita es un espejo diminuto, como el polvo que brilla cuando entra el sol por tu ventana.",
+   "clave": "espejo"
+  },
+  {
+   "texto": "Las largas apuntan alto, a la altura de tus ojos, y todas esas gotas te rebotan la luz a la cara.",
+   "clave": "rebotan"
+  },
+  {
+   "texto": "Las cortas apuntan al suelo, por debajo, y ahí sí ves la carretera.",
+   "clave": "suelo"
+  },
+  {
+   "texto": "Y ojo: la antiniebla de atrás tampoco va siempre; solo si no ves a veinticinco metros, unos cuatro coches.",
+   "clave": "veinticinco"
+  },
+  {
+   "texto": "Así que esta noche pon las cortas, levanta el pie y sigue la línea blanca del suelo.",
+   "clave": "cortas",
+   "solucion": true
+  },
+  {
+   "texto": "No es la niebla la que te ciega: es tu propia luz.",
+   "clave": "luz"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Te ciegas tú solo poniendo las largas con niebla.",
+    "media": null,
+    "descartado": "9 palabras, más de 3 s"
+   },
+   {
+    "gancho": "Te ciegas tú solo: largas con niebla.",
+    "media": 4.5
+   },
+   {
+    "gancho": "Las largas con niebla te ciegan a ti.",
+    "media": null,
+    "descartado": "empieza con artículo"
+   },
+   {
+    "gancho": "Tus largas te ciegan en la niebla.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Te ciegas tú: largas con niebla.",
+    "media": 4.3
+   },
+   {
+    "gancho": "Con niebla, tus largas te dejan ciego.",
+    "media": null,
+    "descartado": "arranque flojo"
+   },
+   {
+    "gancho": "Pones las largas y te ciegas.",
+    "media": null,
+    "descartado": "no dice niebla"
+   },
+   {
+    "gancho": "Tu luz larga te ciega en la niebla.",
+    "media": 3.8
+   },
+   {
+    "gancho": "Dejas ciego a tu propio coche: largas.",
+    "media": null,
+    "descartado": "confuso sin sonido"
+   },
+   {
+    "gancho": "Frena: tus largas te ciegan con niebla.",
+    "media": 3.9
+   },
+   {
+    "gancho": "Te cegarás tú mismo con las largas.",
+    "media": null,
+    "descartado": "no dice niebla"
+   },
+   {
+    "gancho": "Tus largas son tu mayor ceguera.",
+    "media": null,
+    "descartado": "vago"
+   }
+  ],
+  "elegido": "Te ciegas tú solo: largas con niebla.",
+  "motivo": "7 palabras (menos de 3 s), tesis entera, de tú desde la primera palabra, tres primeras palabras fuertes, choca con la creencia, encaja con el muro blanco de la primera imagen y cierra bucle con el remate."
+ }
+}
