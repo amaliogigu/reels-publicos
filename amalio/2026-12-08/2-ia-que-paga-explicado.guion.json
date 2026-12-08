@@ -1,0 +1,138 @@
+{
+  "titulo": "IA que paga (explicado) 💳",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "Una IA es un chat: te contesta, pero no toca tu dinero; lo que compras lo decides tú en la tienda, y las tiendas compiten por convencerte a ti.",
+  "hueco": "Meta jura que tus charlas con Muse no van a sus anuncios, pero en su anuncio para Europa no dice si, de serie, entrena su IA con ellas (TechTimes, 8/12/2026). Y «te pide permiso antes de pagar»: unos dirán que entonces no hay peligro; el Airbnb no reembolsable de un empleado de Meta (Reuters) dice otra cosa.",
+  "primera_imagen": "Fondo negro: un muñeco de palo gris mira su móvil (un chat genérico, sin logo); de la pantalla salta un muñequito amarillo fosforito brillante que le saca del bolsillo la tarjeta (amarilla, rótulo «tu tarjeta») justo al sonar «Vigila tu tarjeta» y echa a correr; arriba, una cifra en euros que baja en amarillo desde el primer medio segundo.",
+  "solucion": "Si la usas: en sus Ajustes apaga que tus conversaciones entrenen su IA; en Android, quítale el acceso a tus notificaciones; y antes de aprobar un pago, mira si se puede devolver.",
+  "solucion_fuente": "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ https://www.infobae.com/america/agencias/2026/12/07/meta-lanza-muse-en-espana-un-agente-personal-de-ia-que-realiza-tareas-en-nombre-del-usuario/ https://thenextweb.com/news/meta-muse-signal-messages-internal-posts-reuters https://allaboutcookies.org/meta-muse-ai-signal-message-privacy https://www.ibtimes.co.uk/meta-muse-ai-signal-messages-bank-balances-1833200",
+  "frases": [
+    {
+      "texto": "Vigila tu tarjeta: WhatsApp ya compra por ti.",
+      "clave": "tarjeta",
+      "hook": true
+    },
+    {
+      "texto": "Te pide permiso antes de pagar, sí. Pero sigue trabajando aunque cierres la app.",
+      "clave": "cierres"
+    },
+    {
+      "texto": "Se llama Muse: la IA de Meta, los de WhatsApp e Instagram. Y llegó ayer a España.",
+      "clave": "España"
+    },
+    {
+      "texto": "No te contesta: actúa. Le dices «cómprame los regalos», y busca, rellena y paga.",
+      "clave": "paga"
+    },
+    {
+      "texto": "Es como darle tus llaves y tu cartera a un recadero que nunca duerme.",
+      "clave": "recadero"
+    },
+    {
+      "texto": "A un empleado de Meta le reservó un Airbnb que no había pedido. Sin devolución.",
+      "clave": "devolución"
+    },
+    {
+      "texto": "Y ojo: las tiendas ya no se pelean por tus ojos. Se pelean por tu IA.",
+      "clave": "IA",
+      "dicho": "Y ojo: las tiendas ya no se pelean por tus ojos. Se pelean por tu i a."
+    },
+    {
+      "texto": "En España ya se han enchufado Mango, eDreams, idealista y Fotocasa, para que compre fácil ahí.",
+      "clave": "Mango",
+      "dicho": "En España ya se han enchufado Mango, iDrims, idealista y Fotocasa, para que compre fácil ahí."
+    },
+    {
+      "texto": "Meta jura que tus charlas no van a sus anuncios. Pero no dice si, de entrada, entrena su IA con ellas.",
+      "clave": "entrena",
+      "dicho": "Meta jura que tus charlas no van a sus anuncios. Pero no dice si, de entrada, entrena su i a con ellas."
+    },
+    {
+      "texto": "Si la usas: en Ajustes, apaga que entrene con tus charlas. En Android, quítale tus notificaciones. Y antes de aprobar, mira si se puede devolver.",
+      "clave": "devolver",
+      "solucion": true
+    },
+    {
+      "texto": "Porque no es un chat: es un recadero que nunca duerme… con tu tarjeta.",
+      "clave": "tarjeta"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Vigila tu tarjeta: WhatsApp ya compra por ti.",
+        "media": 4.83
+      },
+      {
+        "g": "Cuidado: tu WhatsApp ya paga con tu tarjeta.",
+        "media": 4.33
+      },
+      {
+        "g": "Tu WhatsApp ya compra con tu tarjeta.",
+        "media": 4.33
+      },
+      {
+        "g": "Ojo con tu cartera: WhatsApp ya compra solo.",
+        "media": 3.83
+      },
+      {
+        "g": "Tu WhatsApp ya puede gastarse tu dinero.",
+        "media": 3.67,
+        "nota": "el del guion"
+      },
+      {
+        "g": "Haz esto antes de que WhatsApp pague por ti.",
+        "media": 3.5
+      },
+      {
+        "g": "Tu cartera tiene un recadero nuevo: WhatsApp.",
+        "media": 3.33
+      },
+      {
+        "g": "Tu tarjeta ya no es solo tuya: WhatsApp compra.",
+        "media": 3.33
+      },
+      {
+        "g": "Te reservan un Airbnb sin pedirlo. Desde WhatsApp.",
+        "media": null,
+        "nota": "descartado: generaliza el caso del empleado"
+      },
+      {
+        "g": "Te mintieron: tu IA no solo habla.",
+        "media": null,
+        "nota": "descartado: acusación falsa"
+      },
+      {
+        "g": "No es un chat: es tu cartera.",
+        "media": null,
+        "nota": "descartado como gancho; va al remate"
+      },
+      {
+        "g": "Meta lanza Muse, su agente de IA, en España.",
+        "media": null,
+        "nota": "descartado: tono de noticia"
+      },
+      {
+        "g": "Roban tu tarjeta por WhatsApp.",
+        "media": null,
+        "nota": "descartado: falso"
+      },
+      {
+        "g": "Tu WhatsApp paga aunque cierres la app.",
+        "media": null,
+        "nota": "descartado: pide aprobación"
+      },
+      {
+        "g": "Las tiendas ya no te quieren a ti: quieren a tu IA.",
+        "media": null,
+        "nota": "descartado: artículo al inicio, largo"
+      }
+    ],
+    "elegido": "Vigila tu tarjeta: WhatsApp ya compra por ti.",
+    "motivo": "Orden directa de tú con tres palabras fuertes; la tarjeta es lo que se ve en el primer medio segundo; exacto (compra por ti con tu aprobación) y con la tesis entera en unos 2,5 s; el remate acaba en «tu tarjeta» y el bucle enlaza."
+  }
+}
