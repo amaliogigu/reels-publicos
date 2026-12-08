@@ -1,0 +1,108 @@
+{
+ "titulo": "Luz al revés (explicado) 😯",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que la luz siempre es más barata de noche y de madrugada, y que los días de fiesta en tu comunidad cuentan como festivo en la factura.",
+ "hueco": "Hoy la madrugada (3-4 h, 0,2019 €/kWh) sale más cara que el mediodía (12-13 h, 0,1713), y el lunes 7, fiesta en Madrid, Andalucía y otras siete comunidades, se cobró como un lunes normal: solo cuentan los festivos nacionales de fecha fija (tarifadeluzhoy, La Voz del Sur/OMIE, tarifaluzhora/Selectra, CNMC).",
+ "primera_imagen": "Una lavadora enorme girando en una cocina de noche, con la luna en la ventana, y encima un precio rojo que sube.",
+ "solucion": "Si tienes tarifa regulada (PVPC) o por horas: lavadora y lavavajillas hoy entre las 12 y las 15, y cada tarde mira el precio de mañana en Red Eléctrica.",
+ "solucion_fuente": "tarifadeluzhoy.com (8-12-2026, franja barata 10-17 h, mínimo 12-13 h); La Voz del Sur con datos OMIE (mínimo 12-13 h); noticiastrabajo.es (11-14 h); tarifaluzhora.es (el precio de mañana sale hacia las 20:15; Red Eléctrica).",
+ "frases": [
+  {
+   "texto": "Pagas más con tu lavadora de noche hoy.",
+   "clave": "noche",
+   "hook": true
+  },
+  {
+   "texto": "Sí, la noche siempre fue lo barato, pero hoy el sol le ha dado la vuelta.",
+   "clave": "sol",
+   "hook": true
+  },
+  {
+   "texto": "Hoy es festivo, y tu peaje va en valle las veinticuatro horas, como un domingo.",
+   "clave": "valle"
+  },
+  {
+   "texto": "Pero la energía cambia: a mediodía, el sol llena la red de placas solares, y lo que sobra se abarata.",
+   "clave": "abarata"
+  },
+  {
+   "texto": "Es como la fruta en temporada: cuando sobra, baja.",
+   "clave": "baja"
+  },
+  {
+   "texto": "De doce a una pagas lo mínimo del día; a las siete de la tarde, un treinta por ciento más.",
+   "clave": "treinta"
+  },
+  {
+   "texto": "Y a las tres de la madrugada, también pagas más que a mediodía.",
+   "clave": "madrugada"
+  },
+  {
+   "texto": "Y ojo: el lunes fue fiesta en Madrid o Andalucía, pero tu factura lo cobró como un lunes normal.",
+   "clave": "normal"
+  },
+  {
+   "texto": "Si tienes tarifa regulada, pon hoy la lavadora entre las doce y las tres, y mira cada tarde el precio de mañana en Red Eléctrica.",
+   "clave": "doce",
+   "solucion": true
+  },
+  {
+   "texto": "No es la noche: es el sol el que abarata tu lavadora.",
+   "clave": "sol"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Hoy tu lavadora de noche te sale más cara.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Pagas más poniendo la lavadora de noche hoy.",
+    "media": 4.7
+   },
+   {
+    "gancho": "Lavadora de noche hoy: pagas más que a mediodía.",
+    "media": 4.7
+   },
+   {
+    "gancho": "No es la noche: hoy lo barato es mediodía.",
+    "media": 3.7
+   },
+   {
+    "gancho": "Pon la lavadora a mediodía: hoy es más barato.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Lavar de madrugada hoy te cuesta más dinero.",
+    "media": 4.2
+   },
+   {
+    "gancho": "Tu lavadora nocturna hoy cuesta más que a mediodía.",
+    "media": 4.3
+   },
+   {
+    "gancho": "Deja la lavadora nocturna: hoy gana el mediodía.",
+    "media": 3.8
+   },
+   {
+    "gancho": "Te han mentido: hoy la madrugada es más cara.",
+    "media": 0,
+    "descartado": "engañoso"
+   },
+   {
+    "gancho": "Un 30 % más: lo que pagas lavando esta tarde.",
+    "media": 0,
+    "descartado": "no encaja con la creencia"
+   },
+   {
+    "gancho": "Ayer festivo, y tu factura lo cobró normal.",
+    "media": 0,
+    "descartado": "no lleva la tesis"
+   }
+  ],
+  "elegido": "Pagas más con tu lavadora de noche hoy.",
+  "motivo": "Empieza con «Pagas más», que habla de dinero y de tú; lleva la tesis entera en 8 palabras, choca con la creencia y encaja con la lavadora de noche de la primera imagen. (Ajustado de «Pagas más poniendo la lavadora de noche hoy» para llevar «tu» explícito.)"
+ }
+}
