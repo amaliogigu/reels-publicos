@@ -1,0 +1,75 @@
+{
+  "titulo": "Película pagada (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que si ya has pagado algo (la entrada del cine, el menú, el gimnasio), quedarte y acabarlo es aprovechar el dinero y no tirarlo.",
+  "hueco": "Las ratas también caen: durante años se dijo que los animales no caen en el coste hundido y solo los humanos sí (Arkes y Ayton 1999), pero Sweis, Thomas y Redish (Science, 2018) vieron que ratas, ratones y personas abandonan menos cuanto más han esperado. Quien sepa lo de antes querrá corregirlo.",
+  "primera_imagen": "Tu entrada de cine, dorada y enorme en el centro, se rasga en dos desde el primer fotograma, delante de las butacas rojas y la pantalla encendida: de una mitad caen monedas y de la otra la arena de un reloj que se vacía (los dos pagos: dinero y tiempo).",
+  "solucion": "Imagina que la entrada fue gratis y pregúntate si te quedarías; si no, sal ya: lo pagado no vuelve y solo cuenta lo que te queda por delante.",
+  "solucion_fuente": "The Decision Lab (sesgo del coste hundido: centrarse en costes y beneficios actuales y futuros); Larrick, Morgan y Nisbett 1990, Psychological Science (enseñar a razonar hacia delante hace ignorar lo ya gastado); IESE Insight (reevaluar en cada decisión); Hafenbrack, Kinias y Barsade 2014, Psychological Science.",
+  "frases": [
+    {
+      "texto": "Pagas dos veces cada peli mala que te tragas.",
+      "clave": "dos",
+      "hook": true
+    },
+    {
+      "texto": "Ya pagaste la entrada, sí, pero ese dinero no vuelve aunque te quedes.",
+      "clave": "vuelve"
+    },
+    {
+      "texto": "Y la segunda vez pagas con dos horas de tu vida.",
+      "clave": "horas"
+    },
+    {
+      "texto": "Se llama coste hundido: dinero que se fue al fondo y no sube por mucho que te quedes.",
+      "clave": "hundido"
+    },
+    {
+      "texto": "En un teatro de Ohio vendieron el mismo abono a 15, 13 y 8 dólares, al azar.",
+      "clave": "azar",
+      "dicho": "En un teatro de Ohio vendieron el mismo abono a quince, trece y ocho dólares, al azar."
+    },
+    {
+      "texto": "Los que pagaron más fueron a más obras: no les gustaban más, les dolía más el dinero.",
+      "clave": "dolía"
+    },
+    {
+      "texto": "Francia e Inglaterra siguieron metiendo millones en el Concorde sabiendo que jamás sería rentable.",
+      "clave": "Concorde"
+    },
+    {
+      "texto": "Y ni siquiera es cosa de humanos: cuanto más rato lleva una rata esperando su comida, menos se va.",
+      "clave": "rata"
+    },
+    {
+      "texto": "Haz esto: imagina que la entrada fue gratis. ¿Te quedarías? Si no, sal ya.",
+      "clave": "gratis",
+      "solucion": true
+    },
+    {
+      "texto": "Irte no es tirar la entrada: es no pagarla dos veces.",
+      "clave": "dos"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Pagas dos veces cada peli mala que te tragas. — 4,3",
+      "Lárgate ya: aguantar esa peli te cuesta doble. — 4,2",
+      "Quedarte no salva tu dinero: te roba horas. — 4,2",
+      "Sal ya: quedarte no recupera tu entrada. — 4,2",
+      "Te mintieron: quedarte no aprovecha tu entrada. — 4,0",
+      "Pierdes doble cuando aguantas una peli pagada. — 4,0",
+      "Pierdes dos veces por quedarte en esa peli. — 3,8",
+      "Pierdes dinero y tiempo aguantando esa peli. — 3,8",
+      "Haz esto antes de aguantar otra peli mala. — descartado (sin tesis)",
+      "Ocho euros te cuestan dos horas de vida. — descartado (no empieza de tú)",
+      "Tu entrada de cine te roba la tarde. — descartado (palabra floja)",
+      "Vete del cine: tu entrada ya está perdida. — descartado (palabra floja)",
+      "Aguantas la peli por pagarla: pierdes doble. — descartado (artículo)",
+      "¿Sabías que quedarte en la peli te cuesta doble? — descartado (arranque prohibido)"
+    ],
+    "elegido": "Pagas dos veces cada peli mala que te tragas.",
+    "motivo": "«Pagas» choca de frente con la creencia (quedarte es aprovechar lo pagado), casa con la entrada y las monedas, deja abierto «¿cómo que dos veces?» y permite un bucle exacto con el remate «Irte no es tirar la entrada: es no pagarla dos veces»."
+  }
+}
