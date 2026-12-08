@@ -1,0 +1,128 @@
+{
+  "titulo": "Algoritmo apagado (explicado) 📴",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "En Instagram ves a la gente que sigues, y el algoritmo no se puede apagar: es así y punto.",
+  "hueco": "El botón existe, pero se vuelve a encender solo cada vez que cierras la app; en Países Bajos un juez lo llamó trampa prohibida (rechtbank Amsterdam, 2/10/2025). En España la gente lo va a probar y a discutir si se le queda puesto o no.",
+  "primera_imagen": "Fondo negro: un muñeco amarillo con el móvil en la mano pulsa un interruptor grande blanco; a su alrededor, círculos finos de ondas que se apagan, y una fila de muñecos grises enganchados al móvil levantan la cabeza.",
+  "solucion": "Toca la palabra Instagram arriba a la izquierda y elige «Siguiendo»: solo ves a quien sigues, en orden; repítelo cada vez que abras la app (Reels y Explorar siguen con algoritmo).",
+  "solucion_fuente": "https://www.xataka.com/basics/feed-cronologico-instagram-que-como-funciona https://www.lowi.es/blog/como-activar-el-feed-cronologico-en-instagram https://www.trecebits.com/como-ordenar-tu-instagram-de-forma-cronologica/ https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/",
+  "frases": [
+    {
+      "texto": "Apaga tu algoritmo: Instagram te esconde el botón.",
+      "clave": "botón",
+      "hook": true
+    },
+    {
+      "texto": "Sí, sigues a tus amigos. Pero lo que ves, lo elige Instagram.",
+      "clave": "elige"
+    },
+    {
+      "texto": "Esta semana, Instagram deja a los chavales de Estados Unidos apagarlo: ver solo a quien siguen, en orden.",
+      "clave": "apagarlo"
+    },
+    {
+      "texto": "No por gusto: se lo han arrancado más de 50 fiscales.",
+      "clave": "fiscales",
+      "dicho": "No por gusto: se lo han arrancado más de cincuenta fiscales."
+    },
+    {
+      "texto": "¿Y a ti, que ya eres adulto? A ti no te lo ofrecen.",
+      "clave": "ofrecen"
+    },
+    {
+      "texto": "Porque el algoritmo no te enseña lo que sigues: te enseña lo que te deja más rato mirando. Y cada minuto, más anuncios.",
+      "clave": "anuncios"
+    },
+    {
+      "texto": "Como el súper: lo que tú buscas, al fondo. Lo que te hace picar, en la caja.",
+      "clave": "caja"
+    },
+    {
+      "texto": "Pero en Europa la ley les obliga, y tú ya tienes el botón. Escondido.",
+      "clave": "Escondido"
+    },
+    {
+      "texto": "Y se vuelve a encender solo cada vez que cierras la app. En Holanda, un juez lo llamó trampa prohibida.",
+      "clave": "trampa"
+    },
+    {
+      "texto": "Toca la palabra Instagram, arriba a la izquierda, y elige Siguiendo. Cada vez que la abras.",
+      "clave": "Siguiendo",
+      "solucion": true
+    },
+    {
+      "texto": "No es que no se pueda apagar: es que no quieren que tú lo apagues.",
+      "clave": "apagues"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Apaga tu algoritmo: Instagram te esconde el botón.",
+        "media": 4.83
+      },
+      {
+        "g": "Instagram te esconde un botón: apaga el algoritmo.",
+        "media": 4.67
+      },
+      {
+        "g": "Apaga tu algoritmo: Instagram te lo esconde.",
+        "media": 4.5,
+        "nota": "el del guion"
+      },
+      {
+        "g": "Apágalo: Instagram te esconde el botón del algoritmo.",
+        "media": 4.33
+      },
+      {
+        "g": "Te lo esconden: tu algoritmo se puede apagar.",
+        "media": 4.33
+      },
+      {
+        "g": "Pulsa aquí: Instagram deja de elegir por ti.",
+        "media": 4.17
+      },
+      {
+        "g": "Te han mentido: el algoritmo sí se apaga.",
+        "media": 4.0
+      },
+      {
+        "g": "Tu Instagram tiene un botón que te esconden.",
+        "media": 3.67
+      },
+      {
+        "g": "Tus amigos no salen. Instagram elige por ti.",
+        "media": 3.67
+      },
+      {
+        "g": "Tu feed no es tuyo: lo elige Instagram.",
+        "media": 3.17
+      },
+      {
+        "g": "Trampa prohibida: tu Instagram reenciende el algoritmo solo.",
+        "media": 3.0
+      },
+      {
+        "g": "Instagram te enciende el algoritmo cada vez que entras",
+        "media": null,
+        "nota": "descartado: más de 3 s"
+      },
+      {
+        "g": "Ilegal en Holanda: Instagram te esconde este botón",
+        "media": null,
+        "nota": "descartado: «en» floja"
+      },
+      {
+        "g": "50 fiscales lo apagaron. A ti, no.",
+        "media": null,
+        "nota": "descartado: falso para Europa"
+      }
+    ],
+    "elegido": "Apaga tu algoritmo: Instagram te esconde el botón.",
+    "motivo": "Orden de tú desde la primera palabra, tesis entera (se puede apagar y te lo esconden), «el botón» es concreto y es justo el interruptor de la primera imagen; prepara la frase 8 y el remate «que tú lo apagues» cierra el bucle."
+  }
+}
