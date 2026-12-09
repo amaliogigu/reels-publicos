@@ -1,0 +1,132 @@
+{
+  "titulo": "Lo más buscado (explicado) 🔎",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "La lista de «lo más buscado en Google en 2026» que sale hoy en todos los medios es lo que más ha buscado la gente en España: el Mundial, la vivienda, Ceuta…",
+  "hueco": "Lo que de verdad más buscas en Google es aburrido: el traductor, el tiempo y YouTube (Ahrefs y SE Ranking), no el Mundial. La gente dirá «yo busqué el Mundial muchísimo» o «eso es una herramienta SEO, no Google»; Google mismo dice que el tiempo es de lo más buscado y no entra.",
+  "primera_imagen": "Fondo negro; podio de líneas blancas finas con el rótulo gris pequeño «LO MÁS BUSCADO 2026» y «1. MUNDIAL» (balón blanco-gris). En el primer medio segundo, una raya amarilla fosforito tacha MUNDIAL y una nube con sol amarilla con el rótulo «TIEMPO» sube de golpe al escalón 1; el podio se tambalea. Al lado, un muñeco de palo blanco-gris mira el móvil.",
+  "solucion": "Cuando leas «lo más buscado», piensa «lo que más ha subido»; y compruébalo gratis en Google Trends: escribe «Mundial» y «tiempo» y mira cuál no baja nunca.",
+  "solucion_fuente": "https://trends.withgoogle.com/year-in-search/data-methodology https://support.google.com/trends/answer/4359550?hl=es https://developers.google.com/search/docs/monitor-debug/trends-start?hl=es",
+  "frases": [
+    {
+      "texto": "Tú no buscaste el Mundial.",
+      "clave": "Mundial",
+      "hook": true
+    },
+    {
+      "texto": "Buscaste el tiempo.",
+      "clave": "tiempo",
+      "hook": true
+    },
+    {
+      "texto": "Sí, el Mundial sale hoy primero en todas partes. Pero esa lista no cuenta lo que tú buscas.",
+      "clave": "buscas"
+    },
+    {
+      "texto": "Google no cuenta cuántas veces lo buscas: cuenta cuánto se ha disparado.",
+      "clave": "disparado"
+    },
+    {
+      "texto": "Solo entra lo que un mes se buscó diez veces más que el año anterior.",
+      "clave": "diez"
+    },
+    {
+      "texto": "Como el turrón: en diciembre todos hablan de él, pero lo que compras cada día es el pan.",
+      "clave": "pan"
+    },
+    {
+      "texto": "Por eso se cuelan farmear aura y six seven: lo que dicen los niños en el patio.",
+      "clave": "patio"
+    },
+    {
+      "texto": "¿Lo que más buscas de verdad? El traductor, el tiempo y YouTube. Aburrido.",
+      "clave": "Aburrido"
+    },
+    {
+      "texto": "Eso no da titular. Una lista con sorpresas sí: la publica gratis cada periódico, y Google sale en todas partes. Eso es marketing.",
+      "clave": "marketing"
+    },
+    {
+      "texto": "Cuando leas lo más buscado, piensa: lo que más ha subido. Y compruébalo gratis en la web de Google Trends: escribe Mundial y tiempo, y mira cuál no baja nunca.",
+      "clave": "nunca",
+      "solucion": true
+    },
+    {
+      "texto": "No es lo que tú más buscaste: es lo que más ha subido.",
+      "clave": "subido"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Mentira: tú no buscaste el Mundial. Buscaste el tiempo.",
+        "media": 5.0
+      },
+      {
+        "g": "Tú no buscaste el Mundial: buscaste el tiempo.",
+        "media": 4.7
+      },
+      {
+        "g": "Te mintieron: tú buscaste el tiempo, no el Mundial.",
+        "media": 4.5
+      },
+      {
+        "g": "Ni Mundial ni vivienda: tú buscas el tiempo.",
+        "media": 4.0
+      },
+      {
+        "g": "Te han mentido con lo más buscado de Google.",
+        "media": 3.3,
+        "nota": "el del guion"
+      },
+      {
+        "g": "Te la colaron: esa lista no es lo más buscado.",
+        "media": 3.3
+      },
+      {
+        "g": "Te mienten: esa lista es lo que más subió.",
+        "media": 3.3
+      },
+      {
+        "g": "Tu búsqueda número uno no sale en esa lista.",
+        "media": null,
+        "nota": "descartado: flojo, sin tesis"
+      },
+      {
+        "g": "Haz esto antes de creerte lo más buscado.",
+        "media": null,
+        "nota": "descartado: sin tesis"
+      },
+      {
+        "g": "Google te engaña: no es lo más buscado, es lo que más subió.",
+        "media": null,
+        "nota": "descartado: >3 s"
+      },
+      {
+        "g": "Mentira: lo más buscado no es lo que tú buscas.",
+        "media": null,
+        "nota": "descartado: artículo"
+      },
+      {
+        "g": "Lo más buscado de Google no es lo que buscas.",
+        "media": null,
+        "nota": "descartado: artículo"
+      },
+      {
+        "g": "¿Sabías que lo más buscado no es lo que buscas?",
+        "media": null,
+        "nota": "descartado: ¿Sabías que?"
+      },
+      {
+        "g": "Hoy todos los medios te dan lo más buscado…",
+        "media": null,
+        "nota": "descartado: arranque suave"
+      }
+    ],
+    "elegido": "Tú no buscaste el Mundial. Buscaste el tiempo.",
+    "motivo": "«Mentira» golpea desde la primera sílaba; lleva la tesis entera como No es X: es Y (Mundial frente a tiempo), concreto para abuela y niño, polémico y con fuente; cierra en bucle con el remate. Ajustado a «…el Mundial, sino el tiempo» para bajar de 3 s (la versión con dos frases duró 3,38 s). Con «Mentira:» delante no bajaba de 3 s (3,38 y 3,15 s): queda el 2.º del supervisor (4,7), misma tesis y misma imagen. Partido en dos frases para que el subtítulo no junte «MUNDIAL BUSCASTE» (revisión del supervisor después del render)."
+  }
+}
