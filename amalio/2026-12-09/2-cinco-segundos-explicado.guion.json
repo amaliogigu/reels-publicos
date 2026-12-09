@@ -1,0 +1,115 @@
+{
+  "titulo": "Cinco segundos (explicado) ⏳",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que el siguiente vídeo o capítulo empiece solo es una comodidad para ti: tú decides cuánto ves.",
+  "hueco": "YouTube ya le apaga de serie la reproducción automática a los de 13 a 17 años, y Reino Unido se la quiere apagar a los de 16 y 17… pero a ti, adulto, te la dejan puesta. Y lo de los 21 minutos sale de un experimento con 76 personas: unos dirán que es poco, otros que la usan para dormirse.",
+  "primera_imagen": "Un muñeco tirado en el sofá mirando el móvil y, encima, una cuenta atrás amarilla enorme en círculo (5, 4, 3…) que se cierra y tira de él hacia el siguiente vídeo como una correa; al llegar a 0, «−21 min al día».",
+  "solucion": "Apagar la reproducción automática: en YouTube, toca tu foto, Ajustes, Reproducción automática, y desactívala (en el ordenador, el interruptor de abajo del vídeo). Sin cuenta atrás, cada vídeo nuevo lo eliges tú: en el experimento de Chicago se vio 21 minutos menos al día.",
+  "solucion_fuente": "https://support.google.com/youtube/answer/6327615?hl=es ; https://arxiv.org/html/2412.16040v1 ; https://news.uchicago.edu/story/uchicago-scientists-study-hidden-cost-netflixs-autoplay",
+  "frases": [
+    {
+      "texto": "Te roban veintiún minutos al día.",
+      "clave": "roban",
+      "hook": true
+    },
+    {
+      "texto": "Tú eliges qué ver, sí, pero una cuenta atrás de cinco segundos elige cuándo paras.",
+      "clave": "paras",
+      "hook": true
+    },
+    {
+      "texto": "Y esa cuenta atrás al acabar cada capítulo no es un favor: es una correa.",
+      "clave": "correa"
+    },
+    {
+      "texto": "Para seguir, no tienes que hacer nada. Para parar, tienes que mover el dedo.",
+      "clave": "dedo"
+    },
+    {
+      "texto": "Es como un camarero que te rellena la copa antes de que se vacíe: nunca decides pedir otra.",
+      "clave": "copa"
+    },
+    {
+      "texto": "Ayer, Reino Unido puso fecha para echar de las redes a los menores de dieciséis.",
+      "clave": "dieciséis"
+    },
+    {
+      "texto": "Y a los de dieciséis y diecisiete les quiere apagar esa cuenta atrás de serie.",
+      "clave": "apagar"
+    },
+    {
+      "texto": "Porque funciona: en un experimento de la Universidad de Chicago, quien la apagó vio Netflix veintiún minutos menos al día.",
+      "clave": "veintiún"
+    },
+    {
+      "texto": "Y lo más fuerte: YouTube ya se la quita a los de trece a diecisiete. A ti, no.",
+      "clave": "ti"
+    },
+    {
+      "texto": "Apágala hoy: en YouTube, toca tu foto, Ajustes, Reproducción automática, y desactívala.",
+      "clave": "apágala",
+      "solucion": true
+    },
+    {
+      "texto": "Porque esos cinco segundos no son para que descanses: son para que no te levantes.",
+      "clave": "levantes"
+    }
+  ],
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te roban veintiún minutos al día en cinco segundos.",
+        "media": 3.67
+      },
+      {
+        "texto": "Te roban veintiún minutos al día con cinco segundos.",
+        "media": 4.5
+      },
+      {
+        "texto": "Cinco segundos te roban veintiún minutos al día.",
+        "media": 4.5,
+        "nota": "descartado: no es de tú desde la primera palabra"
+      },
+      {
+        "texto": "Te atan al sofá con cinco segundos.",
+        "media": 3.83
+      },
+      {
+        "texto": "No eliges tú: elige la cuenta atrás.",
+        "media": 3.67
+      },
+      {
+        "texto": "Te quitan el mando en cinco segundos.",
+        "media": 3.67
+      },
+      {
+        "texto": "Apaga ya la cuenta atrás de Netflix.",
+        "media": 3.33
+      },
+      {
+        "texto": "Te han mentido: el siguiente capítulo no es un regalo.",
+        "descartado": "más de 3 s"
+      },
+      {
+        "texto": "Esa cuenta atrás no es comodidad: es una correa.",
+        "descartado": "no empieza de tú"
+      },
+      {
+        "texto": "El cinco, cuatro, tres te atrapa cada noche.",
+        "descartado": "empieza por artículo"
+      },
+      {
+        "texto": "Se te pega el culo al sofá en cinco segundos.",
+        "descartado": "más de 3 s, arranque flojo"
+      }
+    ],
+    "elegido": "Te roban veintiún minutos al día con cinco segundos.",
+    "motivo": "De tú y acusación desde la primera palabra, tesis entera con cifra y arma; «con» arregla el «en cinco segundos» que sonaba imposible; la cifra gana a «Te atan al sofá».",
+    "elegido_final": "Te roban veintiún minutos al día.",
+    "ajuste": "El elegido duró 3,44 s en la voz: se deja la tesis (te roban 21 min al día) y los cinco segundos pasan a la segunda frase."
+  }
+}
