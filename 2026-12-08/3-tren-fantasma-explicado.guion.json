@@ -1,0 +1,114 @@
+{
+ "titulo": "Tren fantasma (explicado) 😧",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk"
+ },
+ "creencia": "Que si al buscar un AVE entre Madrid y Andalucía para el 13-16 de diciembre sale «tren completo», es que se han agotado las plazas por la Navidad.",
+ "hueco": "Iryo, a diferencia de Renfe y Ouigo, todavía no ha dicho qué pasa con el dinero de quien ya tenía billete (101TV, Sevilla Actualidad).",
+ "primera_imagen": "Una pantalla de móvil enorme sobre la vía vacía: cae de golpe un sello rojo «TREN COMPLETO»; en «falso» lo cruza un tachón rojo; en «no existe» el móvil baja y se ve la vía vacía con la barrera roja.",
+ "solucion": "Si tenías billete del 13 al 16, entra hoy en tu reserva y pide tu dinero: Renfe y Ouigo lo devuelven; Ouigo también deja cambiarlo gratis 30 días.",
+ "solucion_fuente": "101TV (8-12-2026): Renfe y Ouigo devolverán el importe de los billetes afectados desde el 13; Ouigo cambio gratis 30 días o reembolso íntegro. Sevilla Actualidad (8-12-2026): Renfe devolverá el importe; Ouigo, reembolso o cambio en «Mis reservas».",
+ "frases": [
+  {
+   "texto": "«Tren completo»: falso. Tu tren no existe.",
+   "clave": "falso",
+   "hook": true
+  },
+  {
+   "texto": "Parece que la Navidad lo ha agotado todo, sí, pero es que no hay ni un tren que vender.",
+   "clave": "vender",
+   "hook": true
+  },
+  {
+   "texto": "Busca un AVE, Iryo u Ouigo de Madrid a Andalucía del trece al dieciséis: «tren completo» o «no disponible».",
+   "clave": "completo"
+  },
+  {
+   "texto": "No es que lo haya comprado todo la gente: Renfe, Iryo y Ouigo han parado la venta.",
+   "clave": "parado"
+  },
+  {
+   "texto": "La vía está cerrada desde el accidente de Urda, el veintiocho de octubre.",
+   "clave": "cerrada"
+  },
+  {
+   "texto": "Las obras acabaron el tres de diciembre, pero falta que Adif la pruebe entera, como la ITV de tu coche.",
+   "clave": "ITV",
+   "dicho": "Las obras acabaron el tres de diciembre, pero falta que Adif la pruebe entera, como la i te uve de tu coche."
+  },
+  {
+   "texto": "La venta vuelve el diecisiete, y ojo: eso no garantiza que ese día vuelvan los trenes.",
+   "clave": "diecisiete"
+  },
+  {
+   "texto": "Y si tu billete es de Iryo, aún no te han dicho qué pasa con tu dinero.",
+   "clave": "Iryo"
+  },
+  {
+   "texto": "Si tenías billete del trece al dieciséis, entra hoy en tu reserva y pide tu dinero: Renfe y Ouigo lo devuelven, y Ouigo te deja cambiarlo gratis.",
+   "clave": "dinero",
+   "solucion": true
+  },
+  {
+   "texto": "No es un tren completo: es un tren que no existe.",
+   "clave": "existe"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Te mienten: «tren completo», y no hay tren.",
+    "media": null,
+    "descartado": "«Mienten» acusa a las tres sin poder defenderlo: Renfe muestra «no disponible», que es verdad, y no hay prueba de intención"
+   },
+   {
+    "gancho": "«Tren completo»: falso. Tu tren no existe.",
+    "media": 4.5
+   },
+   {
+    "gancho": "No está lleno: tu tren a Andalucía no existe.",
+    "media": 4.33
+   },
+   {
+    "gancho": "Ni Navidad ni agotado: tu tren no existe.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Cero trenes a Andalucía, y te dicen «completo».",
+    "media": 4.0
+   },
+   {
+    "gancho": "Tu pantalla dice «completo». La vía, vacía.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Olvida la Navidad: ese tren completo no existe.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Haz esto si tienes AVE a Andalucía.",
+    "media": null,
+    "descartado": "Sin tesis y sin choque con la creencia"
+   },
+   {
+    "gancho": "Tu billete de AVE, en el aire.",
+    "media": null,
+    "descartado": "No lleva la tesis («completo» no es lleno)"
+   },
+   {
+    "gancho": "Cuatro días sin AVE, y no te avisan.",
+    "media": null,
+    "descartado": "«No te avisan» es falso: la suspensión se anunció"
+   },
+   {
+    "gancho": "«Completo» no es lleno: es que no hay tren.",
+    "media": null,
+    "descartado": "No habla de tú al espectador"
+   }
+  ],
+  "elegido": "«Tren completo»: falso. Tu tren no existe.",
+  "motivo": "Rompe la creencia en la primera palabra, lleva la tesis entera en 7 palabras y «falso» se refiere al mensaje, no a una intención, así que se puede defender."
+ }
+}
