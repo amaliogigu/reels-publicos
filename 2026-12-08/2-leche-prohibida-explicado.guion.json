@@ -1,0 +1,78 @@
+{
+  "titulo": "Leche prohibida (explicado) 😯",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "La bebida de avena es leche de avena, la llaman «bebida» por marketing, y si pone «sin azúcares añadidos» no lleva azúcar.",
+  "hueco": "La leche de almendras sí puede llamarse leche: está en la lista de excepciones en español (Decisión 2010/791/UE). La gente dirá que tampoco es leche, o preguntará por la horchata y la de coco.",
+  "primera_imagen": "Un cartón de «LECHE DE AVENA» enorme en el centro y un sello rojo de PROHIBIDO que cae y tacha la palabra LECHE de un golpe.",
+  "solucion": "Dale la vuelta al cartón y elige el que ponga «sin azúcares» (no «sin azúcares añadidos») y «con calcio», porque la avena no trae calcio.",
+  "solucion_fuente": "NHS (Betsi Cadwaladr UHB y Kingston and Richmond: elegir alternativas enriquecidas con calcio y sin endulzar); British Heart Foundation «Oat milk» (la avena no trae calcio, el proceso crea azúcares libres); Reglamento (CE) 1924/2006 («sin azúcares» ≤ 0,5 g/100 ml).",
+  "frases": [
+    {
+      "texto": "Prohibido: tu leche de avena es agua dulce.",
+      "clave": "prohibido",
+      "hook": true
+    },
+    {
+      "texto": "Pone «sin azúcares añadidos», sí, pero tu vaso sabe dulce. Y no es casualidad.",
+      "clave": "dulce",
+      "hook": true
+    },
+    {
+      "texto": "Para la justicia europea, leche es solo lo que sale de un animal.",
+      "clave": "animal"
+    },
+    {
+      "texto": "Por eso tu cartón dice «bebida».",
+      "clave": "bebida"
+    },
+    {
+      "texto": "Y por dentro, solo lleva entre un 8 y un 16 % de avena. El resto es agua.",
+      "clave": "agua"
+    },
+    {
+      "texto": "Para que sepa dulce, la fábrica le echa enzimas: tijeras que cortan el almidón en trocitos de azúcar.",
+      "clave": "tijeras"
+    },
+    {
+      "texto": "Lo mismo que pasa cuando masticas pan un buen rato y se te vuelve dulce.",
+      "clave": "pan"
+    },
+    {
+      "texto": "Así un vaso puede llevar hasta 16 gramos de azúcar, cuatro terrones, sin añadir ni uno.",
+      "clave": "terrones"
+    },
+    {
+      "texto": "Y lo más absurdo: tu leche de almendras sí puede llamarse leche. Está en la lista de excepciones de Europa.",
+      "clave": "almendras"
+    },
+    {
+      "texto": "Dale la vuelta al cartón: busca «sin azúcares», no «sin azúcares añadidos», y «con calcio», porque la avena no trae calcio.",
+      "clave": "calcio",
+      "solucion": true
+    },
+    {
+      "texto": "No te bebes leche de avena: te bebes agua dulce con nombre prohibido.",
+      "clave": "prohibido"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Prohibido: tu leche de avena es agua dulce. — 5/5/5/4/4/5 — 4,67",
+      "Prohibieron llamar leche a tu leche de avena. — 4/5/4/4/3/5 — 4,17",
+      "Ilegal: tu leche de avena no es leche. — 4/4/4/3/3/5 — 3,83",
+      "Cuatro terrones escondidos en tu vaso de avena. — 4/4/4/5/4/2 — 3,83",
+      "Te bebes agua dulce y la llamas leche. — 4/3/5/3/4/3 — 3,67",
+      "Te mienten: tu avena «sin azúcar» lleva azúcar. — 4/3/5/3/4/2 — 3,50",
+      "Tu leche de avena no es leche: es agua. — descartado (9 palabras, «de» floja)",
+      "Haz esto antes de comprar tu leche de avena. — descartado (sin tesis)",
+      "Tu leche de avena es ilegal. — descartado (falso)",
+      "Europa le quitó el nombre a tu leche de avena. — descartado (10 palabras)",
+      "No es leche: es agua dulce con avena. — descartado (no va de tú)",
+      "Prohibieron la palabra leche en tu cartón de avena. — descartado (9 palabras, artículo)",
+      "Tu cartón de avena esconde cuatro terrones. — descartado («de» floja)"
+    ],
+    "elegido": "Prohibido: tu leche de avena es agua dulce.",
+    "motivo": "Tesis entera en 8 palabras (nombre prohibido, casi toda agua, sabe dulce); «Prohibido» cae con el sello y cierra el bucle con el remate."
+  }
+}
