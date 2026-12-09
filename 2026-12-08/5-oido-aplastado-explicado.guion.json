@@ -1,0 +1,118 @@
+{
+  "titulo": "Oído aplastado (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que los oídos se taponan por el aire que te entra al despegar, y que con mascar chicle ya está.",
+  "hueco": "El chicle no te salva en la bajada: tragar sirve al subir, pero al bajar la trompa se cierra con fuerza y hay que soplar con la nariz tapada (Merck Manual; Mayo Clinic: Valsalva «especially while landing»).",
+  "primera_imagen": "Una oreja enorme de perfil junto a la ventanilla de un avión que baja hacia la pista; dentro del oído, el tímpano rosa se hunde de golpe hacia dentro y se pone rojo. Flechas de aire de fuera empujan el tímpano hacia dentro.",
+  "solucion": "No dormirte en la bajada y, desde que el avión empieza a bajar, taparte la nariz, cerrar la boca y soplar suave cada pocos minutos hasta tocar tierra; tragar o bostezar ayuda; si el dolor dura días, al médico.",
+  "solucion_fuente": "Mayo Clinic «Airplane ear» (prevención: Valsalva, especialmente al aterrizar; no dormir en ascenso o descenso); patient.info «Ears and flying» (Valsalva cada pocos minutos hasta aterrizar, pide que te despierten); Merck Manual (al bajar, nariz tapada y soplar); UTHealth ORL (no dormir en el descenso).",
+  "frases": [
+    {
+      "texto": "Hunden tu tímpano al aterrizar, y no al subir.",
+      "clave": "aterrizar",
+      "hook": true
+    },
+    {
+      "texto": "Al despegar notas un chasquido, sí, pero lo que te duele de verdad es la bajada.",
+      "clave": "bajada",
+      "hook": true
+    },
+    {
+      "texto": "Detrás de tu tímpano hay una cajita de aire cerrada, con un solo tubo hasta tu nariz, fino como la mina de un lápiz.",
+      "clave": "tubo"
+    },
+    {
+      "texto": "Arriba, la cabina va a la presión de una montaña de 2.400 metros.",
+      "clave": "montaña",
+      "dicho": "Arriba, la cabina va a la presión de una montaña de dos mil cuatrocientos metros."
+    },
+    {
+      "texto": "Al subir, el aire de tu oído sobra y se escapa solo por el tubo.",
+      "clave": "escapa"
+    },
+    {
+      "texto": "Pero al bajar, el aire de fuera aprieta cada vez más, y el de dentro no entra solo.",
+      "clave": "aprieta"
+    },
+    {
+      "texto": "Tu tímpano se hunde hacia dentro, como la tapa de un bote al vacío, y estira sus nervios.",
+      "clave": "hunde"
+    },
+    {
+      "texto": "Y cuanto más bajas, más se cierra el tubo: por eso el chicle ya no te salva.",
+      "clave": "chicle"
+    },
+    {
+      "texto": "Después de un vuelo, uno de cada diez adultos y uno de cada cinco niños bajan con marcas de daño en el tímpano.",
+      "clave": "daño"
+    },
+    {
+      "texto": "Así que no te duermas en la bajada: nariz tapada, boca cerrada, sopla suave hasta el clic, y repite.",
+      "clave": "sopla",
+      "solucion": true
+    },
+    {
+      "texto": "Porque al aterrizar no te entra aire en el oído: te falta, y tu tímpano se hunde.",
+      "clave": "falta"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Hunden tu tímpano al aterrizar, no al subir.",
+        "media": 4.67
+      },
+      {
+        "g": "Aterrizar te hunde el tímpano, no despegar.",
+        "media": 4.5
+      },
+      {
+        "g": "Tu tímpano se hunde al aterrizar, no al despegar.",
+        "media": 4.5
+      },
+      {
+        "g": "Succionan tu tímpano al aterrizar, no al despegar.",
+        "media": 4.33
+      },
+      {
+        "g": "Aplastan tu tímpano al aterrizar, no al despegar.",
+        "media": 4.17
+      },
+      {
+        "g": "Te duele aterrizar, no despegar: el tímpano se hunde.",
+        "media": 4.0
+      },
+      {
+        "g": "Bajando, el avión te hunde el tímpano.",
+        "media": 3.83
+      },
+      {
+        "g": "Te han mentido: tu oído sufre aterrizando.",
+        "media": 3.17
+      },
+      {
+        "g": "El chicle no te salva al aterrizar.",
+        "media": "descartado"
+      },
+      {
+        "g": "Sopla con la nariz tapada al aterrizar.",
+        "media": "descartado"
+      },
+      {
+        "g": "Uno de cada cinco niños aterriza con el tímpano dañado.",
+        "media": "descartado"
+      },
+      {
+        "g": "Revientan tu tímpano al aterrizar.",
+        "media": "descartado (falso)"
+      },
+      {
+        "g": "No te entra aire al despegar: te falta al aterrizar.",
+        "media": "descartado"
+      }
+    ],
+    "elegido": "Hunden tu tímpano al aterrizar, y no al subir.",
+    "motivo": "Verbo violento y cierto (el tímpano se hunde, no se aplasta), contraste paralelo limpio, y «hunden» es lo que se ve en la primera imagen y lo que repiten la frase 7 y el remate. Tras la revisión del render se añade «y» para que el subtítulo agrupe «NO AL SUBIR» y no se lea al revés."
+  }
+}
