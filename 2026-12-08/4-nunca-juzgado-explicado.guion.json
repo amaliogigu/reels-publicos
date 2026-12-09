@@ -1,0 +1,73 @@
+{
+ "titulo": "Nunca juzgado (explicado) 🤔",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que Puigdemont es un condenado que se fugó de su condena y que ahora vuelve porque le han perdonado la pena.",
+ "hueco": "El que se quedó, Junqueras, fue condenado a 13 años y pasó más de tres en la cárcel; el que huyó vuelve sin haber pisado un juicio: huir le salió mejor que quedarse.",
+ "primera_imagen": "Un mazo de juez que baja a golpear y se para en seco a un dedo de la mesa, sobre una silla de acusado vacía.",
+ "solucion": "Busca la causa en poderjudicial.es (buscador de jurisprudencia CENDOJ y Comunicación del Poder Judicial): hay autos, pero ninguna sentencia que lo condene.",
+ "solucion_fuente": "poderjudicial.es (Comunicación Poder Judicial y buscador CENDOJ, jurisprudencia gratuita); CENDOJ, Consejo General del Poder Judicial",
+ "frases": [
+  {
+   "texto": "Te engañaron: Puigdemont jamás fue juzgado.",
+   "clave": "juzgado",
+   "hook": true
+  },
+  {
+   "texto": "Vuelve este sábado, sí, pero no de cumplir condena: vuelve sin haber pisado un juicio.",
+   "clave": "juicio"
+  },
+  {
+   "texto": "Mientras, Junqueras se quedó: trece años de condena y más de tres en la cárcel.",
+   "clave": "cárcel"
+  },
+  {
+   "texto": "Puigdemont huyó a Bélgica en 2017, y en España, con delitos graves, no te pueden juzgar si no estás.",
+   "clave": "estás"
+  },
+  {
+   "texto": "Es como un examen al que no vas: no suspendes, se queda pendiente.",
+   "clave": "pendiente"
+  },
+  {
+   "texto": "Alemania lo detuvo en 2018, Italia en 2021, y ninguno lo entregó.",
+   "clave": "entregó"
+  },
+  {
+   "texto": "Y hoy, hasta un cine de Bruselas le ha cancelado su despedida.",
+   "clave": "cancelado"
+  },
+  {
+   "texto": "Ahora el Constitucional ha avalado amnistiar también la malversación, y el Supremo ha cerrado su causa.",
+   "clave": "cerrado"
+  },
+  {
+   "texto": "Antes de compartirlo, búscalo tú en poderjudicial.es: verás autos, pero ninguna sentencia que lo condene.",
+   "clave": "búscalo",
+   "solucion": true,
+   "dicho": "Antes de compartirlo, búscalo tú en poder judicial punto es: verás autos, pero ninguna sentencia que lo condene."
+  },
+  {
+   "texto": "No es un condenado que vuelve, como te contaron: es un examen que nunca se hizo.",
+   "clave": "nunca"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   "Te engañaron: a Puigdemont nunca lo juzgaron. — 4,83",
+   "Te mintieron: Puigdemont no tiene ninguna condena. — 4,50",
+   "Junqueras, cárcel. Puigdemont, ni juicio. ¿Te cuadra? — 4,17",
+   "Te equivocas: Puigdemont vuelve sin haber sido juzgado. — 4,00",
+   "Cero juicios: Puigdemont vuelve y tú creías condena. — 3,83",
+   "Haz cuentas: Junqueras pisó cárcel, Puigdemont ni juicio. — 3,83",
+   "Ni condenado ni juzgado: así vuelve Puigdemont, fíjate. — 3,67",
+   "No te equivoques: Puigdemont no es ningún condenado. — 3,67",
+   "Nueve años fuera y nunca te dijeron: cero juicios. — descartado (9 palabras)",
+   "Olvida la condena: a Puigdemont nunca lo juzgaron. — descartado (artículo)",
+   "Para el mazo: a Puigdemont nunca lo juzgaron. — descartado (no es de tú)",
+   "Nunca juzgado: Puigdemont vuelve sin pisar un juicio. — descartado (no es de tú)"
+  ],
+  "elegido": "Te engañaron: Puigdemont jamás fue juzgado.",
+  "motivo": "La más corta y fuerte: de tú desde la primera palabra, desmiente de frente la creencia del condenado fugado, tesis entera y encaja con el mazo que se para sobre la silla vacía. Tras el render, el supervisor pidió que el subtítulo no dejara «a» con «engañaron» ni «lo» separado: misma frase reescrita para que se lea «TE ENGAÑARON / PUIGDEMONT JAMÁS FUE / JUZGADO», y el mazo se congela sobre la silla sin llegar a golpear."
+ }
+}
