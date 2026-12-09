@@ -1,0 +1,134 @@
+{
+  "titulo": "Agua prohibida (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "En la Edad Media nadie se lavaba, y desde entonces la gente se ha ido lavando cada vez más.",
+  "hueco": "En la Edad Media te lavabas más que en Versalles: París tenía 26 baños públicos en 1292, y en el siglo XVII el agua estaba prohibida por los médicos (Vigarello; Getty).",
+  "primera_imagen": "Una alcachofa de ducha enorme echando agua sobre la pantalla, y de golpe el agua se vuelve verde podrida con una calavera de vapor.",
+  "solucion": "Ducha corta de cinco minutos con agua templada, y el jabón solo en axilas, ingles y pies.",
+  "solucion_fuente": "American Academy of Dermatology (duchas de 5-10 min con agua templada); Harvard Health, Shmerling, «Showering daily — is it necessary?» (jabón en axilas e ingles basta)",
+  "frases": [
+    {
+      "texto": "Ducharte te mataba, juraba tu médico.",
+      "clave": "mataba",
+      "hook": true
+    },
+    {
+      "texto": "Suena a Edad Media, pero en la Edad Media te bañabas más que en Versalles.",
+      "clave": "bañabas",
+      "hook": true
+    },
+    {
+      "texto": "Solo París tenía veintiséis baños públicos, con agua caliente y vapor.",
+      "clave": "veintiséis"
+    },
+    {
+      "texto": "Luego llegó la peste, y tu médico le buscó un culpable: el agua caliente.",
+      "clave": "culpable"
+    },
+    {
+      "texto": "Según él, te abría los poros como una puerta, y por ahí te entraba el aire podrido.",
+      "clave": "poros"
+    },
+    {
+      "texto": "Así que cerraron los baños, y lavarte con agua pasó a ser de locos.",
+      "clave": "cerraron"
+    },
+    {
+      "texto": "¿Y cómo te limpiabas? Cambiándote la camisa.",
+      "clave": "camisa"
+    },
+    {
+      "texto": "Una camisa blanca de lino, que según ellos chupaba la mugre como una esponja.",
+      "clave": "esponja"
+    },
+    {
+      "texto": "Y el olor, tapado con perfume.",
+      "clave": "perfume"
+    },
+    {
+      "texto": "En Versalles bañarte era tan raro que se hacía con el médico delante, por si te dañaba la vista o los dientes.",
+      "clave": "médico"
+    },
+    {
+      "texto": "Hoy tampoco hace falta frotarte entero: cinco minutos de agua templada, y jabón en axilas, ingles y pies.",
+      "clave": "cinco",
+      "solucion": true
+    },
+    {
+      "texto": "Porque no te mataba el agua: te mataba la pulga que vivía en ti sin ducharte.",
+      "clave": "pulga"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Ducharte te mataba: lo juraba tu médico en 1600.",
+        "puntos": 4.5
+      },
+      {
+        "gancho": "Duchándote morías, juraba tu médico en 1600.",
+        "puntos": 4.0
+      },
+      {
+        "gancho": "Apestabas más en Versalles que en la Edad Media.",
+        "puntos": 4.0
+      },
+      {
+        "gancho": "Te bañabas más en 1292 que en Versalles.",
+        "puntos": 3.7
+      },
+      {
+        "gancho": "Te mintieron: en la Edad Media sí te bañabas.",
+        "puntos": 3.5
+      },
+      {
+        "gancho": "Ducharte te mataba. No el agua: la pulga.",
+        "puntos": 3.8
+      },
+      {
+        "gancho": "Prohibido lavarte: así te curaba tu médico.",
+        "puntos": 3.5
+      },
+      {
+        "gancho": "Lavarte con agua: prohibido por tu médico.",
+        "puntos": 3.3
+      },
+      {
+        "gancho": "Agua prohibida: tu médico te la quitó en 1600.",
+        "puntos": 3.2
+      },
+      {
+        "gancho": "No apestabas por medieval: apestabas por tu médico.",
+        "puntos": 3.5
+      },
+      {
+        "gancho": "Bañarte era ilegal en 1600.",
+        "puntos": 0,
+        "descartado": "inventado"
+      },
+      {
+        "gancho": "Tu ducha diaria te habría matado en 1600.",
+        "puntos": 0,
+        "descartado": "arranque flojo"
+      },
+      {
+        "gancho": "Ni agua ni jabón: tu médico lo prohibía.",
+        "puntos": 0,
+        "descartado": "sin fuente"
+      },
+      {
+        "gancho": "Ducharte te abría los poros a la peste.",
+        "puntos": 0,
+        "descartado": "afirma la creencia"
+      },
+      {
+        "gancho": "Mugre, perfume y camisa: así te lavabas en 1600.",
+        "puntos": 0,
+        "descartado": "largo"
+      }
+    ],
+    "elegido": "Ducharte te mataba, juraba tu médico.",
+    "motivo": "El verbo más bestia sobre algo que el espectador hace cada día, y encaja con la ducha que se pudre en el primer medio segundo. Versión de reserva del supervisor (sin «lo» ni dos puntos) para bajar de 3 s. Con la fecha pasaba de 3 s: el «1600» va escrito en pantalla."
+  }
+}
