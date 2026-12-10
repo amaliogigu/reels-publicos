@@ -1,0 +1,88 @@
+{
+  "titulo": "Voto anulado",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que las elecciones del 29-N se acabaron la noche del recuento, y que impugnarlas es puro pataleo que nunca cambia nada.",
+  "hueco": "En 1989 un tribunal anuló las generales de Melilla y quien recurrió y perdió en el Constitucional fue el PSOE; hoy el PSOE es el que defiende el resultado y PP y Vox los que impugnan.",
+  "primera_imagen": "Una papeleta entrando en la urna y un sello rojo gigante de ANULADO (con «MELILLA 1989» pequeño) que cae encima y la aplasta.",
+  "solucion": "El recuento de tu mesa es público por ley: entra en tu colegio antes de las 20:00, quédate al recuento y mira el acta que se cuelga en la puerta.",
+  "solucion_fuente": "LOREG art. 95.2 (el escrutinio es público) y art. 98.1 (el acta se fija en la entrada del local), BOE; Maldita.es (prebunking 25-11-2026); CAIB y portal de elecciones de Aragón, preguntas frecuentes del escrutinio.",
+  "frases": [
+    {
+      "texto": "Anular tu voto es legal, y ya pasó.",
+      "clave": "Anular",
+      "hook": true
+    },
+    {
+      "texto": "Crees que el 29-N se cerró con el recuento, pero en Melilla el escaño aún no es firme.",
+      "clave": "firme",
+      "hook": true
+    },
+    {
+      "texto": "El PSOE ganó allí por primera vez en 33 años, y por casi 5.000 votos.",
+      "clave": "33",
+      "dicho": "El PSOE ganó allí por primera vez en treinta y tres años, y por casi cinco mil votos."
+    },
+    {
+      "texto": "Y fueron a votar muchísimos más: del 45 al 70 por ciento.",
+      "clave": "70",
+      "dicho": "Y fueron a votar muchísimos más: del cuarenta y cinco al setenta por ciento."
+    },
+    {
+      "texto": "PP y Vox dicen que entraron votantes por la frontera, y piden repetir varias mesas.",
+      "clave": "frontera"
+    },
+    {
+      "texto": "La Junta de Melilla les dijo que no: no vio datos para mandarlo a la Fiscalía.",
+      "clave": "Fiscalía"
+    },
+    {
+      "texto": "Impugnar es como pedir el VAR: el gol vale, hasta que lo revisan.",
+      "clave": "VAR"
+    },
+    {
+      "texto": "Y ahora lo revisa la Junta Electoral Central, y después pueden ir a los tribunales.",
+      "clave": "tribunales"
+    },
+    {
+      "texto": "Porque esto ya pasó: en 1989 un tribunal anuló las generales de Melilla.",
+      "clave": "1989",
+      "dicho": "Porque esto ya pasó: en mil novecientos ochenta y nueve un tribunal anuló las generales de Melilla."
+    },
+    {
+      "texto": "Se votó otra vez en 1990, y el que recurrió y perdió entonces fue el PSOE.",
+      "clave": "PSOE",
+      "dicho": "Se votó otra vez en mil novecientos noventa, y el que recurrió y perdió entonces fue el PSOE."
+    },
+    {
+      "texto": "Así que el próximo día de elecciones quédate al recuento de tu colegio: es público por ley, y hazle una foto al acta de la puerta.",
+      "clave": "acta",
+      "solucion": true
+    },
+    {
+      "texto": "Tu voto no se acaba en la urna: se acaba cuando ya nadie lo puede anular.",
+      "clave": "anular"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Anulan tu voto: en Melilla ya pasó. (4,33, descartado: falso en presente)",
+      "Anular tu voto es legal: en Melilla ya pasó. (4,50)",
+      "Pueden anular tu voto: en Melilla ya pasó. (4,33)",
+      "Tu voto puede valer cero: Melilla ya repitió elecciones. (4,00)",
+      "Anularon unas generales: tu voto también puede caer. (4,00)",
+      "Tu papeleta, al aire: Melilla ya votó dos veces. (3,83)",
+      "Te han mentido: el 29-N no ha terminado. (3,50, descartado)",
+      "No es pataleo: anular tu voto es legal. (descartado: arranque flojo)",
+      "Haz esto o tu voto no cuenta. (descartado: falso)",
+      "No se acaba al contar: tu voto se puede anular. (descartado: largo)",
+      "Votaste el 29-N y aún te lo pueden anular. (descartado: falso fuera de Melilla)",
+      "Tu escaño de Melilla sigue en el aire. (descartado)"
+    ],
+    "elegido": "Anular tu voto es legal, y ya pasó.",
+    "motivo": "Verdadero (1989), las tres primeras palabras son las más bestias y de tú, choca con la creencia de que se acabó en el recuento, tesis entera en <3 s y cuadra con el sello ANULADO. Ajustado a «Melilla ya lo vivió» para bajar de 3 s. Recortado para que la voz entre en menos de 3 s; «Melilla» llega en la segunda frase y en el sello."
+  },
+  "voz": {
+    "velocidad": 1.15
+  }
+}
