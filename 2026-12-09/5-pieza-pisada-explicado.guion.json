@@ -1,0 +1,128 @@
+{
+  "titulo": "Pieza pisada (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "creencia": "Que pisar una pieza de Lego duele tanto porque la pieza pincha o está afilada. No: la pieza es roma; lo que te hace daño es tu propio peso entero concentrado en unos milímetros, sobre una pieza que no cede (aguanta 4.240 N, unos 430 kg, Open University para BBC More or Less 2012; Smithsonian; Mental Floss/Time).",
+  "hueco": "Pisar muchas piezas a la vez duele menos que pisar una sola: el peso se reparte entre muchos puntos, efecto cama de clavos (Smithsonian Magazine 2018, con el físico de la caminata sobre Lego; Mental Floss; Time). La gente va a decir que es imposible y contar su peor pisotón.",
+  "primera_imagen": "Un pie descalzo, en primer plano y de lado, cae sobre una pieza de construcción roja en el suelo: la pieza se queda intacta y la planta se hunde a su alrededor y se pone roja, con un fogonazo de dolor en el punto exacto.",
+  "solucion": "Esta noche, deja una luz encendida en el pasillo y unas zapatillas cerradas junto a la cama: ves la pieza antes de pisarla y la suela reparte tu peso.",
+  "solucion_fuente": "Guy's and St Thomas' NHS Foundation Trust, «Staying safe at home» (luz nocturna junto a la cama, encender las luces, recoger lo que hay por el suelo, calzado que sujete y no suelto); Henry Ford Health, «Wearing shoes inside» (los médicos recomiendan calzado de casa en vez de ir descalzo para evitar lesiones y accidentes); Essex ICB, guía de caídas (cuidado con los juguetes por el suelo).",
+  "frases": [
+    {
+      "texto": "Te clavas tú la pieza: no pincha.",
+      "clave": "clavas",
+      "hook": true
+    },
+    {
+      "texto": "Tiene esquinas, sí, pero no cortan: lo que aprieta es tu peso.",
+      "clave": "peso"
+    },
+    {
+      "texto": "Al pisarla, todos tus kilos caen en un trozo más pequeño que una uña.",
+      "clave": "uña"
+    },
+    {
+      "texto": "Es como un tacón de aguja: el mismo peso, en menos sitio, se clava más.",
+      "clave": "tacón"
+    },
+    {
+      "texto": "Y la pieza ni se dobla: aguanta hasta 430 kilos.",
+      "dicho": "Y la pieza ni se dobla: aguanta hasta cuatrocientos treinta kilos.",
+      "clave": "430"
+    },
+    {
+      "texto": "Así que lo que cede es tu pie.",
+      "clave": "pie"
+    },
+    {
+      "texto": "Tu planta está llena de sensores de dolor, y todos disparan a la vez.",
+      "clave": "disparan"
+    },
+    {
+      "texto": "La señal sube por tu pierna y tu médula levanta el pie antes de que tu cerebro se entere.",
+      "clave": "médula"
+    },
+    {
+      "texto": "Por eso saltas a la pata coja: tu otra pierna se estira sola para que no te caigas.",
+      "clave": "sola"
+    },
+    {
+      "texto": "Y aquí viene lo raro: pisar veinte piezas a la vez duele menos que pisar una.",
+      "clave": "veinte"
+    },
+    {
+      "texto": "Tu peso se reparte entre todas, como en una cama de clavos.",
+      "clave": "reparte"
+    },
+    {
+      "texto": "Esta noche, deja una luz encendida en el pasillo y unas zapatillas cerradas junto a la cama.",
+      "clave": "zapatillas",
+      "solucion": true
+    },
+    {
+      "texto": "Esa pieza no te pincha: es tu peso, y te la clavas tú.",
+      "clave": "tú"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te clavas tú la pieza: no pincha.",
+        "media": 4.5
+      },
+      {
+        "texto": "Esa pieza no te pincha: te clavas tú.",
+        "media": 4.33
+      },
+      {
+        "texto": "Te clavas tu peso, no la pieza.",
+        "media": 4.0
+      },
+      {
+        "texto": "Pisas una pieza y te clavas 70 kilos.",
+        "media": 3.83
+      },
+      {
+        "texto": "Destrozas tu planta con tu propio peso.",
+        "media": 3.83
+      },
+      {
+        "texto": "Ese plástico aguanta 430 kilos; tu pie, no.",
+        "media": 3.83
+      },
+      {
+        "texto": "Clavas todos tus kilos en un milímetro.",
+        "media": 3.67
+      },
+      {
+        "texto": "Revientas tu pie: no pincha, pesas tú.",
+        "media": 3.5
+      },
+      {
+        "texto": "Te han mentido: esa pieza no pincha.",
+        "media": 3.33
+      },
+      {
+        "texto": "Duele tanto porque te clavas tú.",
+        "media": 3.33
+      },
+      {
+        "texto": "Te destrozas el pie tú solo: no es la pieza, es tu peso. (descartado: 13 palabras)",
+        "media": 0
+      },
+      {
+        "texto": "Haz esto antes de pisar otra pieza. (descartado: sin tesis)",
+        "media": 0
+      },
+      {
+        "texto": "¿Sabías que el Lego no pincha? (descartado: prohibido)",
+        "media": 0
+      }
+    ],
+    "elegido": "Te clavas tú la pieza: no pincha.",
+    "motivo": "«Te clavas tú» son tres palabras de tú que duelen y acusan; la paradoja (te la clavas pero no pincha) obliga a ver el resto y cabe en ~2,2 s; encaja con la primera imagen si la pieza se ve intacta mientras la planta se hunde."
+  }
+}
