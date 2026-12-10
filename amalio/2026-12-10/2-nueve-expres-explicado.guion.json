@@ -1,0 +1,119 @@
+{
+  "titulo": "Nueve exprés (explicado) 📚",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Ese chaval de TikTok que estudia con una IA y saca un nueve te está dando un truco para estudiar.",
+  "hueco": "«Hay IAs que sí ayudan a estudiar» o «yo aprobé estudiando la noche antes»: lo que se prohíbe es prometer la nota sin pruebas y esconder que es un anuncio, no la IA.",
+  "primera_imagen": "Un muñeco de palo gris, de noche, mirando el móvil; delante, en grande, un 4 gris que salta a un 9 amarillo fosforito con halo y una luna fina con «EN 1 NOCHE»; al sonar «publicidad», cae sobre el 9 un sello «ANUNCIO».",
+  "solucion": "Antes de creerte un vídeo que te promete notas, mira si dice «Publicidad» o «Colaboración pagada». Si te vende algo y no lo dice, denúncialo en la propia app: la publicidad tiene que ir marcada.",
+  "solucion_fuente": "https://www.comunidad.madrid/consumo/influencers-detectar-publicidad-encubierta-actuar ; https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2024/070524-influencers-regulacion-contenidos-publicidad.aspx ; https://www.yahoo.com/news/world/articles/ai-revision-adverts-aimed-students-011142874.html",
+  "frases": [
+    {
+      "texto": "Te engañan: ese nueve exprés es publicidad.",
+      "clave": "publicidad",
+      "hook": true
+    },
+    {
+      "texto": "Parece un truco para estudiar, sí. Pero ayer lo prohibieron.",
+      "clave": "prohibieron",
+      "hook": true
+    },
+    {
+      "texto": "El vigilante de los anuncios de Reino Unido tumbó nueve vídeos de TikTok así.",
+      "clave": "nueve"
+    },
+    {
+      "texto": "Chavales estudiando con una app de inteligencia artificial, como si fuera su truco secreto.",
+      "clave": "secreto"
+    },
+    {
+      "texto": "Uno prometía pasar de un cuatro a un nueve en química en una noche.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Otro, un noventa y uno por ciento en física tras usarla una sola noche.",
+      "clave": "noventa"
+    },
+    {
+      "texto": "Ninguno lo pudo demostrar. Y ninguno decía que era un anuncio.",
+      "clave": "anuncio"
+    },
+    {
+      "texto": "Es como el amigo que te recomienda un bar y no te dice que el bar le paga las cañas.",
+      "clave": "cañas"
+    },
+    {
+      "texto": "Y sí, una IA te puede ayudar a repasar. Pero no te mete un curso entero en una noche.",
+      "clave": "curso"
+    },
+    {
+      "texto": "Así que antes de creértelo, busca la etiqueta publicidad o colaboración pagada. Si vende algo y no la lleva, denúncialo en la app.",
+      "clave": "denúncialo",
+      "solucion": true
+    },
+    {
+      "texto": "Porque ese nueve no es un truco: es un anuncio. Y el examen lo haces tú.",
+      "clave": "tú"
+    }
+  ],
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te venden un nueve en una sola noche.",
+        "media": 3.8,
+        "nota": "artículo entre las 3 primeras; no lleva la tesis"
+      },
+      {
+        "texto": "Te engañan: ese nueve exprés es publicidad.",
+        "media": 4.5
+      },
+      {
+        "texto": "Te mintieron: ese nueve en una noche era publicidad.",
+        "media": 4.7,
+        "nota": "descartado: 9 palabras, roza 3 s"
+      },
+      {
+        "texto": "Te engañan: ese nueve no es truco, es anuncio.",
+        "media": 4.2,
+        "nota": "descartado: 9 palabras, repite el remate"
+      },
+      {
+        "texto": "Prohibido: tu truco de estudio era un anuncio.",
+        "media": 4.0
+      },
+      {
+        "texto": "Te han colado un anuncio disfrazado de chuleta.",
+        "media": 3.3
+      },
+      {
+        "texto": "Tu truco de estudio no es truco: es anuncio.",
+        "media": 3.3
+      },
+      {
+        "texto": "Te prometen un nueve. Te lo cobran.",
+        "media": 3.5
+      },
+      {
+        "texto": "Haz esto antes de creerte un nueve exprés.",
+        "nota": "descartado: sin tesis"
+      },
+      {
+        "texto": "Cuatro a nueve en una noche: te engañan.",
+        "nota": "descartado: no empieza de tú"
+      },
+      {
+        "texto": "Ese nueve en una noche es un anuncio.",
+        "nota": "descartado: no habla de tú"
+      },
+      {
+        "texto": "Suspendes igual: ese nueve exprés era un anuncio.",
+        "nota": "descartado: dato sin fuente"
+      }
+    ],
+    "elegido": "Te engañan: ese nueve exprés es publicidad.",
+    "motivo": "Acusación de tú en 2 palabras, tesis entera en ~2 s, nombra el 9 que se ve en la primera imagen y desmiente la creencia («es publicidad»)."
+  }
+}
