@@ -9,7 +9,12 @@
   "solucion_fuente": "https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en ; https://www.meta.com/es-es/help/accounts-center/1894490827562393/ ; https://proton.me/es-es/blog/turn-off-meta-personalized-ads ; https://techcrunch.com/2024/11/12/europes-dma-forces-meta-towards-less-personalized-ads/",
   "frases": [
     {
-      "texto": "Te dieron dos botones: hay tres.",
+      "texto": "Te dieron dos botones:",
+      "clave": "botones",
+      "hook": true
+    },
+    {
+      "texto": "hay tres.",
       "clave": "tres",
       "hook": true
     },
