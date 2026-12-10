@@ -1,0 +1,116 @@
+{
+  "titulo": "Skittles iguales (explicado) 🤔",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Saboreas con la lengua: el Skittle rojo sabe a fresa porque tu lengua nota la fresa.",
+  "hueco": "Katz (neurocientífico de Brandeis) dice que todos los Skittles saben exactamente igual y Mars jura que cada color tiene su sabor: los dos tienen parte de razón (el gusto es el mismo, el aroma no), y la gente va a defender que el rojo sabe a fresa y el verde a lima.",
+  "primera_imagen": "Una cabeza de perfil enorme, cortada para ver por dentro, con la boca abierta: un Skittle rojo cae en la lengua y un hilo de humo rojo sube por detrás del paladar hasta la nariz, que se enciende en rojo fresa.",
+  "solucion": "Para tragarte algo asqueroso, tápate la nariz antes de que entre en la boca y no la sueltes hasta haber tragado: el aroma no llega a la nariz y lo notas mucho menos.",
+  "solucion_fuente": "St. Jude Children's Research Hospital (Together, «How to make medicine taste better»: holding your nose can reduce how much you can taste); Rexall, consulta del farmacéutico («My medication tastes bad – what can I do?»: tápate la nariz, trágalo con agua y suelta después); TODAY 2018 (Katz: el sabor es la suma de lengua y nariz).",
+  "frases": [
+    {
+      "texto": "Nunca saboreas tus Skittles: los hueles.",
+      "clave": "hueles",
+      "hook": true
+    },
+    {
+      "texto": "Lo dulce sí lo nota tu lengua, pero la fresa la pone tu nariz.",
+      "clave": "nariz",
+      "hook": true
+    },
+    {
+      "texto": "Por eso cuando estás resfriado la pizza te sabe a cartón.",
+      "clave": "cartón"
+    },
+    {
+      "texto": "Tu lengua solo distingue cinco cosas: dulce, salado, ácido, amargo y umami.",
+      "clave": "cinco"
+    },
+    {
+      "texto": "La fresa, la naranja y la lima son olores: al masticar, suben por detrás de tu paladar hasta la nariz, como el humo por una chimenea.",
+      "clave": "chimenea"
+    },
+    {
+      "texto": "Un neurocientífico les tapó la nariz y los ojos a varias personas y les dio Skittles cambiados.",
+      "clave": "cambiados"
+    },
+    {
+      "texto": "Fallaron la mitad de las veces.",
+      "clave": "mitad"
+    },
+    {
+      "texto": "Él dice que saben todos exactamente igual; la marca jura que cada color tiene su sabor.",
+      "clave": "jura"
+    },
+    {
+      "texto": "¿Tienes que tragarte algo asqueroso? Tápate la nariz antes de que entre en tu boca y no la sueltes hasta tragar.",
+      "clave": "tragar",
+      "solucion": true
+    },
+    {
+      "texto": "El próximo Skittle no te lo comes: te lo hueles.",
+      "clave": "hueles"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Nunca saboreas tus Skittles: los hueles.",
+        "media": 4.67
+      },
+      {
+        "g": "Tapa tu nariz: tu Skittle rojo pierde la fresa.",
+        "media": 4.5
+      },
+      {
+        "g": "Tapa tu nariz: todos tus Skittles saben igual.",
+        "media": 4.33
+      },
+      {
+        "g": "Te han mentido: la fresa la pone tu nariz.",
+        "media": 3.67
+      },
+      {
+        "g": "Fallarías la mitad: tus Skittles saben igual.",
+        "media": 3.67
+      },
+      {
+        "g": "Nunca has probado la fresa: la has olido.",
+        "media": 3.67
+      },
+      {
+        "g": "Tu nariz come Skittles, no tu lengua.",
+        "media": 3.67
+      },
+      {
+        "g": "Tápate la nariz: tus Skittles saben todos igual.",
+        "descartado": "artículo en las 3 primeras palabras"
+      },
+      {
+        "g": "Pinza en la nariz: Skittles todos iguales.",
+        "descartado": "no habla de tú"
+      },
+      {
+        "g": "El 50 % falla con Skittles a ciegas.",
+        "descartado": "artículo y no habla de tú"
+      },
+      {
+        "g": "Haz esto: tápate la nariz y come Skittles.",
+        "descartado": "no lleva la tesis"
+      },
+      {
+        "g": "¿Sabías que todos los Skittles saben igual?",
+        "descartado": "arranque prohibido"
+      },
+      {
+        "g": "Tu lengua no nota la fresa: la huele tu nariz.",
+        "descartado": "9 palabras"
+      }
+    ],
+    "elegido": "Nunca saboreas tus Skittles: los hueles.",
+    "motivo": "Lleva la tesis entera (oler en vez de saborear) en 8 palabras, acusa de tú sobre algo que todos han hecho y provoca la corrección («el dulce sí lo noto»), que la frase 2 concede. Primera imagen nueva: la cabeza por dentro con el humo rojo subiendo a la nariz; la pinza se guarda para el experimento."
+  },
+  "voz": {
+    "velocidad": 1.07
+  }
+}
