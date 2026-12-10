@@ -1,0 +1,120 @@
+{
+  "titulo": "Tercer botón (explicado) 🔘",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Con Instagram y Facebook no hay elección: o aceptas que te sigan para ponerte anuncios, o pagas la suscripción.",
+  "hueco": "Incluso con «anuncios menos personalizados», Meta sigue usando tu edad, tu sexo, más o menos dónde estás y lo que haces con los anuncios (lo dice la propia Meta): justo lo que el tribunal llama espiarte. Y Meta dice que la sentencia habla del sistema de antes de 2023.",
+  "primera_imagen": "Fondo negro: en el centro, el aviso enorme de Instagram en líneas finas blancas con dos botones, ACEPTAR y PAGAR; el dedo de un muñeco de palo duda entre los dos y en el primer medio segundo un tercer botón amarillo fosforito, GRATIS, sale por debajo y empuja la caja.",
+  "solucion": "Elegir la opción gratis de anuncios menos personalizados: en Instagram o Facebook, Ajustes, Centro de cuentas, Preferencias de anuncios, y elige anuncios menos personalizados. Sigues sin pagar y Meta usa muchos menos datos tuyos.",
+  "solucion_fuente": "https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en ; https://www.meta.com/es-es/help/accounts-center/1894490827562393/ ; https://proton.me/es-es/blog/turn-off-meta-personalized-ads ; https://techcrunch.com/2024/11/12/europes-dma-forces-meta-towards-less-personalized-ads/",
+  "frases": [
+    {
+      "texto": "Te dieron dos botones: hay tres.",
+      "clave": "tres",
+      "hook": true
+    },
+    {
+      "texto": "Aceptar es gratis, sí, pero lo pagas con tus pasos.",
+      "clave": "pasos",
+      "hook": true
+    },
+    {
+      "texto": "Es como un dependiente que te sigue por la calle apuntando en qué escaparate te paras.",
+      "clave": "escaparate"
+    },
+    {
+      "texto": "Y ayer, un tribunal de Europa le dio un portazo a Meta.",
+      "clave": "portazo"
+    },
+    {
+      "texto": "Sin tu permiso, no puede usar dónde estás ni los anuncios que tocas para venderte.",
+      "clave": "permiso"
+    },
+    {
+      "texto": "Por eso te salió aquel aviso con dos botones: o aceptas, o pagas.",
+      "clave": "pagas"
+    },
+    {
+      "texto": "Pero un año después, Europa obligó a Meta a poner un tercero, gratis.",
+      "clave": "tercero"
+    },
+    {
+      "texto": "Se llama anuncios menos personalizados.",
+      "clave": "menos"
+    },
+    {
+      "texto": "Ojo: ni así Meta te suelta del todo. Sigue usando tu edad y dónde estás.",
+      "clave": "edad"
+    },
+    {
+      "texto": "Entra en tu perfil, las tres rayas, Centro de cuentas, Preferencias de anuncios, y elige menos personalizados.",
+      "clave": "menos",
+      "solucion": true
+    },
+    {
+      "texto": "Porque no eran dos botones: eran tres.",
+      "clave": "tres"
+    }
+  ],
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te dieron dos botones: hay tres.",
+        "media": 4.17
+      },
+      {
+        "texto": "Te cobran Instagram con tus pasos.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tu móvil chiva cada paso que das.",
+        "media": 3.67
+      },
+      {
+        "texto": "Tus pasos pagan tu Instagram gratis.",
+        "media": 3.5
+      },
+      {
+        "texto": "Tu Instagram esconde un tercer botón.",
+        "media": 3.5
+      },
+      {
+        "texto": "Te rastrean hasta el bar: Europa dice basta.",
+        "media": 3.33
+      },
+      {
+        "texto": "Te han espiado: ayer Europa lo prohibió.",
+        "media": 2.67
+      },
+      {
+        "texto": "Te siguen los pasos para venderte.",
+        "descartado": "3.ª palabra artículo; sin tesis"
+      },
+      {
+        "texto": "Instagram no es gratis: lo pagas tú.",
+        "descartado": "no empieza de tú"
+      },
+      {
+        "texto": "Ni pagues ni aceptes: hay tercera puerta.",
+        "descartado": "arranque flojo"
+      },
+      {
+        "texto": "No es aceptar o pagar: hay tercera.",
+        "descartado": "arranque flojo"
+      },
+      {
+        "texto": "Pulsa este botón y Meta te suelta.",
+        "descartado": "falso"
+      },
+      {
+        "texto": "Tus pasos valen dinero: Meta los vende.",
+        "descartado": "falso"
+      }
+    ],
+    "elegido": "Te dieron dos botones: hay tres.",
+    "motivo": "El único que choca de frente con la creencia (o aceptas o pagas), con la tesis entera, algo que todos han visto y la promesa de ver el tercero."
+  }
+}
