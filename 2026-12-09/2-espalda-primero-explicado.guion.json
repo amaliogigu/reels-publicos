@@ -1,0 +1,133 @@
+{
+  "titulo": "Golpes en la espalda",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "velocidad": 1.15,
+    "pausa": 0.1
+  },
+  "creencia": "Si te atragantas, lo que te salva es la maniobra de Heimlich (el abrazo por detrás apretando la tripa), y si toses hay que darte palmadas en la espalda.",
+  "hueco": "La familia Heimlich defendía que los golpes en la espalda te empujan el trozo más adentro; el vídeo dice que van primero (estudio de Alberta: 72 % frente a 59 %, guías AHA 2025). Mucha gente comentará «¡los golpes lo hunden!» o «a mí me salvó el Heimlich».",
+  "primera_imagen": "Tu silueta inclinada hacia delante con la garganta en corte, un trozo de carne rojo atascado en la tráquea, y una mano que golpea entre los omóplatos y hace salir el trozo disparado hacia arriba.",
+  "solucion": "Si aún toses, inclínate y tose: que nadie te toque. Si ya no puedes toser ni hablar: inclinado hacia delante, cinco golpes fuertes entre los omóplatos con el talón de la mano, luego cinco compresiones en la tripa, alternando, y que alguien llame al 112. Si estás solo, empújate fuerte contra el respaldo de una silla o el borde de la encimera, encima del ombligo.",
+  "solucion_fuente": "AHA 2025 (5 golpes + 5 compresiones), ERC 2021 / Resuscitation Council UK, U. Calgary 2025, OCU («Atragantamiento y maniobra de Heimlich»: tos, palmadas inclinado, silla, 112), Mass General Brigham (respaldo de silla o encimera).",
+  "frases": [
+    {
+      "texto": "Te atragantas: espalda antes que Heimlich.",
+      "clave": "espalda",
+      "hook": true
+    },
+    {
+      "texto": "Heimlich salva vidas, sí, pero los golpes te desatascan más veces, y casi nadie los da bien.",
+      "clave": "golpes"
+    },
+    {
+      "texto": "Mira tu garganta por dentro: un tubo para la comida y otro para el aire.",
+      "clave": "aire"
+    },
+    {
+      "texto": "Si un trozo de carne se cuela en el del aire, es un tapón en una pajita.",
+      "clave": "tapón"
+    },
+    {
+      "texto": "Mientras toses, que nadie te toque: tu tos sopla más fuerte que cualquier mano.",
+      "clave": "tos"
+    },
+    {
+      "texto": "Pero si te quedas mudo, el aire ya no pasa.",
+      "clave": "mudo"
+    },
+    {
+      "texto": "En Canadá miraron setecientos nueve atragantamientos de verdad.",
+      "dicho": "En Canadá miraron setecientos nueve atragantamientos de verdad.",
+      "clave": "setecientos"
+    },
+    {
+      "texto": "Los golpes en la espalda desatascaron 72 de cada 100. El abrazo de Heimlich, 59.",
+      "dicho": "Los golpes en la espalda desatascaron setenta y dos de cada cien. El abrazo de Heimlich, cincuenta y nueve.",
+      "clave": "espalda"
+    },
+    {
+      "texto": "Es como el bote de ketchup boca abajo: inclinado y a golpes, sale.",
+      "clave": "ketchup"
+    },
+    {
+      "texto": "Heimlich juraba que los golpes te lo hundían más. Las guías de 2025 los ponen primero.",
+      "dicho": "Heimlich juraba que los golpes te lo hundían más. Las guías de dos mil veinticinco los ponen primero.",
+      "clave": "primero"
+    },
+    {
+      "texto": "Inclínate: cinco golpes fuertes entre los omóplatos, cinco aprietes en la tripa, alternando, y al 112. ¿Solo? Clávate el respaldo de una silla encima del ombligo.",
+      "dicho": "Inclínate: cinco golpes fuertes entre los omóplatos, cinco aprietes en la tripa, alternando, y al ciento doce. ¿Solo? Clávate el respaldo de una silla encima del ombligo.",
+      "clave": "silla",
+      "solucion": true
+    },
+    {
+      "texto": "No es el abrazo lo que te desatasca primero: son cinco golpes en tu espalda.",
+      "clave": "espalda"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te atragantas, y el abrazo de Heimlich no va primero.",
+        "nota": "descartado: 9 palabras, «y» floja, tesis a medias"
+      },
+      {
+        "texto": "Te atragantas: espalda primero, Heimlich después.",
+        "nota": 4.5
+      },
+      {
+        "texto": "Te atragantas: golpes en la espalda, no Heimlich.",
+        "nota": "4,8 pero descartado: «no Heimlich» no defendible"
+      },
+      {
+        "texto": "Carne atascada: tu espalda primero, Heimlich después.",
+        "nota": 4.5
+      },
+      {
+        "texto": "Te ahogas: espalda primero, Heimlich después.",
+        "nota": 4.3
+      },
+      {
+        "texto": "Heimlich te desatasca menos que cinco golpes.",
+        "nota": 3.8
+      },
+      {
+        "texto": "Te han mentido: Heimlich no va primero.",
+        "nota": 3.5
+      },
+      {
+        "texto": "Tu espalda te desatasca más que Heimlich.",
+        "nota": 3.3
+      },
+      {
+        "texto": "Haz esto si te atragantas: golpes, no abrazo.",
+        "nota": "descartado: «si» flojo, no defendible"
+      },
+      {
+        "texto": "No es Heimlich: son golpes en tu espalda.",
+        "nota": "descartado: arranque flojo, no defendible"
+      },
+      {
+        "texto": "Te ahogas y te abrazan: error, espalda primero.",
+        "nota": "descartado: «y» floja, «error» no defendible"
+      },
+      {
+        "texto": "Ahogándote, cinco golpes en tu espalda ganan a Heimlich.",
+        "nota": "descartado: largo"
+      },
+      {
+        "texto": "Te mueres esperando el abrazo de Heimlich.",
+        "nota": "descartado: alarmista/falso"
+      },
+      {
+        "texto": "Golpéale la espalda: desatasca más que Heimlich.",
+        "nota": "descartado: no va de tú"
+      }
+    ],
+    "elegido": "Te atragantas: espalda antes que Heimlich.",
+    "motivo": "6 palabras (<2 s), de tú desde la primera sílaba y dice el orden exacto de las guías AHA 2025: defendible; gana a «no Heimlich», que se puede rebatir. Ajustado tras la voz (la versión «espalda primero, Heimlich después» duraba 3,2 s): misma tesis, frase de un solo tirón."
+  }
+}
