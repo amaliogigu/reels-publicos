@@ -1,0 +1,78 @@
+{
+  "titulo": "Impuesto escondido",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que si pagas más IRPF es porque alguien votó una ley para subírtelo, y que España es el infierno fiscal de Europa.",
+  "hueco": "Aun con el récord del 37,6 % (OCDE), según Eurostat España sigue por debajo de la media de la UE (40,7 %): Francia o Dinamarca pagan más. Muchos dirán en comentarios que aquí pagamos más que nadie.",
+  "primera_imagen": "Una nómina gigante sube por una escalera quieta; en cada escalón una mano roja de Hacienda le arranca un mordisco más grande, y un contador rojo marca IRPF subiendo.",
+  "solucion": "Mira el porcentaje de retención de IRPF de tu nómina (compáralo con el del año pasado) y, en la Renta, revisa las deducciones de tu comunidad autónoma (alquiler, guardería, nacimiento...), que la Agencia Tributaria publica para cada comunidad.",
+  "solucion_fuente": "Agencia Tributaria, Manual práctico de Renta, «Deducciones autonómicas» (una lista por comunidad) y el tipo de retención que figura en la nómina; El País 10-12-2026 (progresividad en frío: si el sueldo sube y la tributación no se actualiza, saltas de tramo y pagas un tipo efectivo más alto); ABC 10-12-2026 (la inflación ha aumentado la recaudación).",
+  "frases": [
+    {
+      "texto": "Tu IRPF sube y nadie lo votó.",
+      "clave": "votado",
+      "hook": true,
+      "dicho": "Tu i erre pe efe sube y nadie lo votó."
+    },
+    {
+      "texto": "Sí, cobras más que antes, pero Hacienda se queda un trozo más grande.",
+      "clave": "trozo"
+    },
+    {
+      "texto": "España ya se lleva el 37,6 % de todo lo que produce: récord histórico.",
+      "clave": "récord",
+      "dicho": "España ya se lleva el treinta y siete coma seis por ciento de todo lo que produce: récord histórico."
+    },
+    {
+      "texto": "Y ha subido el triple que la media de los países ricos.",
+      "clave": "triple"
+    },
+    {
+      "texto": "¿Parte del truco? Tu sueldo sube con los precios, pero los tramos del IRPF no se mueven.",
+      "clave": "tramos",
+      "dicho": "¿Parte del truco? Tu sueldo sube con los precios, pero los tramos del i erre pe efe no se mueven."
+    },
+    {
+      "texto": "Es una escalera quieta: cada subida puede empujarte un escalón más arriba, donde Hacienda muerde más.",
+      "clave": "escalón"
+    },
+    {
+      "texto": "Se llama progresividad en frío.",
+      "clave": "frío"
+    },
+    {
+      "texto": "Y aun así, según Eurostat, España sigue por debajo de la media europea: Francia o Dinamarca pagan más.",
+      "clave": "europea"
+    },
+    {
+      "texto": "Así que mira el porcentaje de IRPF de tu nómina y, en la Renta, revisa las deducciones de tu comunidad.",
+      "clave": "deducciones",
+      "solucion": true,
+      "dicho": "Así que mira el porcentaje de i erre pe efe de tu nómina y, en la Renta, revisa las deducciones de tu comunidad."
+    },
+    {
+      "texto": "No te suben el IRPF: te suben de escalón, y eso no lo vota nadie.",
+      "clave": "escalón",
+      "dicho": "No te suben el i erre pe efe: te suben de escalón, y eso no lo vota nadie."
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Pagas más impuestos que nunca, y sin enterarte. (3,8)",
+      "Pagas más IRPF y nadie lo ha votado. (4,5)",
+      "Tu nómina sube y Hacienda muerde más. (4,2)",
+      "No te subieron impuestos: te subieron de escalón. (3,7, mejor de remate)",
+      "Récord histórico: 37,6 % para Hacienda. (descartado: no va de tú)",
+      "Abre tu nómina: Hacienda se lleva más. (3,8)",
+      "Te han mentido: nadie te subió el IRPF. (descartado: falso a medias)",
+      "Cobras más y eres más pobre. (descartado: exagera)",
+      "Hacienda te sube de escalón sin avisar. (4,0)",
+      "Mira tu nómina: Hacienda muerde más cada año. (descartado: «cada año» sin prueba)"
+    ],
+    "elegido": "Tu IRPF sube y nadie lo votó.",
+    "motivo": "Choca de frente con la creencia (que te lo subió una ley), abre el cómo y cierra en bucle con el remate «eso no lo vota nadie»; «que nunca» valía para el país, no para cada nómina. Ajustado a «Tu IRPF sube» para que vaya de tú desde la primera palabra (REGLAS §2)."
+  },
+  "voz": {
+    "pausa": 0.15
+  }
+}
