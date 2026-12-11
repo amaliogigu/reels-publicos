@@ -1,0 +1,124 @@
+{
+  "titulo": "Portada para ti (explicado) 🖼️",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "La portada de un vídeo de YouTube es la misma para todo el mundo: la que ves tú es la que ve tu amigo.",
+  "hueco": "YouTube dice que elige la portada por el rato que te quedas mirando, no por si pinchas: o sea, que no sería para engañarte (lo dice su propia ayuda). Muchos van a defender que es clickbait igual, o que ellos ven la misma que su amigo.",
+  "primera_imagen": "Fondo negro: dos muñecos de palo metálicos, uno al lado del otro, miran sus móviles; en el primer medio segundo, en cada pantalla cae de golpe una portada DISTINTA del mismo vídeo: la tuya en amarillo fosforito con brillo, la de tu amigo en gris tranquilo.",
+  "solucion": "Si una portada te la ha colado, toca los tres puntos del vídeo y elige «No recomendarme este canal»: es el botón que más funciona (43 % menos recomendaciones no deseadas; «No me interesa», solo un 11 %).",
+  "solucion_fuente": "https://support.google.com/youtube/answer/6342839?hl=es ; https://www.mozillafoundation.org/en/blog/mozilla-investigation-youtubes-dislike-button-other-user-controls-largely-fail-to-stop-unwanted-recommendations/ ; https://techcrunch.com/2022/09/20/youtubes-dislike-and-not-interested-options-dont-do-much-for-your-recommendations-study-says/",
+  "frases": [
+    {
+      "texto": "Te enseñan otra portada que a tu amigo.",
+      "clave": "amigo",
+      "hook": true
+    },
+    {
+      "texto": "El vídeo es el mismo, sí, pero YouTube ya ha empezado a elegir qué foto os toca a cada uno.",
+      "clave": "elegir",
+      "hook": true
+    },
+    {
+      "texto": "Es como un escaparate que cambia el maniquí según quién pase por delante.",
+      "clave": "maniquí"
+    },
+    {
+      "texto": "El que sube el vídeo pone hasta tres portadas.",
+      "clave": "tres"
+    },
+    {
+      "texto": "Y YouTube decide cuál te toca a ti, sin explicar cómo.",
+      "clave": "decide"
+    },
+    {
+      "texto": "Lo dice el propio jefe de YouTube: al que llega nuevo le atrae una portada muy distinta que al que ya es fan.",
+      "clave": "fan"
+    },
+    {
+      "texto": "Y no la elige por si pinchas: la elige por cuánto rato te quedas viendo el vídeo.",
+      "clave": "rato"
+    },
+    {
+      "texto": "YouTube dice que no busca que pinches, sino que te quedes. Pero te enseña la que mejor funciona contigo, no la que mejor cuenta el vídeo.",
+      "clave": "contigo"
+    },
+    {
+      "texto": "Haz esto: si una portada te ha colado un vídeo que no querías, toca los tres puntos y pon «No recomendarme este canal». Funciona casi cuatro veces mejor que «No me interesa».",
+      "clave": "canal",
+      "solucion": true
+    },
+    {
+      "texto": "Porque esa portada no es la del vídeo: es la tuya, elegida para que no te vayas.",
+      "clave": "tuya"
+    }
+  ],
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te enseñan otra portada que a tu amigo.",
+        "media": 4.5
+      },
+      {
+        "texto": "Te enseñan tu portada; tu amigo, otra.",
+        "media": 4.33
+      },
+      {
+        "texto": "Tu amigo ve otra portada que tú.",
+        "media": 4.17
+      },
+      {
+        "texto": "Tu portada no es la de tu amigo.",
+        "media": 3.67
+      },
+      {
+        "texto": "Te personalizan hasta la portada de YouTube.",
+        "media": 3.17
+      },
+      {
+        "texto": "Te venden cada vídeo con otra cara.",
+        "media": 2.83
+      },
+      {
+        "texto": "Tu tiempo mirando elige tu portada.",
+        "media": 2.5
+      },
+      {
+        "texto": "Tu YouTube no es el de tu amigo.",
+        "media": 2.5
+      },
+      {
+        "texto": "Te eligen la portada solo a ti.",
+        "descartado": "artículo entre las 3 primeras palabras; tesis a medias"
+      },
+      {
+        "texto": "YouTube te enseña otra portada que a tu amigo.",
+        "descartado": "no empieza de tú; 9 palabras"
+      },
+      {
+        "texto": "Tu portada de YouTube no es la de tu amigo.",
+        "descartado": "10 palabras, pasa de 3 s"
+      },
+      {
+        "texto": "Tú y tu amigo veis portadas distintas.",
+        "descartado": "«y» floja entre las 3 primeras"
+      },
+      {
+        "texto": "Te maquillan cada vídeo solo a ti.",
+        "descartado": "sugiere engaño no demostrado"
+      },
+      {
+        "texto": "Te espían para elegirte la portada.",
+        "descartado": "falso"
+      },
+      {
+        "texto": "Haz esto antes de pinchar una portada.",
+        "descartado": "orden sin tesis"
+      }
+    ],
+    "elegido": "Te enseñan otra portada que a tu amigo.",
+    "motivo": "Dice la tesis entera en 8 palabras, arranca de tú con tres palabras fuertes sin artículo, choca de frente con la creencia y es exactamente la primera imagen (dos muñecos, dos móviles, dos portadas). El sujeto que falta abre la intriga y la frase 2 la cierra con YouTube."
+  }
+}
