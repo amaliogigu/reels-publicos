@@ -1,0 +1,84 @@
+{
+  "titulo": "Bus que tarda",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Si tu autobús pasa cada 10 minutos, de media esperas 5.",
+  "hueco": "Si los buses pasaran totalmente al azar esperarías los 10 minutos enteros, no 5 (la gente dirá que es imposible); y los dos buses juntos no son culpa del conductor sino del retraso que se alimenta solo.",
+  "primera_imagen": "Llegas corriendo y las puertas del autobús se te cierran en la cara y arranca; la marquesina dice CADA 10 MIN y un cronómetro amarillo corre, pasa el 5:00 (tachado en rojo) y se para en 7:00.",
+  "solucion": "Mirar tu bus en tiempo real (la app o el panel de tu ciudad) antes de salir y salir cuando falten unos tres minutos.",
+  "solucion_fuente": "Watkins, Ferris, Borning, Rutherford y Layton 2011, Transportation Research Part A 45(8) 839-848 («Where Is My Bus?», OneBusAway Seattle: con tiempo real la espera medida fue casi 2 min menor); Brakewood, Barbeau y Watkins 2014, Transportation Research Part A 69 409-422 (experimento en Tampa: el tiempo real reduce la espera).",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "frases": [
+    {
+      "texto": "Esperas tu bus siete minutos,",
+      "clave": "siete",
+      "hook": true
+    },
+    {
+      "texto": "no cinco.",
+      "clave": "cinco",
+      "hook": true
+    },
+    {
+      "texto": "Y es matemática: pasa cada diez minutos, sí, pero nunca va clavado.",
+      "clave": "matemática"
+    },
+    {
+      "texto": "Unos huecos entre buses son cortos y otros, enormes.",
+      "clave": "enormes"
+    },
+    {
+      "texto": "Tira una moneda sobre baldosas de distinto tamaño: cae más veces en las grandes.",
+      "clave": "grandes"
+    },
+    {
+      "texto": "Tú llegas a la parada al azar, así que caes más veces en los huecos largos.",
+      "clave": "largos"
+    },
+    {
+      "texto": "En Seattle lo midieron: con buses cada diez minutos, esperaban hasta casi ocho.",
+      "clave": "ocho",
+      "dicho": "En Siátel lo midieron: con buses cada diez minutos, esperaban hasta casi ocho."
+    },
+    {
+      "texto": "Y si pasaran totalmente al azar, esperarías los diez minutos enteros.",
+      "clave": "enteros"
+    },
+    {
+      "texto": "El que va tarde se llena, se retrasa más y el de detrás lo alcanza: por eso te llegan dos juntos.",
+      "clave": "juntos"
+    },
+    {
+      "texto": "Mira tu bus en tiempo real y sal cuando falten tres minutos: esperarás casi dos minutos menos.",
+      "clave": "real",
+      "solucion": true
+    },
+    {
+      "texto": "No es que el autobús te odie: es que tú caes en el hueco grande.",
+      "clave": "grande"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "A (borrador) Esperas el doble a tu autobús: no es mala suerte, es matemática. — descartado (12 palabras, artículo, exagera)",
+      "B Esperas siete minutos, no cinco: es matemática. — 4/4/5/5/5/4 = 4,50",
+      "N Corres, pierdes, esperas: siete minutos, no cinco. — 5/4/4/5/3/5 = 4,33",
+      "D Tu autobús miente: no esperas cinco minutos. — 4/3/4/4/4/3 = 3,67",
+      "C Esperas siempre demasiado: no es suerte, es matemática. — 3,17",
+      "F Pierdes minutos esperando: no es suerte, es matemática. — 3,17",
+      "L Maldices tu autobús: la culpa es matemática. — 3,17",
+      "G Esperas más de cinco minutos: no es mala suerte. — descartado (palabra floja)",
+      "H Haz esto antes de bajar a la parada. — descartado (sin tesis)",
+      "I Caes siempre en el hueco largo del bus. — descartado",
+      "J Pierdes el bus y esperas más: es matemática. — descartado (artículo)",
+      "K Esperas al doble de lo que crees. — descartado",
+      "E Te mintieron: tu bus no te hace esperar cinco. — descartado (9 palabras)",
+      "M Diez minutos entre buses, y esperas siete. — descartado (no empieza de tú)"
+    ],
+    "elegido": "Esperas tu bus siete minutos, no cinco.",
+    "motivo": "Cifra concreta defendible (Seattle 5,5-7,8 min), choca de frente con el 5 de la creencia como «No es X: es Y», 7 palabras, de tú desde la primera, y «es matemática» abre la pregunta que obliga a ver el resto. Se añade «tu bus» para que el control vea el tú desde la primera frase. «Es matemática» pasa a la frase 2 para que el gancho dure menos de 3 s.",
+    "paso2": "Primer render NO PASA: el subtítulo «SIETE MINUTOS NO» se leía al revés, el panel CADA 10 MIN llegaba tarde y se montaba con el 5:00. Arreglado: el gancho se parte en dos frases para que el subtítulo sea «SIETE MINUTOS» / «NO CINCO», el panel sale desde el fotograma 0 y el 5:00 va debajo, sin montarse."
+  }
+}
