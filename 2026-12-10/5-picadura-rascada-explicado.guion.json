@@ -1,0 +1,76 @@
+{
+  "titulo": "Picadura rascada (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que rascarte la picadura de mosquito la alivia, y que lo que te pica es el mosquito (su veneno). No: el picor lo fabrica tu propio sistema inmune contra su saliva, y rascarte hace que tu cerebro suelte serotonina, que enciende todavía más los nervios del picor.",
+  "hueco": "A unos les pican más que a otros y la gente jura que es por la «sangre dulce» o el grupo sanguíneo: el estudio de la Universidad Rockefeller (De Obaldia et al., Cell 2022) lo asocia al olor de los ácidos de la piel; la persona más atractiva lo fue más de 100 veces que la menos. Muchos van a defender lo de la sangre dulce o el grupo 0 en comentarios.",
+  "primera_imagen": "Primer plano de un brazo con un habón rojo hinchado en el centro y unas uñas rascándolo a toda velocidad desde el fotograma 0 (la piel se enrojece y el bulto crece), con el mosquito pequeño yéndose por una esquina de arriba.",
+  "solucion": "No rascarte: lavar la picadura con agua y jabón y ponerle hielo envuelto en un paño 10 minutos (repetir si hace falta) para bajar la hinchazón y el picor. Al médico si se hincha mucho o hay fiebre.",
+  "solucion_fuente": "CDC, «Mosquito Bite Symptoms and Treatment» (lavar con agua y jabón; hielo 10 minutos para reducir hinchazón y picor); Mayo Clinic, «Mosquito bites» (compresa fría, no rascarse); NHS «Insect bites and stings» (compresa fría al menos 10 minutos, no rascarse).",
+  "frases": [
+    {
+      "texto": "Tus uñas te pican más que el mosquito.",
+      "clave": "uñas",
+      "hook": true
+    },
+    {
+      "texto": "Rascarte te alivia, sí, un segundo, pero luego te pica el doble.",
+      "clave": "doble"
+    },
+    {
+      "texto": "Ese picor no lo fabrica el mosquito: lo fabrica tu propio cuerpo.",
+      "clave": "cuerpo"
+    },
+    {
+      "texto": "Te clava seis agujas: dos sierran tu piel, dos la abren, una chupa tu sangre y otra te escupe saliva.",
+      "clave": "saliva"
+    },
+    {
+      "texto": "Tu cuerpo ve esa saliva como un intruso y revienta sus alarmas: unas células llenas de histamina.",
+      "clave": "histamina"
+    },
+    {
+      "texto": "La histamina aprieta tus nervios del picor como un timbre que nadie suelta.",
+      "clave": "timbre"
+    },
+    {
+      "texto": "Y te rascas: tus uñas te hacen un poco de daño, y tu cerebro, para calmarlo, suelta serotonina.",
+      "clave": "serotonina"
+    },
+    {
+      "texto": "Pero la serotonina enciende todavía más esos nervios. En ratones sin serotonina, casi no se rascaban.",
+      "clave": "ratones"
+    },
+    {
+      "texto": "Y si a ti te pican más que a tu amigo, no es tu sangre dulce: es el olor de tu piel. Hay gente cien veces más atractiva para ellos.",
+      "clave": "olor"
+    },
+    {
+      "texto": "Así que no la toques: lávala con agua y jabón y ponle hielo envuelto en un trapo diez minutos.",
+      "clave": "hielo",
+      "solucion": true
+    },
+    {
+      "texto": "El mosquito se fue hace rato. No te pica él: te pican tus uñas.",
+      "clave": "uñas"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Tus uñas te pican más que el mosquito. (4,67)",
+      "Tus uñas multiplican tu picor, no lo calman. (4,50)",
+      "Rascarte multiplica tu picor, no lo calma. (4,33)",
+      "Deja de rascarte: te pica el doble. (3,67)",
+      "Uñas fuera: rascarte dispara tu picor. (3,67)",
+      "Cada arañazo enciende más picor en tu médula. (3,17)",
+      "Rascarte la picadura la hace picar más. (descartado: artículo en las 3 primeras)",
+      "Rascarte duplica el picor de tu picadura. (descartado: artículo)",
+      "Rascarte dispara el picor: tu cerebro lo amplifica. (descartado: artículo y largo)",
+      "Te han mentido: rascarte no alivia, empeora. (descartado: arranque flojo)",
+      "No te pica el mosquito: te pican tus uñas. (descartado: 9 palabras; va al remate)",
+      "Picadura rascada, picadura que pica el doble. (descartado: no va de tú)"
+    ],
+    "elegido": "Tus uñas te pican más que el mosquito.",
+    "motivo": "Compara dos cosas que todos tienen en la cabeza (tus uñas y el mosquito), choca de frente con la creencia, se ve desde el fotograma 0 y cierra el bucle con el remate."
+  }
+}
