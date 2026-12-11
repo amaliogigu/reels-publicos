@@ -1,0 +1,44 @@
+{
+  "titulo": "Te vende ChatGPT (explicado) 🛍️",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Cuando le pides a ChatGPT que te recomiende qué comprar, te contesta como un amigo neutral: nadie le paga.",
+  "hueco": "OpenAI jura que el anuncio no cambia la respuesta y que no da tus chats a las marcas; pero sí mira de qué hablas para elegir qué anuncio ponerte debajo (lo dice la propia OpenAI).",
+  "primera_imagen": "Fondo negro: un muñeco de palo blanco metálico mira su móvil; encima, una burbuja de chat enorme en líneas blancas finas con la respuesta escribiéndose; justo en «vendiendo», debajo de la respuesta, sube de golpe una etiqueta amarillo fosforito «PATROCINADO» con una bolsa de la compra.",
+  "solucion": "Ignorar lo que lleva la etiqueta «Patrocinado» (es el anuncio, separado de la respuesta), pedirle a la IA tres marcas distintas y comparar el precio en dos tiendas antes de pagar.",
+  "solucion_fuente": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/ ; https://openai.com/index/testing-ads-in-chatgpt/ ; https://www.ocu.org/consumo-familia/compras-online/consejos/comprar-online ; https://www.que.es/2026/12/10/ia-vs-tiktok-compras-marcas/",
+  "frases": [
+    { "texto": "Te están vendiendo dentro de tu ChatGPT.", "clave": "vendiendo", "hook": true },
+    { "texto": "Le pides consejo como a un amigo, sí, pero debajo de la respuesta ya hay un anuncio.", "clave": "anuncio", "hook": true },
+    { "texto": "Es como preguntarle al camarero qué vino pedir, y que lleve en el pecho la chapa de la bodega.", "clave": "chapa" },
+    { "texto": "Desde agosto, en España, la versión gratis te enseña anuncios.", "clave": "gratis" },
+    { "texto": "Y no uno cualquiera: el que pega con lo que le acabas de preguntar.", "clave": "preguntar" },
+    { "texto": "Preguntas por zapatillas para correr, y abajo te sale una tienda de zapatillas.", "clave": "zapatillas" },
+    { "texto": "Y esta Navidad vas a ver más: OpenAI regala a las marcas hasta trescientos mil dólares para que se anuncien ahí.", "dicho": "Y esta Navidad vas a ver más: OpenAI regala a las marcas hasta trescientos mil dólares para que se anuncien ahí.", "clave": "trescientos" },
+    { "texto": "Porque funciona: ya influye en las compras de quince de cada cien españoles, el doble que TikTok.", "clave": "quince" },
+    { "texto": "OpenAI jura que el anuncio no cambia la respuesta. Pero sí mira de qué hablas para elegir cuál ponerte.", "clave": "mira" },
+    { "texto": "Haz esto: ignora lo que pone «Patrocinado», pídele tres marcas distintas y mira el precio en dos tiendas antes de pagar.", "clave": "tiendas", "solucion": true },
+    { "texto": "Porque tu ChatGPT no es un amigo: es un escaparate. Y tú estás dentro.", "clave": "escaparate" }
+  ],
+  "voz": { "id": "eNqrhDDH9t4nGNnYiwnk" },
+  "supervisor_gancho": {
+    "candidatos": [
+      { "texto": "Te están vendiendo dentro de tu ChatGPT.", "media": 4.17 },
+      { "texto": "ChatGPT no es tu amigo: es un escaparate.", "media": 4.0 },
+      { "texto": "Pagan para salir en tu ChatGPT.", "media": 3.83 },
+      { "texto": "Mira debajo: tu ChatGPT lleva anuncios.", "media": 3.83 },
+      { "texto": "Tu ChatGPT no es neutral: alguien paga.", "media": 3.83 },
+      { "texto": "Tu ChatGPT ya te vende cosas.", "media": 3.67 },
+      { "texto": "Te venden mientras le preguntas a ChatGPT.", "media": 3.5 },
+      { "texto": "Cobran por lo que ChatGPT te recomienda.", "descartado": "falso: la respuesta no está pagada" },
+      { "texto": "Desconfía: tu ChatGPT ya cobra por recomendarte.", "descartado": "falso" },
+      { "texto": "Haz esto antes de comprar por ChatGPT.", "descartado": "sin tesis" },
+      { "texto": "Te han mentido: ChatGPT no es neutral.", "descartado": "acusación falsa" },
+      { "texto": "Las marcas ya pagan por tu ChatGPT.", "descartado": "empieza por artículo, no de tú" },
+      { "texto": "Quince de cada cien compráis por ChatGPT.", "descartado": "cifra mal leída, no de tú" },
+      { "texto": "Pagan por colarse en tus respuestas de ChatGPT.", "descartado": "falso: el anuncio va debajo" }
+    ],
+    "elegido": "Te están vendiendo dentro de tu ChatGPT.",
+    "motivo": "Arranca con el espectador y tres palabras agresivas, es exacto (vende el anuncio, no la respuesta), encaja con la etiqueta PATROCINADO que sube en «vendiendo» y deja «no es un amigo: es un escaparate» para el remate, que cierra el bucle con «dentro»."
+  }
+}
