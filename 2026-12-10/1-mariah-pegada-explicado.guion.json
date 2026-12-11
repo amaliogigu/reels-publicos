@@ -1,0 +1,183 @@
+{
+  "titulo": "Mariah pegada (explicado) 🤔",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "Que «All I Want for Christmas Is You» se te pega porque la radio y las tiendas la ponen mil veces cada diciembre: la culpa es de fuera, de los altavoces.",
+  "hueco": "Solo se te pega si te la sabes, aunque jures que la odias: Kraemer (Nature 2005) vio que el cerebro solo rellena el silencio en las canciones conocidas, y Hyman (WWU) que se pegan sobre todo las que conoces y te gustan. La gente va a contestar «yo la odio y se me pega».",
+  "primera_imagen": "Una cabeza enorme y transparente de frente, con el cerebro encendido en rojo y verde navideño; dentro gira un vinilo rojo con la aguja puesta y las notas salen por las orejas, mientras a su lado una radio desenchufada, con el cable suelto y la luz en OFF, está apagada.",
+  "solucion": "Mastica chicle: con la boca ocupada tu cerebro la canta menos; y si no se va, escúchala entera hasta el final.",
+  "solucion_fuente": "Beaman, Powell y Rapley, Quarterly Journal of Experimental Psychology 2015 (Universidad de Reading, nota de prensa abr-2015; ScienceDaily 28-4-2015; PsyPost); Hyman et al., Applied Cognitive Psychology 2013 (WWU News; BPS Research Digest: escucharla hasta el final, efecto Zeigarnik).",
+  "frases": [
+    {
+      "texto": "Tu cerebro pincha a Mariah,",
+      "dicho": "Tu cerebro pincha a Maráia,",
+      "clave": "cerebro",
+      "hook": true
+    },
+    {
+      "texto": "no la radio.",
+      "dicho": "no la radio.",
+      "clave": "radio",
+      "hook": true
+    },
+    {
+      "texto": "La radio la pone mil veces, sí, pero la que no se apaga es la tuya.",
+      "clave": "tuya",
+      "hook": true
+    },
+    {
+      "texto": "Desde 1994 vuelve cada diciembre al número uno, y le deja millones cada año.",
+      "clave": "millones",
+      "dicho": "Desde mil novecientos noventa y cuatro vuelve cada diciembre al número uno, y le deja millones cada año."
+    },
+    {
+      "texto": "En Dartmouth metieron a gente en un escáner y cortaron trozos de canciones que se sabían.",
+      "clave": "escáner",
+      "dicho": "En Dármut metieron a gente en un escáner y cortaron trozos de canciones que se sabían."
+    },
+    {
+      "texto": "En el silencio, su cerebro siguió sonando: lo rellenaba él solo.",
+      "clave": "solo"
+    },
+    {
+      "texto": "Como en el karaoke cuando quitan la voz: tú sigues cantando.",
+      "clave": "karaoke"
+    },
+    {
+      "texto": "Y esta canción está hecha para pegarse: rápida, y con una melodía que sube y baja como la de Estrellita.",
+      "clave": "Estrellita"
+    },
+    {
+      "texto": "Encima solo te sabes el estribillo, y lo que se queda a medias tu cabeza lo repite.",
+      "clave": "medias"
+    },
+    {
+      "texto": "Ojo: solo se te pega si te la sabes, aunque jures que la odias.",
+      "clave": "odias"
+    },
+    {
+      "texto": "¿Quieres sacártela? Mastica chicle: con la boca ocupada, tu cerebro la canta menos. Y si no, escúchala entera, hasta el final.",
+      "clave": "chicle",
+      "solucion": true
+    },
+    {
+      "texto": "No es la radio: es tu cabeza, con la aguja puesta en Mariah.",
+      "clave": "aguja",
+      "dicho": "No es la radio: es tu cabeza, con la aguja puesta en Maráia."
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Tu cerebro pincha a Mariah, no la radio.",
+        "notas": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "media": 4.7
+      },
+      {
+        "g": "Tu cerebro pone a Mariah, no la radio.",
+        "notas": [
+          4,
+          5,
+          5,
+          4,
+          4,
+          5
+        ],
+        "media": 4.5
+      },
+      {
+        "g": "Tu cerebro es la radio de Mariah.",
+        "notas": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          5
+        ],
+        "media": 4.0
+      },
+      {
+        "g": "Te han mentido: Mariah no viene de fuera.",
+        "notas": [
+          4,
+          3,
+          5,
+          3,
+          4,
+          3
+        ],
+        "media": 3.7
+      },
+      {
+        "g": "Tu cerebro canta a Mariah Carey sin permiso.",
+        "notas": [
+          4,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "media": 3.7
+      },
+      {
+        "g": "Odias a Mariah y tu cerebro la canta.",
+        "notas": [
+          4,
+          4,
+          3,
+          4,
+          4,
+          3
+        ],
+        "media": 3.7
+      },
+      {
+        "g": "Tu cabeza pone a Mariah cada diciembre.",
+        "notas": [
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "media": 3.5
+      },
+      {
+        "g": "No es la radio: tu cerebro pone a Mariah.",
+        "descartado": "artículo entre las 3 primeras"
+      },
+      {
+        "g": "Apaga la radio: Mariah sigue en tu cabeza.",
+        "descartado": "artículo entre las 3 primeras"
+      },
+      {
+        "g": "Culpas a la radio: Mariah la pones tú.",
+        "descartado": "arranque flojo"
+      },
+      {
+        "g": "Mastica chicle y Mariah sale de tu cabeza.",
+        "descartado": "es la solución, no la tesis"
+      },
+      {
+        "g": "Jura que la odias: tu cerebro la canta.",
+        "descartado": "palabras flojas"
+      },
+      {
+        "g": "Tu cerebro reproduce a Mariah con la radio apagada.",
+        "descartado": "9 palabras, más de 3 s"
+      }
+    ],
+    "elegido": "Tu cerebro pincha a Mariah, no la radio.",
+    "motivo": "Lleva la tesis entera contra la creencia: «no la radio» dice lo que cree el espectador y lo niega en el mismo segundo; «pincha» (lo que hace un DJ) es más vivo que «pone» y es literalmente la aguja sobre el vinilo de la primera imagen."
+  }
+}
