@@ -1,0 +1,115 @@
+{
+ "titulo": "Largas en niebla",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que con niebla hay que poner las largas para ver más lejos: cuanta más luz, más ves.",
+ "hueco": "El antiniebla trasero, que casi todos encienden en cuanto ven niebla, solo toca con menos de 25 metros de visibilidad (unos cuatro coches); si lo llevas con menos niebla deslumbras al de detrás y te pueden multar con 200 euros.",
+ "primera_imagen": "Vista desde el asiento del conductor, carretera de noche entre niebla: las largas se encienden y delante se levanta de golpe una pared blanca cegadora que se traga la carretera. El conductor levanta el brazo y entorna los ojos.",
+ "solucion": "Con niebla: luces cortas (y antiniebla delantero si lo tienes) y guíate por la línea blanca de la derecha, no por las luces del coche de delante; el antiniebla trasero solo si no ves a 25 metros.",
+ "solucion_fuente": "RACE, «Cómo conducir con niebla» (cortas, nada de largas, guiarse por las marcas viales, no usar de referencia las luces del de delante, antiniebla trasero con menos de 25 m según la DGT); El Español Motor 8-12-2026 (DGT: primero la luz de cruce, largas contraproducentes, multa 200 €, art. 80.1 LSV); coches.com, consejos para conducir con niebla.",
+ "frases": [
+  {
+   "texto": "Te ciegas: tus largas rebotan en la niebla.",
+   "clave": "ciegas",
+   "hook": true
+  },
+  {
+   "texto": "Crees que más luz es ver más, y de noche es verdad, pero con niebla es justo al revés.",
+   "clave": "revés",
+   "hook": true
+  },
+  {
+   "texto": "Hoy hay aviso por nieblas densas en Castilla y León, Galicia, Cataluña y Extremadura.",
+   "clave": "aviso"
+  },
+  {
+   "texto": "La niebla son millones de gotas de agua flotando delante de tu coche.",
+   "clave": "gotas"
+  },
+  {
+   "texto": "Tus largas apuntan alto, y cada gota te devuelve la luz a la cara.",
+   "clave": "devuelve"
+  },
+  {
+   "texto": "Es como encender la linterna en la ducha llena de vapor: ves una pared blanca.",
+   "clave": "pared"
+  },
+  {
+   "texto": "Y el antiniebla de atrás, ese que pones en cuanto ves niebla, solo toca si no ves ni a 25 metros: cuatro coches.",
+   "clave": "25",
+   "dicho": "Y el antiniebla de atrás, ese que pones en cuanto ves niebla, solo toca si no ves ni a veinticinco metros: cuatro coches."
+  },
+  {
+   "texto": "Si no, deslumbras al de detrás, y son 200 euros de multa.",
+   "clave": "200",
+   "dicho": "Si no, deslumbras al de detrás, y son doscientos euros de multa."
+  },
+  {
+   "texto": "Así que apaga las largas, pon las cortas y guíate por la línea blanca de la derecha, no por las luces del de delante.",
+   "clave": "línea",
+   "solucion": true
+  },
+  {
+   "texto": "No es la niebla la que te ciega: es tu propia luz.",
+   "clave": "luz"
+  }
+ ],
+ "voz": {
+  "velocidad": 1.15
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Ciego: tus largas rebotan en la niebla.",
+    "media": 3.8
+   },
+   {
+    "texto": "Te ciegas tú: tus largas rebotan en la niebla.",
+    "media": 4.3
+   },
+   {
+    "texto": "Tus largas te ciegan: la niebla te las devuelve.",
+    "media": 4.0
+   },
+   {
+    "texto": "Apaga las largas: la niebla te las devuelve.",
+    "media": 4.0
+   },
+   {
+    "texto": "Te han mentido: con niebla, las largas te ciegan.",
+    "media": 3.7
+   },
+   {
+    "texto": "Millones de gotas te devuelven tus largas a la cara.",
+    "media": 3.7
+   },
+   {
+    "texto": "Con niebla, tus largas te dejan ciego.",
+    "media": "descartado"
+   },
+   {
+    "texto": "¿Sabías que las largas te ciegan con niebla?",
+    "media": "descartado"
+   },
+   {
+    "texto": "Hoy hay niebla: no pongas las largas.",
+    "media": "descartado"
+   },
+   {
+    "texto": "Linterna en la ducha: eso haces con las largas en niebla.",
+    "media": "descartado"
+   },
+   {
+    "texto": "Pared blanca: tus largas convierten la niebla en muro.",
+    "media": "descartado"
+   },
+   {
+    "texto": "No es la niebla: son tus largas cegándote.",
+    "media": "descartado"
+   }
+  ],
+  "elegido": "Te ciegas: tus largas rebotan en la niebla.",
+  "motivo": "Acusación y dolor en 2ª persona desde la primera palabra, tesis entera con mecanismo concreto, menos de 3 s, encaja con la pared blanca y permite un remate en bucle.",
+  "nota": "«Te ciegas tú:» duraba 3,08 s; se quita «tú» para bajar de 3 s."
+ }
+}
