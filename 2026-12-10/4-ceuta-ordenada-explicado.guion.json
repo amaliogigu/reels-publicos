@@ -1,0 +1,76 @@
+{
+  "titulo": "Ceuta ordenada (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que la entrada masiva en Ceuta del 30 y 31 de julio fue una avalancha espontánea de gente que se lanzó al agua por su cuenta.",
+  "hueco": "Es lo que concluye la Policía española en un oficio a la Audiencia Nacional (EFE): nadie lo ha juzgado todavía y Marruecos no lo ha reconocido; unos dirán que es una prueba y otros que es solo una investigación.",
+  "primera_imagen": "Una ola de cientos de personas nadando hacia el espigón de Ceuta de noche y, en la orilla marroquí, siete siluetas de uniforme marcadas con un círculo rojo.",
+  "solucion": "Antes de reenviar un vídeo de Ceuta, mándaselo al WhatsApp de Maldita para que lo verifiquen: en julio corrieron vídeos falsos de esas noches.",
+  "solucion_fuente": "Maldita.es (servicio de verificación por WhatsApp; artículos de desinformación sobre Ceuta del 30-31 de julio y 1-7 de agosto de 2026); EFE Verifica.",
+  "frases": [
+    {
+      "texto": "Tu avalancha tenía jefes, dice la Policía.",
+      "clave": "jefes",
+      "hook": true
+    },
+    {
+      "texto": "Entraron decenas de miles, sí, pero la Policía sitúa a siete altos cargos marroquíes en la orilla.",
+      "clave": "siete",
+      "hook": true
+    },
+    {
+      "texto": "Con nombre y cargo, el 30 y el 31 de julio.",
+      "clave": "nombre"
+    },
+    {
+      "texto": "Según la Policía, el jefe de policía de Tetuán sale en vídeo dando instrucciones a los que entraban.",
+      "clave": "instrucciones"
+    },
+    {
+      "texto": "Y entre ellos, el director central de Información General de Marruecos.",
+      "clave": "director"
+    },
+    {
+      "texto": "La Policía lo dibuja como una pirámide de tres pisos: los que deciden, los gobernadores y los que están en la orilla.",
+      "clave": "pirámide"
+    },
+    {
+      "texto": "Lo investiga la jueza María Tardón, de la Audiencia Nacional, como un delito contra la paz y la independencia de España.",
+      "clave": "Audiencia"
+    },
+    {
+      "texto": "Ojo: esto lo dice la Policía; nadie lo ha juzgado todavía.",
+      "clave": "juzgado"
+    },
+    {
+      "texto": "Así que antes de reenviar un vídeo de Ceuta, mándaselo al WhatsApp de Maldita: en julio corrieron vídeos falsos.",
+      "clave": "falsos",
+      "solucion": true
+    },
+    {
+      "texto": "No es solo la ola que viste: para la Policía, es la orden que no viste.",
+      "clave": "orden"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Te vendieron una avalancha espontánea en Ceuta (descartado: acusa y da por hecho)",
+      "¿Sabías que en Ceuta hubo siete jefes? (descartado)",
+      "Siete uniformes marroquíes empujaban tu ola (descartado: inventa)",
+      "Hoy te explico qué pasó en Ceuta (descartado)",
+      "Tu avalancha espontánea: para la Policía, una orden — 4,7",
+      "Tú viste una ola; la Policía ve siete jefes — 4,5",
+      "No fue avalancha: la Policía ve una orden — 4,2",
+      "Siete jefes marroquíes en tu ola, dice la Policía — 4,5",
+      "Creíste en una avalancha; la Policía señala a siete — 4,2",
+      "Tu ola de Ceuta tenía jefes, según la Policía — 4,2",
+      "Esa ola de Ceuta, según la Policía, tenía jefes — 4,0",
+      "Siete nombres en tu avalancha: lo dice la Policía — 4,2"
+    ],
+    "elegido": "Tu avalancha tenía jefes, dice la Policía.",
+    "motivo": "Ganador del supervisor: «Tu avalancha espontánea: para la Policía, una orden» (4,7), pero en voz duraba 3,1-3,25 s; se fundió con el 10 («Tu ola de Ceuta tenía jefes, según la Policía») para bajar de 3 s: de tú, choca con la creencia (espontánea frente a con jefes), atribuido a la Policía y encaja con las siete siluetas marcadas. El «No es X: es Y» va en el remate."
+  }
+}
