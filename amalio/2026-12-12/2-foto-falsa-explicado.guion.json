@@ -1,0 +1,145 @@
+{
+  "titulo": "Foto falsa (explicado) 📸",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que borrar a alguien de una foto con la IA del móvil solo cambia la foto: lo que viviste sigue intacto en tu cabeza.",
+  "hueco": "El propio investigador de Colorado dice que ahora se lo piensa antes de quitar una nube o a una persona de una foto. Y lo de Colorado es una revisión de estudios, no un experimento nuevo (el experimento es el del MIT): la gente va a decir «yo sé perfectamente lo que viví».",
+  "primera_imagen": "Fondo negro puro, móvil enorme de líneas blancas finas en el centro; dentro, la foto del mirador con tres turistas de palo gris metálico y tú en amarillo con halo; un dedo amarillo brillante ya frota al turista del medio, que se deshace en polvo que sube como un hilo fuera de la pantalla; la cámara sube suave siguiendo el hilo hasta tu cabeza amarilla, que lo absorbe; en la ventana de tu recuerdo el mismo mirador se queda sin ese turista.",
+  "solucion": "Edita lo que quieras, pero guarda la original: al borrar algo con la IA, dale a «Guardar como copia» y no tires nunca la foto de verdad.",
+  "solucion_fuente": "Will Wu (CU Boulder) en Digital Trends, 11/12/2026: edita con moderación y guarda las originales sin editar. Ayuda de Google Fotos (support.google.com/photos/answer/6128850): «Guardar como copia» crea una foto nueva y deja la original sin cambios.",
+  "frases": [
+    {
+      "texto": "Borras turistas, borras tus recuerdos.",
+      "clave": "recuerdos",
+      "hook": true
+    },
+    {
+      "texto": "Sí, la foto la has tocado tú. Pero tu recuerdo cambia solo.",
+      "clave": "solo"
+    },
+    {
+      "texto": "Lo avisan esta semana expertos en marketing de Colorado: tu cabeza se cree la foto.",
+      "clave": "cree"
+    },
+    {
+      "texto": "Tu memoria no es un vídeo guardado: cada vez que te acuerdas, la vuelves a montar.",
+      "clave": "montar"
+    },
+    {
+      "texto": "Como un puzle. Y la pieza que más miras es la foto del móvil.",
+      "clave": "foto"
+    },
+    {
+      "texto": "Si en tu foto del mirador ya no hay nadie, dentro de un año te acordarás de un mirador vacío.",
+      "clave": "vacío"
+    },
+    {
+      "texto": "En el MIT lo probaron con doscientas personas y fotos retocadas con IA.",
+      "clave": "doscientas"
+    },
+    {
+      "texto": "Con la foto retocada y hecha vídeo, se acordaban del doble de cosas que nunca pasaron.",
+      "clave": "doble"
+    },
+    {
+      "texto": "Y encima, estaban más seguros.",
+      "clave": "seguros"
+    },
+    {
+      "texto": "Y tu móvil te regala una goma mágica: borra gente, pon un cielo azul.",
+      "clave": "goma"
+    },
+    {
+      "texto": "No te venden fotos: te venden el viaje perfecto que nunca hiciste.",
+      "clave": "perfecto"
+    },
+    {
+      "texto": "El propio investigador ya se lo piensa antes de quitar una nube.",
+      "clave": "nube"
+    },
+    {
+      "texto": "Borra lo que quieras, pero dale a «Guardar como copia», y no tires nunca la original.",
+      "clave": "original",
+      "solucion": true
+    },
+    {
+      "texto": "No es la foto lo que retocas: es lo que viviste.",
+      "clave": "viviste"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Borras turistas, borras tus recuerdos.",
+        "media": 4.67
+      },
+      {
+        "texto": "No borras turistas: borras tus recuerdos.",
+        "media": 4.5
+      },
+      {
+        "texto": "Quitas turistas del móvil y de tu memoria.",
+        "media": 4.17
+      },
+      {
+        "texto": "Borras gente con IA. Tu cabeza también.",
+        "media": 3.83
+      },
+      {
+        "texto": "Falsificas tus recuerdos cada vez que retocas.",
+        "media": 3.5
+      },
+      {
+        "texto": "Retocas tu foto, retocas tu recuerdo.",
+        "media": 3.5
+      },
+      {
+        "texto": "Te han mentido: tu foto cambia tu pasado.",
+        "media": 3.33
+      },
+      {
+        "texto": "Mentira: tu viaje nunca fue así.",
+        "media": 2.83
+      },
+      {
+        "texto": "Borras a un turista de tu foto, y también de tu cabeza. (descartado: largo, artículo)",
+        "media": null
+      },
+      {
+        "texto": "Esa goma mágica te está borrando recuerdos. (descartado: no empieza de tú)",
+        "media": null
+      },
+      {
+        "texto": "Tu memoria se cree tus fotos retocadas. (descartado: arranque flojo)",
+        "media": null
+      },
+      {
+        "texto": "Doble de recuerdos falsos por retocar fotos. (descartado: no de tú, cifra delante)",
+        "media": null
+      }
+    ],
+    "elegido": "Borras turistas, borras tus recuerdos.",
+    "motivo": "5 palabras, de tú desde la primera sílaba, verbo de acción repetido: la tesis entera en una mirada y encaja palabra a palabra con la imagen (dedo borra turista → se borra el recuerdo).",
+    "composiciones": [
+      {
+        "texto": "A: móvil enorme, dedo borra turista; la cámara se aleja y en un bocadillo sobre tu cabeza se borra también.",
+        "media": 3.83
+      },
+      {
+        "texto": "B: el polvo del turista borrado sube como un hilo fuera del móvil; la cámara lo sigue hasta tu cabeza, que lo absorbe; en tu recuerdo el mirador se queda sin ese turista.",
+        "media": 4.83
+      },
+      {
+        "texto": "C: primer plano de tu cabeza con el recuerdo dentro; un dedo frota dentro; la cámara se aleja y descubre el móvil.",
+        "media": 3.5
+      },
+      {
+        "texto": "D: pantalla partida cabeza arriba, móvil abajo, unidos por una línea.",
+        "media": 3.33
+      }
+    ],
+    "composicion": "Fondo negro puro, móvil enorme de líneas blancas finas en el centro; dentro, la foto del mirador con tres turistas de palo gris metálico y tú en amarillo con halo; un dedo amarillo brillante ya frota al turista del medio, que se deshace en polvo que sube como un hilo fuera de la pantalla; la cámara sube suave siguiendo el hilo hasta tu cabeza amarilla, que lo absorbe; en la ventana de tu recuerdo el mismo mirador se queda sin ese turista.",
+    "motivo_composicion": "Un solo foco que se mueve: el polvo lleva el ojo del móvil a la cabeza; se entiende sin sonido en 1 s y hace visible la tesis."
+  }
+}
