@@ -1,0 +1,84 @@
+{
+  "titulo": "Luz azul falsa",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "creencia": "La luz azul de las pantallas te cansa y te daña los ojos, y las gafas de luz azul lo arreglan.",
+  "hueco": "Las gafas de luz azul que pagaste no han demostrado quitarte el cansancio (Cochrane 2023, 17 ensayos; la AAO no las recomienda): quien las lleva dirá que a él sí le funcionan.",
+  "primera_imagen": "Un ojo enorme, rojo y con venitas, abierto de par en par y congelado sin parpadear a un palmo de un móvil que le escupe luz azul; la lágrima de su superficie se agrieta y se seca como barro.",
+  "solucion": "Regla 20-20-20: cada 20 minutos, mirar algo a 6 metros durante 20 segundos y parpadear a propósito.",
+  "solucion_fuente": "American Academy of Ophthalmology (nota de prensa sobre fatiga visual por pantallas: regla 20-20-20 y parpadeo); American Optometric Association («Computer vision syndrome»: regla 20-20-20).",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk"
+  },
+  "frases": [
+    {
+      "texto": "Dejas de parpadear: no te quema la luz azul.",
+      "clave": "parpadear",
+      "hook": true
+    },
+    {
+      "texto": "La pantalla brilla, sí, pero el que te seca el ojo eres tú.",
+      "clave": "seca"
+    },
+    {
+      "texto": "Cada parpadeo es un limpiaparabrisas que te vuelve a mojar el ojo.",
+      "clave": "limpiaparabrisas"
+    },
+    {
+      "texto": "Delante de una pantalla, parpadeas hasta la mitad de veces.",
+      "clave": "mitad"
+    },
+    {
+      "texto": "Tu lágrima se seca como un charco al sol, y el ojo arde.",
+      "clave": "charco"
+    },
+    {
+      "texto": "Y la peor pantalla no es el ordenador: es la que tienes en la mano.",
+      "clave": "mano"
+    },
+    {
+      "texto": "La tele, a tres metros, tu ojo ni la nota.",
+      "clave": "tele"
+    },
+    {
+      "texto": "El ordenador, a sesenta centímetros, ya aprieta.",
+      "clave": "aprieta"
+    },
+    {
+      "texto": "Y el móvil lo pegas a treinta y dos: tu ojo enfoca como quien sujeta una pesa con el brazo estirado.",
+      "clave": "pesa"
+    },
+    {
+      "texto": "¿Y tus gafas de luz azul? Diecisiete estudios, y no han demostrado quitarte el cansancio.",
+      "clave": "diecisiete"
+    },
+    {
+      "texto": "Haz esto: cada veinte minutos, mira algo a seis metros durante veinte segundos, y parpadea fuerte diez veces.",
+      "clave": "veinte",
+      "solucion": true
+    },
+    {
+      "texto": "No es la luz que te escupe el móvil: es el parpadeo que te roba.",
+      "clave": "roba"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      "Te arden los ojos, y no es la luz azul. — descartado (artículo en la 3.ª palabra, sin la Y)",
+      "Te arden los ojos porque dejas de parpadear. — descartado (artículo, no choca con la luz azul)",
+      "Te han mentido: la luz azul no cansa. — descartado (sin la causa real)",
+      "Tiras tu dinero en gafas de luz azul. — descartado (sin tesis, adelanta el hueco)",
+      "Haz esto: parpadea, la luz azul no es. — descartado (forzada, gasta la solución)",
+      "Parpadeas la mitad mirando el móvil: por eso arden. — descartado (artículo, sin luz azul)",
+      "Tu ojo se seca: no es la luz, es tu parpadeo. — descartado (11 palabras)",
+      "Dejas de parpadear: no es la luz azul. — 4/4/5/4/3/5 = 4,2",
+      "Arden tus ojos: no es luz azul, es tu parpadeo. — 5/4/5/4/3/5 = 4,3 (roza 3 s, más de 8 palabras)",
+      "Secas tus ojos tú, no la luz azul. — 3/3/5/3/2/4 = 3,3",
+      "Tu móvil te seca el ojo, no su luz. — 3/3/3/4/2/4 = 3,2",
+      "Dejas de parpadear y tu ojo se agrieta. — 4/4/2/5/3/5 = 3,8",
+      "Parpadea, joder: la luz azul no te quema. — 4/3/4/3/3/3 = 3,3"
+    ],
+    "elegido": "Dejas de parpadear: no te quema la luz azul.",
+    "motivo": "De tú desde la primera palabra y acusa al espectador; tesis entera con «No es X»; la más corta (~2,2 s); la imagen del ojo rojo ya dice el ardor. Ajustado a «no te quema la luz azul» para que lleve el «te» que exige el control."
+  }
+}
