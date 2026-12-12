@@ -1,0 +1,175 @@
+{
+  "titulo": "Falso soporte (explicado) 🎣",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que en Wallapop o Vinted el que se la juega es el que compra: si tú vendes, como mucho te quedas sin cobrar. Aquí al que vacían la cuenta es al que vende.",
+  "hueco": "Le pidieron hasta el saldo exacto de su cuenta para «validar» su primera venta. Y Wallapop sí te pide una cuenta bancaria (el IBAN, dentro de la app, para pasarte el dinero), pero nunca la tarjeta con los 3 números de detrás ni tu saldo, y nunca por un enlace que te manda un comprador: la gente lo va a discutir.",
+  "primera_imagen": "Fondo negro. Tú (muñeco amarillo, izquierda) le tiendes una caja a un muñeco gris (derecha) a la altura del pecho; mientras la coge con una mano, su otro brazo, largo, baja a tu bolsillo y saca un chorro de monedas amarillas; das un respingo y la cámara se acerca despacio bajando con el chorro.",
+  "solucion": "Para cobrar no se mete la tarjeta en ningún enlace: no salgas del chat de la app, y si un comprador te manda un enlace o te pide seguir por WhatsApp o correo, bloquéalo y denúncialo en la app. Si ya diste la tarjeta, llama a tu banco y bloquéala.",
+  "solucion_fuente": "INCIBE, aviso del 11/12/2026 vía EFE (Infobae, iLeón): no abandonar el chat oficial, ninguna plataforma legítima pide CVV ni saldo; aviso INCIBE 06/09/2022: no aceptes pagos fuera de la plataforma, denuncia al usuario en la app, contacta con tu banco.",
+  "frases": [
+    {
+      "texto": "Vacían tu cuenta por vender en Wallapop.",
+      "clave": "vender",
+      "hook": true
+    },
+    {
+      "texto": "Sí, el que se la juega suele ser el que compra. Pero este comprador viene a por tu dinero.",
+      "clave": "dinero"
+    },
+    {
+      "texto": "Le acaba de pasar a una mujer en su primera venta, y lo avisa Incibe, la ciberseguridad del Gobierno.",
+      "dicho": "Le acaba de pasar a una mujer en su primera venta, y lo avisa Incíbe, la ciberseguridad del Gobierno.",
+      "clave": "primera"
+    },
+    {
+      "texto": "Y lo último que le pidieron no te lo esperas.",
+      "clave": "último"
+    },
+    {
+      "texto": "La compradora le escribe: ya está pagado, pero hay un fallo con tu correo.",
+      "clave": "fallo"
+    },
+    {
+      "texto": "Y le manda un enlace a una página igualita que Wallapop.",
+      "clave": "igualita"
+    },
+    {
+      "texto": "Dentro, un chat de soporte: como es tu primera venta, valida tu tarjeta.",
+      "clave": "valida"
+    },
+    {
+      "texto": "El número, la fecha, el código de detrás.",
+      "clave": "detrás"
+    },
+    {
+      "texto": "Y lo más bestia: cuánto dinero tienes en la cuenta.",
+      "clave": "cuánto"
+    },
+    {
+      "texto": "Se lo vaciaron todo. Hasta el último euro.",
+      "clave": "euro"
+    },
+    {
+      "texto": "No te roban con un virus: te roban con una página que parece Wallapop y con prisas.",
+      "clave": "parece"
+    },
+    {
+      "texto": "Lo dice Incibe: para pagarte, nadie te pide la tarjeta, ni el código, ni tu saldo. No salgas nunca del chat de la app. Y si ya diste los datos, llama a tu banco.",
+      "dicho": "Lo dice Incíbe: para pagarte, nadie te pide la tarjeta, ni el código, ni tu saldo. No salgas nunca del chat de la app. Y si ya diste los datos, llama a tu banco.",
+      "clave": "banco",
+      "solucion": true
+    },
+    {
+      "texto": "No le estabas dando una caja: le estabas dando tu cuenta.",
+      "clave": "cuenta"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Vacían tu cuenta por vender en Wallapop.",
+        "puntos": {
+          "parar_dedo": 5,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 5,
+          "concrecion": 4,
+          "promesa": 5,
+          "encaje_imagen": 5
+        },
+        "media": 4.83
+      },
+      {
+        "texto": "Vacían tu cuenta entera por vender en Wallapop.",
+        "puntos": {
+          "parar_dedo": 5,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 5,
+          "concrecion": 5,
+          "promesa": 4,
+          "encaje_imagen": 5
+        },
+        "media": 4.83
+      },
+      {
+        "texto": "Pierdes todo tu saldo por vender en Wallapop.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 5,
+          "concrecion": 5,
+          "promesa": 4,
+          "encaje_imagen": 4
+        },
+        "media": 4.5
+      },
+      {
+        "texto": "Vendes en Wallapop y te vacían la cuenta.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 4,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje_imagen": 5
+        },
+        "media": 4.33
+      },
+      {
+        "texto": "Ladrones vacían tu cuenta cuando vendes en Wallapop.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 4,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje_imagen": 4
+        },
+        "media": 4
+      },
+      {
+        "texto": "Vendes algo en Wallapop y te vacían la cuenta. (descartado: 9 palabras, 'algo en' flojo)",
+        "media": null
+      },
+      {
+        "texto": "Te vacían la cuenta por vender en Wallapop. (descartado: artículo en las 3 primeras)",
+        "media": null
+      },
+      {
+        "texto": "Ese comprador no paga: te vacía la cuenta. (descartado: sin Wallapop)",
+        "media": null
+      },
+      {
+        "texto": "Vendes en Wallapop: jamás des tu tarjeta. (descartado: sin consecuencia)",
+        "media": null
+      },
+      {
+        "texto": "Te han mentido: vender en Wallapop también arruina. (descartado: vago)",
+        "media": null
+      },
+      {
+        "texto": "Vendes una camiseta y pierdes todo tu saldo. (descartado: artículo, sin plataforma)",
+        "media": null
+      }
+    ],
+    "elegido": "Vacían tu cuenta por vender en Wallapop.",
+    "motivo": "7 palabras (<2,5 s), arranca con el dolor y remata con la paradoja 'por vender', que choca con la creencia; 'vacían' señala a un ladrón.",
+    "composiciones": [
+      {
+        "texto": "A) La mano en el bolsillo: el gris coge tu caja y con su otro brazo largo te vacía el bolsillo en un chorro de monedas amarillas; respingo; la cámara se acerca despacio bajando con el chorro.",
+        "media": 4.83
+      },
+      {
+        "texto": "B) Entrega de la caja; las monedas salen solas del bolsillo y cae el número de la cuenta; la cámara se acerca despacio.",
+        "media": 4.17
+      },
+      {
+        "texto": "C) Móvil grande con 'Pagado ✓'; un hilo sale del móvil al bolsillo y por él se van las monedas; la cámara se abre hasta el gris.",
+        "media": 3.67
+      }
+    ],
+    "composicion": "A) La mano en el bolsillo: mientras el gris coge tu caja, su otro brazo te vacía el bolsillo de monedas amarillas; respingo del amarillo; aproximación lenta que acompaña el chorro. Caja por encima del subtítulo, bolsillo por debajo.",
+    "motivo_composicion": "Se entiende en 1 s sin sonido: quién roba, a quién y mientras le das la caja. Un solo foco, reacción física y prepara el remate de la caja."
+  }
+}
