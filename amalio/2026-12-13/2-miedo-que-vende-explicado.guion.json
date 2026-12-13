@@ -1,0 +1,150 @@
+{
+  "titulo": "Miedo que vende (explicado) 🥦",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que el influencer que te avisa de que un alimento es «tóxico» lo hace para cuidarte: es un consejo de salud de alguien que sabe.",
+  "hueco": "«Este aceite es veneno»: las campañas contra el aceite de girasol y los de semillas salen en el estudio como desinformación, y mucha gente las cree. Y solo 24 de los 100 habían estudiado nutrición: más de uno dirá «el mío sí».",
+  "primera_imagen": "Fondo negro puro. El influencer de palo gris metálico ya asoma medio cuerpo fuera de un móvil enorme de líneas blancas (arriba), con la boca abierta y líneas de grito, y señala tu plato (abajo); el plato se pone rojo de golpe y tú das un salto atrás con el tenedor. En «pastillas» saca de su espalda un bote amarillo con halo y te lo acerca, abajo, fuera de la franja del subtítulo.",
+  "solucion": "Si un vídeo de comida te mete miedo y acaba en un código de descuento, no compres: busca su nombre en el registro del colegio de dietistas-nutricionistas (y pide su título).",
+  "solucion_fuente": "Maldita (prebunking, 25/05/2026) y Consumer (Eroski): pide el título universitario y el número de colegiado y búscalo en el registro del colegio de tu comunidad. Women's Health UK / Genetic Literacy Project (11/12/2026): miedo a un alimento + producto para sustituirlo = desconfía; los autores del estudio piden verificar credenciales.",
+  "frases": [
+    {
+      "texto": "Te gritan «veneno» para venderte pastillas.",
+      "clave": "pastillas",
+      "hook": true
+    },
+    {
+      "texto": "Parece que te avisan por tu bien, sí. Pero mira cómo acaban esos vídeos.",
+      "clave": "acaban"
+    },
+    {
+      "texto": "Un estudio lo ha medido: mil publicaciones de comida de cien influencers famosos.",
+      "clave": "mil"
+    },
+    {
+      "texto": "Casi ocho de cada diez daban información mala o engañosa.",
+      "clave": "ocho"
+    },
+    {
+      "texto": "Y solo veinticuatro de los cien habían estudiado nutrición.",
+      "clave": "veinticuatro"
+    },
+    {
+      "texto": "Funciona como el vendedor de alarmas: primero te cuenta que han robado en tu calle.",
+      "clave": "alarmas"
+    },
+    {
+      "texto": "Primero: este aceite es veneno, y el azúcar, tóxico.",
+      "clave": "veneno"
+    },
+    {
+      "texto": "Luego: te han mentido toda la vida.",
+      "clave": "mentido"
+    },
+    {
+      "texto": "Y al final: mi suplemento, con código de descuento.",
+      "clave": "descuento"
+    },
+    {
+      "texto": "Setenta y seis de esos cien vendían suplementos. Y la mayoría no avisaba de que era publicidad.",
+      "clave": "publicidad"
+    },
+    {
+      "texto": "Si un vídeo de comida te mete miedo y acaba en un código de descuento, no compres: busca su nombre en el colegio de dietistas-nutricionistas.",
+      "clave": "colegio",
+      "solucion": true
+    },
+    {
+      "texto": "Ese «veneno» que te gritan no es un consejo: es un anuncio.",
+      "clave": "anuncio"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te gritan «veneno» para venderte pastillas.",
+        "media": 4.83,
+        "descartado": null
+      },
+      {
+        "texto": "Te dicen «veneno» para venderte pastillas.",
+        "media": 4.67,
+        "descartado": null
+      },
+      {
+        "texto": "Te asustan con la comida para venderte pastillas.",
+        "media": 4.33,
+        "descartado": null
+      },
+      {
+        "texto": "Tu miedo a la comida es su negocio.",
+        "media": 3.67,
+        "descartado": null
+      },
+      {
+        "texto": "Tu influencer no es nutricionista: es vendedor.",
+        "media": 3.67,
+        "descartado": null
+      },
+      {
+        "texto": "No te cuidan: te asustan para venderte.",
+        "media": 3.67,
+        "descartado": null
+      },
+      {
+        "texto": "Ese «veneno» que temes lleva código de descuento.",
+        "media": null,
+        "descartado": "tres primeras palabras flojas"
+      },
+      {
+        "texto": "Te llaman «veneno» al aceite para venderte pastillas.",
+        "media": null,
+        "descartado": "mal construida"
+      },
+      {
+        "texto": "Ocho de cada diez te mienten con la comida.",
+        "media": null,
+        "descartado": "9 palabras, sin la venta"
+      },
+      {
+        "texto": "Te han mentido: el miedo a la comida vende.",
+        "media": null,
+        "descartado": "9 palabras, tesis incompleta"
+      },
+      {
+        "texto": "No es consejo: es miedo con descuento.",
+        "media": null,
+        "descartado": "no habla de tú"
+      },
+      {
+        "texto": "Haz esto si un vídeo te asusta con comida.",
+        "media": null,
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Te mienten: ese aceite no es veneno.",
+        "media": null,
+        "descartado": "sin la venta; afirma algo que el estudio no mide"
+      }
+    ],
+    "elegido": "Te gritan «veneno» para venderte pastillas.",
+    "motivo": "Mete el hueco («veneno») en la tercera palabra; «gritan» es más agresivo y dibujable; 6 palabras con la tesis entera; sin sonido se entiende con el plato rojo y el bote amarillo.",
+    "composiciones": [
+      {
+        "texto": "A. Todo a la vez: móvil enorme, influencer señala, plato rojo, tú saltas; a 0,8 s sale la mano con el bote; acercamiento lento",
+        "media": 4.17
+      },
+      {
+        "texto": "B. Plato y revelación: el plato llena abajo y se pone rojo, el tenedor sale disparado; alejamiento que deja ver el móvil; en «pastillas» asoma el bote",
+        "media": 4.17
+      },
+      {
+        "texto": "C. El grito y la mano escondida: el influencer asoma del móvil gritando y señala tu plato, la otra mano a la espalda; el plato se pone rojo y saltas; travelling suave, en «pastillas» saca el bote amarillo con halo y te lo acerca abajo",
+        "media": 4.83
+      }
+    ],
+    "composicion": "C. El influencer gris asoma medio cuerpo del móvil (arriba), boca abierta con líneas de grito, señala tu plato (abajo) y esconde la otra mano; el plato se pone rojo de golpe y saltas atrás con el tenedor; cámara suave; en «pastillas» saca el bote amarillo con halo y te lo acerca abajo.",
+    "motivo_composicion": "Primero el miedo y luego lo escondido, justo en «pastillas»; reacción física clara; lo importante arriba y abajo, fuera del subtítulo."
+  }
+}
