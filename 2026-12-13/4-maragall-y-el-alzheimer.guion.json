@@ -1,0 +1,1128 @@
+{
+ "titulo": "Alzhéimer: 20 años antes",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "creencia": "Que el alzhéimer empieza el día que empiezas a olvidar cosas (las llaves, los nombres), que es «cosa de la edad» y que no se puede hacer nada.",
+ "hueco": "¿Llevamos 30 años persiguiendo la pista equivocada? Los fármacos que barren el amiloide solo frenan un 27 % (menos de medio punto en una escala de 18), un artículo clave de la teoría con unas 2.500 citas se retiró en 2024 por posibles imágenes manipuladas, y España no financia esos fármacos: «modesta reducción» (Sanidad) contra «situación bochornosa» (Ceafa). Defendible con la fuente: su autora Karen Ashe y el BBRC (2025) sostienen que el amiloide sí daña por sí solo.",
+ "primera_imagen": "Fondo: azul noche #0A1230 con viñeta casi negra en los bordes y un leve degradado más claro detrás del cerebro (desenfocado, sin textura). FOTOGRAMA 0 (ya en movimiento): ARRIBA, por encima de la franja del subtítulo, un cerebro de perfil (lóbulo frontal a la izquierda) enorme, ≈820 px de ancho, centrado en x=960 y entre y≈60 e y≈445, color coral #FF6F91 con brillo interior rosa #FFB3C7 y borde #C2185B; en su lóbulo temporal (abajo-centro del cerebro, hacia x≈1000, y≈380) ya brillan 3 puntos verde ácido #C6FF3D con halo. ABAJO, por debajo de la franja del subtítulo (y≈650-900): una línea del t",
+ "solucion": "Si alguien de tu casa repite la misma pregunta o se pierde en un sitio que conoce, no lo dejes en «cosas de la edad»: pide cita con su médico de cabecera. Y para ti, lo que dicen la OMS (julio de 2026) y la Comisión Lancet: muévete, queda con gente, no fumes y, si oyes mal, revísate el oído; las pastillas de vitaminas, no.",
+ "solucion_fuente": "Alzheimer's Association, «Alzheimer's is not a normal part of aging» https://www.alz.org/alzheimers-dementia/what-is-alzheimers ; SEN, diagnóstico con más de dos años de retraso y la mitad de los casos leves sin diagnosticar https://sid-inico.usal.es/noticias/la-mitad-de-las-personas-que-estan-comenzando-a-padecer-alzheimer-todavia-no-lo-saben/ ; OMS, directrices de julio de 2026 (actividad física, dejar el tabaco, actividades sociales, audífonos; NO recomienda vitaminas B y E, omega-3 ni multivitamínicos) https://www.paho.org/es/noticias/16-7-2026-nuevas-directrices-oms-hasta-45-riesgo-demencia-podria-prevenirse-retrasarse ; Comisión Lancet 2024 (Livingston et al.), 14 factores modificables, pérdida de oído y LDL 7 % cada uno https://discovery.ucl.ac.uk/id/eprint/10196488/1/Livingston_Lancet%20Commission%20accepted%20version.pdf",
+ "historia": {
+  "protagonista": "Tú: tu cerebro, que empieza a cambiar veinte años antes del primer olvido, y tu familia (tu madre, tu abuelo), con Pasqual Maragall, muerto ayer, como hilo y espejo.",
+  "apuesta": "Si crees que el alzhéimer empieza cuando olvidas, llegas veinte años tarde: a lo de tu familia lo llamas «cosas de la edad» y lo que está en tu mano lo dejas pasar.",
+  "abt": "Maragall anunció su alzhéimer en 2007 y prometió vencerlo en 10 o 15 años, y todos creemos que la enfermedad empieza el día que olvidas, PERO en tu cerebro empieza hasta veinte años antes y los fármacos que barren la basura apenas frenan, POR ESO lo que de verdad decide es lo que haces mucho antes del primer olvido: no dejarlo en «cosas de la edad» y cuidar lo que pesa (moverte, la gente, el tabaco, el oído).",
+  "giro": "Los fármacos que hacen justo lo que prometía la teoría (barrer el amiloide de tu cerebro) solo frenan el deterioro un 27 %, menos de medio punto en 18; la calle queda limpia y los trenes siguen casi igual de parados. La promesa de Maragall caducó en 2022 y él murió ayer sin cura.",
+  "bucle": "Al principio se le pide al espectador que memorice «bicicleta, cuchara, manzana» (el título del documental de Maragall y la prueba de memoria); al final se le piden de vuelta, y la última frase repite la tesis del gancho («no empieza cuando olvidas: empieza veinte años antes»), que enlaza con la primera («Tu alzhéimer empieza veinte años antes de olvidar»).",
+  "capitulos": [
+   {
+    "titulo": "Tres palabras",
+    "pregunta": "¿Qué pasa en tu cerebro mientras todavía te acuerdas de todo?",
+    "abt": "Un día olvidarás las llaves, pero eso es el final; por eso te pido tres palabras ahora y te las pediré al final."
+   },
+   {
+    "titulo": "Cosas de la edad",
+    "pregunta": "¿Empieza el alzhéimer el día del diagnóstico?",
+    "abt": "Todos creemos que empieza cuando olvidas y Maragall lo anunció en Sant Pau en 2007, pero el diagnóstico nunca es el principio, por eso hay que mirar veinte años atrás."
+   },
+   {
+    "titulo": "Veinte años antes",
+    "pregunta": "¿Qué pasa en tu cerebro cuando todavía no se te olvida nada?",
+    "abt": "En familias con alzhéimer heredado se sabe cuándo llegan los olvidos, pero las proteínas cambian 25, 20 y 15 años antes, por eso la fundación de Maragall habla de hasta veinte años antes."
+   },
+   {
+    "titulo": "La basura y las vías",
+    "pregunta": "¿Qué es eso que se acumula en tu cerebro durante veinte años?",
+    "abt": "Alzheimer encontró placas y ovillos en 1906 y nadie le hizo caso, pero hoy sabemos que son basura y vías rotas que cierran la puerta de tus recuerdos nuevos, y en 2025 se vio que el amiloide daña ya en personas sanas; por eso la clave es verlo llegar."
+   },
+   {
+    "titulo": "Lo que tu sangre ya sabe",
+    "pregunta": "¿Se puede ver el alzhéimer antes de que olvides nada?",
+    "abt": "Miles de hijos de enfermos se dejan mirar por dentro y un análisis de sangre ya detecta el amiloide como primer filtro, pero en España uno de cada tres enfermos sigue sin diagnosticar, por eso la pregunta es si, una vez visto, se puede frenar."
+   },
+   {
+    "titulo": "Vencible y vencida",
+    "pregunta": "¿Se cumplió lo que Maragall prometió en Sant Pau?",
+    "abt": "Maragall prometió en 2007 que en 10 o 15 años sería vencible y vencida y llegaron fármacos que barren el amiloide, pero solo frenan un 27 % y él murió ayer sin cura, por eso hay que preguntarse si la pista era la buena."
+   },
+   {
+    "titulo": "¿La pista equivocada?",
+    "pregunta": "¿Llevamos treinta años persiguiendo la pista equivocada?",
+    "abt": "Los críticos dicen que el amiloide es la ceniza y un artículo clave se retiró en 2024, pero sus defensores y el estudio de Barcelona dicen que sí daña, y mientras España no financia los fármacos: modesta contra bochornosa; por eso miramos lo que no depende de ningún fármaco."
+   },
+   {
+    "titulo": "Lo que está en tu mano",
+    "pregunta": "¿Cuánta demencia se podría evitar sin una sola pastilla?",
+    "abt": "Casi la mitad depende de catorce factores que puedes cambiar, y los que más pesan son el oído y el colesterol, pero las vitaminas no sirven para esto, por eso lo que haces es pedir cita al médico de cabecera y cuidar lo que pesa."
+   },
+   {
+    "titulo": "Bicicleta, cuchara, manzana",
+    "pregunta": "¿Te acuerdas de las tres palabras?",
+    "abt": "Hoy las recuerdas, pero el alzhéimer empieza veinte años antes, por eso el momento es ahora."
+   }
+  ],
+  "revision": "1) Sí: «Todos creemos que el alzhéimer empieza cuando olvidas, pero empieza hasta veinte años antes y los fármacos apenas lo frenan, por eso lo que decide es lo que haces mucho antes del primer olvido». 2) El riesgo está en el 0:30-0:45 (el paso de la promesa al contexto), en el inicio del capítulo de Alois Alzheimer (salto a 1901) y en la escala de cifras del capítulo de la sangre. Ahí: el contexto entra con una frase de tú («Seguro que tú piensas lo mismo») y la escena de la abuela; 1901 entra como respuesta directa a «¿qué se acumula?» y con un personaje (Auguste, 51 años); las cifras de España llevan cada una su imagen de casa (Valencia, «dos años de cosas de la edad», tu madre, tu abuela). Cada transición tiene re-gancho («Y lo que se acumula tiene nombre desde hace más de cien años», «Pero aquí viene lo que casi nadie cuenta», «Pero hay una cifra que no depende de ningún fármaco»). 3) Sí: quien leyó el titular («murió con alzhéimer desde 2007») no sabe que la enfermedad le corre a él veinte años por delante, ni que los fármacos que barren el amiloide solo frenan menos de medio punto en 18, ni que el plazo de Maragall acabó en 2022, ni que España no los financia. 4) Sí: la prueba de las tres palabras obliga a volver si no te salen, y la discusión (¿pista equivocada?, artículo retirado, modesta contra bochornosa, las vitaminas no) es lo que se comenta."
+ },
+ "investigacion": {
+  "fuentes": 30,
+  "primarias": 8,
+  "datazos": [
+   "El título del documental de Maragall, Bicicleta, cuchara, manzana, son las tres palabras de la prueba de memoria (Mini-Mental, versión de Blesa)",
+   "En alzhéimer hereditario el primer cambio medible aparece 25 años antes de los síntomas (Bateman, NEJM 2012)",
+   "Nature retiró en 2024 un artículo clave del amiloide con unas 2.500 citas por imágenes manipuladas",
+   "España no financia lecanemab (rechazado el 25-2-2026) ni donanemab: «modesta reducción» (Sanidad) contra «bochornosa» (Ceafa)",
+   "La OMS (julio 2026) no recomienda vitaminas B, E, omega-3 ni multivitamínicos contra la demencia; oír mal y el LDL alto, 7 % cada uno (Lancet 2024)",
+   "Maragall prometió en 2007 que en 10-15 años sería vencible y vencida: el plazo acabó en 2022"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk"
+ },
+ "frases": [
+  {
+   "texto": "Tu alzhéimer empieza veinte años antes de olvidar.",
+   "clave": "veinte",
+   "hook": true,
+   "capitulo": "Tres palabras"
+  },
+  {
+   "texto": "Sí, olvidar las llaves es una señal, pero es la última.",
+   "clave": "última",
+   "hook": true
+  },
+  {
+   "texto": "Guarda ahora en tu cabeza estas tres palabras.",
+   "clave": "tres"
+  },
+  {
+   "texto": "Bicicleta. Cuchara. Manzana.",
+   "clave": "Manzana"
+  },
+  {
+   "texto": "Te las pediré al final.",
+   "clave": "final"
+  },
+  {
+   "texto": "Son las de la prueba de memoria que le hacían a Pasqual Maragall.",
+   "clave": "prueba"
+  },
+  {
+   "texto": "Y son el título de su documental.",
+   "clave": "documental"
+  },
+  {
+   "texto": "Maragall murió ayer, a los ochenta y cinco años, con alzhéimer.",
+   "clave": "ayer"
+  },
+  {
+   "texto": "Al acabar sabrás qué hace tu cerebro mientras aún te acuerdas de todo.",
+   "clave": "cerebro"
+  },
+  {
+   "texto": "Y qué puedes hacer tú desde hoy, sin una sola pastilla.",
+   "clave": "hoy"
+  },
+  {
+   "texto": "Seguro que tú piensas lo mismo que casi todo el mundo.",
+   "clave": "mundo",
+   "capitulo": "Cosas de la edad"
+  },
+  {
+   "texto": "Que el alzhéimer empieza el día en que se te olvidan las cosas.",
+   "clave": "olvidan"
+  },
+  {
+   "texto": "Que es cosa de viejos, y que no se puede hacer nada.",
+   "clave": "nada"
+  },
+  {
+   "texto": "Por eso, cuando tu abuela repite una pregunta, en casa se dice lo de siempre.",
+   "clave": "repite"
+  },
+  {
+   "texto": "Son cosas de la edad.",
+   "clave": "edad"
+  },
+  {
+   "texto": "Pero la Asociación de Alzheimer de Estados Unidos lo pone en su portada.",
+   "clave": "portada"
+  },
+  {
+   "texto": "El alzhéimer no es una parte normal de envejecer.",
+   "clave": "normal"
+  },
+  {
+   "texto": "Y aquí, en España, hubo alguien que lo dijo en voz alta.",
+   "clave": "alta"
+  },
+  {
+   "texto": "El veinte de octubre de 2007, Maragall habló en el Hospital de Sant Pau, en Barcelona.",
+   "clave": "Sant Pau"
+  },
+  {
+   "texto": "Venía de la Unidad de Memoria.",
+   "clave": "Memoria"
+  },
+  {
+   "texto": "«Hace unos meses me diagnosticaron un principio de la enfermedad de Alzheimer.»",
+   "clave": "diagnosticaron"
+  },
+  {
+   "texto": "Y luego, como quien anuncia un reto: «Hicimos los Juegos Olímpicos, hicimos aprobar y refrendar el Estatut y ahora iremos a por el alzhéimer».",
+   "clave": "iremos"
+  },
+  {
+   "texto": "Para casi todos, aquel día fue el principio: el día del diagnóstico.",
+   "clave": "principio"
+  },
+  {
+   "texto": "Pero un diagnóstico de alzhéimer nunca es el principio de nada.",
+   "clave": "nunca"
+  },
+  {
+   "texto": "Para entenderlo, hay que mirar dentro de tu cabeza veinte años antes.",
+   "clave": "dentro"
+  },
+  {
+   "texto": "¿Qué pasa en tu cerebro cuando todavía no se te olvida nada?",
+   "clave": "todavía",
+   "capitulo": "Veinte años antes"
+  },
+  {
+   "texto": "Hay familias en las que el alzhéimer pasa de padres a hijos.",
+   "clave": "hijos"
+  },
+  {
+   "texto": "En ellas se puede calcular a qué edad llegarán los primeros olvidos.",
+   "clave": "calcular"
+  },
+  {
+   "texto": "Así que un estudio, publicado en 2012, miró sus cerebros hacia atrás, como una película rebobinada.",
+   "clave": "rebobinada"
+  },
+  {
+   "texto": "Y lo que encontró da vértigo.",
+   "clave": "vértigo"
+  },
+  {
+   "texto": "Veinticinco años antes de los síntomas, una proteína ya empieza a bajar en el líquido que rodea tu cerebro.",
+   "clave": "Veinticinco"
+  },
+  {
+   "texto": "Se llama beta amiloide.",
+   "clave": "amiloide"
+  },
+  {
+   "texto": "Entre quince y veinte años antes, esa proteína ya se ve en un escáner, pegada a tu cerebro.",
+   "clave": "escáner"
+  },
+  {
+   "texto": "Diez o quince años antes, sube otra proteína: la tau.",
+   "clave": "tau"
+  },
+  {
+   "texto": "Diez años antes, tu memoria empieza a fallar en pruebas finas.",
+   "clave": "memoria"
+  },
+  {
+   "texto": "Y cinco años antes, ya cae la nota del test de memoria, el de las tres palabras.",
+   "clave": "cinco"
+  },
+  {
+   "texto": "Ponle números de tu vida.",
+   "clave": "vida"
+  },
+  {
+   "texto": "Si los olvidos te llegaran a los cuarenta y cinco, la cuenta habría empezado a tus veinte.",
+   "clave": "veinte"
+  },
+  {
+   "texto": "Cuando aún salías de fiesta y no pensabas en nada de esto.",
+   "clave": "fiesta"
+  },
+  {
+   "texto": "Ojo: esas cifras salen de familias con alzhéimer heredado, y con edades calculadas.",
+   "clave": "heredado"
+  },
+  {
+   "texto": "Pero la fundación que creó Maragall da su propia cifra: hasta veinte años antes de los síntomas.",
+   "clave": "veinte"
+  },
+  {
+   "texto": "Veinte años en los que algo se va amontonando en tu cabeza sin hacer ruido.",
+   "clave": "amontonando"
+  },
+  {
+   "texto": "Y lo que se amontona tiene nombre desde hace más de cien años.",
+   "clave": "cien"
+  },
+  {
+   "texto": "¿Qué es eso que se acumula en tu cerebro durante veinte años?",
+   "clave": "acumula",
+   "capitulo": "La basura y las vías"
+  },
+  {
+   "texto": "Para verlo hay que volver a 1901, a un hospital de Fráncfort.",
+   "clave": "1901"
+  },
+  {
+   "texto": "Allí ingresa una mujer de cincuenta y un años, Auguste Deter.",
+   "clave": "Auguste"
+  },
+  {
+   "texto": "Su médico se llama Alois Alzheimer.",
+   "clave": "Alzheimer"
+  },
+  {
+   "texto": "Ella muere en 1906, y él estudia su cerebro para entender qué le ha pasado.",
+   "clave": "cerebro"
+  },
+  {
+   "texto": "Encuentra dos cosas que no deberían estar ahí: placas y ovillos.",
+   "clave": "ovillos"
+  },
+  {
+   "texto": "En noviembre lo cuenta en Tubinga, delante de una sala que no le hace caso.",
+   "clave": "caso"
+  },
+  {
+   "texto": "Pero hoy sabemos exactamente qué vio.",
+   "clave": "vio"
+  },
+  {
+   "texto": "Las placas son la beta amiloide, la misma de los veinte años antes.",
+   "clave": "placas"
+  },
+  {
+   "texto": "Imagínala como la basura de una calle que nadie recoge.",
+   "clave": "basura"
+  },
+  {
+   "texto": "Se amontona entre tus neuronas, bolsa a bolsa, año tras año.",
+   "clave": "bolsa"
+  },
+  {
+   "texto": "Y los ovillos son la otra proteína, la tau.",
+   "clave": "tau"
+  },
+  {
+   "texto": "Piensa en las vías de un tren que se retuercen por dentro.",
+   "clave": "vías"
+  },
+  {
+   "texto": "Los vagones son tus recuerdos, y ya no llegan a su estación.",
+   "clave": "recuerdos"
+  },
+  {
+   "texto": "Y lo primero que se estropea es el hipocampo, la puerta por la que entran tus recuerdos nuevos.",
+   "clave": "hipocampo"
+  },
+  {
+   "texto": "Por eso tu abuelo te cuenta su boda de hace cincuenta años con todo detalle.",
+   "clave": "boda"
+  },
+  {
+   "texto": "Y no sabe qué ha desayunado esta mañana.",
+   "clave": "desayunado"
+  },
+  {
+   "texto": "Lo viejo ya estaba dentro; lo nuevo ya no pasa por la puerta.",
+   "clave": "puerta"
+  },
+  {
+   "texto": "Durante años se discutió si esa basura hacía daño o solo era el rastro de otra cosa.",
+   "clave": "rastro"
+  },
+  {
+   "texto": "Pero en 2025, en Barcelona, el centro de la fundación de Maragall miró a trescientos sesenta voluntarios sanos de mediana edad.",
+   "clave": "sanos"
+  },
+  {
+   "texto": "Y vio que la beta amiloide, ella sola, ya les dañaba el cerebro.",
+   "clave": "sola"
+  },
+  {
+   "texto": "Gente sana, sin síntomas, con el daño ya en marcha.",
+   "clave": "marcha"
+  },
+  {
+   "texto": "Así que si el daño va veinte años por delante, lo que importa es verlo llegar.",
+   "clave": "llegar"
+  },
+  {
+   "texto": "¿Se puede ver el alzhéimer antes de que olvides nada?",
+   "clave": "ver",
+   "capitulo": "Lo que tu sangre ya sabe"
+  },
+  {
+   "texto": "En Barcelona, más de dos mil setecientas personas sanas llevan años dejándose mirar por dentro.",
+   "clave": "setecientas"
+  },
+  {
+   "texto": "Casi todas son hijas e hijos de enfermos de alzhéimer.",
+   "clave": "hijos"
+  },
+  {
+   "texto": "Como tú, si en tu casa ya hay alguien que lo tiene.",
+   "clave": "casa"
+  },
+  {
+   "texto": "Y en 2025, ese centro y la Universidad de Lund, en Suecia, confirmaron algo muy sencillo.",
+   "clave": "sencillo"
+  },
+  {
+   "texto": "Un análisis de sangre que busca una proteína: la p-tau217.",
+   "dicho": "Un análisis de sangre que busca una proteína: la pe tau doscientos diecisiete.",
+   "clave": "sangre"
+  },
+  {
+   "texto": "En personas sanas, detecta la basura de amiloide con un ochenta y uno por ciento de precisión.",
+   "clave": "ochenta"
+  },
+  {
+   "texto": "No es un diagnóstico: es un primer filtro, para saber a quién hay que mirar mejor.",
+   "clave": "filtro"
+  },
+  {
+   "texto": "Y hace falta, porque en España ya hay ochocientas mil personas con alzhéimer.",
+   "clave": "ochocientas"
+  },
+  {
+   "texto": "Casi tanta gente como toda la ciudad de Valencia.",
+   "clave": "Valencia"
+  },
+  {
+   "texto": "Y uno de cada tres está sin diagnosticar.",
+   "clave": "tres"
+  },
+  {
+   "texto": "En los casos leves, más de la mitad.",
+   "clave": "mitad"
+  },
+  {
+   "texto": "De media, el diagnóstico llega con más de dos años de retraso.",
+   "clave": "retraso"
+  },
+  {
+   "texto": "Dos años de «cosas de la edad».",
+   "clave": "edad"
+  },
+  {
+   "texto": "Y en 2025, la demencia fue la primera causa de muerte de las mujeres en España: más de quince mil.",
+   "clave": "mujeres"
+  },
+  {
+   "texto": "Tu madre. Tu abuela.",
+   "clave": "madre"
+  },
+  {
+   "texto": "Pero ver llegar el alzhéimer solo sirve si luego se puede frenar.",
+   "clave": "frenar"
+  },
+  {
+   "texto": "Y eso es exactamente lo que Maragall prometió aquel día.",
+   "clave": "prometió"
+  },
+  {
+   "texto": "¿Se cumplió lo que Maragall prometió en Sant Pau?",
+   "clave": "cumplió",
+   "capitulo": "Vencible y vencida"
+  },
+  {
+   "texto": "Aquel día dijo: «Tengo la certeza de que esta enfermedad será dentro de diez o quince años vencible y vencida».",
+   "clave": "vencida"
+  },
+  {
+   "texto": "Y añadió: «En ningún lugar está escrito que esta enfermedad tenga que ser invencible».",
+   "clave": "invencible"
+  },
+  {
+   "texto": "En abril de 2008 creó, con su mujer, Diana Garrigosa, la fundación que lleva su nombre.",
+   "clave": "fundación"
+  },
+  {
+   "texto": "Hoy la preside su hija, Cristina.",
+   "clave": "Cristina"
+  },
+  {
+   "texto": "En 2010 su lucha se hizo documental: Bicicleta, cuchara, manzana, de Carles Bosch.",
+   "clave": "documental"
+  },
+  {
+   "texto": "Y en 2011 ganó el Goya al mejor documental.",
+   "clave": "Goya"
+  },
+  {
+   "texto": "Pero los diez o quince años que prometió se cumplieron entre 2017 y 2022.",
+   "clave": "2022"
+  },
+  {
+   "texto": "Y ayer murió, diecinueve años después, sin cura.",
+   "clave": "cura"
+  },
+  {
+   "texto": "Pero aquí viene lo que casi nadie cuenta.",
+   "clave": "nadie"
+  },
+  {
+   "texto": "Entre medias llegaron los primeros fármacos que frenan el alzhéimer: el lecanemab y el donanemab.",
+   "clave": "fármacos"
+  },
+  {
+   "texto": "Hacen justo lo que prometía la teoría: barren la basura de amiloide de tu cerebro.",
+   "clave": "barren"
+  },
+  {
+   "texto": "Y aun así, en el gran ensayo del lecanemab, el deterioro solo bajó un veintisiete por ciento.",
+   "clave": "veintisiete"
+  },
+  {
+   "texto": "En una escala de dieciocho puntos, es menos de medio punto en año y medio.",
+   "clave": "medio"
+  },
+  {
+   "texto": "Y en uno de cada cinco pacientes aparecieron pequeñas inflamaciones o sangrados en la resonancia.",
+   "clave": "cinco"
+  },
+  {
+   "texto": "Sin el fármaco, en uno de cada diez.",
+   "clave": "diez"
+  },
+  {
+   "texto": "Es como limpiar la calle entera y que los trenes sigan casi igual de parados.",
+   "clave": "trenes"
+  },
+  {
+   "texto": "Así que la pregunta incómoda ya no se puede esquivar.",
+   "clave": "incómoda"
+  },
+  {
+   "texto": "¿Llevamos treinta años persiguiendo la pista equivocada?",
+   "clave": "equivocada",
+   "capitulo": "¿La pista equivocada?"
+  },
+  {
+   "texto": "Hay investigadores que lo dicen claro: el amiloide no es el fuego, es la ceniza.",
+   "clave": "ceniza"
+  },
+  {
+   "texto": "Y en 2024 pasó algo que les dio munición.",
+   "clave": "munición"
+  },
+  {
+   "texto": "La revista Nature retiró un artículo de 2006 sobre el amiloide, por posibles imágenes manipuladas.",
+   "clave": "manipuladas"
+  },
+  {
+   "texto": "Unos dos mil quinientos estudios lo habían citado.",
+   "clave": "quinientos"
+  },
+  {
+   "texto": "Pero su primer firmante no está de acuerdo con la retirada.",
+   "clave": "acuerdo"
+  },
+  {
+   "texto": "Y otra de sus autoras, Karen Ashe, no pone en duda la teoría del amiloide.",
+   "clave": "duda"
+  },
+  {
+   "texto": "El estudio de Barcelona de 2025 va en esa misma línea: el amiloide, solo, ya hace daño.",
+   "clave": "daño"
+  },
+  {
+   "texto": "Mientras se discute, en España la pelea tiene precio.",
+   "clave": "precio"
+  },
+  {
+   "texto": "Hasta veinticuatro mil euros al año por paciente.",
+   "clave": "euros"
+  },
+  {
+   "texto": "Como pagar un coche pequeño, cada año.",
+   "clave": "coche"
+  },
+  {
+   "texto": "El veinticinco de febrero de 2026, la comisión que fija los precios rechazó financiar el lecanemab.",
+   "clave": "rechazó"
+  },
+  {
+   "texto": "En marzo, el donanemab.",
+   "clave": "marzo"
+  },
+  {
+   "texto": "Y en septiembre, la cosa seguía sin una resolución firme.",
+   "clave": "firme"
+  },
+  {
+   "texto": "Sanidad dice que dan «una modesta reducción en la progresión».",
+   "clave": "modesta"
+  },
+  {
+   "texto": "Ceafa, la confederación de alzhéimer, lo llama «una situación bochornosa».",
+   "clave": "bochornosa"
+  },
+  {
+   "texto": "Y aunque se pagaran, de ochocientos mil pacientes solo unos veinte mil podrían recibirlos.",
+   "clave": "veinte"
+  },
+  {
+   "texto": "Modesta para unos, bochornosa para otros, y en medio, tu familia.",
+   "clave": "familia"
+  },
+  {
+   "texto": "Pero hay una cifra que no depende de ningún fármaco ni de ningún ministerio.",
+   "clave": "cifra"
+  },
+  {
+   "texto": "¿Cuánta demencia se podría evitar sin una sola pastilla?",
+   "clave": "evitar",
+   "capitulo": "Lo que está en tu mano"
+  },
+  {
+   "texto": "La Comisión Lancet lo calculó en 2024: hay catorce factores que tú puedes cambiar.",
+   "clave": "catorce"
+  },
+  {
+   "texto": "Y están detrás de casi la mitad de las demencias.",
+   "clave": "mitad"
+  },
+  {
+   "texto": "En julio de 2026, la OMS lo confirmó en sus nuevas directrices.",
+   "clave": "OMS"
+  },
+  {
+   "texto": "Y los dos factores que más pesan no son los que imaginas.",
+   "clave": "imaginas"
+  },
+  {
+   "texto": "El colesterol malo alto, y oír mal.",
+   "clave": "oír"
+  },
+  {
+   "texto": "Siete por ciento cada uno.",
+   "clave": "Siete"
+  },
+  {
+   "texto": "En un ensayo con casi mil personas mayores que oían mal, los audífonos frenaron el deterioro casi a la mitad.",
+   "clave": "audífonos"
+  },
+  {
+   "texto": "Ojo: solo en el grupo de más riesgo; en el total, no hubo diferencia.",
+   "clave": "riesgo"
+  },
+  {
+   "texto": "Y la OMS dejó otra cosa clara.",
+   "clave": "clara"
+  },
+  {
+   "texto": "No recomienda vitaminas B y E, omega-3 ni multivitamínicos para prevenir la demencia.",
+   "dicho": "No recomienda vitaminas be y e, omega tres ni multivitamínicos para prevenir la demencia.",
+   "clave": "vitaminas"
+  },
+  {
+   "texto": "Así que, si alguien de tu casa repite la misma pregunta, se pierde en un sitio que conoce o ya no se aclara con el dinero, no lo dejes en «cosas de la edad»: pide cita con su médico de cabecera.",
+   "clave": "cabecera",
+   "solucion": true
+  },
+  {
+   "texto": "Y para ti, desde hoy, que es cuando cuenta: muévete, queda con gente, no fumes, vigila la tensión y, si oyes mal, revísate el oído. Las vitaminas en pastillas, no.",
+   "clave": "oído",
+   "solucion": true
+  },
+  {
+   "texto": "Y ahora, sin volver atrás: ¿cuáles eran las tres palabras?",
+   "clave": "palabras",
+   "capitulo": "Bicicleta, cuchara, manzana"
+  },
+  {
+   "texto": "Bicicleta. Cuchara. Manzana.",
+   "clave": "Bicicleta"
+  },
+  {
+   "texto": "Las de la prueba de memoria que le hacían a Maragall en sus revisiones.",
+   "clave": "revisiones"
+  },
+  {
+   "texto": "Hoy te salen sin esfuerzo, y justo por eso el momento es ahora.",
+   "clave": "ahora"
+  },
+  {
+   "texto": "Porque tu alzhéimer no es olvidar: es lo que pasa veinte años antes, mientras aún te acuerdas de todo.",
+   "clave": "antes"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Tu alzhéimer empieza veinte años antes de olvidar.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "El actual. 8 palabras, ~17 sílabas (<3 s). Tesis entera, cifra, de tú en la primera sílaba; «Tu alzhéimer» golpea porque lo hace suyo."
+   },
+   {
+    "texto": "Tus olvidos llegan veinte años después del alzhéimer.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.0,
+    "nota": "Misma tesis al revés; obliga a pensar el orden y se entiende más lento sin sonido."
+   },
+   {
+    "texto": "Tu primer olvido llega veinte años tarde.",
+    "palabras": 7,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "Muy corto y bueno de ritmo, pero no dice «alzhéimer»: sin sonido y sin contexto, no se sabe de qué va."
+   },
+   {
+    "texto": "Tu cerebro guarda alzhéimer veinte años en silencio.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.17,
+    "nota": "Gana la parte del cuerpo, pierde el contraste con «olvidar», que es la creencia."
+   },
+   {
+    "texto": "Tu abuela olvida: su alzhéimer lleva veinte años.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "El más emotivo, pero saca el foco del espectador hacia la abuela y son dos frases en 3 s."
+   },
+   {
+    "texto": "Te diagnostican alzhéimer veinte años tarde.",
+    "palabras": 6,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "Acusación fuerte, pero «tarde» sugiere que se podría diagnosticar antes a todo el mundo: roza la exageración."
+   },
+   {
+    "texto": "Tu alzhéimer no empieza olvidando: veinte años antes.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.17,
+    "nota": "El «No es X: es Y», pero elíptico y al límite de los 3 s; la marca de la casa ya está en el remate."
+   },
+   {
+    "texto": "Tu cerebro cambia veinte años antes del primer olvido.",
+    "palabras": 9,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 5
+    },
+    "media": 3.83,
+    "nota": "9 palabras: se pasa de 3 s. Sin la palabra «alzhéimer».",
+    "descartado": "más de 8 palabras"
+   },
+   {
+    "texto": "Tus llaves olvidadas son la última señal.",
+    "palabras": 7,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.67,
+    "nota": "Bueno como segunda frase, pero no lleva la cifra ni la tesis entera."
+   },
+   {
+    "texto": "Tienes alzhéimer veinte años antes de olvidar nada.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.33,
+    "nota": "Agresivo pero dice que el espectador YA lo tiene: miente para la mayoría. Descartado por honestidad.",
+    "descartado": "miente al espectador"
+   },
+   {
+    "texto": "Te han mentido: el alzhéimer no empieza olvidando.",
+    "palabras": 8,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "Nadie ha mentido, es una creencia: acusación falsa. Además le falta la cifra. Descartado.",
+    "descartado": "acusación falsa"
+   },
+   {
+    "texto": "Tu madre olvida hoy lo que empezó hace veinte años.",
+    "palabras": 10,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.33,
+    "nota": "10 palabras: se pasa de 3 s, y el foco pasa a la madre. Descartado.",
+    "descartado": "más de 8 palabras"
+   }
+  ],
+  "elegido": "Tu alzhéimer empieza veinte años antes de olvidar.",
+  "motivo": "Es el único que lleva en 8 palabras (≈2,7 s) la tesis entera, la cifra y el choque con la creencia («antes de olvidar»), y lo hace suyo desde la primera sílaba: «Tu alzhéimer empieza» son tres palabras fuertes sin artículo. Gana al segundo («Tu cerebro guarda alzhéimer veinte años en silencio», 4,17) porque se dibuja palabra a palabra y porque nombra lo que el espectador cree («olvidar») para darle la vuelta; al de la abuela, porque no saca el foco del espectador. No es morboso con Maragall: no lo nombra en el gancho.",
+  "composiciones": [
+   {
+    "descripcion": "A (la actual) · Fotograma 0: cerebro grande y luminoso en el centro sobre fondo oscuro, con un calendario al lado. / 0-1 s: las hojas del calendario vuelan hacia atrás, «20 AÑOS», y en el cerebro brillan los primeros puntitos de amiloide. / hasta 3 s: la cámara se acerca al cerebro.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 3,
+     "un_foco": 2,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 3
+    },
+    "media": 3.33,
+    "nota": "Dos focos que compiten (calendario y cerebro), el cerebro centrado queda partido por el subtítulo y las hojas que vuelan con un número rozan el «texto como protagonista»."
+   },
+   {
+    "descripcion": "B · Fotograma 0: cerebro coral enorme ARRIBA (por encima del subtítulo) y, DEBAJO del subtítulo, una línea del tiempo cian que acaba a la derecha en unas llaves doradas: «OLVIDO». / 0-1 s: desde las llaves, un marcador corre hacia la izquierda y el contador avanza «−5, −10, −15, −20 AÑOS»; a cada salto se encienden más puntos verde ácido de amiloide en el cerebro. / hasta 3 s: con «antes de olvidar» las llaves, al otro extremo, parpadean pequeñas y lejos; la cámara empieza un acercamiento suave al lóbulo temporal donde se amontonan los puntos.",
+    "puntos": {
+     "se_entiende_1s": 5,
+     "reaccion": 4,
+     "un_foco": 5,
+     "contraste_color": 5,
+     "encaje_frase": 5,
+     "lleva_al_resto": 5
+    },
+    "media": 4.83,
+    "nota": "Cada palabra de la frase tiene su imagen (tu cerebro / empieza / veinte años / antes / olvidar = llaves), un solo foco arriba con su dato abajo, el subtítulo hace de pie de foto y no tapa nada, y deja montado el resto del plano: las llaves para la frase 2 y el cerebro para guardar las tres palabras."
+   },
+   {
+    "descripcion": "C · Fotograma 0: un reloj de arena cuya ampolla de arriba tiene forma de cerebro, centrado y a toda la altura. / 0-1 s: cae la «arena» verde de amiloide y se amontona abajo. / hasta 3 s: la cámara baja siguiendo los granos.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 3,
+     "un_foco": 4,
+     "contraste_color": 4,
+     "encaje_frase": 3,
+     "lleva_al_resto": 3
+    },
+    "media": 3.5,
+    "nota": "Se entiende «el tiempo pasa», pero no «veinte años» ni «antes de olvidar»; el centro del reloj (el cuello) cae justo bajo el subtítulo y la metáfora de la arena choca con la de la basura y las vías del capítulo 4."
+   },
+   {
+    "descripcion": "D · Fotograma 0: unas llaves cayendo de una mano sobre una mesa, a toda pantalla. / 0-1 s: chocan con la mesa. / hasta 3 s: la cámara sube siguiendo un hilo de luz desde las llaves hasta un cerebro lleno de puntos.",
+    "puntos": {
+     "se_entiende_1s": 3,
+     "reaccion": 4,
+     "un_foco": 4,
+     "contraste_color": 4,
+     "encaje_frase": 2,
+     "lleva_al_resto": 4
+    },
+    "media": 3.5,
+    "nota": "Enseña primero lo que el gancho dice que NO es el principio (olvidar): el primer medio segundo cuenta la creencia, no la tesis. Una mano roza el «personaje»."
+   },
+   {
+    "descripcion": "E · Fotograma 0: silueta de cabeza de perfil, translúcida, a la izquierda, con el cerebro dentro; a la derecha un calendario de pared. / 0-1 s: el calendario arranca hojas hacia atrás mientras dentro de la cabeza aparecen puntos. / hasta 3 s: la cámara entra en la cabeza.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 3,
+     "un_foco": 3,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 4
+    },
+    "media": 3.67,
+    "nota": "Dos focos (izquierda y derecha: el ojo salta) y la silueta de perfil se acerca a un personaje, que está prohibido."
+   }
+  ],
+  "composicion": "Fondo: azul noche #0A1230 con viñeta casi negra en los bordes y un leve degradado más claro detrás del cerebro (desenfocado, sin textura). FOTOGRAMA 0 (ya en movimiento): ARRIBA, por encima de la franja del subtítulo, un cerebro de perfil (lóbulo frontal a la izquierda) enorme, ≈820 px de ancho, centrado en x=960 y entre y≈60 e y≈445, color coral #FF6F91 con brillo interior rosa #FFB3C7 y borde #C2185B; en su lóbulo temporal (abajo-centro del cerebro, hacia x≈1000, y≈380) ya brillan 3 puntos verde ácido #C6FF3D con halo. ABAJO, por debajo de la franja del subtítulo (y≈650-900): una línea del tiempo horizontal cian #29E0FF, gruesa (10 px) y luminosa, de x≈220 a x≈1700, con marcas cada 5 años; en su extremo derecho (x≈1700, y≈760), unas llaves doradas #FFC93C de ≈150 px colgando de su anilla, con la etiqueta pequeña «OLVIDO» en blanco debajo. Sobre las llaves, un marcador blanco (un rombo luminoso) y encima un contador «0 AÑOS» en blanco, 64 px. La franja y≈470-610 queda libre para el subtítulo amarillo de la casa: entre el cerebro (arriba) y su línea del tiempo (abajo), como un pie de foto. 0-1 s («Tu alzhéimer empieza veinte…»): desde el fotograma 0 el marcador ya corre hacia la izquierda por la línea (suave, acelerando) y el contador avanza «−5 AÑOS», «−10», «−15»; a cada marca se encienden 3-4 puntos verdes más en el cerebro, que se van amontonando en el lóbulo temporal. En «veinte» (≈1,1-1,3 s) el marcador llega a x≈280 y el contador fija «−20 AÑOS», con un pulso de luz cian que recorre la línea hasta las llaves y un pequeño latido (escala 1→1,04→1) del cerebro. 1-3 s («…años antes de olvidar.»): con «antes» los puntos verdes forman ya un racimo visible; con «olvidar» las llaves, a 1.400 px de allí, se balancean y su brillo baja de dorado a apagado: lo que todo el mundo llama el principio está lejos, al final de la línea. La cámara arranca un dolly suave (k.suave) de ×1,00 a ×1,12 con un ligero desplazamiento hacia abajo-derecha, de modo que el cerebro y las llaves siguen dentro del cuadro. Cómo sigue el plano sin corte: en la frase 2 («olvidar las llaves es una señal, pero es la última») la cámara sigue el pulso cian hasta las llaves (viaje); en las frases 3-5 tres iconos de color (bicicleta azul, cuchara plateada, manzana roja) caen uno a uno dentro del cerebro por el hipocampo y se quedan guardados allí (relevo), y en las frases 6-8 la cámara se aleja (revelación) hasta enmarcar el cerebro con las tres palabras dentro, que es la imagen a la que vuelve el remate.",
+  "motivo_composicion": "B gana (4,83) porque es la única en la que lo que se ve es lo que se dice palabra a palabra (tu cerebro arriba, veinte años en el contador que avanza, olvidar = las llaves al final), tiene un solo foco y respeta el subtítulo central: el cerebro va encima y su línea del tiempo debajo, así la franja central nunca tapa nada. A tiene dos focos y el cerebro partido por el subtítulo; C no dice «veinte años» ni «olvidar»; D enseña primero la creencia y no la tesis; E hace saltar el ojo de lado a lado. B, además, deja montado el plano continuo hasta el 20: las llaves para la frase 2 y el cerebro donde se guardan las tres palabras, que es la imagen del remate.",
+  "titulos": [
+   {
+    "texto": "Maragall y el alzhéimer: no empieza cuando olvidas",
+    "caracteres": 50,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 5,
+     "tesis_y_tension": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 5
+    },
+    "media": 4.67,
+    "nota": "Noticia que se busca hoy + creencia que se rompe; deja el «cuándo» para la miniatura («20 AÑOS ANTES»): título y miniatura se completan sin repetirse."
+   },
+   {
+    "texto": "Maragall y el alzhéimer: empieza 20 años antes de olvidar",
+    "caracteres": 57,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 5,
+     "tesis_y_tension": 5,
+     "concrecion": 5,
+     "promesa": 3,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.5,
+    "nota": "El más completo, pero lo dice todo: no deja hueco a la miniatura y quita curiosidad."
+   },
+   {
+    "texto": "Tu alzhéimer empieza 20 años antes de olvidar",
+    "caracteres": 45,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 5,
+     "tesis_y_tension": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 5
+    },
+    "media": 4.67,
+    "nota": "Igual al gancho; muy bueno, pero pierde la búsqueda de Maragall del día."
+   },
+   {
+    "texto": "El alzhéimer no empieza cuando olvidas: 20 años antes",
+    "caracteres": 53,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.33,
+    "nota": "«No es X: es Y» claro; sin el gancho de la noticia."
+   },
+   {
+    "texto": "No es la edad: tu alzhéimer empieza 20 años antes",
+    "caracteres": 49,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.17,
+    "nota": "Buen choque con «cosas de la edad»; «tu alzhéimer» en un título puede sonar a diagnóstico."
+   },
+   {
+    "texto": "Lo que pasa en tu cerebro 20 años antes de olvidar",
+    "caracteres": 50,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 4,
+     "concrecion": 4,
+     "promesa": 5,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.17,
+    "nota": "Curiosidad alta, choque más suave."
+   },
+   {
+    "texto": "Murió Maragall: el alzhéimer empieza 20 años antes",
+    "caracteres": 50,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 5,
+     "tesis_y_tension": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.0,
+    "nota": "Arranca con la muerte: correcto pero frío y algo oportunista el día del luto."
+   },
+   {
+    "texto": "Recuerda 3 palabras: el alzhéimer empieza 20 años antes",
+    "caracteres": 55,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.0,
+    "nota": "Juega con la prueba del vídeo, pero «recuerda» en un título de YouTube suena a ejercicio."
+   },
+   {
+    "texto": "Bicicleta, cuchara, manzana: el alzhéimer empieza antes",
+    "caracteres": 55,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad": 3,
+     "tesis_y_tension": 4,
+     "concrecion": 4,
+     "promesa": 5,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 3.83,
+    "nota": "Intriga, pero quien no conoce el documental no entiende nada."
+   },
+   {
+    "texto": "Tu cerebro empieza el alzhéimer 20 años antes de olvidar",
+    "caracteres": 56,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 4
+    },
+    "media": 4.33,
+    "nota": "Parte del cuerpo y cifra; largo y repite el gancho."
+   },
+   {
+    "texto": "Alzhéimer: olvidar las llaves es la última señal",
+    "caracteres": 48,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tesis_y_tension": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 3
+    },
+    "media": 3.83,
+    "nota": "Concreto y cotidiano; no lleva la cifra ni la noticia."
+   },
+   {
+    "texto": "Lo que Maragall no sabía: el alzhéimer empieza antes",
+    "caracteres": 52,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 3,
+     "tesis_y_tension": 3,
+     "concrecion": 3,
+     "promesa": 4,
+     "honesto_y_se_cumple_en_30s": 2
+    },
+    "media": 3.17,
+    "nota": "Falso: Maragall sí lo sabía (su fundación lo investiga). Descartado."
+   }
+  ],
+  "titulo": "Maragall y el alzhéimer: no empieza cuando olvidas",
+  "miniaturas": [
+   {
+    "descripcion": "M1 · El creador a la izquierda (cara grande, 45 % de la altura), con alarma preocupada: cejas muy alzadas y juntas, ojos abiertos de par en par, boca abierta en «O»; una mano en la sien y la otra señalando un cerebro coral enorme a la derecha, lleno de puntos verde ácido. Jersey azul marino liso, sin anillos. Texto: «20 AÑOS ANTES» en amarillo fosforito arriba a la derecha.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 5,
+     "objeto_grande_un_foco": 5,
+     "texto": 5,
+     "gesto_congruente": 5,
+     "emocion_movil": 5
+    },
+    "media": 5.0,
+    "nota": "Gesto de «me está pasando ya y no lo sé»: congruente y respetuoso; el objeto (el cerebro) grande y legible; el texto completa el título."
+   },
+   {
+    "descripcion": "M2 · El creador sujetando una manzana y una cuchara delante de la cara, con duda angustiada (ceño fruncido, labios apretados, mirada de reojo), una bicicleta pequeña detrás. Texto: «¿LAS RECUERDAS?».",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 3,
+     "objeto_grande_un_foco": 2,
+     "texto": 4,
+     "gesto_congruente": 3,
+     "emocion_movil": 3
+    },
+    "media": 3.17,
+    "nota": "Tres objetos que compiten, y el gesto de duda se lee peor en móvil; solo funciona si ya conoces el documental."
+   },
+   {
+    "descripcion": "M3 · El creador con las dos manos en la cabeza y la boca muy abierta, asombro total, junto a un escáner cerebral con manchas rojas. Texto: «YA EMPEZÓ».",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 4,
+     "objeto_grande_un_foco": 4,
+     "texto": 3,
+     "gesto_congruente": 3,
+     "emocion_movil": 4
+    },
+    "media": 3.83,
+    "nota": "Muy fuerte, pero el asombro con manos en la cabeza roza lo cómico el día del luto, y «YA EMPEZÓ» le dice al espectador que ya lo tiene: alarma de más."
+   },
+   {
+    "descripcion": "M4 · El creador mirando unas llaves gigantes que caen de su mano, cejas tristes y boca entreabierta, un cerebro pequeño al fondo. Texto: «NO ES EDAD».",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad": 4,
+     "objeto_grande_un_foco": 3,
+     "texto": 3,
+     "gesto_congruente": 4,
+     "emocion_movil": 3
+    },
+    "media": 3.33,
+    "nota": "Las llaves son la creencia, no la tesis; el cerebro queda pequeño y el gesto triste se lee poco en móvil."
+   }
+  ],
+  "miniatura": "M1. Encuadre 16:9. A la izquierda (ocupa x 0-48 %), el creador de pecho para arriba, girado tres cuartos hacia la derecha, cara grande y nítida: alarma preocupada (cejas muy alzadas y juntas en el centro, frente arrugada, ojos muy abiertos mirando al cerebro, boca abierta en «O» sin enseñar dientes de risa); mano izquierda con los dedos apoyados en la sien, mano derecha extendida señalando con el índice el cerebro. Ropa: jersey de punto azul marino liso de cuello redondo (sobrio, de día de luto), sin anillos, sin reloj ni joyas. A la derecha (x 50-98 %), un cerebro de perfil enorme, coral brillante con brillo rosa, con un racimo de puntos verde ácido luminosos en el lóbulo temporal y un halo cian. Arriba a la derecha, sobre el cerebro: «20 AÑOS ANTES» en dos líneas («20 AÑOS» / «ANTES»), amarillo fosforito #F8EC50, letra de palo muy gruesa con trazo negro grueso y sombra. Fondo azul noche casi negro con bokeh azul suave. Luz: principal suave desde delante-izquierda en la cara, contraluz cian desde el cerebro. Nada de Maragall ni de su imagen: respeto el día de su muerte.",
+  "prompt_miniatura": "YouTube thumbnail, 16:9, photorealistic, high contrast, vivid saturated colors. On the left half of the frame, the person in the reference photo, chest-up, turned three-quarters toward the right, face large, sharp and clearly recognizable as the person in the reference photo. Expression of worried alarm and sudden realization: eyebrows raised very high and pulled together in the middle, forehead wrinkled, eyes wide open looking at the brain on the right, mouth open in a round 'O' shape (no smile, no teeth showing in a grin). His left hand rests with fingertips on his temple; his right arm extends toward the right, index finger pointing straight at the brain. He wears a plain navy-blue crew-neck knit sweater (not the black polo from the reference photo). No rings on any finger, no watch, no jewelry, bare hands. On the right half, a huge glowing anatomical human brain seen from the side, bright coral pink (#FF6F91) with soft inner pink glow, with a cluster of small luminous acid-green (#C6FF3D) specks gathered in the lower temporal lobe, and a cyan rim glow around it; the brain fills most of the right half. Text in the upper right, above the brain, in two lines: '20 AÑOS' on the first line and 'ANTES' on the second, exactly these words in Spanish with the accent on Ñ, huge heavy bold sans-serif capitals, fluorescent yellow (#F8EC50) fill with a thick black outline and a black drop shadow, perfectly legible at phone size. No other text, no logos. Background: deep navy-to-black gradient with soft blurred blue bokeh, clean and uncluttered. Lighting: soft key light from front-left on his face, strong cyan rim light coming from the brain side, cinematic, crisp focus on face and brain. Respectful, serious tone, nothing gory or morbid."
+ }
+}
