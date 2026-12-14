@@ -1,0 +1,147 @@
+{
+  "titulo": "Campanadas con anzuelo (explicado) 🎣",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que Antena 3 te regala cien mil euros esta Nochevieja: un premio para el espectador, un detalle de la cadena.",
+  "hueco": "Cien mil euros entre los casi cuatro millones que vieron Antena 3 son ni tres céntimos por cabeza (cuenta con los datos de audiencia de 2025). Muchos dirán «pero a uno le cambia la vida» o «yo veo a Pedroche igual».",
+  "primera_imagen": "fotograma 0: muñeco amarillo con halo en el sofá (tercio inferior), pulgar sobre el mando; anzuelo con billete amarillo bajando rápido (tercio superior) / 0-1 s: el billete frena delante de su cara y se balancea; el pulgar se congela y la cabeza gira hacia el billete / 1-3 s: la cámara sube suave por el hilo y en líneas blancas se dibuja que el hilo sale de una tele",
+  "solucion": "El premio de verdad solo llega en directo, esa noche, mientras sale en la tele. Si te llaman otro día diciendo que has ganado, cuelga y llama al 017 (INCIBE, gratis).",
+  "solucion_fuente": "INCIBE, caso real 28/04/2026 (falsa llamada de El Hormiguero con voz de IA pidiendo el DNI) y aviso de vishing; OKdiario y Sensacine (el premio se da en riguroso directo, nunca piden datos bancarios); Infobae y El Debate (la llamada de las Campanadas es durante el programa).",
+  "frases": [
+    {
+      "texto": "Te están pescando con cien mil euros.",
+      "clave": "pescando",
+      "hook": true
+    },
+    {
+      "texto": "Sí, Antena 3 sortea cien mil euros en las Campanadas. Pero no es un regalo: es un cebo.",
+      "clave": "cebo"
+    },
+    {
+      "texto": "Te llaman al móvil, al azar, y solo ganas si dices una frase.",
+      "clave": "frase"
+    },
+    {
+      "texto": "Una frase que solo dicen durante el programa.",
+      "clave": "programa"
+    },
+    {
+      "texto": "Si te vas a La 1, la pierdes.",
+      "clave": "pierdes",
+      "dicho": "Si te vas a La Uno, la pierdes."
+    },
+    {
+      "texto": "Es la rifa del jamón de las fiestas del pueblo: la sortean al final para que nadie se vaya a casa.",
+      "clave": "jamón"
+    },
+    {
+      "texto": "El año pasado, casi seis millones de personas vieron las uvas en La 1. En Antena 3, menos de cuatro.",
+      "clave": "millones",
+      "dicho": "El año pasado, casi seis millones de personas vieron las uvas en La Uno. En Antena 3, menos de cuatro."
+    },
+    {
+      "texto": "Y ese minuto es oro: hace diez años, Antena 3 pedía hasta doscientos ochenta y dos mil euros por un solo anuncio antes de las uvas.",
+      "clave": "anuncio"
+    },
+    {
+      "texto": "Haz la cuenta: cien mil euros entre cuatro millones. Ni tres céntimos por cabeza.",
+      "clave": "céntimos"
+    },
+    {
+      "texto": "Y cuidado: los estafadores ya copian estas llamadas, con voz de la tele, y te piden el DNI.",
+      "clave": "DNI"
+    },
+    {
+      "texto": "El premio de verdad solo llega en directo, esa noche. Si te llaman otro día, cuelga y llama al cero diecisiete.",
+      "clave": "cuelga",
+      "solucion": true
+    },
+    {
+      "texto": "Esos cien mil euros no son un regalo: son el anzuelo para que no sueltes el mando.",
+      "clave": "mando"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te están pescando con cien mil euros.",
+        "media": 4.7,
+        "descartado": null
+      },
+      {
+        "texto": "Te pescan con cien mil euros en Nochevieja.",
+        "media": 4.7,
+        "descartado": null
+      },
+      {
+        "texto": "Te compran las uvas por tres céntimos.",
+        "media": 4.0,
+        "descartado": null
+      },
+      {
+        "texto": "Muerdes el anzuelo de los cien mil euros.",
+        "media": 4.0,
+        "descartado": null
+      },
+      {
+        "texto": "Tus uvas valen tres céntimos para Antena 3.",
+        "media": 3.5,
+        "descartado": null
+      },
+      {
+        "texto": "Te pagan por no cambiar de canal.",
+        "media": 3.2,
+        "descartado": null
+      },
+      {
+        "texto": "Pedroche no te regala cien mil euros: te pesca.",
+        "media": null,
+        "descartado": "9 palabras, arranque flojo"
+      },
+      {
+        "texto": "Esos cien mil euros no son un regalo: son cebo.",
+        "media": null,
+        "descartado": "10 palabras y sin tú"
+      },
+      {
+        "texto": "Te han mentido: Antena 3 no regala nada.",
+        "media": null,
+        "descartado": "falso y respuesta «nada»"
+      },
+      {
+        "texto": "Haz esto si Pedroche te llama en Nochevieja.",
+        "media": null,
+        "descartado": "no lleva la tesis"
+      },
+      {
+        "texto": "No sueltes el mando: hay cien mil euros.",
+        "media": null,
+        "descartado": "repite el mensaje de la cadena"
+      },
+      {
+        "texto": "Cien mil euros para que no cambies de canal.",
+        "media": null,
+        "descartado": "9 palabras, tú tarde"
+      }
+    ],
+    "elegido": "Te están pescando con cien mil euros.",
+    "motivo": "7 palabras, arranca de tú con verbo agresivo, lleva la tesis (no es regalo, es cebo) y encaja con el anzuelo de la primera imagen; guarda los tres céntimos para el hueco.",
+    "composiciones": [
+      {
+        "texto": "fotograma 0: muñeco amarillo en el sofá (tercio inferior), pulgar sobre el mando; anzuelo con billete amarillo bajando rápido (tercio superior) / 0-1 s: el billete frena ante su cara y se balancea; el pulgar se congela, la cabeza gira / 1-3 s: la cámara sube por el hilo: en líneas blancas, la caña sale de la tele",
+        "media": 5.0
+      },
+      {
+        "texto": "fotograma 0: billete en el anzuelo arriba; muñeco en el sofá / 0-1 s: el muñeco alarga la mano / 1-3 s: el hilo tira y lo pega a la tele",
+        "media": 3.8
+      },
+      {
+        "texto": "fotograma 0: el mando cayendo de su mano / 0-1 s: rebota, el muñeco agarra el billete / 1-3 s: ondas de la tele, el hilo tira hacia la pantalla",
+        "media": 3.7
+      }
+    ],
+    "composicion": "fotograma 0: muñeco amarillo con halo en el sofá (tercio inferior), pulgar sobre el mando; anzuelo con billete amarillo bajando rápido (tercio superior) / 0-1 s: el billete frena delante de su cara y se balancea; el pulgar se congela y la cabeza gira hacia el billete / 1-3 s: la cámara sube suave por el hilo y en líneas blancas se dibuja que el hilo sale de una tele",
+    "motivo_composicion": "Movimiento desde el fotograma 0, reacción legible sin sonido, un solo foco amarillo y la tele-caña cuenta el vídeo en 3 s; nada detrás del subtítulo."
+  }
+}
