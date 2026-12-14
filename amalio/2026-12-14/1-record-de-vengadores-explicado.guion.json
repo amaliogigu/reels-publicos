@@ -1,0 +1,205 @@
+{
+  "titulo": "Récord de Vengadores (explicado) 🎟️",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que el «récord de preventa» de Vengadores es una noticia: si 375.000 personas ya tienen entrada, es que se agotan y tienes que comprar ya.",
+  "hueco": "Esas 375.000 entradas no las ha contado nadie de fuera: el dato lo da Disney, la misma que las vende, y la prensa lo copia. Más de uno dirá «pues en mi cine no quedaba ni una», o «Disney no miente con eso».",
+  "primera_imagen": "Fondo negro. Tu muñequito amarillo con halo, abajo (y 1150-1650), empujado por la espalda por la mano de un taquillero gris metálico enorme; con la otra mano el taquillero pulsa un contador de clic y cada clic sube el número amarillo de arriba (y 330-650): 90.000 → 375.000. La cámara se aleja suave y detrás asoma la fila de muñequitos grises; tu muñequito se lleva la mano al bolsillo (la cartera). La franja del subtítulo queda libre.",
+  "solucion": "Antes de pagar, entra en la web de tu cine y mira el plano de butacas de tu sesión: si hay sitios libres, no corras. Y nunca compres en reventa (solo web o taquilla del cine).",
+  "solucion_fuente": "INCIBE (casos reales de entradas fraudulentas, 2026) y Maldita (reventa de entradas): compra solo en los canales oficiales; Kontsumobide (Gobierno Vasco, 2026): revisa la web antes de pagar. Las webs de los cines (Cinesa, Yelmo, Kinépolis) enseñan las butacas libres de cada sesión antes de pagar.",
+  "frases": [
+    {
+      "texto": "Disney te mete prisa con su propio récord.",
+      "clave": "récord",
+      "hook": true
+    },
+    {
+      "texto": "Trescientas setenta y cinco mil entradas de Vengadores antes del estreno, sí. Pero ¿quién las ha contado?",
+      "clave": "contado",
+      "dicho": "Trescientas setenta y cinco mil entradas de Vengadores antes del estreno, sí. Pero, ¿quién las ha contado?"
+    },
+    {
+      "texto": "Disney. La misma que te las vende.",
+      "clave": "vende"
+    },
+    {
+      "texto": "Lo suelta a una semana del estreno, y al día siguiente lo repiten los periódicos.",
+      "clave": "periódicos"
+    },
+    {
+      "texto": "Es como el camarero que te dice: date prisa, que solo quedan dos mesas. Y tú no ves el comedor.",
+      "clave": "comedor"
+    },
+    {
+      "texto": "Abrió la venta el seis de octubre: diez semanas para ir contando récords.",
+      "clave": "récords"
+    },
+    {
+      "texto": "Noventa mil en dos días. Ciento treinta mil. Trescientas setenta y cinco mil.",
+      "clave": "mil"
+    },
+    {
+      "texto": "Y funciona. Un experimento con catorce mil personas lo demostró con canciones.",
+      "clave": "canciones"
+    },
+    {
+      "texto": "Cuando veían cuántos habían descargado cada una, todos iban a por las mismas.",
+      "clave": "mismas"
+    },
+    {
+      "texto": "La misma canción arrasaba en un grupo y pasaba desapercibida en otro.",
+      "clave": "desapercibida"
+    },
+    {
+      "texto": "Antes de pagar, entra en la web de tu cine y mira el plano de butacas de tu sesión: si hay sitios libres, no corras. Y nunca compres en reventa.",
+      "clave": "butacas",
+      "solucion": true
+    },
+    {
+      "texto": "Ese récord no es una noticia: es un anuncio para meterte prisa.",
+      "clave": "prisa"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te meten prisa con un récord que cuenta Disney.",
+        "puntos": null,
+        "media": null,
+        "descartado": "9 palabras, pasa de 3 s"
+      },
+      {
+        "texto": "Disney te mete prisa con su propio récord.",
+        "puntos": {
+          "parar_dedo": 5,
+          "claridad": 5,
+          "choque": 5,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje": 5
+        },
+        "media": 4.67,
+        "descartado": null
+      },
+      {
+        "texto": "Tu prisa por Vengadores la fabrica Disney.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad": 4,
+          "choque": 5,
+          "concrecion": 5,
+          "promesa": 4,
+          "encaje": 4
+        },
+        "media": 4.33,
+        "descartado": null
+      },
+      {
+        "texto": "Te han vendido un récord que contó Disney.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad": 4,
+          "choque": 4,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje": 4
+        },
+        "media": 4.0,
+        "descartado": null
+      },
+      {
+        "texto": "Disney cuenta sus entradas para meterte prisa.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad": 4,
+          "choque": 4,
+          "concrecion": 4,
+          "promesa": 3,
+          "encaje": 4
+        },
+        "media": 3.83,
+        "descartado": null
+      },
+      {
+        "texto": "Te cuelan un anuncio disfrazado de récord.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad": 3,
+          "choque": 4,
+          "concrecion": 2,
+          "promesa": 4,
+          "encaje": 3
+        },
+        "media": 3.33,
+        "descartado": null
+      },
+      {
+        "texto": "Te asustan con 375.000 entradas que cuenta Disney.",
+        "puntos": null,
+        "media": null,
+        "descartado": "la cifra leída pasa de 3 s"
+      },
+      {
+        "texto": "No es un récord: es Disney metiéndote prisa.",
+        "puntos": null,
+        "media": null,
+        "descartado": "tres primeras palabras flojas"
+      },
+      {
+        "texto": "Ese récord de Vengadores lo cuenta quien te vende.",
+        "puntos": null,
+        "media": null,
+        "descartado": "9 palabras, arranque flojo"
+      },
+      {
+        "texto": "Haz esto antes de comprar entradas de Vengadores.",
+        "puntos": null,
+        "media": null,
+        "descartado": "no lleva la tesis"
+      },
+      {
+        "texto": "Disney se inventa prisa para que pagues ya.",
+        "puntos": null,
+        "media": null,
+        "descartado": "afirma lo que no sabemos (invención)"
+      },
+      {
+        "texto": "Ojo: ese récord de Vengadores lo cuenta Disney.",
+        "puntos": null,
+        "media": null,
+        "descartado": "no habla de tú"
+      },
+      {
+        "texto": "Pagas Vengadores ya por un récord de Disney.",
+        "puntos": null,
+        "media": null,
+        "descartado": "arranque flojo y confuso"
+      },
+      {
+        "texto": "Corre, que se agotan… según Disney.",
+        "puntos": null,
+        "media": null,
+        "descartado": "sin tú; tesis débil al final"
+      }
+    ],
+    "elegido": "Disney te mete prisa con su propio récord.",
+    "motivo": "Marca conocida + «te» en la 2.ª palabra + verbo físico; «su propio récord» lleva el hueco entero (quien cuenta es quien vende). Gana al 3 porque «fabrica» acusa sin pruebas y le falta el récord, que es la creencia a desmontar.",
+    "composiciones": [
+      {
+        "texto": "A. Fila gris que crece hacia cámara, número amarillo corre 90.000→375.000 arriba, tu muñequito amarillo delante lleva la mano a la cartera.",
+        "media": 3.83
+      },
+      {
+        "texto": "B. Tu muñequito amarillo abajo empujado por la espalda por la mano de un taquillero gris; con la otra pulsa un contador de clic que sube el número amarillo de arriba (90.000→375.000); la cámara se aleja, aparece la fila detrás, tu muñequito saca la cartera; franja del subtítulo libre.",
+        "media": 4.83
+      },
+      {
+        "texto": "C. Reloj de arena gigante donde caen muñequitos grises; tu muñequito amarillo debajo; el número encima.",
+        "media": 3.5
+      }
+    ],
+    "composicion": "B. El taquillero que te empuja con una mano y con la otra pulsa el contador que sube el número amarillo (90.000→375.000); cámara alejándose suave, fila detrás, tu muñequito amarillo saca la cartera.",
+    "motivo_composicion": "Es la única que enseña el hueco sin sonido (el que cuenta es el que te empuja); el empujón da reacción física y el subtítulo central no tapa nada."
+  }
+}
