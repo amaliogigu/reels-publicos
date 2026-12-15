@@ -1,0 +1,145 @@
+{
+  "titulo": "Bar del pueblo (explicado) 🍻",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que usas WhatsApp porque es la mejor app, o porque tú lo has elegido: si un día falla de verdad, te cambias a otra y punto.",
+  "hueco": "En la caída de seis horas de 2021, Telegram dijo haber ganado setenta millones de usuarios en un día (lo dijo su fundador), y aun así en España WhatsApp la sigue usando el 94 %. Muchos dirán «yo me pasé a Telegram» o «Telegram es mejor».",
+  "primera_imagen": "fotograma 0: móvil gris-blanco grande arriba (y≈150-820) con una burbuja blanca y el relojito ya girando; abajo el muñeco amarillo con halo lo sujeta / 0-1 s: la burbuja se pone roja con «!» y el muñeco sacude el móvil / 1-3 s: la cámara se aleja suave, aparecen muñecos grises con el mismo relojito; con «no te fuiste» el amarillo da un paso hacia una puerta de línea blanca, se para y vuelve al grupo",
+  "solucion": "La próxima vez que se caiga, no borres la app: mira en Downdetector si es de todo el mundo (si el fallo es de sus servidores, reinstalar no sirve y puedes perder chats) y, mientras, llama o manda un SMS.",
+  "solucion_fuente": "Xataka Android y Xataka Móvil (cómo saber si WhatsApp está caído: Downdetector; si es de sus servidores, solo queda esperar; alternativas para seguir en contacto), Xataka Basics.",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "frases": [
+    {
+      "texto": "Te falló WhatsApp. Y no te fuiste.",
+      "clave": "fuiste",
+      "hook": true
+    },
+    {
+      "texto": "Sí, ayer se cayeron WhatsApp, Instagram y Facebook. Pero no sigues ahí porque sea la mejor.",
+      "clave": "mejor"
+    },
+    {
+      "texto": "Sigues porque está tu madre.",
+      "clave": "madre"
+    },
+    {
+      "texto": "Es el único bar del pueblo: no vas por el café, vas porque están todos.",
+      "clave": "bar"
+    },
+    {
+      "texto": "En marketing se llama efecto red: cuanta más gente dentro, más difícil salir.",
+      "clave": "red"
+    },
+    {
+      "texto": "Por eso Facebook pagó diecinueve mil millones de dólares por WhatsApp.",
+      "clave": "diecinueve"
+    },
+    {
+      "texto": "No compró una app: compró gente. A más de cuarenta dólares por cabeza.",
+      "clave": "cuarenta"
+    },
+    {
+      "texto": "Hoy la usan noventa y cuatro de cada cien españoles con internet.",
+      "clave": "noventa"
+    },
+    {
+      "texto": "En 2021, Telegram presumió de ganar setenta millones de usuarios en un día. Y tú seguiste aquí.",
+      "clave": "setenta",
+      "dicho": "En dos mil veintiuno, Telegram presumió de ganar setenta millones de usuarios en un día. Y tú seguiste aquí."
+    },
+    {
+      "texto": "La próxima vez, no la borres: mira Downdetector y, mientras, llama o manda un SMS.",
+      "clave": "Downdetector",
+      "solucion": true,
+      "dicho": "La próxima vez, no la borres: mira Dáun-detéctor y, mientras, llama o manda un ese eme ese."
+    },
+    {
+      "texto": "WhatsApp no es la mejor app: es el bar donde está tu madre. Y de ahí no te vas a ir.",
+      "clave": "ir"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te quitaron WhatsApp y no te vas a ir.",
+        "media": null,
+        "descartado": "9 palabras (>8) y «quitaron» inexacto"
+      },
+      {
+        "texto": "Te falló WhatsApp. Y no te fuiste.",
+        "media": 4.83
+      },
+      {
+        "texto": "Te falló WhatsApp y no te irás.",
+        "media": 4.67
+      },
+      {
+        "texto": "Se cayó tu WhatsApp y no te irás.",
+        "media": 4.5
+      },
+      {
+        "texto": "Tu WhatsApp murió ayer. Y sigues dentro.",
+        "media": 4.5
+      },
+      {
+        "texto": "Ayer te quedaste sin WhatsApp. Y volviste.",
+        "media": 4.33
+      },
+      {
+        "texto": "No usas WhatsApp porque quieras: es tu madre.",
+        "media": 3.67
+      },
+      {
+        "texto": "Borra WhatsApp. A que no puedes.",
+        "media": 3.67
+      },
+      {
+        "texto": "Estás atrapado en WhatsApp y no lo sabes.",
+        "media": 3.5
+      },
+      {
+        "texto": "Tu madre te tiene atrapado en WhatsApp.",
+        "media": 3.5
+      },
+      {
+        "texto": "Odias WhatsApp y no puedes dejarlo.",
+        "media": 3.5
+      },
+      {
+        "texto": "Te han mentido: WhatsApp no es la mejor.",
+        "media": 2.5
+      },
+      {
+        "texto": "Pagaron cuarenta y dos dólares por ti.",
+        "media": null,
+        "descartado": "no lleva la tesis"
+      }
+    ],
+    "elegido": "Te falló WhatsApp. Y no te fuiste.",
+    "motivo": "De tú desde la primera sílaba, verbo exacto (fallo técnico) y un hecho que el espectador vivió ayer y no puede negar; provoca el «yo sí me fui a Telegram» (el hueco) y deja el «no te vas a ir» para el remate, que cierra el bucle.",
+    "composiciones": [
+      {
+        "texto": "C1: móvil grande arriba con burbuja y relojito girando; muñeco amarillo con halo abajo lo sujeta / 0-1 s: burbuja roja con «!», sacude el móvil / 1-3 s: la cámara se aleja, muñecos grises con el mismo relojito; el amarillo da un paso hacia una puerta de línea blanca y vuelve",
+        "media": 4.83
+      },
+      {
+        "texto": "C2: móvil enorme a pantalla completa con burbujas apilándose / se ponen rojas / la cámara se aleja",
+        "media": 4.17
+      },
+      {
+        "texto": "C3: el amarillo sale por una puerta / paso fuera / burbuja «Mamá» y vuelve",
+        "media": 3.83
+      },
+      {
+        "texto": "C4: cuadrícula de 12 móviles con relojito / todas rojas / cámara al amarillo",
+        "media": 3.67
+      }
+    ],
+    "composicion": "fotograma 0: móvil gris-blanco grande arriba (y≈150-820) con una burbuja blanca y el relojito ya girando; abajo el muñeco amarillo con halo lo sujeta / 0-1 s: la burbuja se pone roja con «!» y el muñeco sacude el móvil / 1-3 s: la cámara se aleja suave, aparecen muñecos grises con el mismo relojito; con «no te fuiste» el amarillo da un paso hacia una puerta de línea blanca, se para y vuelve al grupo",
+    "motivo_composicion": "Lo que se ve es lo que se dice: el móvil congelado es «Te falló WhatsApp» y el paso hacia la puerta y la vuelta es «Y no te fuiste»; un solo foco fuera de la franja del subtítulo y el grupo pasa a ser el bar."
+  }
+}
