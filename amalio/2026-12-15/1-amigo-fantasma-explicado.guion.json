@@ -1,0 +1,141 @@
+{
+  "titulo": "Amigo fantasma (explicado) 👻",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que las estafas llegan de números desconocidos y con faltas de ortografía: si te pide dinero tu amigo desde su WhatsApp de siempre, es de fiar.",
+  "hueco": "El banco: el Bizum lo autorizaste tú, así que recuperarlo es muy difícil (Infobae, Canarias7, Mundiario; la norma europea que obligará a devolver solo cubre cuando suplantan al banco y no antes de 2028). Muchos dirán «el banco tiene que devolverlo» (y un abogado dice que a veces se recupera).",
+  "primera_imagen": "f0: arriba, bocadillo de chat gris-blanco con la cara sonriente del amigo colgado de hilos blancos que sujetan dos manos ROJAS desde el borde superior; abajo, tú (muñeco gris) mirando el móvil con la pantalla en AMARILLO, fondo negro y el centro libre para el subtítulo / 0-1 s: las manos rojas tiran ya de los hilos, el bocadillo da un tirón, la boca del amigo se mueve como una marioneta y tu móvil vibra con un destello amarillo / 1-3 s: la cámara se aleja y sube despacio, sin corte, y aparece a la derecha el amigo de verdad, tumbado en el sofá chateando tan tranquilo sin ver los hilos.",
+  "solucion": "Antes de pagar, llama a tu amigo (llamada de voz, no un audio) y activa la verificación en dos pasos de WhatsApp (Ajustes > Cuenta > Verificación en dos pasos); nunca des un código que te llegue por SMS.",
+  "solucion_fuente": "Policía Nacional (alerta de agosto de 2026 en CatalunyaPress y Deia: verificar por otro canal, no dar nunca el código, activar dos pasos); Montero de Cisneros en Infobae y Canarias7 (14-15/12/2026: llamar por voz, verificación en dos pasos, no compartir códigos SMS).",
+  "frases": [
+    {
+      "texto": "Te estafa tu amigo, y él ni lo sabe.",
+      "clave": "estafa",
+      "hook": true
+    },
+    {
+      "texto": "Sí, es su WhatsApp de siempre. Pero el que escribe no es él.",
+      "clave": "escribe"
+    },
+    {
+      "texto": "«Ya tengo el décimo de Navidad: os toca a cinco euros, pasadme el Bizum.»",
+      "clave": "Bizum"
+    },
+    {
+      "texto": "El décimo no existe. Lo llaman la participación fantasma.",
+      "clave": "fantasma"
+    },
+    {
+      "texto": "Primero le piden a tu amigo un código que le ha llegado «por error».",
+      "clave": "código"
+    },
+    {
+      "texto": "Con ese código abren su WhatsApp en otro móvil y escriben como él.",
+      "clave": "móvil"
+    },
+    {
+      "texto": "Y él sigue chateando como si nada.",
+      "clave": "nada"
+    },
+    {
+      "texto": "Este es el truco: no te venden con un anuncio, te venden con un amigo.",
+      "clave": "amigo"
+    },
+    {
+      "texto": "Y tú, como nueve de cada diez, te fías más de un conocido que de cualquier anuncio.",
+      "clave": "nueve"
+    },
+    {
+      "texto": "Y cinco euros no te hacen pensar.",
+      "clave": "pensar"
+    },
+    {
+      "texto": "Cuarenta del grupo del trabajo, a cinco euros: doscientos euros en minutos.",
+      "clave": "doscientos"
+    },
+    {
+      "texto": "¿Y el banco? El Bizum lo autorizaste tú: recuperarlo es muy difícil.",
+      "clave": "autorizaste"
+    },
+    {
+      "texto": "Antes de pagar, llama a tu amigo: llamada de voz, no un audio. Y activa la verificación en dos pasos de WhatsApp.",
+      "clave": "llama",
+      "solucion": true
+    },
+    {
+      "texto": "No es tu amigo quien te estafa: es su WhatsApp, y ya no es suyo.",
+      "clave": "suyo"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te estafa tu amigo, y él ni lo sabe.",
+        "media": 4.5
+      },
+      {
+        "texto": "Te roban cinco euros desde el WhatsApp de tu amigo.",
+        "media": 4.0
+      },
+      {
+        "texto": "Tu mejor amigo te está estafando por WhatsApp.",
+        "media": 4.0
+      },
+      {
+        "texto": "Te estafa tu amigo con un décimo falso.",
+        "media": 3.7
+      },
+      {
+        "texto": "Pagaste cinco euros por un décimo que no existe.",
+        "media": 3.5
+      },
+      {
+        "texto": "No es tu amigo: es su WhatsApp robado.",
+        "descartado": "3 primeras palabras flojas"
+      },
+      {
+        "texto": "Doscientos euros robados al grupo de tu trabajo.",
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Te han mentido: las estafas no vienen de desconocidos.",
+        "descartado": "abstracto"
+      },
+      {
+        "texto": "Haz esto antes de pasar el Bizum del décimo.",
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Ese Bizum de cinco euros es una estafa.",
+        "descartado": "no es de tú"
+      },
+      {
+        "texto": "Cuidado con el décimo de tu amigo.",
+        "descartado": "arranque blando"
+      },
+      {
+        "texto": "Estafan a tu grupo del trabajo por cinco euros.",
+        "descartado": "falta el amigo suplantado"
+      }
+    ],
+    "elegido": "Te estafa tu amigo, y él ni lo sabe.",
+    "motivo": "Tesis entera en 8 palabras: la confianza (tu amigo), la consecuencia (te estafa) y el giro (él no sabe nada: su cuenta está robada). Choca de frente con la creencia y deja la pregunta «¿cómo que no lo sabe?».",
+    "composiciones": [
+      {
+        "resumen": "Amigo-marioneta: bocadillo con su cara colgado de hilos que tiran dos manos rojas; tú abajo con el móvil amarillo; la cámara se aleja y aparece el amigo real tranquilo en el sofá",
+        "media": 4.83
+      },
+      {
+        "resumen": "El amigo de cuerpo entero con hilos en las muñecas teclea solo; la cámara sube por los hilos hasta las manos rojas",
+        "media": 4.0
+      },
+      {
+        "resumen": "Pantalla partida: amigo en el sofá arriba, figura roja con móvil gemelo abajo",
+        "media": 3.33
+      }
+    ],
+    "composicion": "f0: arriba, bocadillo de chat gris-blanco con la cara sonriente del amigo colgado de hilos blancos que sujetan dos manos ROJAS desde el borde superior; abajo, tú (muñeco gris) mirando el móvil con la pantalla en AMARILLO, fondo negro y el centro libre para el subtítulo / 0-1 s: las manos rojas tiran ya de los hilos, el bocadillo da un tirón, la boca del amigo se mueve como una marioneta y tu móvil vibra con un destello amarillo / 1-3 s: la cámara se aleja y sube despacio, sin corte, y aparece a la derecha el amigo de verdad, tumbado en el sofá chateando tan tranquilo sin ver los hilos.",
+    "motivo_composicion": "Se entiende sin sonido en 1 s (el amigo es una marioneta y otro tira de los hilos), un solo foco de arriba abajo con el centro libre para el subtítulo, amarillo solo en tu pantalla y encaja palabra a palabra con «Te estafa tu amigo» / «y él ni lo sabe»."
+  }
+}
