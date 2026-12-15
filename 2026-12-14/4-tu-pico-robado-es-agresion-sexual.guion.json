@@ -1,0 +1,1103 @@
+{
+ "titulo": "Tu pico robado es agresión sexual: el caso Rubiales",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "creencia": "Que un beso robado en plena euforia, «un pico», no es delito, o como mucho una falta de educación; y que a Rubiales lo condenaron «por un beso», casi simbólicamente.",
+ "hueco": "La defensa dice que sin intención sexual no hay delito, y dos magistrados del Supremo no vieron nada sexual en el beso en la mano (voto particular); y la gente pregunta: ¿cárcel para el policía por un beso en la mejilla y multa para Rubiales por uno en la boca? (prevalimiento; 10.800 € es el mínimo de la horquilla, con una cuota que va de 2 a 400 € según lo que gana el condenado).",
+ "primera_imagen": "F0 (1920×1080): fondo de estadio de noche desenfocado, degradado de #0A0F2C (abajo) a #1B1F5E (arriba), con un foco cegador centrado en (960,170) (halo #FFF4C2→#FFB000→transparente, radio 560). Cabeza de espaldas con coleta en silueta #07080F, centro (960,300), unos 300 px de alto (y 150-450), con borde de luz cálida #FFB347 de 3 px. Dos manos en silueta #07080F con el mismo borde entran ya en movimiento por los lados (en el fotograma 0 van a mitad de camino: la izquierda en x≈560, la derecha en x≈1360, a la altura de y 230-400); del cuerpo del que besa no se ve nada, lo tapa la cabeza. Abajo, bajo la franja del subtítulo (y 480-600, libre), los hombros de ella en silueta (y 640-1080) con la cinta de la medalla en rojo #C60B1E y amarillo #FFC400 y el disco dorado #FFC83D en (960,860). Confeti dorado #FFC83D, rojo y amarillo cayendo en tres capas (la de delante, grande y desenfocada).\n0-1 s: las manos llegan y se cierran sobre la cabeza a los 0,45 s (tirón seco: la cabeza da un pequeño salto de 12 px y se inclina 6° hacia delante; los dedos aprietan y se hunden 8 px), con un golpe sordo suave; la voz dice «Tu pico robado». El confeti sigue cayendo y la cámara empuja muy despacio (escala 1,00→1,04).\n1-3 s: en «agresión sexual» (≈1,2 s) el confeti se para en el aire y cada trozo pasa de dorado a rojo #FF2D55 en una onda que sale de las manos hacia los bordes en 0,5 s (el halo del foco se enfría a #FF6A88); desde 1,8 s la cámara se aleja y baja suave (escala 1,04→0,85, y +120 px), sin corte: entran el borde del podio y el césped verde oscuro #0E3B2A, donde a 2,7 s empieza a dibujarse de izquierda a derecha la línea amarilla #F8EC50 de la segunda frase. El plano sigue continuo hasta el segundo 20.",
+ "solucion": "Si te pasa a ti o lo ves: tienes cinco años para denunciarlo (hasta 2031), busca testigos y guarda el vídeo, y llama al 016 (gratis, 24 h, sin rastro en la factura, también violencia sexual fuera de la pareja; WhatsApp 600 000 016). Y si eres tú quien se acerca: si no tienes claro el sí, es no.",
+ "solucion_fuente": "Código Penal arts. 178.1 y 131 (BOE, https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444): hasta 4 años de prisión → prescribe a los 5 años; 016: gratuito, 24 h, no deja rastro en la factura, atiende violencia sexual fuera de la pareja desde 2021, WhatsApp 600 000 016 (La Moncloa 2026 https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/igualdad/paginas/2026/telefono-016-que-es.aspx ; Maldita https://maldita.es/malditateexplica/20230802/016-como-funciona-a-quien-va-dirigido/ ); testigos y vídeo: caso Rubiales (Ara, Soccerway/EFE).",
+ "historia": {
+  "protagonista": "Tú: quien da o recibe un beso en una boda, en la oficina o en una fiesta. Rubiales es el caso que lo enseña.",
+  "apuesta": "Si no sabes dónde pone la ley la línea, puedes acabar condenado por un beso, o callarte cuando te lo roban a ti.",
+  "abt": "Medio país vio un pico de euforia en Sídney y a Rubiales le cayó una multa que parece simbólica, PERO la ley llama agresión sexual a cualquier beso sin un sí claro, en la boca, en la mejilla o en la mano, POR ESO hoy, decida lo que decida el Supremo, tu pico robado tiene el mismo nombre.",
+  "giro": "El Supremo ya ha dicho en 2026 que besar la mano a una desconocida en una parada de autobús es agresión sexual (1.620 €), y confirmó un año y nueve meses de cárcel a un policía por un beso en la mejilla: el caso Rubiales no es la excepción, es la regla.",
+  "bucle": "La última frase («tu pico robado ya tiene nombre») vuelve a la primera («Agresión sexual: eso es tu pico robado») sobre el mismo plano del estadio con confeti y las dos manos.",
+  "capitulos": [
+   {
+    "titulo": "Tu pico robado",
+    "pregunta": "¿Un beso en plena euforia puede ser agresión sexual, y qué tiene que ver contigo?",
+    "abt": "Rubiales ya está condenado por un beso Y quiere volver, PERO esto va de tu boda y tu oficina, POR ESO vas a saber dónde está la línea."
+   },
+   {
+    "titulo": "Solo un pico",
+    "pregunta": "¿Por qué tanta gente cree que un beso robado no es delito?",
+    "abt": "Rubiales lo llamó pico y su defensa, euforia, Y mucha gente lo compró, PERO la ley no piensa así, POR ESO volvemos a Sídney."
+   },
+   {
+    "titulo": "La noche de Sídney",
+    "pregunta": "¿Qué pasó exactamente y cuándo dejó de ser fútbol?",
+    "abt": "España gana el Mundial y él saluda a todas con besos en la mejilla, PERO a Hermoso la besa en la boca y ella dice que no le ha gustado, POR ESO llegan la denuncia y el Código Penal."
+   },
+   {
+    "titulo": "Lo que dice la ley",
+    "pregunta": "¿Qué dice exactamente la ley, y por qué no hubo cárcel?",
+    "abt": "El artículo 178 castiga cualquier acto sin un sí claro con 1-4 años, PERO tiene una salida para los hechos de menor entidad, POR ESO a Rubiales le cae una multa."
+   },
+   {
+    "titulo": "La multa por dentro",
+    "pregunta": "¿Cuánto es la condena y por qué el juez vio algo sexual?",
+    "abt": "Hermoso habla de su jefe y el juez ve connotación sexual, Y le pone 10.800 €, PERO eso parece un caso de famosos, POR ESO miramos lo que te toca a ti."
+   },
+   {
+    "titulo": "Un beso en la mano",
+    "pregunta": "¿Y si el beso no es en la boca ni es un famoso?",
+    "abt": "Un beso en la mano en una parada de autobús es agresión sexual Y un policía va a prisión por uno en la mejilla, PERO no es raro: 2,7 millones de mujeres lo han vivido, POR ESO lo de hoy importa."
+   },
+   {
+    "titulo": "Hoy, en el Supremo",
+    "pregunta": "¿Qué se decide hoy y qué quiere hacer Rubiales después?",
+    "abt": "El Supremo delibera su recurso y su fallo puede marcar la línea para todos, Y él ya busca firmas para volver, PERO hay una duda seria, POR ESO la discusión."
+   },
+   {
+    "titulo": "¿Cárcel o multa?",
+    "pregunta": "¿Tiene razón la defensa? ¿Por qué cárcel al policía y multa a Rubiales?",
+    "abt": "La defensa pide intención sexual y dos magistrados le dan aire, Y la comparación con el policía indigna, PERO el prevalimiento y la horquilla lo explican, POR ESO lo que no se discute es que casi nadie denuncia."
+   },
+   {
+    "titulo": "Qué haces tú",
+    "pregunta": "¿Qué puedes hacer tú si te pasa, o para no ser tú el del banquillo?",
+    "abt": "Solo 4 de cada 100 lo denuncian, PERO tienes cinco años, testigos y el 016, POR ESO hoy ya sabes qué hacer y cuál es la regla."
+   },
+   {
+    "titulo": "El mismo nombre",
+    "pregunta": "Entonces, ¿cómo se llama tu pico robado?",
+    "abt": "Decida lo que decida el Supremo, la regla está escrita, POR ESO tu pico robado tiene nombre: agresión sexual."
+   }
+  ],
+  "revision": {
+   "una_frase": "Sí: medio país vio un pico de euforia, PERO la ley llama agresión sexual a cualquier beso sin un sí claro, POR ESO tu pico robado tiene ese nombre decida lo que decida hoy el Supremo.",
+   "donde_se_iria": "En la transición de Sídney a la ley (frase «Esa llega con un juicio…»), donde suena a clase de Derecho: por eso entra «te afecta cada vez que te acercas a alguien», la lupa sobre «cualquier» y la pregunta «¿por qué no pisó la cárcel?» como re-gancho. El otro riesgo es el final de la multa: lo corta «lo que viene ahora te toca mucho más de cerca» antes del giro de la parada de autobús.",
+   "giro_sorprende": "Sí: quien ya sabe que Rubiales fue condenado no sabe que un beso en la MANO en una parada de autobús ya es agresión sexual para el Supremo (2026), ni que un policía tiene un año y nueve meses de prisión por uno en la mejilla.",
+   "final": "Sí: deja abierta la discusión (cárcel al policía y multa a Rubiales, el voto particular, el mínimo de la horquilla), da qué hacer y vuelve al plano del confeti con la misma frase del principio, así que empalma con el gancho."
+  }
+ },
+ "investigacion": {
+  "fuentes": 32,
+  "primarias": 6,
+  "datazos": [
+   "Un policía que besó en la mejilla a una detenida: 1 año y 9 meses de prisión; el Supremo: un beso robado sin consentimiento expreso o tácito es agresión sexual (CGPJ, Noticias Jurídicas)",
+   "El Supremo (2026): un beso en la mano con proposición sexual en una parada de Alcobendas es agresión sexual, 1.620 € de multa, con voto particular de dos magistrados (El Debate/EFE, Soccerway/EFE)",
+   "Rubiales recibió el mínimo de la horquilla del 178.4: 18 meses de 18-24, a 20 €/día de un máximo de 400 (BOE arts. 178.4 y 50.4; RTVE)",
+   "Si no paga: un día de cárcel por cada dos cuotas, 270 días (art. 53 CP, BOE)",
+   "Macroencuesta 2024: 12,7 % de las mujeres (2,69 M) ha sufrido otras formas de violencia sexual fuera de la pareja y solo el 4 % se denunció; desde 2024 la pregunta incluye los labios (Ministerio de Igualdad)",
+   "Cinco años para denunciar: el 178.1 lleva hasta 4 años de prisión y prescribe a los 5 (art. 131 CP, BOE)"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.45
+ },
+ "frases": [
+  {
+   "texto": "Tu pico robado es agresión sexual.",
+   "clave": "agresión",
+   "hook": true,
+   "capitulo": "Tu pico robado",
+   "imagen": "Estadio de noche bajo una lluvia de confeti dorado; dos manos en silueta sujetan una cabeza vista de espaldas; un sello rojo AGRESIÓN SEXUAL cae y golpea en el centro."
+  },
+  {
+   "texto": "Sí, parece solo un beso en plena euforia, pero hoy el Supremo revisa dónde está la línea.",
+   "clave": "línea",
+   "hook": true,
+   "imagen": "Sin cortar, la cámara baja con el confeti hasta el césped: una línea amarilla se dibuja sola entre dos zonas, y al fondo se levanta una balanza dorada."
+  },
+  {
+   "texto": "Porque a Luis Rubiales ese beso ya le costó una condena por agresión sexual.",
+   "clave": "condena",
+   "imagen": "Un mazo enorme cae sobre la balanza y deja la etiqueta CONDENADO; el confeti salta con el golpe."
+  },
+  {
+   "texto": "Y ahora él quiere volver a mandar en el fútbol español.",
+   "clave": "volver",
+   "imagen": "La cámara sube por la balanza hasta un sillón vacío con una placa PRESIDENTE y una hoja de firmas encima."
+  },
+  {
+   "texto": "Pero esto no va de él: va de ti.",
+   "clave": "ti",
+   "imagen": "El sillón se aleja y la línea amarilla del césped llega hasta los pies de la cámara: el espectador está en la línea."
+  },
+  {
+   "texto": "Va de la boda de tu prima, de la cena de empresa, de esa noche en que alguien se acerca demasiado.",
+   "clave": "boda",
+   "imagen": "Travelling lateral por tres escenas encadenadas: guirnaldas de boda, globos en una oficina, luces de discoteca; en cada una, dos siluetas demasiado cerca."
+  },
+  {
+   "texto": "La ley no pregunta si estabas contento: pregunta si la otra persona dijo que sí.",
+   "clave": "sí",
+   "imagen": "Dos bocadillos flotan: «¡QUÉ ALEGRÍA!» se tacha en rojo; «¿SÍ?» se enciende en verde."
+  },
+  {
+   "texto": "Al acabar sabrás dónde está esa línea, cuánto cuesta cruzarla y qué hacer si te la cruzan a ti.",
+   "clave": "línea",
+   "imagen": "Tres iconos se ponen en fila sobre la línea amarilla: una regla, un ticket con euros y un móvil que vibra."
+  },
+  {
+   "texto": "Seguramente tú también lo llamaste así: «un pico».",
+   "clave": "pico",
+   "capitulo": "Solo un pico",
+   "imagen": "Un móvil enorme con un hilo de comentarios que se llena solo: «solo es un pico», «un pico», «un pico»."
+  },
+  {
+   "texto": "Rubiales lo dijo al día siguiente: «un pico de dos amigos».",
+   "clave": "amigos",
+   "imagen": "Un micrófono de rueda de prensa; la cita sale en un bocadillo blanco que se hincha."
+  },
+  {
+   "texto": "Luego, «un piquito». Y ante la asamblea de la Federación habló de «falso feminismo».",
+   "clave": "piquito",
+   "imagen": "Los bocadillos se apilan como una torre que se tambalea."
+  },
+  {
+   "texto": "Y repitió cinco veces la misma frase: «no voy a dimitir».",
+   "clave": "cinco",
+   "dicho": "Y repitió cinco veces la misma frase: «no voy a dimitir».",
+   "imagen": "Un contador salta de 1 a 5 y cada vez la frase NO VOY A DIMITIR se estampa encima de la anterior."
+  },
+  {
+   "texto": "Su defensa lo resumiría así: un beso consentido, en plena euforia y máxima alegría.",
+   "clave": "euforia",
+   "imagen": "Un termómetro de EUFORIA sube hasta reventar por arriba en confeti."
+  },
+  {
+   "texto": "Y mucha gente sigue pensando lo mismo.",
+   "clave": "gente",
+   "imagen": "Un mar de siluetas de colores asiente a la vez."
+  },
+  {
+   "texto": "Que un beso robado en caliente no es delito: como mucho, una falta de educación.",
+   "clave": "educación",
+   "imagen": "Dos etiquetas: DELITO se tacha; MALA EDUCACIÓN se queda, con un pequeño interrogante."
+  },
+  {
+   "texto": "Y que a Rubiales lo condenaron casi por nada, «por un beso».",
+   "clave": "nada",
+   "imagen": "Una pluma cae despacio sobre un plato de la balanza, que apenas se mueve."
+  },
+  {
+   "texto": "Pero la ley española no piensa así.",
+   "clave": "ley",
+   "imagen": "La pluma se convierte en un mazo de hierro y el plato se hunde de golpe."
+  },
+  {
+   "texto": "Y para entender por qué, tienes que volver a una noche de agosto en Sídney.",
+   "clave": "Sídney",
+   "imagen": "Un calendario pasa hojas hacia atrás a toda velocidad y se para en AGOSTO 2023; detrás se enciende un estadio."
+  },
+  {
+   "texto": "20 de agosto de 2023: final del Mundial femenino.",
+   "clave": "final",
+   "dicho": "Veinte de agosto de dos mil veintitrés: final del Mundial femenino.",
+   "capitulo": "La noche de Sídney",
+   "imagen": "Estadio de noche visto desde arriba, focos blancos, gradas llenas de puntos de colores."
+  },
+  {
+   "texto": "Olga Carmona marca en el minuto 29, y España gana uno a cero a Inglaterra.",
+   "clave": "marca",
+   "dicho": "Olga Carmona marca en el minuto veintinueve, y España gana uno a cero a Inglaterra.",
+   "imagen": "Un balón entra en la red; el marcador gira hasta 1-0 y el reloj marca 29'."
+  },
+  {
+   "texto": "Son campeonas del mundo.",
+   "clave": "campeonas",
+   "imagen": "Explota el confeti rojo y amarillo sobre un podio con medallas que brillan."
+  },
+  {
+   "texto": "En la entrega de medallas, el presidente de la Federación saluda a las jugadoras una a una.",
+   "clave": "medallas",
+   "imagen": "Una fila de siluetas con medallas al cuello; una silueta de traje avanza por delante de ellas."
+  },
+  {
+   "texto": "A las demás las saluda con abrazos y besos en la mejilla.",
+   "clave": "mejilla",
+   "imagen": "La silueta de traje abraza a varias siluetas; pequeños corazones de saludo en la mejilla."
+  },
+  {
+   "texto": "Cuando llega Jenni Hermoso, le sujeta la cabeza con las dos manos y la besa en la boca.",
+   "clave": "boca",
+   "imagen": "Primer plano de dos manos en silueta que sujetan una cabeza; la cámara se congela y el confeti se queda suspendido en el aire."
+  },
+  {
+   "texto": "Minutos después, en el vestuario, en un directo de Instagram, ella dice: «¡Eh! Pero no me ha gustado».",
+   "clave": "gustado",
+   "imagen": "Un móvil vertical con la etiqueta EN DIRECTO en rojo; un bocadillo con la frase sale de la pantalla."
+  },
+  {
+   "texto": "Ahí está la frase que lo cambia todo.",
+   "clave": "cambia",
+   "imagen": "La frase «NO ME HA GUSTADO» crece hasta llenar la pantalla y se ilumina en amarillo."
+  },
+  {
+   "texto": "Porque lo que viene después ya no es fútbol: es un juzgado.",
+   "clave": "juzgado",
+   "imagen": "La frase se desliza y debajo aparece la fachada de un juzgado con columnas."
+  },
+  {
+   "texto": "La FIFA lo suspende noventa días, y el 6 de septiembre ella denuncia.",
+   "clave": "denuncia",
+   "dicho": "La FIFA lo suspende noventa días, y el seis de septiembre ella denuncia.",
+   "imagen": "Un candado se cierra sobre un balón; al lado, una hoja con el sello DENUNCIA."
+  },
+  {
+   "texto": "Dos días después llega la querella de la Fiscalía, y el día 10 Rubiales dimite.",
+   "clave": "dimite",
+   "dicho": "Dos días después llega la querella de la Fiscalía, y el día diez Rubiales dimite.",
+   "imagen": "Una segunda hoja con el sello QUERELLA cae encima; el sillón de PRESIDENTE se queda vacío."
+  },
+  {
+   "texto": "Luego, tres años fuera del fútbol: los pone la FIFA y los pone también la justicia deportiva española.",
+   "clave": "tres",
+   "imagen": "Un calendario con un 3 enorme y dos candados, uno con un balón y otro con una bandera de España."
+  },
+  {
+   "texto": "Pero un castigo deportivo no es una condena penal.",
+   "clave": "penal",
+   "imagen": "Los candados se apartan y entra un libro gordo y rojo: CÓDIGO PENAL."
+  },
+  {
+   "texto": "Esa llega con un juicio, y con un artículo que casi nadie ha leído.",
+   "clave": "artículo",
+   "imagen": "El libro se abre solo y las páginas pasan hasta pararse en una."
+  },
+  {
+   "texto": "Es el artículo 178 del Código Penal, y te afecta cada vez que te acercas a alguien.",
+   "clave": "178",
+   "dicho": "Es el artículo ciento setenta y ocho del Código Penal, y te afecta cada vez que te acercas a alguien.",
+   "capitulo": "Lo que dice la ley",
+   "imagen": "La página con «Art. 178» subrayado en amarillo; dos siluetas se acercan por detrás del texto."
+  },
+  {
+   "texto": "Dice que comete agresión sexual quien hace cualquier acto contra la libertad sexual de otra persona sin su consentimiento.",
+   "clave": "consentimiento",
+   "imagen": "La frase se escribe línea a línea; SIN SU CONSENTIMIENTO se queda en rojo."
+  },
+  {
+   "texto": "Fíjate en la palabra «cualquier».",
+   "clave": "cualquier",
+   "imagen": "Una lupa se posa sobre «cualquier» y la palabra crece."
+  },
+  {
+   "texto": "No habla de violencia ni de desnudos: dice cualquier acto.",
+   "clave": "acto",
+   "imagen": "Una lista: VIOLENCIA y DESNUDOS se tachan; CUALQUIER ACTO se queda sola, en grande."
+  },
+  {
+   "texto": "Y luego define el sí con una precisión que asusta.",
+   "clave": "sí",
+   "imagen": "La lupa se desliza al párrafo siguiente; un SÍ verde aparece en el margen."
+  },
+  {
+   "texto": "Solo hay consentimiento si se ha manifestado libremente, con actos que expresen de manera clara la voluntad de la persona.",
+   "clave": "clara",
+   "imagen": "Un semáforo apagado; solo se pone en verde cuando una mano abierta dice SÍ."
+  },
+  {
+   "texto": "Traducido a tu vida: no cuenta lo que tú sientes, cuenta lo que la otra persona expresa.",
+   "clave": "expresa",
+   "imagen": "Dos siluetas: de la primera sale un corazón que se apaga; de la segunda, un SÍ que se ilumina."
+  },
+  {
+   "texto": "La euforia de una final o de una boda no aparece en esa frase.",
+   "clave": "euforia",
+   "imagen": "Confeti y una tarta de boda intentan entrar en el texto del artículo y rebotan."
+  },
+  {
+   "texto": "Y la pena de ese artículo es de uno a cuatro años de prisión.",
+   "clave": "prisión",
+   "dicho": "Y la pena de ese artículo es de uno a cuatro años de prisión.",
+   "imagen": "Barrotes negros bajan sobre la página con la etiqueta 1-4 AÑOS."
+  },
+  {
+   "texto": "Entonces, ¿por qué Rubiales no pisó la cárcel?",
+   "clave": "cárcel",
+   "imagen": "Una celda vacía con la puerta abierta; la cámara entra despacio."
+  },
+  {
+   "texto": "Porque el mismo artículo tiene una puerta de salida: su apartado cuatro.",
+   "clave": "puerta",
+   "imagen": "En la pared del libro se abre una puertecita con el número 4."
+  },
+  {
+   "texto": "Si el hecho es de menor entidad, el juez puede cambiar la cárcel por una multa de dieciocho a veinticuatro meses.",
+   "clave": "multa",
+   "imagen": "Los barrotes se derriten en monedas que caen; una etiqueta 18-24 MESES."
+  },
+  {
+   "texto": "El juicio llega en febrero de 2025.",
+   "clave": "juicio",
+   "dicho": "El juicio llega en febrero de dos mil veinticinco.",
+   "capitulo": "La multa por dentro",
+   "imagen": "Una sala de juicio dibujada en silueta, la luz entra por ventanales altos."
+  },
+  {
+   "texto": "Jenni Hermoso declara: «Me estaba besando mi jefe y esto no ocurre, no debe de ocurrir en ningún ámbito social ni laboral».",
+   "clave": "jefe",
+   "imagen": "Un atril con un bocadillo; detrás, en transparencia, una oficina con mesas y ordenadores."
+  },
+  {
+   "texto": "Mi jefe: ella no habla de un amigo eufórico, habla de su jefe.",
+   "clave": "jefe",
+   "imagen": "La palabra JEFE se queda sola; la silueta de una corbata y una placa de despacho."
+  },
+  {
+   "texto": "Y eso te suena, porque tú también tienes uno.",
+   "clave": "uno",
+   "imagen": "La cámara gira hacia una mesa de oficina cualquiera, con una taza y un ordenador: la tuya."
+  },
+  {
+   "texto": "Alexia Putellas cuenta en el juicio que Jenni estaba angustiada y se puso a llorar.",
+   "clave": "llorar",
+   "imagen": "Un vestuario vacío con taquillas; una silueta sentada en el banco con la cabeza baja."
+  },
+  {
+   "texto": "La Fiscalía pedía dos años y medio de cárcel: uno por el beso y uno y medio por coacciones.",
+   "clave": "Fiscalía",
+   "dicho": "La Fiscalía pedía dos años y medio de cárcel: uno por el beso y uno y medio por coacciones.",
+   "imagen": "Dos barras de cárcel se levantan, una de 1 año y otra de 1,5 años."
+  },
+  {
+   "texto": "El 20 de febrero llega la sentencia: culpable de agresión sexual y absuelto de las coacciones.",
+   "clave": "culpable",
+   "dicho": "El veinte de febrero llega la sentencia: culpable de agresión sexual y absuelto de las coacciones.",
+   "imagen": "La barra de las coacciones se borra; sobre la otra cae un sello rojo CULPABLE."
+  },
+  {
+   "texto": "El juez escribe que ese beso tiene «una clara connotación sexual».",
+   "clave": "connotación",
+   "imagen": "Una hoja de sentencia con la frase subrayada en amarillo."
+  },
+  {
+   "texto": "Y que no es la forma normal de saludar a alguien con quien no tienes una relación de afecto.",
+   "clave": "saludar",
+   "imagen": "Dos manos que se estrechan, normales; al lado, las dos manos sujetando una cabeza, tachadas."
+  },
+  {
+   "texto": "Y aquí pesan los besos en la mejilla que dio a las demás jugadoras.",
+   "clave": "mejilla",
+   "imagen": "Vuelve en pequeño la fila de siluetas abrazándose del podio, que cae en un plato de la balanza."
+  },
+  {
+   "texto": "La pena: dieciocho meses de multa, a veinte euros al día.",
+   "clave": "veinte",
+   "imagen": "Un calendario con 18 hojas que pasan; en cada una cae una moneda de 20 €."
+  },
+  {
+   "texto": "En total, 10.800 euros.",
+   "clave": "10.800",
+   "dicho": "En total, diez mil ochocientos euros.",
+   "imagen": "Las monedas caen en un montón y el contador sube hasta 10.800 €."
+  },
+  {
+   "texto": "Es como pagar un menú del día, cada día, durante año y medio.",
+   "clave": "menú",
+   "imagen": "Bandejas de menú del día que se apilan una tras otra hasta perderse de vista."
+  },
+  {
+   "texto": "Además, 3.000 euros para ella, doscientos metros de distancia y un año sin poder comunicarse con ella.",
+   "clave": "distancia",
+   "dicho": "Además, tres mil euros para ella, doscientos metros de distancia y un año sin poder comunicarse con ella.",
+   "imagen": "Un compás dibuja un círculo de 200 m alrededor de una silueta; un móvil con la línea cortada."
+  },
+  {
+   "texto": "Y si no paga, la ley también tiene su cuenta: un día de cárcel por cada dos cuotas.",
+   "clave": "cuotas",
+   "imagen": "Dos monedas se funden y se convierten en una barra de celda."
+  },
+  {
+   "texto": "Serían doscientos setenta días privado de libertad.",
+   "clave": "libertad",
+   "imagen": "Un muro de barrotes se llena raya a raya hasta 270."
+  },
+  {
+   "texto": "En junio de 2025, la Audiencia Nacional lo confirma todo.",
+   "clave": "confirma",
+   "dicho": "En junio de dos mil veinticinco, la Audiencia Nacional lo confirma todo.",
+   "imagen": "Un segundo mazo cae; sello CONFIRMADA sobre la sentencia."
+  },
+  {
+   "texto": "Hasta aquí parece un caso de famosos, pero lo que viene ahora te toca mucho más de cerca.",
+   "clave": "cerca",
+   "imagen": "La sentencia se aleja y se hace pequeña; la cámara gira hacia una calle de noche corriente."
+  },
+  {
+   "texto": "Alcobendas, enero de 2023, una parada de autobús.",
+   "clave": "autobús",
+   "dicho": "Alcobendas, enero de dos mil veintitrés, una parada de autobús.",
+   "capitulo": "Un beso en la mano",
+   "imagen": "Una marquesina de autobús iluminada de noche; una silueta espera sola."
+  },
+  {
+   "texto": "Un hombre coge la mano de una mujer que espera, se la besa y le hace una proposición sexual.",
+   "clave": "mano",
+   "imagen": "Una mano en silueta coge otra mano; un pequeño beso dibujado sobre el dorso."
+  },
+  {
+   "texto": "Ni la boca ni la mejilla: la mano.",
+   "clave": "mano",
+   "imagen": "Primer plano de la mano; la boca y la mejilla aparecen tachadas en los márgenes."
+  },
+  {
+   "texto": "Y este año el Tribunal Supremo ha dicho que eso también es agresión sexual.",
+   "clave": "Supremo",
+   "imagen": "Un mazo dorado cae junto a la marquesina; sello rojo AGRESIÓN SEXUAL."
+  },
+  {
+   "texto": "Su argumento: en cuanto hay un tocamiento, en cualquier parte del cuerpo, ya no es un simple acoso callejero.",
+   "clave": "tocamiento",
+   "imagen": "Una silueta del cuerpo entero se ilumina punto a punto; la etiqueta ACOSO CALLEJERO se cae."
+  },
+  {
+   "texto": "Multa: 1.620 euros.",
+   "clave": "1.620",
+   "dicho": "Multa: mil seiscientos veinte euros.",
+   "imagen": "Un ticket sale de una máquina y marca 1.620 €."
+  },
+  {
+   "texto": "Y hay un caso todavía más duro.",
+   "clave": "duro",
+   "imagen": "La cámara baja por una escalera hacia un pasillo de calabozos."
+  },
+  {
+   "texto": "Un policía besó en la mejilla a una mujer detenida en los calabozos, e intentó besarla en los labios.",
+   "clave": "policía",
+   "imagen": "Una celda; una silueta con gorra de uniforme (sin cara) junto a una silueta sentada."
+  },
+  {
+   "texto": "El Supremo confirmó su condena: un año y nueve meses de prisión.",
+   "clave": "prisión",
+   "imagen": "Un calendario de 21 hojas se cierra con barrotes."
+  },
+  {
+   "texto": "Y escribió una frase que deberías saberte: un beso robado, sin consentimiento expreso o tácito, es agresión sexual.",
+   "clave": "robado",
+   "imagen": "La frase en letras grandes sobre la pared de la celda, como una pintada oficial."
+  },
+  {
+   "texto": "Así que el caso Rubiales no es la excepción, es la regla.",
+   "clave": "regla",
+   "imagen": "Tres fichas en fila: una mano, una mejilla, una boca; las tres con el mismo sello."
+  },
+  {
+   "texto": "En la mano, en la mejilla o en la boca: si no hay un sí, la ley lo llama igual.",
+   "clave": "igual",
+   "imagen": "Las tres fichas se funden en una sola etiqueta: AGRESIÓN SEXUAL."
+  },
+  {
+   "texto": "Y no les pasa solo a los famosos.",
+   "clave": "famosos",
+   "imagen": "Un mapa de España se ilumina por todas partes."
+  },
+  {
+   "texto": "El 12,7 % de las mujeres de dieciséis años o más ha sufrido violencia sexual fuera de la pareja, sin contar las violaciones.",
+   "clave": "12,7",
+   "dicho": "El doce coma siete por ciento de las mujeres de dieciséis años o más ha sufrido violencia sexual fuera de la pareja, sin contar las violaciones.",
+   "imagen": "Una cuadrícula de siluetas de mujeres; una de cada ocho se enciende en naranja."
+  },
+  {
+   "texto": "Son casi 2,7 millones: más que Valencia y Sevilla juntas.",
+   "clave": "millones",
+   "dicho": "Son casi dos coma siete millones: más que Valencia y Sevilla juntas.",
+   "imagen": "Las siluetas encendidas llenan dos ciudades dibujadas, VALENCIA y SEVILLA, y se desbordan."
+  },
+  {
+   "texto": "Y desde 2024 esa encuesta pregunta también por los tocamientos en los labios.",
+   "clave": "labios",
+   "dicho": "Y desde dos mil veinticuatro esa encuesta pregunta también por los tocamientos en los labios.",
+   "imagen": "Un cuestionario oficial; se marca una casilla nueva: LABIOS."
+  },
+  {
+   "texto": "Y ahora vuelve a hoy.",
+   "clave": "hoy",
+   "capitulo": "Hoy, en el Supremo",
+   "imagen": "El calendario avanza a toda velocidad y se para en MARTES 15 DICIEMBRE 2026."
+  },
+  {
+   "texto": "Este martes, la Sala de lo Penal del Supremo delibera el recurso de Rubiales.",
+   "clave": "delibera",
+   "imagen": "La fachada de columnas del Supremo; dentro, una mesa larga con sillas de respaldo alto."
+  },
+  {
+   "texto": "Pide que lo absuelvan: dice que no hubo intención sexual.",
+   "clave": "intención",
+   "imagen": "Una carpeta se abre con la palabra ABSOLUCIÓN."
+  },
+  {
+   "texto": "La Fiscalía y Jenni Hermoso no han recurrido.",
+   "clave": "recurrido",
+   "imagen": "Dos carpetas cerradas con un lazo a un lado de la mesa."
+  },
+  {
+   "texto": "Y su fallo puede marcar la línea para todos: cuándo un beso fugaz en una celebración es delito y cuándo es solo una incorrección social.",
+   "clave": "línea",
+   "imagen": "Vuelve la línea amarilla del principio, ahora sobre el suelo de la sala: a un lado DELITO, al otro INCORRECCIÓN SOCIAL."
+  },
+  {
+   "texto": "Esa línea es la misma que pisarás en la próxima boda.",
+   "clave": "boda",
+   "imagen": "La línea amarilla sale de la sala y cruza una pista de baile de boda con guirnaldas."
+  },
+  {
+   "texto": "Mientras tanto, Rubiales ya puede volver: su inhabilitación acabó el 17 de noviembre.",
+   "clave": "volver",
+   "dicho": "Mientras tanto, Rubiales ya puede volver: su inhabilitación acabó el diecisiete de noviembre.",
+   "imagen": "El candado del balón se abre y cae."
+  },
+  {
+   "texto": "Se dice «absolutamente convencido» de que el tribunal le dará la razón.",
+   "clave": "convencido",
+   "imagen": "Un micrófono; la cita en un bocadillo que se infla."
+  },
+  {
+   "texto": "Y busca firmas para una moción de censura contra el presidente de la Federación, Rafael Louzán.",
+   "clave": "firmas",
+   "imagen": "La hoja de firmas del principio vuelve sobre el sillón de PRESIDENTE; un bolígrafo empieza a firmar."
+  },
+  {
+   "texto": "Solo para empezar necesita 47 o 48 firmas: un tercio de 142.",
+   "clave": "firmas",
+   "dicho": "Solo para empezar necesita cuarenta y siete o cuarenta y ocho firmas: un tercio de ciento cuarenta y dos.",
+   "imagen": "Un contador de firmas sube y una barra marca un tercio de 142 asientos dibujados."
+  },
+  {
+   "texto": "Y mañana hay asamblea en la Federación.",
+   "clave": "mañana",
+   "imagen": "Una sala de asamblea con sillas vacías y un reloj que avanza."
+  },
+  {
+   "texto": "Ahora, la duda que seguramente tienes, porque es seria.",
+   "clave": "duda",
+   "capitulo": "¿Cárcel o multa?",
+   "imagen": "Un interrogante gigante cae en el centro de la balanza."
+  },
+  {
+   "texto": "La defensa dice que sin intención sexual no hay delito, y que el Supremo ya marcó esa línea con otros besos.",
+   "clave": "intención",
+   "imagen": "Un plato de la balanza se llena de papeles con la palabra INTENCIÓN."
+  },
+  {
+   "texto": "Y no está sola: en el caso de la mano, dos magistrados del propio Supremo votaron en contra.",
+   "clave": "magistrados",
+   "imagen": "Dos sillas de respaldo alto se giran hacia el otro lado de la mesa."
+  },
+  {
+   "texto": "No veían nada sexual en ese beso: para ellos era acoso callejero.",
+   "clave": "callejero",
+   "imagen": "La etiqueta ACOSO CALLEJERO vuelve a colgarse de la marquesina."
+  },
+  {
+   "texto": "Y luego está la comparación que más indigna: cárcel para el policía por un beso en la mejilla, y multa para Rubiales por uno en la boca.",
+   "clave": "indigna",
+   "imagen": "Balanza descompensada: en un plato, barrotes; en el otro, unas monedas."
+  },
+  {
+   "texto": "La diferencia tiene nombre: prevalimiento.",
+   "clave": "prevalimiento",
+   "imagen": "La palabra PREVALIMIENTO cae en letras enormes entre los dos platos."
+  },
+  {
+   "texto": "El policía tenía a esa mujer detenida bajo su custodia, y eso agrava la pena.",
+   "clave": "agrava",
+   "imagen": "Unas llaves de calabozo cuelgan del cinturón de la silueta de uniforme; el plato de los barrotes baja más."
+  },
+  {
+   "texto": "Y esos 10.800 euros, que a tantos les parecen poco, salen del mínimo: dieciocho meses, de una horquilla de dieciocho a veinticuatro.",
+   "clave": "mínimo",
+   "dicho": "Y esos diez mil ochocientos euros, que a tantos les parecen poco, salen del mínimo: dieciocho meses, de una horquilla de dieciocho a veinticuatro.",
+   "imagen": "Una regla de 18 a 24 meses; la flecha clavada en el 18."
+  },
+  {
+   "texto": "La cuota diaria puede ir de dos a cuatrocientos euros, y el juez la fija según lo que gana el condenado.",
+   "clave": "cuota",
+   "imagen": "Un dial de 2 a 400 € con la aguja en 20."
+  },
+  {
+   "texto": "Por eso unos lo ven excesivo y otros, ridículo.",
+   "clave": "ridículo",
+   "imagen": "La balanza oscila de un lado a otro sin pararse."
+  },
+  {
+   "texto": "Pero hay un dato que no se discute: de las mujeres que lo sufren, solo cuatro de cada cien dicen que se denunció.",
+   "clave": "cuatro",
+   "imagen": "Cien siluetas en cuadrícula; solo cuatro se encienden en amarillo."
+  },
+  {
+   "texto": "Así que, si te pasa a ti, a tu hermana o a tu amiga, esto es lo que puedes hacer hoy.",
+   "clave": "hoy",
+   "capitulo": "Qué haces tú",
+   "imagen": "Una mano sujeta un móvil; la pantalla se enciende."
+  },
+  {
+   "texto": "Tienes cinco años para denunciarlo desde el día en que pasó: si fuera hoy, hasta 2031.",
+   "clave": "cinco",
+   "dicho": "Tienes cinco años para denunciarlo desde el día en que pasó: si fuera hoy, hasta dos mil treinta y uno.",
+   "solucion": true,
+   "imagen": "Un calendario pasa cinco hojas grandes, de 2026 a 2031."
+  },
+  {
+   "texto": "Busca testigos y guarda el vídeo si lo hay: el caso Rubiales se sostuvo con sus compañeras y con un directo.",
+   "clave": "testigos",
+   "solucion": true,
+   "imagen": "Un móvil grabando con el punto rojo; detrás, siluetas de testigos levantan la mano."
+  },
+  {
+   "texto": "Si no sabes qué hacer, llama al 016 aunque no quieras denunciar: te orientan gratis, las veinticuatro horas, y no deja rastro en la factura.",
+   "clave": "016",
+   "dicho": "Si no sabes qué hacer, llama al cero dieciséis aunque no quieras denunciar: te orientan gratis, las veinticuatro horas, y no deja rastro en la factura.",
+   "solucion": true,
+   "imagen": "Un móvil marca 016; al lado, una factura con la línea en blanco."
+  },
+  {
+   "texto": "También atiende la violencia sexual fuera de la pareja, y por WhatsApp, en el 600 000 016.",
+   "clave": "WhatsApp",
+   "dicho": "También atiende la violencia sexual fuera de la pareja, y por WhatsApp, en el seiscientos, cero cero cero, cero dieciséis.",
+   "solucion": true,
+   "imagen": "Un chat de WhatsApp dibujado con el número 600 000 016 arriba."
+  },
+  {
+   "texto": "Y si el que se acerca eres tú, la regla es una: si no tienes claro el sí, es no.",
+   "clave": "no",
+   "solucion": true,
+   "imagen": "El semáforo del artículo: en rojo; solo pasa a verde cuando aparece un SÍ claro."
+  },
+  {
+   "texto": "Decida lo que decida hoy el Supremo, la regla ya está escrita.",
+   "clave": "escrita",
+   "capitulo": "El mismo nombre",
+   "imagen": "El libro del Código Penal se cierra de golpe; el confeti dorado empieza a caer otra vez."
+  },
+  {
+   "texto": "Un beso sin un sí no es un pico: es agresión sexual.",
+   "clave": "agresión",
+   "imagen": "El sello rojo AGRESIÓN SEXUAL cae sobre la línea amarilla."
+  },
+  {
+   "texto": "Y bajo el confeti, en tu boda o en tu oficina, ya sabes cómo se llama tu pico robado.",
+   "clave": "robado",
+   "imagen": "La cámara sube al estadio de noche: confeti dorado y dos manos en silueta sujetando una cabeza, el mismo plano del principio."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Tu pico robado es agresión sexual.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "6 palabras (~2 s). De tú desde la 1.ª palabra; «Tu pico robado» vale para el que lo da y para la que lo recibe. Tesis entera."
+   },
+   {
+    "texto": "Agresión sexual: eso es tu pico robado.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.5,
+    "nota": "El del guion. Choca igual, pero la 1.ª palabra no es de tú y la 3.ª («eso») es floja; con el orden invertido se entiende medio segundo más tarde."
+   },
+   {
+    "texto": "Tu pico robado ya es agresión sexual.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "Cierto («en la actualidad», CGPJ), pero el «ya» choca con la segunda frase («hoy el Supremo...»): parece que el fallo ya ha salido."
+   },
+   {
+    "texto": "Besas sin permiso: eso es agresión sexual.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 3
+    },
+    "media": 3.67,
+    "nota": "Acusa al espectador: la mitad se pone a la defensiva. No nombra el pico ni el caso, y encaja peor con las manos del plano."
+   },
+   {
+    "texto": "Tu jefe te besa: agresión sexual.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 2
+    },
+    "media": 3.5,
+    "nota": "Concreto y con la frase de Hermoso («mi jefe»), pero reduce la tesis a la oficina y no casa con el estadio."
+   },
+   {
+    "texto": "Te mintieron: tu pico robado es delito.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "Acusa a alguien sin decir a quién; «delito» es más flojo y menos exacto que «agresión sexual»."
+   },
+   {
+    "texto": "Tu pico robado puede acabar en cárcel.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.0,
+    "nota": "Engancha, pero lo habitual es la multa (178.4) y el policía tuvo agravante: promete más de lo que el vídeo sostiene."
+   },
+   {
+    "texto": "Tu beso en la mano: agresión sexual.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 1
+    },
+    "media": 3.67,
+    "nota": "Es el dato ★ del Supremo 2026, pero en el segundo 0 nadie sabe de qué mano se habla y no casa con el estadio. Mejor como re-gancho del capítulo 6."
+   },
+   {
+    "texto": "Tu pico robado cuesta 10.800 euros.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "Falso para ti: la cuota depende de lo que gana cada uno (2-400 €/día). Descartado porque la cifra engaña."
+   },
+   {
+    "texto": "Tu piquito en la boda: agresión sexual.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 2
+    },
+    "media": 3.67,
+    "nota": "Lleva la tesis a tu vida, pero choca con la imagen del estadio y pierde el gancho de la noticia."
+   },
+   {
+    "texto": "Te roban un beso: agresión sexual.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "nota": "Descartado por REGLAS §2: un artículo («un») entre las tres primeras palabras; además solo habla de la víctima."
+   },
+   {
+    "texto": "¿Sabías que un pico es delito?",
+    "puntos": {
+     "parar_dedo": 1,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 3,
+     "concrecion": 2,
+     "promesa": 2,
+     "encaje_imagen": 2
+    },
+    "media": 2.17,
+    "nota": "Descartado por REGLAS §2: «¿Sabías que…?» y no es de tú."
+   }
+  ],
+  "elegido": "Tu pico robado es agresión sexual.",
+  "motivo": "Gana al del guion por las tres primeras palabras: «Tu pico robado» es de tú desde la primera sílaba, nombra el objeto (el pico) y la culpa (robado), y vale para quien lo da y para quien lo sufre. Lleva la tesis entera en 6 palabras (~2 s), choca de frente con la creencia («solo un pico») usando la palabra de Rubiales y casa palabra a palabra con la imagen: las manos que agarran son «tu pico robado» y el confeti que se vuelve rojo es «agresión sexual». Va sin el «ya» para que no parezca que el Supremo ya ha fallado, y es literal del art. 178 y del Supremo («un beso robado… integra una agresión sexual», CGPJ).",
+  "composiciones": [
+   {
+    "f0": "Contraluz muy cerca: una cabeza de espaldas con coleta (silueta negra) llena el tercio de arriba; dos manos enormes entran ya en movimiento por los lados; detrás, un foco de estadio cegador y confeti dorado.",
+    "s0_1": "Las manos se cierran sobre la cabeza y tiran de ella (un tirón seco, los dedos aprietan) mientras suena «Tu pico robado».",
+    "s1_3": "En «agresión sexual» el confeti se congela en el aire y se vuelve rojo en una onda que sale de las manos; la cámara se aleja despacio y baja: aparecen la medalla, el podio y el césped, donde empieza a dibujarse la línea amarilla de la segunda frase.",
+    "puntos": {
+     "sin_sonido_1s": 5,
+     "reaccion": 5,
+     "un_solo_foco": 5,
+     "contraste_color": 5,
+     "encaje_frase": 5,
+     "lleva_al_plano": 5
+    },
+    "media": 5.0,
+    "nota": "ELEGIDA."
+   },
+   {
+    "f0": "Plano general del estadio de noche con confeti; en el centro, pequeñas, dos manos en silueta sujetan una cabeza.",
+    "s0_1": "Cae un sello rojo con AGRESIÓN SEXUAL y golpea en el centro.",
+    "s1_3": "La cámara baja con el confeti hasta el césped y la línea amarilla.",
+    "puntos": {
+     "sin_sonido_1s": 3,
+     "reaccion": 3,
+     "un_solo_foco": 2,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_plano": 4
+    },
+    "media": 3.33,
+    "nota": "La del guion: lo importante queda pequeño en un fondo enorme, y el sello cae justo en la franja del subtítulo y repite su texto (el texto se vuelve protagonista)."
+   },
+   {
+    "f0": "Vista cenital del césped de noche: una línea amarilla lo cruza; dos siluetas se acercan desde lados opuestos.",
+    "s0_1": "Una silueta cruza la línea y agarra la cabeza de la otra; la línea se pone roja al pisarla.",
+    "s1_3": "La cámara sube en grúa hasta ver el estadio entero con confeti.",
+    "puntos": {
+     "sin_sonido_1s": 3,
+     "reaccion": 3,
+     "un_solo_foco": 4,
+     "contraste_color": 4,
+     "encaje_frase": 3,
+     "lleva_al_plano": 5
+    },
+    "media": 3.67,
+    "nota": "Muy limpia para la segunda frase, pero desde arriba el beso no se reconoce en 1 s: «tu pico robado» no se ve."
+   },
+   {
+    "f0": "Una medalla de oro enorme se balancea en primer plano con la cinta roja y amarilla; en su reflejo, la silueta del beso.",
+    "s0_1": "La medalla gira y el reflejo crece hasta llenar el oro.",
+    "s1_3": "La cámara atraviesa la medalla y sale al estadio.",
+    "puntos": {
+     "sin_sonido_1s": 2,
+     "reaccion": 3,
+     "un_solo_foco": 3,
+     "contraste_color": 4,
+     "encaje_frase": 3,
+     "lleva_al_plano": 4
+    },
+    "media": 3.17,
+    "nota": "Bonita pero lenta: el beso solo se ve en un reflejo pequeño y el ojo se queda en la medalla."
+   }
+  ],
+  "composicion": "F0 (1920×1080): fondo de estadio de noche desenfocado, degradado de #0A0F2C (abajo) a #1B1F5E (arriba), con un foco cegador centrado en (960,170) (halo #FFF4C2→#FFB000→transparente, radio 560). Cabeza de espaldas con coleta en silueta #07080F, centro (960,300), unos 300 px de alto (y 150-450), con borde de luz cálida #FFB347 de 3 px. Dos manos en silueta #07080F con el mismo borde entran ya en movimiento por los lados (en el fotograma 0 van a mitad de camino: la izquierda en x≈560, la derecha en x≈1360, a la altura de y 230-400); del cuerpo del que besa no se ve nada, lo tapa la cabeza. Abajo, bajo la franja del subtítulo (y 480-600, libre), los hombros de ella en silueta (y 640-1080) con la cinta de la medalla en rojo #C60B1E y amarillo #FFC400 y el disco dorado #FFC83D en (960,860). Confeti dorado #FFC83D, rojo y amarillo cayendo en tres capas (la de delante, grande y desenfocada).\n0-1 s: las manos llegan y se cierran sobre la cabeza a los 0,45 s (tirón seco: la cabeza da un pequeño salto de 12 px y se inclina 6° hacia delante; los dedos aprietan y se hunden 8 px), con un golpe sordo suave; la voz dice «Tu pico robado». El confeti sigue cayendo y la cámara empuja muy despacio (escala 1,00→1,04).\n1-3 s: en «agresión sexual» (≈1,2 s) el confeti se para en el aire y cada trozo pasa de dorado a rojo #FF2D55 en una onda que sale de las manos hacia los bordes en 0,5 s (el halo del foco se enfría a #FF6A88); desde 1,8 s la cámara se aleja y baja suave (escala 1,04→0,85, y +120 px), sin corte: entran el borde del podio y el césped verde oscuro #0E3B2A, donde a 2,7 s empieza a dibujarse de izquierda a derecha la línea amarilla #F8EC50 de la segunda frase. El plano sigue continuo hasta el segundo 20.",
+  "motivo_composicion": "Es la única que enseña el pico robado en el fotograma 0, y lo hace físico (las manos aprietan, la cabeza da un tirón) sin una sola letra en pantalla: el subtítulo es el único texto y cae en una franja libre (y 480-600) entre la cabeza y la medalla. El confeti que se congela y se vuelve rojo cuenta «agresión sexual» sin repetir el texto, con alto contraste sobre azul noche, y la cámara que se aleja lleva sin corte a la línea amarilla de la segunda frase. La del guion deja lo importante pequeño y pone el sello encima del subtítulo; la cenital no se reconoce en 1 s; la de la medalla es lenta.",
+  "titulos": [
+   {
+    "texto": "Tu pico robado es agresión sexual: el caso Rubiales",
+    "caracteres": 51,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 5,
+     "tension": 5,
+     "verdad": 5,
+     "busqueda": 5,
+     "encaje_gancho": 5
+    },
+    "media": 5.0,
+    "nota": "ELEGIDO: es el gancho palabra a palabra, de tú, con el nombre que se busca hoy; y no caduca cuando salga el fallo."
+   },
+   {
+    "texto": "No es un pico: es agresión sexual. El caso Rubiales",
+    "caracteres": 51,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 5,
+     "tension": 5,
+     "verdad": 5,
+     "busqueda": 5,
+     "encaje_gancho": 4
+    },
+    "media": 4.67
+   },
+   {
+    "texto": "Rubiales y el beso: por qué un pico es agresión sexual",
+    "caracteres": 54,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 5,
+     "tension": 4,
+     "verdad": 5,
+     "busqueda": 5,
+     "encaje_gancho": 4
+    },
+    "media": 4.5
+   },
+   {
+    "texto": "El Supremo decide hoy: ¿un beso robado es delito?",
+    "caracteres": 49,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tension": 4,
+     "verdad": 4,
+     "busqueda": 4,
+     "encaje_gancho": 3
+    },
+    "media": 3.83,
+    "nota": "Caduca en cuanto salga el fallo."
+   },
+   {
+    "texto": "¿Cárcel por un beso? Lo que el Supremo decide hoy",
+    "caracteres": 49,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tension": 4,
+     "verdad": 3,
+     "busqueda": 3,
+     "encaje_gancho": 3
+    },
+    "media": 3.5,
+    "nota": "Promete cárcel y caduca."
+   },
+   {
+    "texto": "Besar la mano a una desconocida ya es agresión sexual",
+    "caracteres": 53,
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad": 4,
+     "tension": 5,
+     "verdad": 5,
+     "busqueda": 3,
+     "encaje_gancho": 2
+    },
+    "media": 4.0,
+    "nota": "Es el dato ★, pero no se cumple hasta el capítulo 6, no en los primeros 30 s."
+   },
+   {
+    "texto": "Rubiales pagó 10.800 €. ¿Y si el pico lo robas tú?",
+    "caracteres": 50,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tension": 4,
+     "verdad": 4,
+     "busqueda": 4,
+     "encaje_gancho": 3
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "Un beso sin un sí es agresión sexual (caso Rubiales)",
+    "caracteres": 52,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad": 5,
+     "tension": 4,
+     "verdad": 5,
+     "busqueda": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.17
+   },
+   {
+    "texto": "Rubiales, el beso y la ley que también te afecta a ti",
+    "caracteres": 53,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad": 4,
+     "tension": 3,
+     "verdad": 5,
+     "busqueda": 4,
+     "encaje_gancho": 3
+    },
+    "media": 3.67
+   },
+   {
+    "texto": "Por qué un pico te puede costar una condena",
+    "caracteres": 43,
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad": 4,
+     "tension": 4,
+     "verdad": 4,
+     "busqueda": 3,
+     "encaje_gancho": 4
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "El beso de Rubiales llega al Supremo: ¿dónde está la línea?",
+    "caracteres": 59,
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad": 4,
+     "tension": 4,
+     "verdad": 5,
+     "busqueda": 5,
+     "encaje_gancho": 4
+    },
+    "media": 4.17
+   }
+  ],
+  "titulo": "Tu pico robado es agresión sexual: el caso Rubiales",
+  "miniaturas": [
+   {
+    "descripcion": "Contraluz: dos manos enormes en silueta agarran una cabeza de espaldas con coleta, bajo un foco de estadio y confeti que pasa de dorado a rojo; abajo asoma la cinta de la medalla de España; el texto, a la izquierda.",
+    "texto": "¿SOLO UN PICO?",
+    "puntos": {
+     "parar_dedo": 5,
+     "emocion_movil": 4,
+     "gesto_congruente": 5,
+     "claridad": 5
+    },
+    "media": 4.75
+   },
+   {
+    "descripcion": "Una marca de pintalabios roja enorme en el centro y unas esposas plateadas que se cierran alrededor; al lado, la cifra.",
+    "texto": "10.800 €",
+    "puntos": {
+     "parar_dedo": 4,
+     "emocion_movil": 3,
+     "gesto_congruente": 3,
+     "claridad": 4
+    },
+    "media": 3.5
+   },
+   {
+    "descripcion": "Balanza dorada descompensada: en un plato, un beso (labios rojos); en el otro, barrotes de cárcel que pesan más; fondo azul noche.",
+    "texto": "¿CÁRCEL O MULTA?",
+    "puntos": {
+     "parar_dedo": 3,
+     "emocion_movil": 3,
+     "gesto_congruente": 3,
+     "claridad": 3
+    },
+    "media": 3.0
+   },
+   {
+    "descripcion": "Las mismas manos sujetando la cabeza a contraluz, con un sello rojo enorme encima; sin cifra.",
+    "texto": "DELITO",
+    "puntos": {
+     "parar_dedo": 4,
+     "emocion_movil": 4,
+     "gesto_congruente": 4,
+     "claridad": 4
+    },
+    "media": 4.0
+   }
+  ],
+  "miniatura": "1280×720. Fondo: estadio de noche, degradado de #0A0F2C (abajo) a #1B1F5E (arriba), con un foco cegador arriba a la derecha en (900,90) (halo #FFF4C2→#FFB000). Derecha (x 560-1240): la cabeza de espaldas con coleta en silueta #07080F, unos 430 px de alto (y 120-550), con borde de luz #FFB347; dos manos enormes en silueta #07080F la agarran por los lados, con los dedos abiertos y apretando (el gesto: agarrar sin permiso) y el mismo borde cálido; abajo asoman los hombros y la cinta de la medalla, roja #C60B1E y amarilla #FFC400, con el disco dorado #FFC83D. Confeti por toda la imagen: dorado #FFC83D arriba, que se vuelve rojo #FF2D55 cerca de las manos (lo que cuenta el vídeo). Izquierda (x 50-560): «¿SOLO UN PICO?» en dos líneas («¿SOLO UN» / «PICO?»), letra gruesa condensada en amarillo fosforito #F8EC50, de unos 150 px de alto, con trazo negro #000000 de 10 px y sombra negra; «PICO?» un poco más grande. Nada más escrito y sin caras."
+ }
+}
