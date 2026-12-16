@@ -1,0 +1,145 @@
+{
+  "titulo": "Cola de suerte (explicado) 🍀",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que en Doña Manolita toca más: que si haces la cola de horas, tu décimo tiene más suerte que el del estanco de tu barrio.",
+  "hueco": "El número que jugaba la propia Doña Manolita, el 15.329, nunca ganó el Gordo (El Español 15/12/2026, Esdiario). Saldrán los «pues a mí me tocó allí» y los que cuentan Gordos (76, 77, 78 u 81 según el medio).",
+  "primera_imagen": "Composición B del supervisor. Fotograma 0: el muñeco amarillo grande con halo (y≈1100-1650) tiritando, de pie en la cola; encima de la cabeza un reloj de línea fina (y≈650-800) que ya corre; detrás asoman 3-4 muñecos grises de espaldas. 0-1 s: golpea el suelo con el pie y le sale vaho en líneas blancas; el reloj va de 0:00 a 1:30. 1-3 s: la cámara retrocede y sube suave y aparece la cola interminable en diagonal hasta una puerta con luz; el reloj llega a 3:00.",
+  "solucion": "Compra el mismo décimo en la administración de tu barrio o en la web oficial de Loterías: cuesta lo mismo y tiene la misma suerte, 1 entre 100.000, sin horas de cola.",
+  "solucion_fuente": "Vozpópuli (06/12/2026: «la misma que en cualquier otra administración: una entre 100.000»), Emesa-M30 (cualquier administración vende los mismos números al mismo precio y con las mismas probabilidades; también la web oficial) y Axiomma («A tu décimo, 1 entre 100.000»).",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15,
+    "velocidad": 1.06
+  },
+  "frases": [
+    {
+      "texto": "Tres horas helándote para la misma suerte.",
+      "clave": "suerte",
+      "hook": true
+    },
+    {
+      "texto": "Sí, en Doña Manolita toca casi cada año. Pero el truco no está en tu décimo.",
+      "clave": "truco"
+    },
+    {
+      "texto": "Cada décimo tiene una entre cien mil, lo compres en Madrid o en tu barrio.",
+      "clave": "cien"
+    },
+    {
+      "texto": "El truco está en otra cosa: Doña Manolita vende casi tres millones de décimos.",
+      "clave": "millones"
+    },
+    {
+      "texto": "Una administración normal, treinta y ocho mil.",
+      "clave": "treinta"
+    },
+    {
+      "texto": "Es como una rifa: si compras setenta papeletas, te toca más. Pero cada papeleta tiene la misma suerte.",
+      "clave": "rifa"
+    },
+    {
+      "texto": "Y la cola es el anuncio. Nadie entra en un restaurante vacío.",
+      "clave": "restaurante"
+    },
+    {
+      "texto": "Cada diciembre la tele graba la cola: más fama, más ventas, más premios. Y vuelta a empezar.",
+      "clave": "fama"
+    },
+    {
+      "texto": "Lo mejor: el número que jugaba la propia Doña Manolita, el quince mil trescientos veintinueve, nunca ganó el Gordo.",
+      "clave": "nunca"
+    },
+    {
+      "texto": "Cómpralo en la administración de tu barrio o en la web de Loterías: misma suerte, cero horas de cola.",
+      "clave": "barrio",
+      "solucion": true
+    },
+    {
+      "texto": "No es que allí toque más: es que allí compra todo el mundo. Y tus tres horas de cola son su anuncio.",
+      "clave": "anuncio"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Tres horas congelándote: tu décimo no toca más.",
+        "media": 4.83
+      },
+      {
+        "texto": "Sal de esa cola: tu décimo no cambia.",
+        "media": 4.17
+      },
+      {
+        "texto": "Tus tres horas de cola no compran suerte.",
+        "media": 4.17
+      },
+      {
+        "texto": "Tres horas de cola y tu décimo, igual.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tu décimo de Doña Manolita no toca más.",
+        "media": 3.67
+      },
+      {
+        "texto": "Te han vendido la cola como suerte.",
+        "media": 3.5
+      },
+      {
+        "texto": "Tres horas de cola para la misma suerte.",
+        "media": 0,
+        "descartado": "sin tú"
+      },
+      {
+        "texto": "Ni a Doña Manolita le tocó su número.",
+        "media": 0,
+        "descartado": "no habla del espectador"
+      },
+      {
+        "texto": "¿Sabías que en Doña Manolita no toca más?",
+        "media": 0,
+        "descartado": "¿Sabías que…? prohibido"
+      },
+      {
+        "texto": "Esa cola no te da suerte: te usa de anuncio.",
+        "media": 0,
+        "descartado": "más de 3 s"
+      },
+      {
+        "texto": "Esa cola eres tú haciendo su anuncio.",
+        "media": 0,
+        "descartado": "sin la tesis entera"
+      },
+      {
+        "texto": "Cien mil a uno, con o sin tu cola.",
+        "media": 0,
+        "descartado": "no se entiende en 1 s"
+      }
+    ],
+    "elegido": "Tres horas helándote para la misma suerte.",
+    "motivo": "7 palabras (~2,5 s), abre con cifra y dolor físico, tesis entera y de tú, choca con «allí toca más» y es la primera imagen (frío, pie que golpea, reloj 0:00→3:00).",
+    "composiciones": [
+      {
+        "texto": "B: muñeco amarillo grande tiritando, reloj fino sobre la cabeza 0:00→3:00, pie y vaho; la cámara retrocede y sube revelando la cola hasta la puerta con luz",
+        "media": 5.0
+      },
+      {
+        "texto": "A: diagonal completa con amarillo abajo, reloj arriba, cámara sube por la cola",
+        "media": 3.83
+      },
+      {
+        "texto": "D: reloj grande como ancla con el muñeco debajo",
+        "media": 3.33
+      },
+      {
+        "texto": "C: cola cenital en zigzag con amarillo al final",
+        "media": 3.0
+      }
+    ],
+    "composicion": "B",
+    "motivo_composicion": "Foco único en «tú, congelado», legible en 1 s, el amarillo fuera de la franja del subtítulo; el retroceso revela la cola y lleva a la frase 2 sin corte.",
+    "nota": "Paso 2 (tras el render): el subtítulo partía «TU DÉCIMO NO / TOCA MÁS» y sin sonido decía lo contrario; se cambia a «Tres horas helándote para la misma suerte» (mismo sentido; bloques TRES HORAS HELÁNDOTE / PARA LA MISMA / SUERTE), y el plano del gancho se acerca con vaho, temblor y el décimo en la mano."
+  }
+}
