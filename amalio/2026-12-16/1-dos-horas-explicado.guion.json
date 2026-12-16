@@ -1,0 +1,53 @@
+{
+  "titulo": "Dos horas (explicado) ⏰",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que si no sueltas el móvil es falta de fuerza de voluntad: culpa tuya.",
+  "hueco": "«Dos horas al día» lo venden como límite y son treinta días enteros al año (2 h × 365 = 730 h): unos dirán que es muchísimo, otros que su hijo está cinco.",
+  "primera_imagen": "f0: muñeco gris metálico grande abajo en el centro (y 1150-1750) mirando un móvil con la pantalla AMARILLA; del móvil sale un hilo amarillo enrollado a su muñeca que sube fuera del cuadro / 0-1 s: baja el brazo para dejar el móvil, el hilo se tensa y se lo devuelve de golpe a la cara / 1-3 s: la cámara se aleja despacio sin perderlo, el hilo sube hasta arriba (y 250-550) y acaba en un contador amarillo «+1 anuncio» que suma con cada tirón, con el rótulo gris «META · INGRESOS».",
+  "solucion": "Ponte tú el límite: iPhone, Ajustes > Tiempo de uso > Límites de apps; Android, Ajustes > Bienestar digital > Temporizadores de apps: una hora para Instagram.",
+  "solucion_fuente": "Ayuda de Android de Google (Bienestar digital, temporizadores de apps: https://support.google.com/android/answer/9346420); Common Sense Media (herramientas de Apple y Google para usar menos el móvil); CNET vía AOL (iPhone: Tiempo de uso > Límites de apps).",
+  "frases": [
+    { "texto": "Tu móvil te ata: cada minuto, Meta cobra.", "clave": "cobra", "hook": true },
+    { "texto": "Sí, lo sueltas cuando quieres... pero Meta ha aceptado pagar más de mil millones en Texas.", "clave": "millones" },
+    { "texto": "Texas la acusaba de esconder trucos para que estés más rato mirando.", "clave": "trucos" },
+    { "texto": "Y ahora, a los chavales de Texas, Instagram se les apaga a las dos horas al día.", "clave": "apaga" },
+    { "texto": "Y de doce de la noche a seis de la mañana, cerrado. Solo funcionan los mensajes.", "clave": "cerrado" },
+    { "texto": "¿Por qué no venía así de serie? Piensa cómo gana dinero: cada minuto que miras, un anuncio más.", "clave": "anuncio" },
+    { "texto": "De cada cien dólares que entran en Meta, casi noventa y ocho son de anuncios.", "clave": "noventa" },
+    { "texto": "Es como un casino: sin relojes ni ventanas, no sabes cuánto llevas.", "clave": "casino" },
+    { "texto": "Y ojo: dos horas al día son treinta días enteros al año.", "clave": "treinta" },
+    { "texto": "Meta dice que no ha hecho nada malo.", "clave": "malo" },
+    { "texto": "Y a ti, fuera de Texas, nadie te pone ese límite.", "clave": "nadie" },
+    { "texto": "Póntelo tú: en Ajustes, Tiempo de uso o Bienestar digital, ponle a Instagram un temporizador de una hora.", "clave": "temporizador", "solucion": true },
+    { "texto": "No es que te falte fuerza de voluntad: es que tu móvil te ata.", "clave": "ata" }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      { "texto": "Tu móvil te ata: cada minuto, Meta cobra.", "media": 4.8 },
+      { "texto": "Tu pulgar no falla: cada minuto, Meta cobra.", "media": 4.2 },
+      { "texto": "Tu móvil te ata: cada minuto, un anuncio más.", "media": 4.2 },
+      { "texto": "Suelta el móvil… ¿no puedes? No es culpa tuya.", "media": 4.0 },
+      { "texto": "Tu móvil no te suelta: lo han diseñado así.", "media": 3.8 },
+      { "texto": "Tu voluntad no falla: tu minuto vale dinero.", "media": 3.7 },
+      { "texto": "Tus ojos en Instagram son su sueldo.", "media": 3.5 },
+      { "texto": "Tu fuerza de voluntad contra mil millones.", "media": 3.5 },
+      { "texto": "No es tu voluntad: es su negocio.", "descartado": "3 primeras palabras flojas" },
+      { "texto": "Te han mentido: no es falta de voluntad.", "descartado": "acusa de engaño; Meta lo niega" },
+      { "texto": "Treinta días al año mirando Instagram, tú.", "descartado": "no empieza de tú; cifra del hueco" },
+      { "texto": "Texas obliga a Meta a cortar Instagram.", "descartado": "tono de noticia, no habla de tú" },
+      { "texto": "¿Sabías que Instagram tiene un límite escondido?", "descartado": "arranque prohibido" },
+      { "texto": "Te cortan Instagram a las dos horas.", "descartado": "inexacto: solo chavales de Texas" }
+    ],
+    "elegido": "Tu móvil te ata: cada minuto, Meta cobra.",
+    "motivo": "8 palabras, tesis entera (te tiene atado y es su negocio, no tu debilidad), encaja palabra a palabra con el hilo que ata la muñeca y habla del negocio (un hecho) sin acusar.",
+    "composiciones": [
+      { "resumen": "El tirón del hilo: muñeco con móvil amarillo atado por un hilo que se tensa y le devuelve el móvil a la cara; la cámara se aleja y el hilo acaba en un contador «+1 anuncio»", "media": 4.7 },
+      { "resumen": "Marioneta: el móvil como cruceta arriba moviendo el pulgar del muñeco", "media": 3.8 },
+      { "resumen": "Muñeco atado y reloj de pared que se borra", "media": 3.5 }
+    ],
+    "composicion": "f0: muñeco gris metálico grande abajo en el centro mirando un móvil con la pantalla AMARILLA; un hilo amarillo enrollado a su muñeca sube fuera del cuadro / 0-1 s: baja el brazo para dejar el móvil, el hilo se tensa y se lo devuelve de golpe a la cara / 1-3 s: la cámara se aleja sin corte, el hilo sube hasta un contador amarillo «+1 anuncio» con el rótulo «META · INGRESOS».",
+    "motivo_composicion": "Única con reacción física en el primer medio segundo (el tirón), un solo foco, nada bajo el subtítulo, y se ve lo que se dice: «te ata» y luego «Meta cobra»."
+  }
+}
