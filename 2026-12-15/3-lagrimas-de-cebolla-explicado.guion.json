@@ -1,0 +1,180 @@
+{
+  "titulo": "Cebolla en los ojos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "Lloras porque el gas de la cebolla se vuelve ácido en tus ojos, y lo único que te salva es meterla en la nevera antes de cortarla.",
+  "hueco": "La nevera: todo el mundo la recomienda, pero en el estudio de Cornell (PNAS 2025) las cebollas enfriadas a 1 °C escupieron más gotas que las del tiempo (arXiv 2505.06016, sección III; Physics World 10-10-2025).",
+  "primera_imagen": "fotograma 0: fondo azul noche desenfocado; abajo (y 1150-1850, todo el ancho) una cebolla morada enorme y saturada con el filo plateado del cuchillo ya hundido un tercio; arriba (y 150-650) un ojo abierto mirando hacia abajo / 0-1 s: la hoja baja y la piel revienta: un abanico de cientos de gotas cian-blanco brillantes sale en ráfagas hacia arriba / 1-3 s: la cámara sube suave (tilt, sin zoom) siguiendo las gotas hasta el ojo; impactan, el blanco del ojo se enrojece y asoma la primera lágrima",
+  "solucion": "Afila el cuchillo y corta despacio, junto a la campana encendida o una ventana, para que salgan menos gotas, más lentas, y el aire se lleve las que salgan.",
+  "solucion_fuente": "Wu, Hooshanginejad, Jung et al., PNAS 2025 (arXiv 2505.06016) y nota de prensa de Cornell (https://news.cornell.edu/node/331659): hoja afilada y corte lento; Physics World 10-10-2025 y Science News Explores. Campana o ventana: All About Vision y Scientific American («a breezy porch»).",
+  "frases": [
+    {
+      "texto": "Tu cuchillo te ametralla los ojos con cebolla.",
+      "clave": "ametralla",
+      "hook": true
+    },
+    {
+      "texto": "Sí, la cebolla suelta un gas que pica, pero no vuela solo.",
+      "clave": "solo",
+      "hook": true
+    },
+    {
+      "texto": "Tu cuchillo la aplasta, como si pisaras una uva.",
+      "clave": "uva"
+    },
+    {
+      "texto": "Y la cebolla escupe gotas de hasta ciento cuarenta y cuatro kilómetros por hora.",
+      "clave": "kilómetros"
+    },
+    {
+      "texto": "El doble que una tos, y suben más de medio metro hasta tu ojo.",
+      "clave": "tos"
+    },
+    {
+      "texto": "Ahí no hay ácido, como te contaron.",
+      "clave": "ácido"
+    },
+    {
+      "texto": "Hay nervios: tu córnea tiene cientos de veces más que tu piel.",
+      "clave": "nervios"
+    },
+    {
+      "texto": "Leen ese gas como fuego, y tu ojo se inunda de lágrimas para lavarlo.",
+      "clave": "lágrimas"
+    },
+    {
+      "texto": "Y lo peor: un cuchillo romo dispara hasta cuarenta veces más gotas.",
+      "clave": "cuarenta"
+    },
+    {
+      "texto": "Lo midió la Universidad de Cornell, gota a gota.",
+      "clave": "Cornell"
+    },
+    {
+      "texto": "Y enfriarla antes no te salva: las cebollas frías escupieron más gotas.",
+      "clave": "frías"
+    },
+    {
+      "texto": "Afila tu cuchillo y corta despacio, junto a la campana encendida o una ventana.",
+      "clave": "Afila",
+      "solucion": true
+    },
+    {
+      "texto": "No es la cebolla: es tu cuchillo, apuntándote a los ojos.",
+      "clave": "cuchillo"
+    }
+  ],
+  "historia": {
+    "protagonista": "Tú, con el cuchillo en la mano delante de la tabla, y tus ojos.",
+    "apuesta": "Si no lo sabes, cada vez que cocinas te disparas tú mismo cebolla a los ojos con un cuchillo romo y un truco (la nevera) que empeora las cosas.",
+    "abt": "Cortas cebolla y lloras, y siempre te dijeron que es un gas que se vuelve ácido en tu ojo; pero tu propio cuchillo aplasta la cebolla y le hace escupir gotas a 144 km/h hasta tu cara, y uno romo dispara hasta 40 veces más; por eso la solución está en el filo y en cómo cortas.",
+    "giro": "Un cuchillo romo dispara hasta 40 veces más gotas (Cornell, PNAS 2025), y las cebollas frías escupieron más gotas: la nevera no te salva.",
+    "bucle": "El remate «No es la cebolla: es tu cuchillo, apuntándote a los ojos» vuelve al cuchillo sobre la cebolla y al ojo, el mismo encuadre del fotograma 0, y enlaza con «Tu cuchillo te ametralla los ojos con cebolla».",
+    "revision": "1) Sí: culpabas al gas que se vuelve ácido, pero es tu cuchillo el que te dispara gotas, por eso se arregla afilando y cortando despacio. 2) Riesgo 6-10 s: ahí la cuchilla aplasta y revienta el spray, y hacia el 10 s entra el 144 km/h con el número que corre; 35-38 s (Cornell) cubierto con el contador x40 y el hueco de la nevera. 3) Sí: nadie espera que no haya ácido, el x40 ni que la nevera empeore. 4) Sí: bucle al cuchillo del fotograma 0 y la nevera provoca comentarios."
+  },
+  "investigacion": {
+    "fuentes": 18,
+    "primarias": 3,
+    "datazos": [
+      "★ Un cuchillo romo dispara hasta 40 veces más gotas, a hasta 40 m/s (Wu, Jung et al., PNAS 2025; arXiv 2505.06016; Cornell)",
+      "★ Las cebollas enfriadas a 1 °C escupieron más gotas (arXiv 2505.06016, sección III; Physics World 2025)",
+      "★ El lacrimógeno necesita una segunda enzima (LFS) que el ajo no tiene: Imai et al., Nature 2002, Ig Nobel 2013"
+    ]
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Tu cuchillo te ametralla los ojos con cebolla.",
+        "media": 4.33,
+        "descartado": null
+      },
+      {
+        "texto": "Tu cuchillo dispara cebolla a tus ojos.",
+        "media": 4.17,
+        "descartado": null
+      },
+      {
+        "texto": "Tu cuchillo romo te escupe cebolla al ojo.",
+        "media": 4.17,
+        "descartado": null
+      },
+      {
+        "texto": "Tu cuchillo romo te hace llorar, no la cebolla.",
+        "media": 4.0,
+        "descartado": null
+      },
+      {
+        "texto": "Disparas gotas de cebolla a tus propios ojos.",
+        "media": 3.83,
+        "descartado": null
+      },
+      {
+        "texto": "Lloras cebolla porque tu cuchillo no corta.",
+        "media": 3.83,
+        "descartado": null
+      },
+      {
+        "texto": "Cada corte te escupe cebolla al ojo.",
+        "media": 3.83,
+        "descartado": null
+      },
+      {
+        "texto": "Te ametralla cebolla tu propio cuchillo.",
+        "media": 3.67,
+        "descartado": null
+      },
+      {
+        "texto": "Afila tu cuchillo o seguirás llorando cebolla.",
+        "media": 3.33,
+        "descartado": null
+      },
+      {
+        "texto": "No lloras por el gas: lloras por tu cuchillo.",
+        "media": 3.83,
+        "descartado": "tercera palabra floja"
+      },
+      {
+        "texto": "Te disparan cebolla a 144 km/h al ojo.",
+        "media": 4.5,
+        "descartado": "pasa de 3 s dicho"
+      },
+      {
+        "texto": "Te han mentido: la cebolla no suelta ácido.",
+        "media": 3.33,
+        "descartado": "sin la tesis"
+      },
+      {
+        "texto": "La nevera no te salva de llorar cebolla.",
+        "media": 3.17,
+        "descartado": "artículo y gasta el hueco"
+      },
+      {
+        "texto": "Revienta tu ojo: tu cuchillo escupe cebolla.",
+        "media": 3.67,
+        "descartado": "daño falso"
+      }
+    ],
+    "elegido": "Tu cuchillo te ametralla los ojos con cebolla.",
+    "motivo": "Tesis entera y culpable inesperado, de tú, «ametralla» dibuja la ráfaga de cientos de gotas en 20 ms; no gasta el segundo gancho (romo x40). 8 palabras, ~2,4 s.",
+    "composiciones": [
+      {
+        "texto": "A: cebolla abajo con el cuchillo hundido, ojo arriba; ráfaga de gotas hacia arriba; tilt suave hasta el ojo que enrojece y llora",
+        "media": 4.83
+      },
+      {
+        "texto": "B: ojo gigante arriba; las gotas llegan desde abajo e impactan; la cámara baja hasta descubrir el cuchillo",
+        "media": 4.0
+      },
+      {
+        "texto": "C: perfil del cuchillo como un arma sobre la cebolla; chorro horizontal; travelling hasta la mano que se frota el ojo",
+        "media": 4.17
+      }
+    ],
+    "composicion": "fotograma 0: fondo azul noche desenfocado; abajo (y 1150-1850, todo el ancho) una cebolla morada enorme y saturada con el filo plateado del cuchillo ya hundido un tercio; arriba (y 150-650) un ojo abierto mirando hacia abajo / 0-1 s: la hoja baja y la piel revienta: un abanico de cientos de gotas cian-blanco brillantes sale en ráfagas hacia arriba / 1-3 s: la cámara sube suave (tilt, sin zoom) siguiendo las gotas hasta el ojo; impactan, el blanco del ojo se enrojece y asoma la primera lágrima",
+    "motivo_composicion": "Enseña la frase en su orden (cuchillo abajo → ráfaga → ojos arriba), lo importante fuera de la franja del subtítulo y la trayectoria guía la mirada en un solo sentido; el tilt deja el plano listo sin corte."
+  }
+}
