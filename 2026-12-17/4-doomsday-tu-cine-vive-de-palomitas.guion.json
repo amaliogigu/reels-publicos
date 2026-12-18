@@ -1,0 +1,1146 @@
+{
+ "titulo": "Doomsday: tu cine no vive de tu entrada, vive de palomitas",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "creencia": "Con tu entrada pagas al cine donde te sientas, y un récord como el de Vengadores: Doomsday (más de 3,4 M€ en un día) es dinero para los cines: «el cine está salvado».",
+ "hueco": "¿Llevarte tus palomitas del súper es tu derecho o te estás cargando el cine de tu barrio? La ley te deja (ninguna ley estatal lo prohíbe fuera de Canarias, y Consumo multa al que te lo impide), pero los aperitivos son entre el 30 y el 45 % de lo que ingresa un cine (FECE/EZAE) y la distribuidora cobra su parte entres con lo que entres.",
+ "primera_imagen": "Plano medio horizontal sobre fondo azul noche casi negro (#0B1230) con la sala desenfocada detrás. Tercio izquierdo (x≈150-750): butaca roja saturada (#E0262E) en primer plano, y sobre el asiento una entrada dorada brillante (#FFC531) con «DOOMSDAY» en negro, inclinada como una rampa hacia la derecha, con 7 monedas de euro doradas encima; en el fotograma 0 la primera ya está en el aire. Tercio derecho, abajo (x≈1250-1750, y≈550-1000): un saco de tela crema abierto con «DISNEY» grande en letra de palo (sin logotipo) y «distribuidora» pequeño debajo. El centro exacto queda vacío para el subtítulo amarillo. 0-1 s: las monedas resbalan una tras otra por la entrada y saltan en arco por el tercio inferior (por debajo del subtítulo) hasta el saco, con tintineo; en «cobra Disney» el saco se hincha. 1-3 s: la cámara se desliza despacio hacia la derecha siguiendo las monedas, sin perder la butaca; quedan 3 monedas en el asiento y aparece encima del respaldo la etiqueta «TU CINE: < 3 €» (frase 2). Sin corte: en la frase 3 la cámara se aleja y descubre que la butaca es una de cientos en la sala roja, con el contador de 3,4 M€ en la pantalla; en la 4 baja por el pasillo hasta el bar de palomitas.",
+ "solucion": "Si quieres, entra con tu bebida o tus palomitas: fuera de Canarias ninguna ley estatal te lo prohíbe; si te paran, pide la hoja de reclamaciones y denúncialo a Consumo de tu comunidad (así acabó Yelmo multado con 30.001 €). Y si quieres que tu cine de barrio siga abierto, cómprale a él las palomitas: es lo que le da de comer.",
+ "solucion_fuente": "Maldita (sin ley estatal que lo prohíba, multas de varias comunidades, informe Aecosan 2016): https://maldita.es/malditateexplica/20231214/comida-bebida-cine-espana/ ; COPE (multa de Kontsumobide a Yelmo de 30.001 € tras denuncia de FACUA; Decreto 86/2013 solo en Canarias): https://www.cope.es/actualidad/vivir/noticias/podemos-cine-con-comida-bebida-comprada-exterior-una-sentencia-cambia-situacion-espana-20231206_3038001 ; El Blog Salmón (hoja de reclamaciones y denuncia a Consumo): https://www.elblogsalmon.com/economia/cines-no-pueden-impedir-que-entres-tu-bebida-comida-asi-puedes-conseguir-que-les-multen-hacen ; FECE/EZAE en elDiario.es (aperitivos, 30-45 % de los ingresos de un exhibidor): https://www.eldiario.es/euskadi/guerra-palomitas-cines-euskadi-llega-tribunales_1_8433166.html ; Qué! (uno de cada tres euros de Yelmo viene de las palomitas): https://www.que.es/2026/10/19/quien-paga-fiesta-del-cine/",
+ "historia": {
+  "protagonista": "Tú, con tu entrada de Doomsday en la mano (siete euros) sentado en la butaca roja del cine de tu barrio.",
+  "apuesta": "Si no lo sabes, crees que con la entrada sostienes a tu cine, pagas sin rechistar lo que te digan en la puerta y no ves que tu cine de barrio vive de un cubo de palomitas mientras el récord se va a otra parte.",
+  "abt": "Vengadores: Doomsday ha hecho el mejor primer día de la historia del cine en España Y tú pagas tu entrada en la taquilla del cine de tu barrio, PERO más de la mitad se la lleva la distribuidora (Disney) y al cine le quedan menos de 3 € de cada 7, POR ESO tu cine vive de las palomitas y te pone pegas para entrar con las tuyas, aunque ninguna ley estatal te lo prohíba.",
+  "giro": "El récord es en euros, no en personas: en 2025 los cines de España recibieron 67,7 millones de espectadores, un 35,5 % menos que en 2019, la mitad que a principios de siglo (143 M) y cerca de 1988; las cifras suben porque la entrada sube (6,88 €, +3,7 %). Doomsday es un jueves lleno en un año de butacas vacías (Anuario SGAE vía El Cultural/EFE).",
+  "bucle": "La última frase («Ahora mira bien la entrada de Doomsday que llevas en la mano») vuelve al encuadre del fotograma 0 —la entrada dorada sobre la butaca roja con sus siete monedas— y la primera moneda empieza a resbalar hacia el saco, justo cuando arranca «Tu entrada de Doomsday se la queda Disney».",
+  "espina_capitulos": [
+   {
+    "capitulo": "Arranque",
+    "pregunta": "¿Adónde va tu entrada de Doomsday si tu cine apenas ve tres de cada siete euros?",
+    "abt": "Doomsday ha batido el récord Y lo has pagado tú, PERO a tu cine le llegan menos de 3 € de cada 7, POR ESO vive de las palomitas y te pone pegas en la puerta (promesa: adónde va cada moneda, quién te puede parar y el dato que el récord esconde)."
+   },
+   {
+    "capitulo": "El récord",
+    "pregunta": "¿De verdad un récord así salva a tu cine?",
+    "abt": "Todos los titulares dicen «el cine está salvado» Y las cifras son bestias (600.000 entradas antes del estreno, 2.200 pantallas, más que todo el país el fin de semana anterior), PERO ese dinero solo pasa por la caja de tu cine, POR ESO hay que seguir cada moneda."
+   },
+   {
+    "capitulo": "Tus siete euros",
+    "pregunta": "¿Adónde va cada euro de tu entrada?",
+    "abt": "Pagas 7 € en la taquilla Y Hacienda (64 céntimos) y los autores (13) cobran primero, PERO la distribuidora, que le alquila la película al cine, se lleva más de la mitad la primera semana (cerca de 1,7 M€ del récord en un día), POR ESO al cine le quedan menos de 3 € … y eso si cumple lo que le piden."
+   },
+   {
+    "capitulo": "La letra pequeña",
+    "pregunta": "¿Y qué pasa si tu cine no hace todo lo que le piden?",
+    "abt": "Los contratos casi nunca se ven Y el de «Los últimos Jedi» salió a la luz (65 %, sala más grande cuatro semanas, 70 % si incumple), PERO el reparto favorece a la distribuidora al principio y solo se mueve hacia la sala con las semanas, POR ESO tu cine gana más contigo cuando ya no vas … ¿y entonces de qué vive?"
+   },
+   {
+    "capitulo": "El cubo de palomitas",
+    "pregunta": "¿Dónde está el negocio de verdad de tu cine?",
+    "abt": "Tu cine vende entradas Y además vende palomitas, PERO lo del bar es el 30-45 % de sus ingresos (uno de cada tres euros en Yelmo; cuando Euskadi prohibió comer, perdían 27.432 € al día), POR ESO te mira mal si entras con tu bolsa del súper … aunque dolerle no es poder prohibírtelo."
+   },
+   {
+    "capitulo": "La puerta",
+    "pregunta": "¿Puede tu cine impedirte entrar con tu propia comida?",
+    "abt": "Te dirán que es su derecho de admisión Y muchos cines lo aplican, PERO no hay ley estatal que lo prohíba, Consumo multó a Yelmo con 30.001 € y Aecosan dice que te priva de lo que has pagado (solo Canarias es excepción), POR ESO la ley está de tu lado … y entonces llega el dato que no sale en ningún titular."
+   },
+   {
+    "capitulo": "Las butacas vacías",
+    "pregunta": "¿Cuánta gente va de verdad al cine en España?",
+    "abt": "Doomsday ha batido el récord Y parece que el cine vuelve, PERO en butacas el cine está en mínimos cercanos a 1988 (67,7 M, −35,5 % frente a 2019, la mitad que a principios de siglo) y el récord es en euros porque la entrada sube, POR ESO es un jueves lleno en un año de butacas vacías y tu cine de barrio vive de un bar."
+   },
+   {
+    "capitulo": "¿Tu derecho o tu cine?",
+    "pregunta": "¿Llevarte tus palomitas es tu derecho o te estás cargando el cine de tu barrio?",
+    "abt": "Tienes derecho a entrar con tu comida Y la ley te da la razón, PERO si todos lo hacemos el cine pierde el 30-45 % de lo que ingresa mientras Disney cobra igual, POR ESO el problema de tu cine no es tu bolsa: es el reparto."
+   },
+   {
+    "capitulo": "Qué haces tú",
+    "pregunta": "¿Y qué haces tú este fin de semana, cuando vayas a verla?",
+    "abt": "Ya sabes adónde va cada euro Y la ley te deja entrar con tu comida (reclamación y Consumo si te paran), PERO tu cine de barrio vive de su bar, POR ESO decides tú: si quieres que siga, cómprale a él, porque no es tu entrada la que paga tu cine, son tus palomitas."
+   }
+  ],
+  "revision": "1) Sí: «Doomsday ha batido el récord de España, pero más de la mitad de tu entrada se la lleva la distribuidora y a tu cine le quedan menos de 3 € de cada 7; por eso tu cine vive de las palomitas y te pone pegas con las tuyas, aunque ninguna ley estatal te lo prohíbe». 2) Los puntos de fuga: el segundo 6-10 (tras el gancho) lo tapa el contador que sube a 3,4 M€ y el salto a las palomitas dentro del mismo plano; el 25-35 s (fin del arranque) lleva la promesa con tres cosas concretas (cada moneda, quién te puede parar, el dato escondido); cada transición entre capítulos lleva re-gancho («y lo peor no es eso…», «¿de qué vive tu cine?», «una cosa es que le duela y otra que pueda prohibírtelo», «el dato que no sale en ningún titular»); el tramo más frío es «La puerta» (datos legales), y por eso lleva dos comparaciones de casa (la fiesta, el taxi y el chicle) y una cifra de multa que se ve caer. 3) Sí: quien ha leído «récord histórico» cree que el cine está salvado; el giro le dice que en butacas el cine está cerca de 1988 y que el récord es en euros porque la entrada sube, y que el fin de semana anterior fue el peor del año. 4) Sí: la discusión (¿tu derecho o tu cine?) deja dos posturas defendibles con la fuente, y el final devuelve al fotograma 0 con la entrada en la mano: la segunda vuelta se ve sabiendo ya adónde va cada moneda."
+ },
+ "investigacion": {
+  "fuentes": 31,
+  "primarias": 5,
+  "datazos": [
+   "Doomsday hizo en un jueves (3,4 M€) más que todos los cines de España juntos el fin de semana anterior (unos 3,2 M€, el peor de 2026) (ActualTV; donporque; Rentrak vía Abandomoviez)",
+   "De una entrada de 7 €: 64 céntimos de IVA (10 %, Ley del IVA/BOE), 13 de derechos (SGAE-DAMA 2 %), y en la primera semana de un gran estreno más de la mitad del resto a la distribuidora: al cine le quedan menos de 3 € (Qué!; FilmIconos; Diario Ya; tesis UV)",
+   "Contrato de Disney para «Los últimos Jedi» (2017): cerca del 65 % de la taquilla, cuatro semanas en la sala más grande y 70 % si el cine incumple (Dow Jones vía Fox Business; Yahoo/Deadline)",
+   "Para un cine, el bar es entre el 30 % y el 45 % de todos sus ingresos (FECE y EZAE, elDiario.es 2021); en Yelmo, uno de cada tres euros (Qué!)",
+   "Kontsumobide multó a Yelmo con 30.001 € por prohibir entrar con comida de fuera, tras denuncia de FACUA (COPE 2023; Maldita); Extremadura, 3.005 € a un cine de Zafra (Maldita)",
+   "En 2025 fueron al cine 67,7 millones de espectadores, un 35,5 % menos que en 2019 y cerca del nivel de 1988; a principios de siglo, 143 millones (Anuario SGAE 2026 vía EFE/El Cultural; Observatorio Audiovisual Europeo)"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.45
+ },
+ "frases": [
+  {
+   "texto": "Tú pagas Doomsday, cobra Disney.",
+   "clave": "Disney",
+   "hook": true,
+   "capitulo": "Arranque",
+   "imagen": "Fotograma 0: una entrada de cine dorada con «DOOMSDAY» sobre una butaca roja, siete monedas de euro encima; cuatro empiezan ya a resbalar hacia un saco con «DISTRIBUIDORA»."
+  },
+  {
+   "texto": "Sí, ha batido el récord en España, pero de cada siete euros a tu cine le llegan menos de tres.",
+   "clave": "tres",
+   "hook": true,
+   "imagen": "Sin corte: las monedas siguen cayendo; sobre la butaca quedan menos de tres, con la etiqueta «TU CINE: < 3 €»."
+  },
+  {
+   "texto": "Más de 3,4 millones de euros en un solo jueves.",
+   "clave": "jueves",
+   "imagen": "La cámara se aleja (revelación): la butaca es una de cientos en una sala roja; en la pantalla gigante un contador de taquilla sube hasta 3,4 M €.",
+   "dicho": "Más de tres coma cuatro millones de euros en un solo jueves."
+  },
+  {
+   "texto": "Y tu cine, mientras tanto, vive de otra cosa: de las palomitas.",
+   "clave": "palomitas",
+   "imagen": "La cámara baja por el pasillo (viaje) hasta el fondo de la sala, donde brilla el mostrador del bar con un cubo de palomitas enorme."
+  },
+  {
+   "texto": "Por eso te pone pegas si entras con las tuyas.",
+   "clave": "pegas",
+   "imagen": "Sigue el plano: en la puerta de la sala, una bolsa de palomitas del súper choca con un candado que se cierra."
+  },
+  {
+   "texto": "Aunque ninguna ley estatal te lo prohíbe.",
+   "clave": "ninguna",
+   "imagen": "El candado se abre solo; sello verde «NINGUNA LEY ESTATAL» sobre la puerta."
+  },
+  {
+   "texto": "Al acabar este vídeo vas a saber adónde va cada moneda de tu entrada.",
+   "clave": "moneda",
+   "imagen": "Primer fundido (pasado el 20): las siete monedas en fila sobre fondo oscuro, cada una con una flecha hacia un destino aún tapado."
+  },
+  {
+   "texto": "Quién puede pararte en la puerta, y a quién ya le ha costado una multa hacerlo.",
+   "clave": "multa",
+   "imagen": "Junto a las monedas aparecen el candado y una hoja de multa con la cifra tapada."
+  },
+  {
+   "texto": "Y el dato que este récord esconde.",
+   "clave": "esconde",
+   "imagen": "El contador de 3,4 M € proyecta una sombra larga detrás: dentro de la sombra, butacas vacías."
+  },
+  {
+   "texto": "¿De verdad un récord así salva a tu cine?",
+   "clave": "salva",
+   "capitulo": "El récord",
+   "imagen": "Titulares de papel gigantes caen sobre la sala: «RÉCORD», «HISTÓRICO», «EL CINE, SALVADO»."
+  },
+  {
+   "texto": "Es lo que cuentan todos los titulares: récord histórico, el cine está salvado.",
+   "clave": "salvado",
+   "imagen": "Sobre la montaña de titulares, uno se queda arriba, enorme: «EL CINE, SALVADO»."
+  },
+  {
+   "texto": "Y los números asustan.",
+   "clave": "asustan",
+   "imagen": "Los titulares se apilan junto a la pantalla como una montaña de periódicos."
+  },
+  {
+   "texto": "Más de 600.000 entradas vendidas antes del estreno.",
+   "clave": "600.000",
+   "imagen": "Un rollo de entradas se desenrolla y cruza la pantalla de lado a lado; etiqueta «+600.000».",
+   "dicho": "Más de seiscientas mil entradas vendidas antes del estreno."
+  },
+  {
+   "texto": "Unas 2.200 pantallas encendidas a la vez, en 362 cines.",
+   "clave": "pantallas",
+   "imagen": "Un mapa de España se llena de puntitos de luz, uno por cine; etiqueta «2.200 pantallas · 362 cines».",
+   "dicho": "Unas dos mil doscientas pantallas encendidas a la vez, en trescientos sesenta y dos cines."
+  },
+  {
+   "texto": "Superó el récord anterior, de julio de este mismo año: 3,25 millones.",
+   "clave": "anterior",
+   "imagen": "Dos barras de taquilla: «julio 2026: 3,25 M €» y «Doomsday: 3,4 M €», la nueva la adelanta.",
+   "dicho": "Superó el récord anterior, de julio de este mismo año: tres coma veinticinco millones."
+  },
+  {
+   "texto": "El fin de semana anterior, todos los cines de España juntos hicieron unos 3,2 millones: el peor del año.",
+   "clave": "juntos",
+   "imagen": "Una balanza: en un plato, un jueves de Doomsday; en el otro, un fin de semana entero de todos los cines (3,2 M €).",
+   "dicho": "El fin de semana anterior, todos los cines de España juntos hicieron unos tres coma dos millones: el peor del año."
+  },
+  {
+   "texto": "Doomsday hizo más en un jueves que todo el país en un fin de semana entero.",
+   "clave": "jueves",
+   "imagen": "La balanza cae del lado del jueves de Doomsday."
+  },
+  {
+   "texto": "Así que la pregunta parece tonta: con tanto dinero entrando, ¿quién se lo queda?",
+   "clave": "queda",
+   "imagen": "Un río de monedas sale de la pantalla y baja hacia la taquilla."
+  },
+  {
+   "texto": "Tú das por hecho que se lo queda el cine donde te sientas.",
+   "clave": "sientas",
+   "imagen": "La cámara sigue al río de monedas hasta la ventanilla de la taquilla del cine."
+  },
+  {
+   "texto": "Al fin y al cabo, le pagas a él, en su taquilla.",
+   "clave": "taquilla",
+   "imagen": "Primer plano de la entrada: «CINE DE TU BARRIO» impreso arriba."
+  },
+  {
+   "texto": "Pero ese dinero solo pasa por su caja.",
+   "clave": "pasa",
+   "imagen": "Las monedas entran en la caja de la taquilla… y salen por detrás por un agujero."
+  },
+  {
+   "texto": "Y se reparte antes de que acaben los créditos.",
+   "clave": "reparte",
+   "imagen": "Las monedas se dividen en varios caminos que se pierden fuera de cuadro, mientras la sala se apaga."
+  },
+  {
+   "texto": "¿Adónde va, entonces, cada euro de tu entrada?",
+   "clave": "euro",
+   "capitulo": "Tus siete euros",
+   "imagen": "Sobre la butaca roja, otra vez, la entrada dorada y siete monedas de euro en fila."
+  },
+  {
+   "texto": "Coge una entrada normal, de 7 euros.",
+   "clave": "7",
+   "imagen": "Etiqueta grande «7 €» sobre la entrada.",
+   "dicho": "Coge una entrada normal, de siete euros."
+  },
+  {
+   "texto": "La primera mordida es de Hacienda.",
+   "clave": "Hacienda",
+   "imagen": "Un sello gigante de Hacienda baja sobre la primera moneda."
+  },
+  {
+   "texto": "Tu entrada lleva un 10 % de IVA: unos 64 céntimos se van al Estado.",
+   "clave": "IVA",
+   "imagen": "El sello muerde un trozo de la moneda; etiqueta «IVA 10 % · 0,64 €».",
+   "dicho": "Tu entrada lleva un diez por ciento de IVA: unos sesenta y cuatro céntimos se van al Estado."
+  },
+  {
+   "texto": "Es como el café del bar: una parte de lo que pagas nunca fue del camarero.",
+   "clave": "café",
+   "imagen": "Una taza de café con su ticket al lado; un trocito del ticket se va volando con el sello de Hacienda."
+  },
+  {
+   "texto": "Luego cobran los autores, la SGAE y DAMA: el 2 % de la taquilla sin IVA, otros 13 céntimos.",
+   "clave": "autores",
+   "imagen": "Una pluma de escritor y una claqueta pequeñas pellizcan otra moneda; etiqueta «autores 2 %».",
+   "dicho": "Luego cobran los autores, la SGAE y DAMA: el dos por ciento de la taquilla sin IVA, otros trece céntimos."
+  },
+  {
+   "texto": "Y ahora llega el bocado grande: la distribuidora.",
+   "clave": "distribuidora",
+   "imagen": "El saco con «DISTRIBUIDORA» entra rodando por el pasillo hasta la butaca."
+  },
+  {
+   "texto": "El cine no es dueño de la película que ves.",
+   "clave": "dueño",
+   "imagen": "La pantalla gigante con un cartel colgando: «ALQUILADA»."
+  },
+  {
+   "texto": "La alquila, como tú alquilas un piso.",
+   "clave": "alquila",
+   "imagen": "Al lado de la pantalla aparece un piso pequeño con un cartel de «SE ALQUILA»."
+  },
+  {
+   "texto": "Solo que aquí el casero cobra un porcentaje de cada entrada.",
+   "clave": "porcentaje",
+   "imagen": "Del piso sale una mano con una calculadora que marca «%»."
+  },
+  {
+   "texto": "En un gran estreno, la primera semana, se lleva más de la mitad de lo que queda.",
+   "clave": "mitad",
+   "imagen": "Una tarta dibujada sobre la entrada: más de la mitad se pinta del color del saco."
+  },
+  {
+   "texto": "En Doomsday, esa distribuidora es Disney.",
+   "clave": "Disney",
+   "imagen": "El saco «DISTRIBUIDORA» recibe una etiqueta escrita a mano: «Disney» (texto, sin logo)."
+  },
+  {
+   "texto": "Su contrato no es público: aquí no vas a oír cifras inventadas.",
+   "clave": "inventadas",
+   "imagen": "Un sobre cerrado con un candado: «CONTRATO: NO PÚBLICO»."
+  },
+  {
+   "texto": "Pero con el reparto habitual de un gran estreno, cerca de tres euros y medio de tus siete van a Disney.",
+   "clave": "siete",
+   "imagen": "Tres monedas y media ruedan dentro del saco; etiqueta «≈ 3,5 €»."
+  },
+  {
+   "texto": "Y al cine le quedan menos de 3 euros.",
+   "clave": "menos",
+   "imagen": "Sobre la butaca quedan dos monedas y pico; etiqueta «< 3 €».",
+   "dicho": "Y al cine le quedan menos de tres euros."
+  },
+  {
+   "texto": "Con eso paga la sala, la luz, el local, el proyector y a quien te corta la entrada.",
+   "clave": "luz",
+   "imagen": "Alrededor de las monedas aparecen una bombilla, un proyector, una llave de local y unas tijeras de cortar entradas, cada una tirando de una moneda."
+  },
+  {
+   "texto": "De los 3,4 millones del jueves, cerca de 1,7 millones van para la distribuidora.",
+   "clave": "1,7",
+   "imagen": "El contador se parte en dos: la mitad grande cae dentro del saco; etiqueta «≈ 1,7 M €».",
+   "dicho": "De los tres coma cuatro millones del jueves, cerca de uno coma siete millones van para la distribuidora."
+  },
+  {
+   "texto": "En un solo día.",
+   "clave": "día",
+   "imagen": "Un calendario con una sola hoja: «jueves 17»."
+  },
+  {
+   "texto": "La pantalla brilla por delante, y la caja del cine se vacía por detrás.",
+   "clave": "vacía",
+   "imagen": "La cámara gira alrededor de la pantalla: delante, luz; detrás, una caja registradora abierta y vacía."
+  },
+  {
+   "texto": "Y lo peor no es eso: eso es lo que gana el cine cuando hace todo lo que le piden.",
+   "clave": "peor",
+   "imagen": "Junto a la caja vacía cae un papel largo, enrollado, con letra pequeña."
+  },
+  {
+   "texto": "¿Y qué pasa si tu cine no hace todo lo que le piden?",
+   "clave": "piden",
+   "capitulo": "La letra pequeña",
+   "imagen": "El papel de letra pequeña se desenrolla por el suelo de la sala, entre las butacas."
+  },
+  {
+   "texto": "Esos contratos casi nunca se ven, pero uno sí salió a la luz.",
+   "clave": "luz",
+   "imagen": "Un trozo del papel se ilumina: la parte que se puede leer."
+  },
+  {
+   "texto": "Diciembre de 2017, Estados Unidos: Disney estrena «Los últimos Jedi».",
+   "clave": "2017",
+   "imagen": "Un calendario de diciembre de 2017 y una sala de cine con bandera de Estados Unidos (sin personajes ni logos).",
+   "dicho": "Diciembre de dos mil diecisiete, Estados Unidos: Disney estrena «Los últimos Jedi»."
+  },
+  {
+   "texto": "Disney se lleva cerca del 65 % de cada entrada vendida.",
+   "clave": "65",
+   "imagen": "Una entrada partida: el 65 % se pinta del color del saco.",
+   "dicho": "Disney se lleva cerca del sesenta y cinco por ciento de cada entrada vendida."
+  },
+  {
+   "texto": "El cine tiene que ponerla en su sala más grande durante al menos cuatro semanas.",
+   "clave": "grande",
+   "imagen": "La sala más grande del cine se ilumina; encima, un calendario con cuatro semanas tachándose una a una."
+  },
+  {
+   "texto": "Y si no cumple, el porcentaje sube cinco puntos, hasta el 70 %.",
+   "clave": "70",
+   "imagen": "El contador del porcentaje salta de 65 a 70 con un golpe seco.",
+   "dicho": "Y si no cumple, el porcentaje sube cinco puntos, hasta el setenta por ciento."
+  },
+  {
+   "texto": "Es como si tu casero te obligara a dejarle el salón un mes, y si te quejas, te subiera el alquiler.",
+   "clave": "salón",
+   "imagen": "El piso de alquiler: el salón se cierra con un cartel «RESERVADO» y la cuota del alquiler sube."
+  },
+  {
+   "texto": "Eso fue en Estados Unidos y con otra película; lo de Doomsday en España no se sabe.",
+   "clave": "sabe",
+   "imagen": "El sobre «CONTRATO: NO PÚBLICO» sigue cerrado con su candado."
+  },
+  {
+   "texto": "Lo que sí se sabe es cómo se reparten los grandes estrenos.",
+   "clave": "reparten",
+   "imagen": "Aparece una tarta grande sobre una mesa, con una hilera de semanas debajo."
+  },
+  {
+   "texto": "Al principio, el porcentaje favorece a la distribuidora.",
+   "clave": "principio",
+   "imagen": "Semana 1: el trozo de la distribuidora es enorme."
+  },
+  {
+   "texto": "Y con las semanas en cartel, se va moviendo hacia la sala.",
+   "clave": "semanas",
+   "imagen": "Semana a semana, el trozo del cine crece y el de la distribuidora encoge."
+  },
+  {
+   "texto": "Es una tarta que se reparte al revés: el trozo grande le toca al cine cuando la fiesta ya se ha vaciado.",
+   "clave": "tarta",
+   "imagen": "La tarta, con el trozo grande ya del cine, en una sala sin nadie: butacas vacías."
+  },
+  {
+   "texto": "O sea, tu cine gana más contigo justo cuando tú ya no vas.",
+   "clave": "contigo",
+   "imagen": "Una butaca vacía con una entrada olvidada encima."
+  },
+  {
+   "texto": "Y entonces la pregunta es otra: si la entrada no le da para vivir, ¿de qué vive tu cine?",
+   "clave": "vive",
+   "imagen": "La cámara se aparta de la pantalla y apunta, despacio, hacia la luz del fondo de la sala."
+  },
+  {
+   "texto": "¿Sabes dónde está el negocio de verdad de tu cine?",
+   "clave": "negocio",
+   "capitulo": "El cubo de palomitas",
+   "imagen": "La luz del fondo es el mostrador del bar, iluminado como un escaparate."
+  },
+  {
+   "texto": "A tres pasos de la taquilla: en el mostrador.",
+   "clave": "mostrador",
+   "imagen": "Tres huellas de zapato en el suelo llevan de la taquilla al mostrador."
+  },
+  {
+   "texto": "Palomitas, refrescos, nachos, chucherías.",
+   "clave": "Palomitas",
+   "imagen": "Sobre el mostrador aparecen uno a uno: el cubo de palomitas, un vaso de refresco, nachos, una bolsa de chucherías."
+  },
+  {
+   "texto": "La patronal de los cines, FECE, y los exhibidores vascos lo dijeron sin rodeos.",
+   "clave": "rodeos",
+   "imagen": "Un documento con sello «FECE» y otro con «EZAE» caen sobre el mostrador."
+  },
+  {
+   "texto": "Para un cine, lo que vende el bar es entre el 30 % y el 45 % de todo lo que ingresa.",
+   "clave": "45",
+   "imagen": "Una caja de caudales del cine: entre un tercio y casi la mitad del montón de billetes sale del cubo de palomitas; etiqueta «30-45 %».",
+   "dicho": "Para un cine, lo que vende el bar es entre el treinta y el cuarenta y cinco por ciento de todo lo que ingresa."
+  },
+  {
+   "texto": "En Yelmo, uno de cada tres euros sale de las palomitas.",
+   "clave": "tres",
+   "imagen": "Tres monedas en fila; la tercera se convierte en una palomita gigante."
+  },
+  {
+   "texto": "Es como la impresora barata que luego te cobra un dineral en cartuchos.",
+   "clave": "cartuchos",
+   "imagen": "Una impresora pequeña con etiqueta «entrada» y, al lado, una montaña de cartuchos con forma de cubo de palomitas."
+  },
+  {
+   "texto": "Hace años, cuando la OCU comparó precios, las del cine salían unas diez veces más caras que en una tienda.",
+   "clave": "diez",
+   "imagen": "Una balanza: un puñado de palomitas del cine en un plato y diez bolsitas iguales de tienda en el otro; equilibrada."
+  },
+  {
+   "texto": "En 2012, la propia patronal defendió que las palomitas caras compensan unas entradas «baratas».",
+   "clave": "compensan",
+   "imagen": "Una balanza: en un plato, la entrada «barata»; en el otro, el cubo de palomitas caro, y quedan igualadas.",
+   "dicho": "En dos mil doce, la propia patronal defendió que las palomitas caras compensan unas entradas «baratas»."
+  },
+  {
+   "texto": "La prueba de fuego llegó con la covid.",
+   "clave": "covid",
+   "imagen": "La sala se llena de carteles de «PROHIBIDO COMER»."
+  },
+  {
+   "texto": "El Gobierno vasco prohibió comer dentro de las salas.",
+   "clave": "prohibió",
+   "imagen": "Un cubo de palomitas con una señal de prohibido encima, en una sala con el mapa de Euskadi en la pantalla."
+  },
+  {
+   "texto": "Y los cines vascos avisaron de que eso amenazaba «gravemente la supervivencia de muchas salas».",
+   "clave": "supervivencia",
+   "imagen": "Las butacas de la sala empiezan a apagarse una a una."
+  },
+  {
+   "texto": "Calcularon que perdían 27.432 euros cada día, solo en Euskadi.",
+   "clave": "27.432",
+   "imagen": "Un contador que resta: «−27.432 € al día».",
+   "dicho": "Calcularon que perdían veintisiete mil cuatrocientos treinta y dos euros cada día, solo en Euskadi."
+  },
+  {
+   "texto": "Ahora entiendes la mirada del portero cuando ve tu bolsa del súper.",
+   "clave": "bolsa",
+   "imagen": "En la puerta de la sala, una bolsa del súper con palomitas asomando; el candado aparece otra vez."
+  },
+  {
+   "texto": "No le estás quitando una entrada: le estás quitando la cena.",
+   "clave": "cena",
+   "imagen": "El cubo del mostrador se aleja como un plato que te retiran de la mesa."
+  },
+  {
+   "texto": "Pero una cosa es que le duela, y otra muy distinta que pueda prohibírtelo.",
+   "clave": "prohibírtelo",
+   "imagen": "El candado de la puerta se queda colgando, sin cerrar del todo."
+  },
+  {
+   "texto": "¿Puede tu cine impedirte entrar con tu propia comida?",
+   "clave": "impedirte",
+   "capitulo": "La puerta",
+   "imagen": "Primer plano de la puerta de la sala, con el candado colgando y la bolsa del súper delante."
+  },
+  {
+   "texto": "Te dirán que sí, que para eso está el derecho de admisión.",
+   "clave": "admisión",
+   "imagen": "Un cartel en la puerta: «RESERVADO EL DERECHO DE ADMISIÓN»."
+  },
+  {
+   "texto": "Pero el derecho de admisión es para dejar fuera a quien molesta.",
+   "clave": "molesta",
+   "imagen": "El cartel se ilumina; una silueta que grita se queda fuera."
+  },
+  {
+   "texto": "Igual que tú no dejas entrar en tu fiesta al que llega a liarla.",
+   "clave": "fiesta",
+   "imagen": "La puerta de una casa con globos; una silueta tambaleándose se queda en el rellano."
+  },
+  {
+   "texto": "No sirve para obligarte a comprar en su bar.",
+   "clave": "obligarte",
+   "imagen": "Una flecha que va de la puerta al mostrador se tacha con una cruz roja."
+  },
+  {
+   "texto": "En España no hay ninguna ley estatal que te prohíba entrar con tu comida.",
+   "clave": "ninguna",
+   "imagen": "Un libro grueso con «LEYES DEL ESTADO» se abre: las páginas buscadas, en blanco; sello verde «NINGUNA»."
+  },
+  {
+   "texto": "Y cuando un cine lo ha intentado, le ha salido caro.",
+   "clave": "caro",
+   "imagen": "Una hoja de multa cae del techo, girando, hacia la taquilla."
+  },
+  {
+   "texto": "En Euskadi, tras una denuncia de FACUA, el Instituto Vasco de Consumo multó a Yelmo con 30.001 euros.",
+   "clave": "30.001",
+   "imagen": "La hoja de multa aterriza: «30.001 €», con el sello del Instituto Vasco de Consumo (solo texto).",
+   "dicho": "En Euskadi, tras una denuncia de FACUA, el Instituto Vasco de Consumo multó a Yelmo con treinta mil un euros."
+  },
+  {
+   "texto": "El motivo: lo principal de un cine es proyectar películas, no vender comida.",
+   "clave": "proyectar",
+   "imagen": "Una balanza: en un plato el proyector, en el otro el cubo de palomitas; gana el proyector."
+  },
+  {
+   "texto": "Extremadura ya había multado antes con 3.005 euros a un cine de Zafra.",
+   "clave": "Zafra",
+   "imagen": "Un mapa de España: se enciende Zafra y cae otra hoja de multa, «3.005 € · 2019».",
+   "dicho": "Extremadura ya había multado antes con tres mil cinco euros a un cine de Zafra."
+  },
+  {
+   "texto": "Y en 2016, la agencia estatal Aecosan lo dejó por escrito.",
+   "clave": "escrito",
+   "imagen": "Un informe con sello «Aecosan 2016» se abre sobre el mostrador.",
+   "dicho": "Y en dos mil dieciséis, la agencia estatal Aecosan lo dejó por escrito."
+  },
+  {
+   "texto": "Obligarte a usar el bar te priva de lo que ya has pagado: la película.",
+   "clave": "película",
+   "imagen": "Del informe sale una flecha hacia la pantalla gigante, que se enciende."
+  },
+  {
+   "texto": "Es como si el taxi no arrancara hasta que le compras un chicle al conductor.",
+   "clave": "taxi",
+   "imagen": "Un taxi parado con el taxímetro encendido y un chicle sobre el salpicadero; no se mueve."
+  },
+  {
+   "texto": "Hay una excepción que los cines suelen sacar: un reglamento de Canarias de 2013.",
+   "clave": "excepción",
+   "imagen": "Sobre el mapa de España, todo en verde salvo unas islas abajo a la izquierda que parpadean.",
+   "dicho": "Hay una excepción que los cines suelen sacar: un reglamento de Canarias de dos mil trece."
+  },
+  {
+   "texto": "Pero solo vale allí.",
+   "clave": "allí",
+   "imagen": "Las islas Canarias se marcan en amarillo («Decreto 86/2013»); el resto del mapa se queda en verde."
+  },
+  {
+   "texto": "En 2025, un juzgado de Valencia anuló las normas de un festival que prohibían entrar con comida.",
+   "clave": "anuló",
+   "imagen": "Un mazo de juez cae sobre un cartel de «PROHIBIDO ENTRAR CON COMIDA» en la puerta del festival y lo parte.",
+   "dicho": "En dos mil veinticinco, un juzgado de Valencia anuló las normas de un festival que prohibían entrar con comida."
+  },
+  {
+   "texto": "Así que la ley está de tu lado.",
+   "clave": "lado",
+   "imagen": "El candado de la puerta del cine cae al suelo."
+  },
+  {
+   "texto": "Y ahora llega el dato que no sale en ningún titular del récord.",
+   "clave": "titular",
+   "imagen": "Los titulares de «RÉCORD» de antes se dan la vuelta: por detrás están en blanco."
+  },
+  {
+   "texto": "¿Cuánta gente va de verdad al cine en España?",
+   "clave": "gente",
+   "capitulo": "Las butacas vacías",
+   "imagen": "La sala roja desde arriba, a oscuras, con las butacas como cuadritos."
+  },
+  {
+   "texto": "En 2025, las salas de todo el país recibieron 67,7 millones de espectadores.",
+   "clave": "67,7",
+   "imagen": "Se encienden butacas con siluetas de público; contador «67,7 M».",
+   "dicho": "En dos mil veinticinco, las salas de todo el país recibieron sesenta y siete coma siete millones de espectadores."
+  },
+  {
+   "texto": "Parece mucho, pero es un 35,5 % menos que en 2019, antes de la pandemia.",
+   "clave": "35,5",
+   "imagen": "Al lado, la sala de 2019, más llena; se apaga un tercio de las butacas de la de 2025; etiqueta «−35,5 %».",
+   "dicho": "Parece mucho, pero es un treinta y cinco y medio por ciento menos que en dos mil diecinueve, antes de la pandemia."
+  },
+  {
+   "texto": "Y a principios de siglo eran 143 millones.",
+   "clave": "143",
+   "imagen": "La cámara se aleja: aparece una sala del año 2000 enorme y llena; etiqueta «143 M».",
+   "dicho": "Y a principios de siglo eran ciento cuarenta y tres millones."
+  },
+  {
+   "texto": "La mitad de butacas, vacías.",
+   "clave": "mitad",
+   "imagen": "Las dos salas juntas: en la de 2025, la mitad de las butacas rojas se quedan vacías."
+  },
+  {
+   "texto": "Para ver tan poca gente en el cine hay que irse cerca de 1988, cuando el vídeo VHS llegaba a las casas.",
+   "clave": "VHS",
+   "imagen": "Una cinta VHS entra en un salón con una tele de tubo; etiqueta «≈ 1988».",
+   "dicho": "Para ver tan poca gente en el cine hay que irse cerca de mil novecientos ochenta y ocho, cuando el vídeo VHS llegaba a las casas."
+  },
+  {
+   "texto": "Y tú, de media, compras 1,37 entradas al año: poco más de una.",
+   "clave": "una",
+   "imagen": "Un calendario del año con una sola entrada pegada y un trocito de otra; etiqueta «1,37».",
+   "dicho": "Y tú, de media, compras uno coma treinta y siete entradas al año: poco más de una."
+  },
+  {
+   "texto": "Entonces, ¿cómo puede haber récords?",
+   "clave": "récords",
+   "imagen": "El contador de 3,4 M € vuelve a la pantalla, en medio de la sala medio vacía."
+  },
+  {
+   "texto": "Porque el récord no es de personas, es de euros.",
+   "clave": "euros",
+   "imagen": "Las siluetas de público se convierten en monedas."
+  },
+  {
+   "texto": "La entrada media subió el año pasado un 3,7 %, hasta 6,88 euros.",
+   "clave": "subió",
+   "imagen": "Una entrada que crece con una flecha hacia arriba; etiqueta «6,88 € · +3,7 %».",
+   "dicho": "La entrada media subió el año pasado un tres coma siete por ciento, hasta seis con ochenta y ocho euros."
+  },
+  {
+   "texto": "Es como la cesta de la compra: cada vez pagas más y sales con menos bolsas.",
+   "clave": "cesta",
+   "imagen": "Un carro del súper con un ticket larguísimo y solo dos bolsas dentro."
+  },
+  {
+   "texto": "La taquilla de todo el año se quedó en 465,4 millones, un 24,4 % menos que en 2019.",
+   "clave": "465,4",
+   "imagen": "Una barra de taquilla de 2019 y otra de 2025 más baja; etiqueta «465,4 M € · −24,4 %».",
+   "dicho": "La taquilla de todo el año se quedó en cuatrocientos sesenta y cinco coma cuatro millones, un veinticuatro coma cuatro por ciento menos que en dos mil diecinueve."
+  },
+  {
+   "texto": "Así que este récord no es un cine que se salva.",
+   "clave": "salva",
+   "imagen": "La cámara se aleja: la sala llena del jueves 17 es una isla de luz en un mar de salas oscuras."
+  },
+  {
+   "texto": "Es un jueves lleno en medio de un año de butacas vacías.",
+   "clave": "vacías",
+   "imagen": "La luz de la isla se apaga hasta quedar como una sola butaca encendida."
+  },
+  {
+   "texto": "Y en ese año, tu cine de barrio cobra menos de la mitad de cada entrada y vive de un bar.",
+   "clave": "bar",
+   "imagen": "Tres cosas en fila sobre la última butaca: pocas entradas, menos de tres monedas y el cubo de palomitas."
+  },
+  {
+   "texto": "Y aquí viene la pregunta incómoda: ¿llevarte tus palomitas es tu derecho, o te estás cargando el cine de tu barrio?",
+   "clave": "derecho",
+   "capitulo": "¿Tu derecho o tu cine?",
+   "imagen": "Una balanza grande en mitad de la sala: en un plato, una bolsa del súper; en el otro, la fachada pequeña de un cine de barrio."
+  },
+  {
+   "texto": "Hay quien lo tiene clarísimo: si ya pagas la película, no pagas diez veces más por un puñado de maíz.",
+   "clave": "maíz",
+   "imagen": "Un puñado de maíz en la mano de una silueta y una etiqueta «×10»."
+  },
+  {
+   "texto": "Y la ley le da la razón.",
+   "clave": "ley",
+   "imagen": "Sobre la bolsa cae el sello verde «NINGUNA LEY ESTATAL»."
+  },
+  {
+   "texto": "Pero si todos entramos con la bolsa del súper, el cine pierde ese 30 o 45 % de lo que ingresa.",
+   "clave": "pierde",
+   "imagen": "La caja de caudales del cine pierde su montón de billetes del bar; etiqueta «−30-45 %».",
+   "dicho": "Pero si todos entramos con la bolsa del súper, el cine pierde ese treinta o cuarenta y cinco por ciento de lo que ingresa."
+  },
+  {
+   "texto": "Y Disney cobra su parte igual, entres con lo que entres.",
+   "clave": "cobra",
+   "imagen": "El saco «DISTRIBUIDORA» sigue llenándose de monedas, sin enterarse de nada."
+  },
+  {
+   "texto": "Los propios cines dicen que eso pone en riesgo a muchas salas.",
+   "clave": "riesgo",
+   "imagen": "La fachada del cine de barrio parpadea, como un rótulo a punto de fundirse."
+  },
+  {
+   "texto": "Las dos cosas son verdad a la vez.",
+   "clave": "verdad",
+   "imagen": "La balanza se queda quieta, perfectamente equilibrada."
+  },
+  {
+   "texto": "Tienes derecho a entrar con tu comida.",
+   "clave": "derecho",
+   "imagen": "La bolsa del súper se ilumina en verde."
+  },
+  {
+   "texto": "Y tu cine tiene un problema que no ha creado tu bolsa del súper: el reparto.",
+   "clave": "reparto",
+   "imagen": "La cámara baja: debajo de la balanza, el saco «DISTRIBUIDORA» tira de una cuerda."
+  },
+  {
+   "texto": "Porque el que se lleva más de la mitad de tu entrada no te vende palomitas.",
+   "clave": "palomitas",
+   "imagen": "El saco «DISTRIBUIDORA» al lado de un mostrador vacío: no hay ni un cubo."
+  },
+  {
+   "texto": "¿Y qué haces tú este fin de semana, cuando vayas a verla?",
+   "clave": "haces",
+   "capitulo": "Qué haces tú",
+   "imagen": "Vuelve la sala roja, encendida; la entrada dorada y las siete monedas sobre la butaca."
+  },
+  {
+   "texto": "Ya sabes adónde va cada euro, así que decides tú.",
+   "clave": "decides",
+   "imagen": "Las siete monedas se colocan en dos montones: uno hacia el saco, otro hacia el mostrador."
+  },
+  {
+   "texto": "Si quieres, entra con tu bebida o tus palomitas: ninguna ley estatal te lo prohíbe; solo Canarias tiene una norma propia.",
+   "clave": "palomitas",
+   "solucion": true
+  },
+  {
+   "texto": "Y si te paran en la puerta, pide la hoja de reclamaciones y denúncialo a Consumo de tu comunidad: así le cayeron 30.001 euros a Yelmo.",
+   "dicho": "Y si te paran en la puerta, pide la hoja de reclamaciones y denúncialo a Consumo de tu comunidad: así le cayeron treinta mil un euros a Yelmo.",
+   "clave": "reclamaciones",
+   "solucion": true
+  },
+  {
+   "texto": "Y si quieres que tu cine de barrio siga abierto, cómprale a él las palomitas.",
+   "clave": "cómprale",
+   "imagen": "Una moneda sale del bolsillo y cae en el mostrador del cine de barrio; el rótulo de la fachada vuelve a encenderse.",
+   "solucion": true
+  },
+  {
+   "texto": "Porque a tu cine no lo mantiene tu entrada: lo mantienen tus palomitas.",
+   "clave": "palomitas",
+   "imagen": "Primer plano del cubo de palomitas encendiendo la bombilla de la sala."
+  },
+  {
+   "texto": "Ahora mira bien la entrada de Doomsday que llevas en la mano.",
+   "clave": "entrada",
+   "imagen": "El mismo encuadre que el fotograma 0: la entrada dorada «DOOMSDAY» sobre la butaca roja, con las siete monedas, y la primera empieza a resbalar hacia el saco."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Pagas Doomsday, cobra Disney.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_imagen": 5
+    },
+    "media": 4.83,
+    "nota": "GANADOR. 4 palabras (~1,3 s). Tres primeras fuertes y de tú («Pagas Doomsday, cobra»). Antítesis pagas/cobra = «No es tu cine: es Disney» comprimido. Nombra el hecho y al que cobra. Verdad defendible: Disney cobra la mayor parte (más de la mitad la 1.ª semana) y la 2.ª frase lo matiza con la cifra."
+   },
+   {
+    "texto": "Tu entrada de Doomsday se la queda Disney.",
+    "puntos": {},
+    "media": 0,
+    "nota": "DESCARTADO: 3.ª palabra «de» floja (REGLAS §2). Además «se la queda» (entera) exagera: al cine le llegan casi 3 €."
+   },
+   {
+    "texto": "Tus siete euros de Doomsday: cuatro, para Disney.",
+    "puntos": {},
+    "media": 0,
+    "nota": "DESCARTADO: 4.ª palabra «de» y «cuatro» no es exacto (3,4-3,7 €); la cifra no se puede afirmar para el contrato de Doomsday."
+   },
+   {
+    "texto": "Pagas Doomsday y Disney se lleva más de la mitad.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.33,
+    "nota": "10 palabras: roza los 3 s. Muy exacto pero más lento; «más de la mitad» se entiende peor en subtítulo de un vistazo."
+   },
+   {
+    "texto": "Pagas Doomsday y cobra Disney, no tu cine.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "8 palabras. Muy fuerte, pero «no tu cine» es falso al pie de la letra (le llegan casi 3 €) y pisa la 2.ª frase."
+   },
+   {
+    "texto": "Tu entrada Doomsday engorda a Disney, no a tu cine.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.33,
+    "nota": "9 palabras; «tu entrada Doomsday» suena forzado (falta «de») y «no a tu cine» exagera."
+   },
+   {
+    "texto": "Doomsday bate récord y tu entrada engorda Disney.",
+    "puntos": {},
+    "media": 0,
+    "nota": "DESCARTADO: no es de tú desde la primera palabra."
+   },
+   {
+    "texto": "Disney se queda tu entrada de Doomsday.",
+    "puntos": {},
+    "media": 0,
+    "nota": "DESCARTADO: 2.ª-3.ª palabras «se queda» flojas y no arranca de tú."
+   },
+   {
+    "texto": "Te cobran Doomsday y tu cine apenas lo ve.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.5,
+    "nota": "De tú y fuerte, pero «te cobran» sin decir quién: pierde a Disney, que es la clave visual (el saco)."
+   },
+   {
+    "texto": "Pagaste Doomsday a Disney, no a tu cine.",
+    "puntos": {},
+    "media": 0,
+    "nota": "DESCARTADO: 3.ª palabra «a» floja; el pasado deja fuera a quien aún no ha ido (el vídeo habla de «este fin de semana»)."
+   },
+   {
+    "texto": "Tus palomitas salvan tu cine, no Doomsday.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "Choque bueno pero cuenta el remate al principio; se pierde la tesis de la entrada y el dinero que se va."
+   },
+   {
+    "texto": "Tu récord de Doomsday lo cobra Disney.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.33,
+    "nota": "«Tu récord» confunde (el récord no es del espectador). Claro solo con sonido."
+   },
+   {
+    "texto": "Pagas Doomsday; tu cine cobra menos de tres euros.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.17,
+    "nota": "Concreto, pero gasta la cifra de la 2.ª frase y no nombra a quien se lo lleva."
+   }
+  ],
+  "elegido": "Tú pagas Doomsday, cobra Disney.",
+  "motivo": "Es el único que en cuatro palabras (~1,3 s) dice la tesis entera con un choque pagas/cobra que se lee de un vistazo en el subtítulo y se ve tal cual en la imagen (tus monedas saltan de la entrada al saco DISNEY). Las tres primeras palabras son verbo de tú + el hecho + verbo de golpe, sin artículos. Gana a «Pagas Doomsday y cobra Disney, no tu cine» porque no dice nada falso (al cine sí le llega algo, casi 3 €) y deja que la 2.ª frase dé la cifra. Al actual le gana en fuerza y en exactitud: «se la queda» implica la entrada entera. Ajuste: se antepone «Tú» para que la primera frase vaya explícitamente de tú (control.mjs) y siga con 3 palabras fuertes: «Tú pagas Doomsday».",
+  "segunda_frase": "Sí, ha batido el récord en España, pero de cada siete euros a tu cine le llegan menos de tres.",
+  "segunda_frase_nota": "Misma información; reordenada para acabar en la cifra («menos de tres»), que es el golpe y la etiqueta «TU CINE: < 3 €» que aparece en ese momento. Concede (el récord) y vuelve a abrir (tu cine). Si se prefiere no tocarla, la actual también funciona con el gancho nuevo.",
+  "composiciones": [
+   {
+    "nombre": "A. Butaca a la izquierda, saco a la derecha, monedas por debajo del subtítulo",
+    "f0": "Fondo azul noche casi negro con una sala desenfocada. Tercio izquierdo: butaca roja saturada (#E0262E) en primer plano y, encima del asiento, una entrada dorada (#FFC531) con «DOOMSDAY» en letras negras, inclinada como una rampa hacia la derecha, con 7 monedas de euro doradas encima; la primera ya está en el aire. Tercio derecho, abajo: un saco de tela crema abierto con «DISNEY» grande (letra de palo, sin logotipo) y «distribuidora» pequeño. El centro queda limpio para el subtítulo.",
+    "s0_1": "Las monedas resbalan una tras otra por la entrada y saltan en arco por el tercio inferior (por debajo del subtítulo) hasta caer en el saco, con un tintineo; al «cobra Disney» el saco se hincha y suelta un destello amarillo.",
+    "s1_3": "La cámara se desliza despacio de izquierda a derecha siguiendo el arco de monedas y frena con la butaca y el saco aún en cuadro; en la butaca quedan 3 monedas y aparece la etiqueta «TU CINE: < 3 €» encima del respaldo (frase 2). Sin corte: el plano sigue y en la frase 3 se aleja para descubrir la sala.",
+    "puntos": {
+     "se_entiende_1s": 5,
+     "reaccion": 4,
+     "un_foco": 4,
+     "contraste_color": 5,
+     "encaje_frase": 5,
+     "lleva_al_resto": 5
+    },
+    "media": 4.67
+   },
+   {
+    "nombre": "B. La entrada gigante como tobogán (cenital en diagonal)",
+    "f0": "Vista desde arriba: una entrada dorada enorme cruza la pantalla en diagonal desde la esquina superior izquierda a la inferior derecha, sobre el terciopelo rojo de la butaca; las 7 monedas, arriba a la izquierda; en la esquina inferior derecha asoma la boca del saco «DISNEY».",
+    "s0_1": "La entrada se inclina y las monedas bajan rodando por ella como por un tobogán hasta el saco.",
+    "s1_3": "La cámara baja siguiendo las monedas y gira suave hasta ponerse a la altura de la butaca para enlazar con la sala.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 4,
+     "un_foco": 3,
+     "contraste_color": 5,
+     "encaje_frase": 4,
+     "lleva_al_resto": 3
+    },
+    "nota": "La diagonal pasa por el centro: el subtítulo tapa la entrada y las monedas justo cuando bajan.",
+    "media": 3.83
+   },
+   {
+    "nombre": "C. Pantalla brillante y sala, con la caja registradora de Disney",
+    "f0": "Sala de cine oscura vista desde detrás de las butacas: arriba, la pantalla blanca brillante con «DOOMSDAY»; abajo a la izquierda, una butaca roja iluminada con la entrada dorada; abajo a la derecha, una caja fuerte con «DISNEY».",
+    "s0_1": "Desde la pantalla sale un chorro de monedas que vuela sobre las butacas hasta la caja fuerte.",
+    "s1_3": "La cámara avanza hacia la butaca iluminada mientras la caja se cierra.",
+    "puntos": {
+     "se_entiende_1s": 3,
+     "reaccion": 3,
+     "un_foco": 2,
+     "contraste_color": 4,
+     "encaje_frase": 3,
+     "lleva_al_resto": 4
+    },
+    "nota": "Demasiados elementos pequeños en un plano general; «pagas» no se ve (el dinero sale de la pantalla, no de tu entrada).",
+    "media": 3.17
+   },
+   {
+    "nombre": "D. Primer plano de la entrada partiéndose",
+    "f0": "La entrada dorada «DOOMSDAY» llena casi toda la pantalla, con un precio «7 €» a la derecha.",
+    "s0_1": "La entrada se rompe por la línea de puntos: el trozo grande vuela a la derecha hacia el saco «DISNEY», el pequeño se queda a la izquierda sobre la butaca.",
+    "s1_3": "La cámara se aleja para ver ambos trozos y la butaca.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 4,
+     "un_foco": 3,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 3
+    },
+    "nota": "Buena metáfora, pero el subtítulo cae encima de la entrada en el fotograma 0 y luego hay que cambiar de lenguaje (trozos de entrada → monedas).",
+    "media": 3.67
+   }
+  ],
+  "composicion": "Plano medio horizontal sobre fondo azul noche casi negro (#0B1230) con la sala desenfocada detrás. Tercio izquierdo (x≈150-750): butaca roja saturada (#E0262E) en primer plano, y sobre el asiento una entrada dorada brillante (#FFC531) con «DOOMSDAY» en negro, inclinada como una rampa hacia la derecha, con 7 monedas de euro doradas encima; en el fotograma 0 la primera ya está en el aire. Tercio derecho, abajo (x≈1250-1750, y≈550-1000): un saco de tela crema abierto con «DISNEY» grande en letra de palo (sin logotipo) y «distribuidora» pequeño debajo. El centro exacto queda vacío para el subtítulo amarillo. 0-1 s: las monedas resbalan una tras otra por la entrada y saltan en arco por el tercio inferior (por debajo del subtítulo) hasta el saco, con tintineo; en «cobra Disney» el saco se hincha. 1-3 s: la cámara se desliza despacio hacia la derecha siguiendo las monedas, sin perder la butaca; quedan 3 monedas en el asiento y aparece encima del respaldo la etiqueta «TU CINE: < 3 €» (frase 2). Sin corte: en la frase 3 la cámara se aleja y descubre que la butaca es una de cientos en la sala roja, con el contador de 3,4 M€ en la pantalla; en la 4 baja por el pasillo hasta el bar de palomitas.",
+  "motivo_composicion": "Es la única en la que el ojo hace un solo recorrido (entrada → monedas → saco, de izquierda a derecha, por debajo del subtítulo) y nada importante cae en el centro. Se entiende en 1 s sin sonido (tu dinero sale de tu entrada y entra en DISNEY), cuenta las palabras en orden (Pagas = entrada y monedas, cobra Disney = saco) y deja la butaca y la sala listas para el plano continuo. B y D ponen la acción en el centro, debajo del subtítulo; C tiene tres focos pequeños y no enseña el «pagas».",
+  "solucion_revision": "Es real, práctica y tiene fuentes (Maldita, COPE/Kontsumobide, Aecosan 2016). Dos arreglos: (1) la 118 es larga y mezcla Canarias con «ley estatal» (Canarias tiene un decreto autonómico, no una ley estatal), y puede sonar a que fuera de Canarias sí hay ley no estatal. Propuesta, partida en dos: «Si quieres, entra con tu bebida o tus palomitas: ninguna ley estatal te lo prohíbe; solo Canarias tiene una norma propia.» + «Y si te paran en la puerta, pide la hoja de reclamaciones y denúncialo a Consumo de tu comunidad: así le cayeron 30.001 euros a Yelmo.» (la multa le da prueba y cierra la promesa de la frase 8). (2) La 119 vale: «Y si quieres que tu cine de barrio siga abierto, cómprale a él las palomitas.»",
+  "remate_revision": "La 120 («Porque no es tu entrada la que paga tu cine, son tus palomitas») es el «No es X: es Y», pero «paga» es ambiguo (tú pagas la entrada) y la frase es floja de forma. Propuesta: «Porque a tu cine no lo mantiene tu entrada: lo mantienen tus palomitas.» La 121 («Ahora mira bien la entrada de Doomsday que llevas en la mano.») se queda: con el mismo encuadre del fotograma 0 y la primera moneda resbalando, enlaza sin costura con «Pagas Doomsday, cobra Disney.» (bucle). No cerrar con «la cobra Disney»: repetiría el gancho dos veces seguidas en la segunda vuelta.",
+  "titulos": [
+   {
+    "texto": "Doomsday: Disney se lleva más de la mitad de tu entrada",
+    "caracteres": 55,
+    "puntos": {
+     "clic": 5,
+     "claridad": 5,
+     "choque_creencia": 5,
+     "concrecion": 5,
+     "tension": 5,
+     "encaje_gancho": 4
+    },
+    "media": 4.83,
+    "nota": "ELEGIDO. Cifra defendible («más de la mitad», 1.ª semana de un gran estreno), de tú, nombra el hecho y al que cobra; se cumple en los 5 primeros segundos."
+   },
+   {
+    "texto": "Pagas Doomsday, cobra Disney: tu cine vive de palomitas",
+    "caracteres": 55,
+    "puntos": {
+     "clic": 5,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "tension": 4,
+     "encaje_gancho": 5
+    },
+    "media": 4.5,
+    "nota": "Repite el gancho palabra a palabra; muy coherente, algo menos concreto que el elegido."
+   },
+   {
+    "texto": "Tu entrada de Doomsday se la lleva Disney (no tu cine)",
+    "caracteres": 54,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.0,
+    "nota": "«no tu cine» exagera: al cine le llegan casi 3 €."
+   },
+   {
+    "texto": "Doomsday bate récord en España: ¿quién se queda tu entrada?",
+    "caracteres": 59,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "tension": 5,
+     "encaje_gancho": 4
+    },
+    "media": 4.0,
+    "nota": "Pregunta con curiosidad, pero esconde la tesis."
+   },
+   {
+    "texto": "Doomsday: de tus 7 €, a tu cine le llegan menos de 3",
+    "caracteres": 52,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 5,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.33,
+    "nota": "Muy concreto; menos tensión sin el villano (Disney)."
+   },
+   {
+    "texto": "Doomsday hizo 3,4 M€ en un día y tu cine apenas lo ve",
+    "caracteres": 53,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 5,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.17,
+    "nota": "«apenas lo ve» es vago y algo exagerado."
+   },
+   {
+    "texto": "¿Puedes entrar a ver Doomsday con tus palomitas? Sí",
+    "caracteres": 51,
+    "puntos": {
+     "clic": 4,
+     "claridad": 5,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.0,
+    "nota": "Gran gancho de búsqueda y de discusión, pero es la mitad secundaria de la tesis. Buen candidato para un test A/B."
+   },
+   {
+    "texto": "Vengadores: Doomsday: adónde va cada euro de tu entrada",
+    "caracteres": 55,
+    "puntos": {
+     "clic": 3,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 3.67,
+    "nota": "Doble dos puntos; explicativo, sin tensión."
+   },
+   {
+    "texto": "Doomsday bate récords y tu cine vive de las palomitas",
+    "caracteres": 53,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 4.0,
+    "nota": "Bueno, pero sin cifra ni quién cobra."
+   },
+   {
+    "texto": "El récord de Vengadores no salva a tu cine",
+    "caracteres": 42,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 2,
+     "tension": 4,
+     "encaje_gancho": 3
+    },
+    "media": 3.67,
+    "nota": "Choque claro, poco concreto."
+   },
+   {
+    "texto": "Vengadores bate récord: Disney cobra, tu cine sobrevive",
+    "caracteres": 55,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "tension": 4,
+     "encaje_gancho": 4
+    },
+    "media": 3.83,
+    "nota": "«sobrevive» suena dramático sin cifra."
+   },
+   {
+    "texto": "Ve a Doomsday con tus palomitas: ninguna ley te lo prohíbe",
+    "caracteres": 58,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "tension": 3,
+     "encaje_gancho": 4
+    },
+    "media": 3.83,
+    "nota": "Exacto solo si se añade «estatal» (Canarias); se queda sin Disney."
+   }
+  ],
+  "titulo": "Doomsday: tu cine no vive de tu entrada, vive de palomitas",
+  "titulo_motivo": "Concreto (más de la mitad), con villano (Disney) y víctima (tu entrada), nombra el hecho, ≤ 60 (55) y es verdad tal como lo dice el dosier (1.ª semana de un gran estreno: 55-60 %). Se cumple en el segundo 1-5 (gancho y 2.ª frase). En el guion, decirlo como estimación del sector, no como contrato de Doomsday.",
+  "miniaturas": [
+   {
+    "idea": "Tu cara de indignación a la izquierda mirando a cámara; a la derecha una entrada dorada «DOOMSDAY» de la que caen monedas a un saco «DISNEY»; texto grande «¿7 €?» o «< 3 € A TU CINE».",
+    "media": 4.5
+   },
+   {
+    "idea": "Tú sujetando un cubo de palomitas enorme como un trofeo, con una entrada partida en dos (trozo grande «DISNEY», pequeño «TU CINE»); texto «LO QUE PAGAS».",
+    "media": 4.2
+   },
+   {
+    "idea": "Tú colando una bolsa de palomitas del súper bajo el abrigo en la puerta de una sala roja; texto «¿ES LEGAL?».",
+    "media": 4.0
+   },
+   {
+    "idea": "Gráfico de tarta de una entrada con la porción de Disney en rojo; tu cara pequeña en una esquina.",
+    "media": 3.0
+   }
+  ],
+  "miniatura_idea": "Tu cara de indignación a la izquierda mirando a cámara; a la derecha una entrada dorada «DOOMSDAY» de la que caen monedas a un saco «DISNEY»; texto grande «¿7 €?» o «< 3 € A TU CINE». (Solo orientativo: la miniatura final la hace vidIQ/Higgsfield con el título y la cara del creador, guia/video-largo.md §3.)",
+  "titulo_experto": "Doomsday: Disney se lleva más de la mitad de tu entrada",
+  "motivo_titulo": "El del experto («Disney se lleva más de la mitad de tu entrada») roza el límite del dato: de 7 € van unos 3,4-3,7 a la distribuidora (≈ la mitad), y el contrato de Doomsday no es público. Se usa su segundo ángulo, que es literalmente cierto con el dosier (FECE/EZAE 30-45 %, Yelmo 1 de cada 3 euros) y se cumple en los primeros 30 s.",
+  "miniatura": {
+   "herramienta": "Higgsfield (vidIQ sin créditos: 2)",
+   "job": "0014adbe-74ee-4ce1-bba2-da5b98a3be63",
+   "modelo": "nano_banana_3",
+   "prompt": "Miniatura de YouTube para el vídeo «Doomsday: tu cine no vive de tu entrada, vive de palomitas», con la cara de la persona de la referencia."
+  }
+ }
+}
