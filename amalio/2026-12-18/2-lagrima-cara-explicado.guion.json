@@ -1,0 +1,149 @@
+{
+  "titulo": "Lágrima cara (explicado) 🥲",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que a ti los anuncios no te afectan: que un anuncio bonito de Navidad solo es eso, y que en el súper compras por calidad y precio.",
+  "hueco": "Que coges la marca más cara 'por la calidad': mucha gente va a jurar en comentarios que su embutido de marca sabe mejor y que el anuncio no tiene nada que ver.",
+  "primera_imagen": "F0: fondo negro; arriba (y 200-700) una tele grande de línea blanca con una mesa de línea y tres muñequitos dentro, cuya luz cae hacia abajo; abajo (y 1100-1650) la cabeza grande de un muñeco AMARILLO de perfil, con brillo y halo, y una lágrima amarilla ya cayendo por su mejilla. 0-1 s: la lágrima cae y al tocar abajo se dibuja una etiqueta de precio de línea blanca con un € que se pone rojo y crece. 1-3 s: la cámara baja suave sin corte y la etiqueta cuelga de un paquete de embutido en la balda del súper.",
+  "solucion": "En el súper, compara el precio por kilo (el número pequeño de la etiqueta de la estantería), que la ley obliga a poner para poder comparar marcas.",
+  "solucion_fuente": "BOE, Real Decreto 3423/2000 de indicación del precio por unidad de medida (https://www.boe.es/eli/es/rd/2000/12/15/3423); OCU, indicación de precios en supermercados (https://www.ocu.org/consumo-familia/supermercados/noticias/indicacion-precios-supermercados).",
+  "frases": [
+    {
+      "texto": "Te cobran cada lágrima de este anuncio.",
+      "clave": "lágrima",
+      "hook": true
+    },
+    {
+      "texto": "El nuevo de Campofrío es precioso, sí... pero no te sale gratis.",
+      "clave": "gratis"
+    },
+    {
+      "texto": "Más de setenta años de una familia en la misma mesa... para vender embutido.",
+      "clave": "embutido"
+    },
+    {
+      "texto": "¿Por qué? La emoción se te pega a la marca.",
+      "clave": "pega"
+    },
+    {
+      "texto": "Como el amigo que nunca pide nada: le dices que sí sin pensar.",
+      "clave": "sí"
+    },
+    {
+      "texto": "Dos expertos ingleses estudiaron casi mil campañas de anuncios.",
+      "clave": "mil"
+    },
+    {
+      "texto": "Las que emocionan disparan las ganancias casi el doble de veces.",
+      "clave": "doble"
+    },
+    {
+      "texto": "¿El truco? Si una marca te emociona, el precio te importa menos.",
+      "clave": "menos"
+    },
+    {
+      "texto": "Por eso pagas más por la de marca... y juras que es por la calidad.",
+      "clave": "calidad"
+    },
+    {
+      "texto": "Haz esto en el súper: compara el precio por kilo, el número pequeño de la etiqueta.",
+      "clave": "kilo",
+      "solucion": true
+    },
+    {
+      "texto": "La ley obliga a ponerlo, y ahí ningún anuncio te hace llorar.",
+      "clave": "ley"
+    },
+    {
+      "texto": "No te venden embutido: te venden tu Nochebuena... y cada lágrima la pagas en la caja.",
+      "clave": "caja"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te cobran cada lágrima de este anuncio.",
+        "media": 4.5
+      },
+      {
+        "texto": "Te cobran la lágrima del anuncio de Campofrío.",
+        "media": 4.33
+      },
+      {
+        "texto": "Te hacen llorar para cobrarte más.",
+        "media": 3.83
+      },
+      {
+        "texto": "Pagas más por llorar en Navidad.",
+        "media": 3.83
+      },
+      {
+        "texto": "Lloras con Campofrío y te sale caro.",
+        "media": 3.83
+      },
+      {
+        "texto": "Lloraste con Campofrío... y lo pagarás.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tú no compras embutido: compras lágrimas.",
+        "media": 3.33
+      },
+      {
+        "texto": "Te emocionan para que pagues más.",
+        "media": 3.17
+      },
+      {
+        "texto": "Te emocionan, te ablandan y te cobran.",
+        "media": 3.0
+      },
+      {
+        "texto": "No es un anuncio: es una factura.",
+        "descartado": "3 primeras flojas, no es de tú"
+      },
+      {
+        "texto": "Te han manipulado con el anuncio de Campofrío.",
+        "descartado": "sin tesis entera"
+      },
+      {
+        "texto": "Haz esto antes de llorar con Campofrío.",
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Lloras con el anuncio y pagas más.",
+        "descartado": "palabras flojas en las 3 primeras"
+      },
+      {
+        "texto": "Tu lágrima de Navidad la pagas en caja.",
+        "descartado": "'de' en las 3 primeras"
+      },
+      {
+        "texto": "¿Sabías que este anuncio te cuesta dinero?",
+        "descartado": "fórmula prohibida"
+      }
+    ],
+    "elegido": "Te cobran cada lágrima de este anuncio.",
+    "motivo": "Arranca con la acusación de dinero, 'cada lágrima' es un objeto que se dibuja y 'este anuncio' señala la tele en pantalla; cabe en menos de 3 s y deja Campofrío para la segunda frase. Paso 2 (tras el render): no pasaba porque la lágrima se iba en horizontal y ya no estaba al oírse «lágrima»; ahora es el doble de grande, baja pegada a la cara hasta la barbilla, se ve hasta 1,45 s y cae sobre una etiqueta un 30 % más grande con el € rojo a 1,75 s.",
+    "composiciones": [
+      {
+        "resumen": "Tele de línea arriba con la familia; cabeza amarilla de perfil abajo con lágrima que cae y se vuelve etiqueta de precio; cámara baja a la balda del súper",
+        "media": 4.5
+      },
+      {
+        "resumen": "Primerísimo plano del ojo amarillo, lágrima que cae y se vuelve moneda en una caja registradora",
+        "media": 4.5
+      },
+      {
+        "resumen": "Ticket larguísimo con la línea LÁGRIMA y su precio",
+        "media": 2.83
+      },
+      {
+        "resumen": "Lágrima que sale de la tele y cae sobre una etiqueta",
+        "media": 3.83
+      }
+    ],
+    "composicion": "F0: fondo negro; arriba (y 200-700) una tele grande de línea blanca con una mesa de línea y tres muñequitos dentro, cuya luz cae hacia abajo; abajo (y 1100-1650) la cabeza grande de un muñeco AMARILLO de perfil, con brillo y halo, y una lágrima amarilla ya cayendo por su mejilla. 0-1 s: la lágrima cae y al tocar abajo se dibuja una etiqueta de precio de línea blanca con un € que se pone rojo y crece. 1-3 s: la cámara baja suave sin corte y la etiqueta cuelga de un paquete de embutido en la balda del súper.",
+    "motivo_composicion": "Enseña 'este anuncio' (la tele) y 'te cobran' (la etiqueta) en el mismo plano, un solo foco amarillo que se mueve, nada en la franja del subtítulo, y deja montada la etiqueta de la solución y del bucle."
+  }
+}
