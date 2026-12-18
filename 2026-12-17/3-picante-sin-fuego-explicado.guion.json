@@ -1,0 +1,189 @@
+{
+ "titulo": "Picante sin fuego",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "El picante te quema la boca y el agua (o una cerveza) lo apaga.",
+ "hueco": "No pican las pepitas: pica la placenta, la tira blanca que las sujeta; las semillas solo pican porque la tocan (Chile Pepper Institute, Ivette Guzmán en NOVA/PBS; ScienceDaily 2016). En los superpicantes también hay en la pared.",
+ "primera_imagen": "F0: lengua enorme rojo encendido llenando la mitad inferior hasta el centro sobre azul noche, chile rojo mordido arriba a la izquierda, llamas naranja-amarillas ya moviéndose y termómetro blanco clavado a la derecha con el 37 cian por encima del subtítulo; 0-1 s: en «Tu cerebro miente» las llamas crecen, salta sudor y la columna tiembla y vuelve a 37; 1-3 s: en «tu boca no arde» las llamas se apagan a contorno con el 37 fijo y la cámara sube suave siguiendo un nervio amarillo que se enciende hacia la alarma de incendios.",
+ "solucion": "Un trago de leche, aunque sea desnatada, aguantado en la boca; nada de cerveza ni bebidas con gas.",
+ "solucion_fuente": "Nolden, Lenart y Hayes, Physiology & Behavior 208 (2019), https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146 y Penn State News 2019 https://news.psu.edu/story/578794/2019/06/25/research/milk-best-drink-reduce-burn-chili-peppers; Penn State 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC10842799/",
+ "investigacion": {
+  "fuentes": 22,
+  "primarias": 5,
+  "datazos": [
+   "★ Las aves no sienten el picante: su TRPV1 no responde a la capsaicina (Jordt y Julius, Cell 2002; Chu et al., Sci Rep 2020); el chile lo fabricó contra los mamíferos (Tewksbury y Nabhan, Nature 2001)",
+   "★ La leche desnatada apaga igual que la entera: es la proteína, no la grasa (Nolden et al. 2019, 72 personas; Penn State 2024); gaseosa y cerveza, de las peores",
+   "★ No pican las pepitas: pica la placenta blanca (Chile Pepper Institute)"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Tu cerebro miente: tu boca no arde.",
+   "clave": "miente",
+   "hook": true
+  },
+  {
+   "texto": "Sudas y lloras, sí, pero no hay ni una llama.",
+   "clave": "llama",
+   "hook": true
+  },
+  {
+   "texto": "Tu lengua sigue a treinta y siete grados.",
+   "clave": "treinta"
+  },
+  {
+   "texto": "Pero tu nervio lleva una alarma de incendios: salta a cuarenta y tres.",
+   "clave": "alarma"
+  },
+  {
+   "texto": "La capsaicina del chile la dispara sin calor.",
+   "clave": "dispara"
+  },
+  {
+   "texto": "Por eso corres a por agua, y casi no te sirve.",
+   "clave": "agua"
+  },
+  {
+   "texto": "La capsaicina es como aceite en tus manos: el agua solo la esparce.",
+   "clave": "aceite"
+  },
+  {
+   "texto": "La leche la atrapa con su proteína.",
+   "clave": "proteína"
+  },
+  {
+   "texto": "En setenta y dos personas, solo la leche y algo dulce ganaron al agua.",
+   "clave": "setenta"
+  },
+  {
+   "texto": "Pero lo más bestia: a un pájaro el chile no le pica.",
+   "clave": "pájaro"
+  },
+  {
+   "texto": "Fabricó el picante contra los mamíferos: contra ti, joder.",
+   "clave": "mamíferos"
+  },
+  {
+   "texto": "Y no, no pican las pepitas: pica la tira blanca que las sujeta.",
+   "clave": "blanca"
+  },
+  {
+   "texto": "Así que un trago de leche, aunque sea desnatada, y aguántala en la boca: nada de cerveza ni burbujas.",
+   "clave": "leche",
+   "solucion": true
+  },
+  {
+   "texto": "No es fuego: es un chile defendiéndose de ti, y tu cerebro se lo traga.",
+   "clave": "traga"
+  }
+ ],
+ "historia": {
+  "protagonista": "Tú, con la boca ardiendo tras morder un chile: tu lengua y tu cerebro.",
+  "apuesta": "Si no lo sabes, cada vez que pica bebes agua o cerveza y alargas el ardor; sabiéndolo, lo cortas a la mitad con un trago de leche.",
+  "abt": "Muerdes un chile y sientes que tu boca arde, y corres a apagarlo con agua; pero no hay fuego: la capsaicina dispara la alarma de calor de tus nervios con la boca a 37 grados, y es como aceite que el agua solo esparce; por eso lo que funciona es la proteína de la leche, y lo que sientes es un arma que el chile fabricó contra los mamíferos.",
+  "giro": "A un pájaro el chile no le pica: su sensor no responde a la capsaicina, porque el chile fabricó el picante contra los mamíferos (Jordt y Julius 2002; Tewksbury y Nabhan 2001).",
+  "bucle": "«…y tu cerebro se lo traga» vuelve al plano del fotograma 0 (la lengua roja con el chile y el termómetro en 37) y enlaza con «Tu cerebro miente».",
+  "revision": [
+   "1. Sí: muerdes un chile y crees que arde, pero tu boca sigue a 37 y es una alarma engañada; por eso el agua casi no sirve y la leche sí, y el engaño es un arma del chile contra ti.",
+   "2. Hacia el 3-6 s se iría quien cree saberlo: ahí el termómetro marca 37 mientras todo arde (segundo gancho: la alarma a 43). Hacia el 20, cuando se rompe el plano: «casi no te sirve» abre por qué el agua falla. Hacia el 30, tras la leche: «lo más bestia» y el pájaro.",
+   "3. Sí: el titular solo promete que no quema; que los pájaros no lo sientan y que el picante sea un arma contra los mamíferos no lo anticipa nadie.",
+   "4. Sí: el bucle devuelve al fotograma 0 y dos discusiones van a comentarios: las pepitas frente a la tira blanca, y leche desnatada frente a entera o cerveza."
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Tu cerebro miente: tu boca no arde.",
+    "media": 4.67,
+    "descartado": ""
+   },
+   {
+    "texto": "Tu boca no arde: tu cerebro miente.",
+    "media": 4.33,
+    "descartado": ""
+   },
+   {
+    "texto": "Tu lengua no arde: tu cerebro miente.",
+    "media": 4.67,
+    "descartado": ""
+   },
+   {
+    "texto": "Te engaña: tu lengua no está ardiendo.",
+    "media": 4.17,
+    "descartado": ""
+   },
+   {
+    "texto": "Te abrasa sin fuego: tu cerebro miente.",
+    "media": 4.17,
+    "descartado": ""
+   },
+   {
+    "texto": "Tu lengua arde sin fuego: es mentira.",
+    "media": 4.17,
+    "descartado": ""
+   },
+   {
+    "texto": "Te mienten tus nervios: no hay fuego.",
+    "media": 3.5,
+    "descartado": ""
+   },
+   {
+    "texto": "Tu agua lo empeora: no hay fuego.",
+    "media": 3.17,
+    "descartado": "mezcla dos tesis"
+   },
+   {
+    "texto": "Mentira: tu boca no está ardiendo.",
+    "media": 0,
+    "descartado": "no es de tú desde la primera palabra"
+   },
+   {
+    "texto": "Ninguna quemadura: el chile engaña a tu cerebro.",
+    "media": 0,
+    "descartado": "no empieza de tú"
+   },
+   {
+    "texto": "Nada arde en tu boca: te engaña.",
+    "media": 0,
+    "descartado": "no empieza de tú"
+   },
+   {
+    "texto": "Te arde la boca y no hay fuego.",
+    "media": 0,
+    "descartado": "artículo entre las tres primeras"
+   },
+   {
+    "texto": "Te engañan: tu boca sigue a treinta y siete grados.",
+    "media": 0,
+    "descartado": "más de 3 s"
+   },
+   {
+    "texto": "Deja el agua: tu boca no arde.",
+    "media": 0,
+    "descartado": "no empieza de tú"
+   }
+  ],
+  "elegido": "Tu cerebro miente: tu boca no arde.",
+  "motivo": "Las tres primeras palabras son una acusación directa al cuerpo del espectador sin negación floja delante; 7 palabras (~2,2 s), tesis entera, «No es X: es Y» invertido; «no arde» cae cuando el termómetro sigue clavado en 37.",
+  "composiciones": [
+   {
+    "texto": "F0: lengua enorme rojo encendido llenando la mitad inferior hasta el centro sobre azul noche, chile rojo mordido arriba a la izquierda, llamas naranja-amarillas ya moviéndose y termómetro blanco clavado a la derecha con el 37 cian por encima del subtítulo; 0-1 s: en «Tu cerebro miente» las llamas crecen, salta sudor y la columna tiembla y vuelve a 37; 1-3 s: en «tu boca no arde» las llamas se apagan a contorno con el 37 fijo y la cámara sube suave siguiendo un nervio amarillo que se enciende hacia la alarma de incendios.",
+    "media": 4.83
+   },
+   {
+    "texto": "Termómetro gigante vertical clavado en la lengua, llamas alrededor, 37 enorme; la cámara se aleja hasta la lengua y el chile.",
+    "media": 3.83
+   },
+   {
+    "texto": "Corte por dentro de la lengua con el nervio amarillo y gotas de capsaicina que lo encienden; la cámara baja al termómetro.",
+    "media": 3.5
+   }
+  ],
+  "composicion": "F0: lengua enorme rojo encendido llenando la mitad inferior hasta el centro sobre azul noche, chile rojo mordido arriba a la izquierda, llamas naranja-amarillas ya moviéndose y termómetro blanco clavado a la derecha con el 37 cian por encima del subtítulo; 0-1 s: en «Tu cerebro miente» las llamas crecen, salta sudor y la columna tiembla y vuelve a 37; 1-3 s: en «tu boca no arde» las llamas se apagan a contorno con el 37 fijo y la cámara sube suave siguiendo un nervio amarillo que se enciende hacia la alarma de incendios.",
+  "motivo_composicion": "La única que se entiende sin sonido en el primer medio segundo (lengua ardiendo + termómetro que no sube = no es fuego), un solo foco, el subtítulo sobre la lengua roja sin tapar el 37, y el travelling por el nervio enlaza sin corte con las frases 3-5."
+ }
+}
