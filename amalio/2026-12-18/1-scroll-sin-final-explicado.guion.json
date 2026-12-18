@@ -1,0 +1,164 @@
+{
+  "titulo": "Scroll sin final (explicado) 📱",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "creencia": "Que el scroll infinito es solo comodidad: que dejas TikTok cuando te aburres, cuando tú quieres.",
+  "hueco": "Europa dice que puedes ver más de quinientos vídeos en un día: unos dirán que ellos no ven ni cien, otros que su hijo ve más.",
+  "primera_imagen": "F0: mano gris-metálica gigante con el móvil en el tercio inferior, pulgar AMARILLO ya deslizando; cara del muñeco arriba con la mirada fija; de la pantalla sale una tira de rectángulos de línea blanca fina que sube y sale del encuadre, sobre negro puro. 0-1 s: el pulgar desliza una y otra vez y la tira corre hacia arriba cada vez más rápido. 1-3 s: la cámara se aleja despacio sin corte hasta ver al muñeco entero con la tira subiendo sin fin.",
+  "solucion": "En TikTok: Ajustes y privacidad > Tiempo frente a la pantalla > descansos programados cada 20 minutos (también 10, 30 o a medida).",
+  "solucion_fuente": "Ayuda de TikTok (Screen time: https://support.tiktok.com/en/account-and-privacy/account-information/screen-time); Engadget (TikTok screen time breaks, 2022); TechCrunch (nuevos controles de tiempo de pantalla, 01/03/2023).",
+  "frases": [
+    {
+      "texto": "Tu dedo sigue.",
+      "clave": "sigue",
+      "hook": true
+    },
+    {
+      "texto": "TikTok no acaba.",
+      "clave": "acaba",
+      "hook": true
+    },
+    {
+      "texto": "Crees que paras cuando quieres... pero Europa acaba de multar a TikTok con casi dos mil millones de euros por eso.",
+      "clave": "millones"
+    },
+    {
+      "texto": "¿Por qué? Por su scroll infinito: deslizas y siempre hay otro vídeo debajo.",
+      "clave": "infinito",
+      "dicho": "¿Por qué? Por su scrol infinito: deslizas y siempre hay otro vídeo debajo."
+    },
+    {
+      "texto": "Piensa en una bolsa de pipas: paras cuando se acaba la bolsa.",
+      "clave": "pipas"
+    },
+    {
+      "texto": "TikTok te da una bolsa sin fondo.",
+      "clave": "fondo"
+    },
+    {
+      "texto": "Sin final, tu cerebro no encuentra el momento de parar.",
+      "clave": "parar"
+    },
+    {
+      "texto": "Europa lo dice claro: la app es como una tragaperras, y cada vídeo es una tirada.",
+      "clave": "tragaperras",
+      "dicho": "Europa lo dice claro: la ap es como una tragaperras, y cada vídeo es una tirada."
+    },
+    {
+      "texto": "Hasta el que inventó el scroll infinito dice hoy que se arrepiente.",
+      "clave": "arrepiente",
+      "dicho": "Hasta el que inventó el scrol infinito dice hoy que se arrepiente."
+    },
+    {
+      "texto": "Y según Europa, puedes ver más de quinientos vídeos en un día.",
+      "clave": "quinientos"
+    },
+    {
+      "texto": "TikTok recurrirá, y tiene hasta mayo de 2027 para decir qué cambia.",
+      "clave": "2027",
+      "dicho": "TikTok recurrirá, y tiene hasta mayo de dos mil veintisiete para decir qué cambia."
+    },
+    {
+      "texto": "Mientras tanto, ponle tú fondo a la bolsa.",
+      "clave": "fondo"
+    },
+    {
+      "texto": "En los ajustes de TikTok, en Tiempo frente a la pantalla, pon un descanso cada veinte minutos.",
+      "clave": "descanso",
+      "solucion": true
+    },
+    {
+      "texto": "No es que no sepas parar: es que TikTok le robó el final a tu dedo.",
+      "clave": "dedo"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Tu dedo sigue. TikTok no acaba.",
+        "media": 4.6,
+        "nota": "variante del ganador para que el subtítulo se lea por sentido"
+      },
+      {
+        "texto": "Tu dedo no para: TikTok robó su final.",
+        "media": 4.83,
+        "nota": "variante del ganador para bajar de 3 s"
+      },
+      {
+        "texto": "Tu dedo no para: TikTok le robó el final.",
+        "media": 4.83
+      },
+      {
+        "texto": "Tu dedo no para: TikTok le quitó el final.",
+        "media": 4.67
+      },
+      {
+        "texto": "Estás enganchado: TikTok te quitó el final.",
+        "media": 4.17
+      },
+      {
+        "texto": "Te han enganchado: TikTok te quitó el final.",
+        "media": 4.17
+      },
+      {
+        "texto": "No te aburres: TikTok te quitó el final.",
+        "media": 3.67
+      },
+      {
+        "texto": "Te han mentido: TikTok no tiene fondo.",
+        "media": 3.67
+      },
+      {
+        "texto": "Tu móvil es una tragaperras sin fondo.",
+        "media": 3.67
+      },
+      {
+        "texto": "Dos mil millones de multa por enganchar tu dedo.",
+        "descartado": "no empieza de tú; cifra en primera frase"
+      },
+      {
+        "texto": "Quinientos vídeos al día: tu dedo no para.",
+        "descartado": "no empieza de tú; la cifra polémica es el hueco"
+      },
+      {
+        "texto": "Haz esto antes de volver a abrir TikTok.",
+        "descartado": "no lleva la tesis"
+      },
+      {
+        "texto": "Tu pulgar no se cansa: TikTok lo diseñó así.",
+        "descartado": "9 palabras, más de 3 s"
+      },
+      {
+        "texto": "Tu dedo es adicto: Bruselas multa a TikTok.",
+        "descartado": "tono de noticia; Bruselas confuso"
+      },
+      {
+        "texto": "Juegas a la tragaperras cada vez que deslizas.",
+        "descartado": "'a la' flojo en las 3 primeras; quema la frase 7"
+      }
+    ],
+    "elegido": "Tu dedo sigue. TikTok no acaba.",
+    "motivo": "Una parte del cuerpo que es lo que se ve (pulgar amarillo), rompe la creencia de 'paras cuando quieres', y 'robó' acusa más que 'quitó'; unos 2,3 s, sin tono de noticia. Ajustado a «robó su final» para bajar de 3 s (la primera toma duró 3,08 s). Paso 2 (tras el render): el subtítulo partía «TU DEDO NO / PARA TIKTOK ROBÓ / SU FINAL» y sin sonido se leía al revés; se reescribe en dos bloques de tres palabras que se leen por sentido («TU DEDO SIGUE» / «TIKTOK NO ACABA»), misma tesis.",
+    "composiciones": [
+      {
+        "resumen": "Muñeco entero abajo con móvil, tira de vídeos que sube; cámara sube siguiendo la tira",
+        "media": 4.0
+      },
+      {
+        "resumen": "Mano gigante con móvil abajo, pulgar AMARILLO deslizando desde f0, cara hipnotizada arriba a la izquierda, tira blanca que sube por la derecha; 0-1 s la tira acelera; 1-3 s la cámara se aleja sin corte hasta el muñeco entero",
+        "media": 5.0
+      },
+      {
+        "resumen": "La tira llena la pantalla cayendo, el pulgar entra desde abajo, la cámara baja hasta el muñeco",
+        "media": 3.33
+      },
+      {
+        "resumen": "Muñeco de perfil, la pantalla del móvil es un pozo sin fondo; la cámara entra en el pozo",
+        "media": 3.67
+      }
+    ],
+    "composicion": "F0: mano gris-metálica gigante con el móvil en el tercio inferior, pulgar AMARILLO ya deslizando; cara del muñeco arriba con la mirada fija; de la pantalla sale una tira de rectángulos de línea blanca fina que sube y sale del encuadre, sobre negro puro. 0-1 s: el pulgar desliza una y otra vez y la tira corre hacia arriba cada vez más rápido. 1-3 s: la cámara se aleja despacio sin corte hasta ver al muñeco entero con la tira subiendo sin fin.",
+    "motivo_composicion": "Un solo foco grande (el pulgar amarillo), reacción en la cara, nada importante en la franja del subtítulo, se entiende sin sonido en 1 s, y el alejamiento lleva a la tira infinita y a la bolsa sin fondo."
+  }
+}
