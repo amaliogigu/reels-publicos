@@ -1,0 +1,138 @@
+{
+ "titulo": "Anuncio sin rodaje (explicado) 🎬",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que los anuncios en vídeo que te salen en Instagram y Facebook los ha grabado alguien: una cámara, una actriz, un rodaje, y el mismo anuncio para todos.",
+ "hueco": "La etiqueta de IA: Meta solo la pone a la vista, junto a «Publicidad», si sale una persona que parece real; si no, va escondida en los tres puntos (y aún no todos la llevan). Unos dirán que ellos lo notan siempre, otros que la etiqueta no sale nunca.",
+ "primera_imagen": "F0: móvil enorme de línea blanca fina sobre negro (y 120-820) con el feed bajando rápido en rectángulos grises; el dedo-tubo gris metálico ya desliza. 0-1 s: el dedo frena en seco sobre un anuncio: una muñeca de palo poniéndose crema, el bote en amarillo #eaf500, arriba «PUBLICIDAD» en mayúsculas espaciadas. 1-3 s: la cámara baja despacio sin corte; la muñeca se deshace en una línea de texto que se escribe sola («CHICA PROBANDO UNA CREMA», letra de ordenador, cursor amarillo) abajo (y 1100-1500), donde un muñequito teclea.",
+ "solucion": "Antes de pagar por algo que viste en un anuncio, toca los tres puntos (el aviso de IA) y busca la tienda fuera de Instagram: opiniones, dirección, teléfono y quién es el responsable; sin eso, no compres.",
+ "solucion_fuente": "Ayuda de Meta, cómo se etiquetan los anuncios hechos con IA (https://www.meta.com/help/artificial-intelligence/355108217670024/); INCIBE, compras seguras online (https://www.incibe.es/ciudadania/blog/yo-no-compraria-en-una-tienda-online-si); Maldita.es, guía de compra online 2026.",
+ "frases": [
+  {
+   "texto": "Nadie grabó tu anuncio: lo escribieron para ti.",
+   "clave": "nadie",
+   "hook": true
+  },
+  {
+   "texto": "Parece real, sí. Pero tu vecino ve otra versión distinta.",
+   "clave": "vecino"
+  },
+  {
+   "texto": "Meta, la dueña de Instagram, acaba de sacar una máquina que hace anuncios en vídeo.",
+   "clave": "máquina"
+  },
+  {
+   "texto": "Le escribes «chica probando una crema» y te hace el vídeo, con voz.",
+   "clave": "crema"
+  },
+  {
+   "texto": "Treinta segundos, dos dólares cuarenta. Menos que tu desayuno.",
+   "clave": "desayuno"
+  },
+  {
+   "texto": "Antes, un anuncio era una tarta de pastelería. Ahora es una galleta de fábrica.",
+   "clave": "galleta"
+  },
+  {
+   "texto": "Tan barato, que la marca hace montones de versiones.",
+   "clave": "versiones"
+  },
+  {
+   "texto": "Y Meta te enseña la que más te engancha a ti.",
+   "clave": "engancha"
+  },
+  {
+   "texto": "Esos vídeos con IA ya le dan a Meta diez mil millones de dólares al año.",
+   "clave": "millones",
+   "dicho": "Esos vídeos con i a ya le dan a Meta diez mil millones de dólares al año."
+  },
+  {
+   "texto": "¿El aviso de IA? Solo se ve si sale una persona falsa. Si no, está escondido en los tres puntos.",
+   "clave": "escondido",
+   "dicho": "¿El aviso de i a? Solo se ve si sale una persona falsa. Si no, está escondido en los tres puntos."
+  },
+  {
+   "texto": "Antes de pagar, toca esos tres puntos y busca la tienda fuera de Instagram.",
+   "clave": "tienda",
+   "solucion": true
+  },
+  {
+   "texto": "No es un rodaje: es una frase. Y la escribieron para ti.",
+   "clave": "frase"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   [
+    "Nadie grabó ese anuncio que te paró el dedo.",
+    3.7
+   ],
+   [
+    "Nadie grabó tu anuncio: lo escribieron para ti.",
+    4.7
+   ],
+   [
+    "Tu anuncio favorito lo escribió una máquina.",
+    3.8
+   ],
+   [
+    "Te venden con actores que no existen.",
+    3.7
+   ],
+   [
+    "No es un rodaje: es una frase escrita.",
+    3.2
+   ],
+   [
+    "Te mintieron: esa actriz no existe.",
+    3.8
+   ],
+   [
+    "Te han colado un anuncio sin rodaje.",
+    3.5
+   ],
+   [
+    "Tu vecino ve otro anuncio distinto.",
+    3.0
+   ],
+   [
+    "Toca los tres puntos antes de comprar.",
+    2.8
+   ],
+   [
+    "Te venden con una frase, no un rodaje.",
+    3.3
+   ],
+   [
+    "Tu próximo anuncio lo escribe una máquina.",
+    3.3
+   ]
+  ],
+  "elegido": "Nadie grabó tu anuncio: lo escribieron para ti.",
+  "motivo": "8 palabras, <3 s, tesis entera (no se grabó, se escribió, y es para ti); «Nadie grabó tu» golpea y ya es de tú; defendible con las fuentes; prepara el «No es X: es Y» del remate.",
+  "composiciones": [
+   [
+    "A. El dedo que frena",
+    4.8
+   ],
+   [
+    "B. Rodaje vacío",
+    3.5
+   ],
+   [
+    "C. La frase se convierte en vídeo",
+    3.7
+   ],
+   [
+    "D. El anuncio se despega",
+    3.7
+   ]
+  ],
+  "composicion": "F0: móvil enorme de línea blanca fina sobre negro (y 120-820) con el feed bajando rápido en rectángulos grises; el dedo-tubo gris metálico ya desliza. 0-1 s: el dedo frena en seco sobre un anuncio: una muñeca de palo poniéndose crema, el bote en amarillo #eaf500, arriba «PUBLICIDAD» en mayúsculas espaciadas. 1-3 s: la cámara baja despacio sin corte; la muñeca se deshace en una línea de texto que se escribe sola («CHICA PROBANDO UNA CREMA», letra de ordenador, cursor amarillo) abajo (y 1100-1500), donde un muñequito teclea.",
+  "motivo_composicion": "El dedo que frena es lo que acaba de hacer el espectador: reacción en el primer medio segundo; cuenta palabra a palabra lo que dice la voz; un solo foco; el subtítulo cae en el hueco entre móvil y teclado."
+ }
+}
