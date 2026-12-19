@@ -1,0 +1,1053 @@
+{
+ "titulo": "UDEF en Vox: no va de partidos, va de tu dinero",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "creencia": "Que esto es una pelea entre partidos que no va contigo, que la manda el Gobierno, y que la inmunidad protege a Buxadé de que lo investiguen.",
+ "hueco": "¿Persecución o justicia? El Gobierno propuso en 2023 la terna de la que salió el fiscal europeo español (Ignacio de Lucas), pero lo nombró el Consejo de la UE, el reglamento le prohíbe pedir o aceptar órdenes y la entrada en Bambú la autorizó un juez de la Audiencia Nacional; Vox dice que sus contratos están «validados por el propio Parlamento Europeo y por la Seguridad Social», pero el Parlamento valida el papel, no las horas. Nadie está acusado. Se deja abierta: ¿qué pesa más, quién propuso al fiscal o lo que haya en los correos?",
+ "primera_imagen": "F0 (noche azul marino): la puerta verde oscuro de la sede de Vox en Bambú llena la mitad derecha, rótulo VOX arriba, el furgón de la UDEF a la izquierda con la sirena azul barriendo la acera mojada; la moneda dorada de 1 € con «TU» ya está chocando contra el pie de la puerta (y≈880, por debajo de la franja del subtítulo), con chispa.\n0-1 s: golpe metálico seco, la puerta tiembla y la moneda rebota hacia cámara hasta llenar el tercio inferior con «TU» legible justo cuando suena «tu dinero»; la luz azul le cruza la cara.\n1-3 s: la cámara baja e inclina siguiendo la moneda sin corte mientras rueda acera abajo hacia la izquierda, hasta la cartera abierta en el tercio inferior izquierdo («…sale de tu cartera»); Bambú queda detrás desenfocado y arranca el plano continuo hacia el mapa, el Parlamento y el sobre de 32.072 €.",
+ "solucion": "Entra en la web del Parlamento Europeo, abre la ficha de los eurodiputados españoles y mira la pestaña «Asistentes»: ahí salen, con nombre, los asistentes que pagas. Y si sabes de un fraude con dinero europeo, denúncialo en el formulario de la Fiscalía Europea o en el canal Infofraude del SNCA (no es anónimo).",
+ "solucion_fuente": "Registro de asistentes del Parlamento Europeo: https://www.europarl.europa.eu/meps/en/assistants ; Fiscalía Europea, «Report a crime»: https://www.eppo.europa.eu/en/reporting-crime-to-eppo y formulario https://www.eppo.europa.eu/en/form/eppo-report-a-crime ; SNCA (IGAE, Ministerio de Hacienda), canal Infofraude: https://www.igae.pap.hacienda.gob.es/sitios/igae/en-GB/CA-UACI/SNCA/Paginas/ComunicacionSNCA.aspx",
+ "historia": {
+  "protagonista": "Tú y tus casi 300 euros al año que van a Europa: una moneda con «TU» que rueda desde tu cartera hasta la puerta de Bambú.",
+  "apuesta": "Si no lo sabes, te tragas uno de los dos bandos («ya los han pillado» o «cacería del Gobierno») sobre algo que pagas tú, y no sabes que puedes mirar tú mismo a quién pagas ni denunciarlo.",
+  "abt": "Cada año casi 300 euros tuyos van a Europa y una parte paga asistentes de eurodiputados, y esta semana la UDEF y la Fiscalía Europea pasaron el día en Bambú por los de Vox; pero la inmunidad no impide investigar, la decide toda la Eurocámara, y el mismo día París absolvía a Bayrou en un caso igual mientras Le Pen sigue condenada, porque lo que decide no es el contrato sino qué hacía de verdad el asistente; por eso esto no es una pelea de partidos: es tu dinero, y tú puedes ver a quién pagas.",
+  "giro": "El 17-12, mientras la UDEF estaba en Bambú, el Tribunal de Apelación de París confirmó la absolución de Bayrou en un caso de asistentes del mismo tipo y Le Pen sigue condenada: el papel no decide, decide qué hacía el asistente; y la norma deja contratar a un asistente local desde 5 horas a la semana y que declare actividades para un partido (★3, ★4). Hacia el 62 % del vídeo.",
+  "bucle": "La primera imagen es la moneda TU chocando contra la puerta de Bambú con el furgón de la UDEF; la última frase repite la tesis («no es una pelea de partidos: es tu dinero») con la moneda volviendo a chocar en el mismo encuadre del segundo 0.",
+  "capitulos": [
+   {
+    "titulo": "Casi todo el día en Bambú",
+    "pregunta": "¿Qué pasó de verdad esta semana en la sede de Vox?",
+    "abt": "La Fiscalía Europea pidió la inmunidad de Buxadé y al día siguiente la UDEF pasó el día en Bambú con permiso de un juez, pero nadie está acusado y Vox habla de persecución, por eso casi todos creen tres cosas que tienen trampa."
+   },
+   {
+    "titulo": "El sobre de 32.072 euros",
+    "pregunta": "¿Cómo llega un euro de tus impuestos hasta el asistente de un eurodiputado?",
+    "abt": "España pone casi 14.000 millones al año en la UE y cada eurodiputado tiene hasta 32.072 € al mes para asistentes, que paga una gestoría, pero la norma prohíbe que ese dinero vaya a un partido, por eso se investiga para quién trabajaban unos pocos asistentes."
+   },
+   {
+    "titulo": "Una puerta con dos cerrojos",
+    "pregunta": "¿Qué protege de verdad la inmunidad de un eurodiputado?",
+    "abt": "Buxadé tiene la inmunidad de un diputado del Congreso y la Constitución protege de ser inculpado o procesado, pero no de ser investigado y la decide el pleno europeo (que a veces la mantiene), por eso la inmunidad no impide investigar: impide imputar."
+   },
+   {
+    "titulo": "París, el mismo día",
+    "pregunta": "¿Qué hace que un contrato de asistente sea legal… o un delito?",
+    "abt": "El mismo día París confirmó la absolución de Bayrou y Le Pen siguió condenada en casos del mismo tipo, pero la diferencia no está en el contrato sino en qué hacía el asistente, y la norma deja contratar desde 5 horas a la semana, por eso la prueba está en correos y agendas."
+   },
+   {
+    "titulo": "¿Persecución o justicia?",
+    "pregunta": "Entonces, ¿esto es persecución o es justicia?",
+    "abt": "Vox dice que el fiscal le debe el puesto al Gobierno y que sus contratos están validados, y es verdad que el Gobierno propuso la terna, pero el reglamento prohíbe al fiscal aceptar órdenes, lo autoriza un juez y el Parlamento valida el papel, no las horas, por eso las dos cosas pueden ser verdad y nadie está acusado."
+   },
+   {
+    "titulo": "Lo que puedes hacer tú",
+    "pregunta": "¿Y tú qué puedes hacer, además de leer titulares?",
+    "abt": "Esos asistentes no son secretos y cualquiera puede denunciar un fraude con dinero europeo, pero casi nadie lo sabe, por eso entra en la ficha de tus eurodiputados, mira a quién pagas, y vuelve la moneda al principio: no es una pelea de partidos, es tu dinero."
+   }
+  ],
+  "revision": {
+   "1": "Sí: casi 300 euros tuyos van a Europa y pagan asistentes, pero la inmunidad no impide investigar y lo que decide es qué hacía el asistente (Bayrou absuelto, Le Pen condenada), por eso no es una pelea de partidos: es tu dinero.",
+   "2": "Riesgo en el 6-18 s (entra el 32.072 € hacia el 11 s y la Fiscalía pregunta 'Europa o partido' hacia el 20); en la transición de cada capítulo (re-gancho: «Las tres tienen trampa», «¿para qué necesita quitarle la inmunidad?», «lo más revelador pasó en París», «aquí es donde todo el mundo se pelea»); y en las cifras de inmunidad del capítulo 3, que se cortan con el «no siempre cae» y el voto por uno (306-305).",
+   "3": "Sí: quien leyó «la UDEF entra en Vox» no sabe que el mismo día París absolvió a Bayrou en un caso igual, ni que la norma permite un asistente de 5 horas a la semana que además trabaje para un partido declarado.",
+   "4": "Sí: deja abierta la discusión (¿pesa más quién propuso al fiscal o lo que haya en los correos?) sin tomar partido, y el final repite el fotograma 0 con la moneda en la puerta de Bambú."
+  }
+ },
+ "investigacion": {
+  "fuentes": 30,
+  "primarias": 9,
+  "datazos": [
+   "32.072 € al mes por eurodiputado para asistentes (Decisión de la Mesa, DOUE C/2025/6778); los seis de Vox, 192.432 € al mes (Infobae)",
+   "España aportó 13.985,71 M€ a la UE en 2023 (Hacienda): unos 290 € por persona",
+   "Un asistente local puede contratarse desde 5 horas a la semana y declarar actividades para un partido (Medidas de aplicación, arts. 37.6 y 35.g), pero el dinero no puede pagar contratos con partidos (art. 41.a)",
+   "El 17-12, mientras la UDEF estaba en Bambú, París confirmó la absolución de Bayrou en un caso de asistentes parecido (Infobae/EFE); Le Pen sigue condenada (EFE)",
+   "Niebler mantuvo la inmunidad en mayo por 309 a 283 y Salis por 306 a 305 (Brussels Signal; elDiario.es)",
+   "Las nóminas las pasa un tercero pagador: una gestoría de Tres Cantos con 29 asistentes (Qué!), que cobra como mucho el 4 % (art. 32)",
+   "El Gobierno propuso en 2023 la terna del fiscal europeo español (BOE), pero el Reglamento 2017/1939 le prohíbe aceptar órdenes de ningún Estado (art. 6)"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.4
+ },
+ "frases": [
+  {
+   "texto": "UDEF en Vox: tu dinero, no política.",
+   "clave": "dinero",
+   "hook": true,
+   "imagen": "0 s: de noche, la puerta de la sede de Vox en la calle Bambú con un furgón azul de la UDEF delante; una moneda dorada de 1 euro con la palabra TU grabada rueda por la acera y choca contra la puerta.",
+   "dicho": "U def en Vox: tu dinero no política."
+  },
+  {
+   "texto": "Sí, parece otra pelea de partidos, pero la cuenta sale de tu cartera.",
+   "clave": "cartera",
+   "hook": true,
+   "imagen": "Mismo plano: la moneda rebota y rueda calle abajo; la cámara la sigue pegada (relevo) hasta que cae dentro de una cartera abierta en el suelo."
+  },
+  {
+   "texto": "Unos 290 euros tuyos viajan cada año a Europa.",
+   "clave": "290",
+   "imagen": "La cámara se eleva (grúa) siguiendo un chorro de monedas que sale de la cartera y vuela sobre un mapa de España hacia el norte; un contador sube hasta 288 €.",
+   "dicho": "Unos doscientos noventa euros tuyos viajan cada año a Europa."
+  },
+  {
+   "texto": "Y un trozo cae en un sobre: hasta 32.072 euros al mes por eurodiputado, para asistentes.",
+   "clave": "sobre",
+   "imagen": "Las monedas bajan sobre el edificio de cristal del Parlamento Europeo y caen dentro de un sobre gigante con la etiqueta «32.072 € / mes · asistentes» (viaje, sin corte).",
+   "dicho": "Y un trozo cae en un sobre: hasta treinta y dos mil setenta y dos euros al mes por eurodiputado, para asistentes."
+  },
+  {
+   "texto": "Ahora la Fiscalía Europea quiere saber si ese sobre pagó trabajo para Europa… o para un partido.",
+   "clave": "partido",
+   "imagen": "Del sobre salen dos caminos de monedas: uno sube al Parlamento Europeo y otro baja; la cámara se aleja y el segundo camino acaba en la puerta de Bambú del primer fotograma (revelación)."
+  },
+  {
+   "texto": "Al acabar sabrás qué protege de verdad la inmunidad de Buxadé, qué buscaban en Bambú y cómo ver tú, con nombre, a quién pagas.",
+   "clave": "pagas",
+   "imagen": "Ya pasado el 20: tres casillas de una lista se marcan una a una: un escudo con el nombre Buxadé, la puerta de Bambú, una lupa sobre una ficha con nombres tapados."
+  },
+  {
+   "texto": "¿Qué pasó de verdad esta semana en la sede de Vox?",
+   "clave": "pasó",
+   "capitulo": "Casi todo el día en Bambú",
+   "imagen": "La fachada de Bambú en un calendario de mesa que pasa hojas hasta el 16 de diciembre."
+  },
+  {
+   "texto": "El día 16, en Estrasburgo, Roberta Metsola leyó en el pleno una petición de la Fiscalía Europea.",
+   "clave": "petición",
+   "imagen": "El hemiciclo de Estrasburgo visto desde arriba; un sobre con el sello azul de estrellas se abre en el atril de la presidencia.",
+   "dicho": "El día dieciséis, en Estrasburgo, Roberta Metsola leyó en el pleno una petición de la Fiscalía Europea."
+  },
+  {
+   "texto": "Pedía levantar la inmunidad de Jorge Buxadé, el jefe de los eurodiputados de Vox.",
+   "clave": "inmunidad",
+   "imagen": "Un escudo con el rótulo «Buxadé · inmunidad» sobre un escaño; una flecha de la carta lo señala."
+  },
+  {
+   "texto": "Al día siguiente, la UDEF y la Fiscalía Europea llamaron a la puerta de la calle Bambú.",
+   "clave": "Bambú",
+   "imagen": "La calle Bambú de día: el furgón de la UDEF y un coche con las estrellas europeas aparcan; la puerta se abre.",
+   "dicho": "Al día siguiente, la u def y la Fiscalía Europea llamaron a la puerta de la calle Bambú."
+  },
+  {
+   "texto": "Iban con permiso de un juez de la Audiencia Nacional, Ismael Moreno, para copiar ordenadores, móviles y correos.",
+   "clave": "copiar",
+   "imagen": "Un papel con el sello del juzgado; detrás, ordenadores y móviles sobre una mesa con barras de progreso que copian a discos."
+  },
+  {
+   "texto": "Y salieron pasadas las siete y media de la tarde: casi todo el día dentro.",
+   "clave": "día",
+   "imagen": "Un reloj en la fachada corre de la mañana a la noche; el cielo pasa de azul a negro y se encienden las farolas."
+  },
+  {
+   "texto": "Y el día 18, la Fiscalía Europea avisó de que ampliará la investigación por los contratos de Vox.",
+   "clave": "ampliará",
+   "imagen": "Sobre la fachada, una carpeta se abre como un acordeón y salen más hojas.",
+   "dicho": "Y el día dieciocho, la Fiscalía Europea avisó de que ampliará la investigación por los contratos de Vox."
+  },
+  {
+   "texto": "¿Qué se investiga? Un posible fraude al presupuesto europeo, malversación y falsedad documental.",
+   "clave": "investiga",
+   "imagen": "Tres carpetas caen sobre una mesa, una por delito; cada una lleva un sello grande: «PRESUNTO»."
+  },
+  {
+   "texto": "Y lo primero que tienes que saber: nadie está acusado, y todos son inocentes mientras no se demuestre lo contrario.",
+   "clave": "inocentes",
+   "imagen": "Una balanza dorada se posa sobre las carpetas y se queda en equilibrio."
+  },
+  {
+   "texto": "Vox lo ve de otra forma.",
+   "clave": "otra",
+   "imagen": "Un megáfono verde aparece al otro lado de la balanza."
+  },
+  {
+   "texto": "Santiago Abascal escribió en X que es «un último coletazo de persecución» de Pedro Sánchez.",
+   "clave": "persecución",
+   "imagen": "Del megáfono sale un mensaje con forma de tarjeta de red social con la frase entre comillas; una flecha apunta a un despacho con la bandera de España.",
+   "dicho": "Santiago Abascal escribió en equis que es «un último coletazo de persecución» de Pedro Sánchez."
+  },
+  {
+   "texto": "Y el partido dice que no son registros, que el operativo es «desproporcionado» y que solo se piden papeles.",
+   "clave": "desproporcionado",
+   "imagen": "Más tarjetas salen del megáfono: «no son registros», «desproporcionado»."
+  },
+  {
+   "texto": "Así que en redes hay dos bandos: «ya los han pillado» y «es una cacería del Gobierno».",
+   "clave": "bandos",
+   "imagen": "Dos montones de mensajes de móvil, uno rojo y uno azul, chocan en el centro de la pantalla."
+  },
+  {
+   "texto": "Y casi todo el mundo da por hechas tres cosas: que es una pelea que no va contigo, que la manda el Gobierno y que la inmunidad le libra de que le investiguen.",
+   "clave": "tres",
+   "imagen": "Tres globos de texto flotan sobre un móvil: una pelea de dos guantes, un edificio de ministerio, un escudo."
+  },
+  {
+   "texto": "Las tres tienen letra pequeña. Y la primera empieza en tu cartera.",
+   "clave": "pequeña",
+   "imagen": "Los tres globos se pinchan uno a uno; el último deja caer una moneda que entra en la cartera del principio."
+  },
+  {
+   "texto": "¿Cómo llega un euro de tus impuestos hasta el asistente de un eurodiputado?",
+   "clave": "euro",
+   "capitulo": "El sobre de 32.072 euros",
+   "imagen": "Primer plano de la moneda TU dentro de la cartera; la cámara la sigue cuando sale volando."
+  },
+  {
+   "texto": "Primero, España puso en la Unión Europea casi 14.000 millones de euros en 2023.",
+   "clave": "14.000",
+   "imagen": "Una montaña de monedas con la bandera de España se vuelca en un cofre azul con doce estrellas; rótulo «13.985 M€ · 2023».",
+   "dicho": "Primero, España puso en la Unión Europea casi catorce mil millones de euros en dos mil veintitrés."
+  },
+  {
+   "texto": "Repartido entre todos, salen esos 290 euros por cabeza; y aunque luego vuelve dinero a España, ya es de todos.",
+   "clave": "todos",
+   "imagen": "La montaña se parte en millones de montoncitos iguales; uno se ilumina con la etiqueta «TÚ · 288 €».",
+   "dicho": "Repartido entre todos, salen esos doscientos noventa euros por cabeza; y aunque luego vuelve dinero a España, ya es de todos."
+  },
+  {
+   "texto": "De ese cofre, el Parlamento Europeo le da a cada eurodiputado una bolsa para contratar ayudantes.",
+   "clave": "bolsa",
+   "imagen": "Del cofre salen bolsas de tela, cada una con un escaño dibujado."
+  },
+  {
+   "texto": "Desde julio de 2025, como mucho 32.072 euros al mes.",
+   "clave": "32.072",
+   "imagen": "Una bolsa se llena y un contador se para en 32.072 €; al lado, un calendario en julio de 2025.",
+   "dicho": "Desde julio de dos mil veinticinco, como mucho treinta y dos mil setenta y dos euros al mes."
+  },
+  {
+   "texto": "Vox tiene seis eurodiputados: si gastan el máximo, son 192.432 euros al mes en asistentes.",
+   "clave": "192.432",
+   "imagen": "Seis bolsas se apilan y el contador sube a 192.432 € / mes.",
+   "dicho": "Vox tiene seis eurodiputados: si gastan el máximo, son ciento noventa y dos mil cuatrocientos treinta y dos euros al mes en asistentes."
+  },
+  {
+   "texto": "Y ese máximo es el mismo para cualquier eurodiputado, de cualquier partido.",
+   "clave": "cualquier",
+   "imagen": "Las seis bolsas se transforman en un piso con su llave; un calendario arranca hojas y aparece otro piso, y otro."
+  },
+  {
+   "texto": "Pero el Parlamento no paga a mano a los asistentes que trabajan en España.",
+   "clave": "mano",
+   "imagen": "Un sobre que va hacia España se detiene en el aire a mitad de camino."
+  },
+  {
+   "texto": "Firman un contrato español, y sus nóminas las pasa un intermediario: el tercero pagador.",
+   "clave": "intermediario",
+   "imagen": "El sobre cae en una ventanilla con el rótulo «tercero pagador» y de ella salen nóminas."
+  },
+  {
+   "texto": "Es como la gestoría que te hace la nómina en tu empresa, y cobra como mucho un 4 % por hacerlo.",
+   "clave": "gestoría",
+   "imagen": "Una gestoría de barrio con archivadores; una moneda pequeña con «4 %» se queda en su mostrador.",
+   "dicho": "Es como la gestoría que te hace la nómina en tu empresa, y cobra como mucho un cuatro por ciento por hacerlo."
+  },
+  {
+   "texto": "En el caso de Vox es una gestoría de Tres Cantos, en Madrid, que lleva las nóminas de 29 asistentes.",
+   "clave": "29",
+   "imagen": "La cámara se acerca a una oficina pequeña con el rótulo «Tres Cantos»; dentro, 29 nóminas colgadas de una cuerda.",
+   "dicho": "En el caso de Vox es una gestoría de Tres Cantos, en Madrid, que lleva las nóminas de veintinueve asistentes."
+  },
+  {
+   "texto": "Y las normas del Parlamento ponen dos condiciones muy claras.",
+   "clave": "condiciones",
+   "imagen": "Un libro de normas azul se abre y salen dos marcapáginas."
+  },
+  {
+   "texto": "La primera: solo se paga la ayuda «necesaria y directamente vinculada» al mandato del eurodiputado.",
+   "clave": "vinculada",
+   "imagen": "Una cadena une una nómina con un escaño del Parlamento."
+  },
+  {
+   "texto": "La segunda: ese dinero no puede ir, ni directa ni indirectamente, a contratos con un partido.",
+   "clave": "partido",
+   "imagen": "Una nómina intenta cruzar hacia una sede de partido genérica y choca con una barrera roja."
+  },
+  {
+   "texto": "Y ahí está toda la investigación: si unos pocos asistentes trabajaban para el eurodiputado o para el partido.",
+   "clave": "investigación",
+   "imagen": "La cadena de la nómina se tensa entre el escaño y la puerta de Bambú; una lupa la recorre."
+  },
+  {
+   "texto": "Para sus seis eurodiputados, Vox tiene siete asistentes locales en España.",
+   "clave": "siete",
+   "imagen": "Seis escaños y, debajo, siete mesas pequeñas con su silla vacía."
+  },
+  {
+   "texto": "Vox dice que los contratos investigados son dos.",
+   "clave": "dos",
+   "imagen": "Dos contratos sobre la mesa, con el sello de la Seguridad Social."
+  },
+  {
+   "texto": "Y este julio, la gestoría ya recibió un requerimiento de datos fiscales y de la Seguridad Social.",
+   "clave": "requerimiento",
+   "imagen": "Una carta oficial entra por debajo de la puerta de la gestoría; un calendario marca julio."
+  },
+  {
+   "texto": "Pero si la Fiscalía ya puede pedir papeles y copiar correos, ¿para qué necesita quitarle la inmunidad a Buxadé?",
+   "clave": "inmunidad",
+   "imagen": "La lupa se aparta y la cámara vuelve al escudo con el nombre Buxadé, que sigue entero."
+  },
+  {
+   "texto": "¿Qué protege de verdad la inmunidad de un eurodiputado?",
+   "clave": "protege",
+   "capitulo": "Una puerta con dos cerrojos",
+   "imagen": "Primer plano del escudo; la cámara gira alrededor y se ve que por detrás tiene una puerta."
+  },
+  {
+   "texto": "Un eurodiputado español tiene en España la misma inmunidad que un diputado del Congreso.",
+   "clave": "Congreso",
+   "imagen": "El escudo se duplica: uno sobre el Parlamento Europeo y otro igual sobre el Congreso de los Diputados."
+  },
+  {
+   "texto": "Y la Constitución dice que solo puede ser «inculpado» o «procesado» con permiso de su Cámara.",
+   "clave": "permiso",
+   "imagen": "Una Constitución abierta en el artículo 71; dos palabras se iluminan en amarillo."
+  },
+  {
+   "texto": "Fíjate en las palabras: inculpado, procesado. No dice investigado.",
+   "clave": "investigado",
+   "imagen": "Las palabras «inculpado» y «procesado» quedan en grande; aparece «investigado» y no se ilumina."
+  },
+  {
+   "texto": "Piénsalo como la puerta de tu casa con dos cerrojos.",
+   "clave": "cerrojos",
+   "imagen": "Una puerta de casa con dos cerrojos, uno arriba y otro abajo."
+  },
+  {
+   "texto": "El primero es reunir pruebas, y la inmunidad no lo bloquea.",
+   "clave": "pruebas",
+   "imagen": "El cerrojo de arriba se abre y entra una lupa con carpetas."
+  },
+  {
+   "texto": "El segundo es sentarle formalmente en la causa, y ese solo lo abre el Parlamento.",
+   "clave": "Parlamento",
+   "imagen": "El cerrojo de abajo sigue cerrado; la llave cuelga de un gancho con las estrellas del Parlamento Europeo."
+  },
+  {
+   "texto": "La inmunidad no impide investigarle: impide procesarle sin permiso.",
+   "clave": "procesarle",
+   "imagen": "Rótulo grande sobre la puerta: «investigar ✓ · imputar ✗»."
+  },
+  {
+   "texto": "Y desde 2023, la Fiscalía Europea puede pedir esa llave directamente al Parlamento, en casos de fraude con dinero europeo.",
+   "clave": "llave",
+   "imagen": "Una mano mecánica con el logo de estrellas descuelga un formulario y lo lleva hacia la llave.",
+   "dicho": "Y desde dos mil veintitrés, la Fiscalía Europea puede pedir esa llave directamente al Parlamento, en casos de fraude con dinero europeo."
+  },
+  {
+   "texto": "Ahora la petición está en la comisión de Asuntos Jurídicos, la JURI.",
+   "clave": "JURI",
+   "imagen": "La carta entra en una sala con una mesa en herradura y el rótulo JURI.",
+   "dicho": "Ahora la petición está en la comisión de Asuntos Jurídicos, la yuri."
+  },
+  {
+   "texto": "Y no es rápido: de media tarda entre seis y ocho meses.",
+   "clave": "meses",
+   "imagen": "Un calendario arranca hojas a toda velocidad, de diciembre a julio."
+  },
+  {
+   "texto": "El de Qatargate se decidió en menos de un mes, y el de Puigdemont tardó más de un año.",
+   "clave": "año",
+   "imagen": "Dos relojes de arena: uno pequeño que se vacía enseguida y otro enorme que no acaba."
+  },
+  {
+   "texto": "Y la inmunidad no siempre cae.",
+   "clave": "cae",
+   "imagen": "El escudo tiembla pero se queda en pie."
+  },
+  {
+   "texto": "Alvise Pérez perdió la suya dos veces este año.",
+   "clave": "dos",
+   "imagen": "Un escudo se rompe, se recompone y se vuelve a romper."
+  },
+  {
+   "texto": "Pero la alemana Angelika Niebler la mantuvo en mayo: 309 votos contra 283.",
+   "clave": "309",
+   "imagen": "Un marcador de votación: 309 en verde contra 283 en rojo; el escudo sigue entero.",
+   "dicho": "Pero la alemana Angelika Niebler la mantuvo en mayo: trescientos nueve votos contra doscientos ochenta y tres."
+  },
+  {
+   "texto": "Y la italiana Ilaria Salis la salvó por un solo voto: 306 a 305.",
+   "clave": "voto",
+   "imagen": "Una balanza casi plana que se inclina por una sola papeleta: 306 – 305.",
+   "dicho": "Y la italiana Ilaria Salis la salvó por un solo voto: trescientos seis a trescientos cinco."
+  },
+  {
+   "texto": "Así que lo de Buxadé lo votarán eurodiputados de toda Europa, no el Gobierno de España.",
+   "clave": "Europa",
+   "imagen": "El hemiciclo se llena de luces de colores de todos los países; el edificio del ministerio se queda fuera, pequeño."
+  },
+  {
+   "texto": "El mismo día 16, la Fiscalía pidió lo mismo para tres eurodiputados alemanes de AfD, en causas separadas.",
+   "clave": "AfD",
+   "imagen": "Al lado del escudo de Buxadé aparecen tres escudos más con la bandera alemana.",
+   "dicho": "El mismo día dieciséis, la Fiscalía pidió lo mismo para tres eurodiputados alemanes de a efe de, en causas separadas."
+  },
+  {
+   "texto": "Y en 2025 tenía abiertas 3.602 investigaciones en toda Europa: 97 en España.",
+   "clave": "3.602",
+   "imagen": "Un mapa de Europa se llena de chinchetas; contador 3.602, y en España, 97.",
+   "dicho": "Y en dos mil veinticinco tenía abiertas tres mil seiscientas dos investigaciones en toda Europa: noventa y siete en España."
+  },
+  {
+   "texto": "Pero lo más revelador de esta semana no pasó en Madrid. Pasó en París, el mismo día.",
+   "clave": "París",
+   "imagen": "La cámara se desliza por el mapa desde Madrid hasta París; se ilumina un palacio de justicia."
+  },
+  {
+   "texto": "¿Qué hace que un contrato de asistente sea legal… o un delito?",
+   "clave": "delito",
+   "capitulo": "París, el mismo día",
+   "imagen": "Un contrato en el centro, partido en dos mitades: una verde, otra roja."
+  },
+  {
+   "texto": "El 17 de diciembre, mientras la UDEF estaba en Bambú, un tribunal de apelación de París dictaba sentencia.",
+   "clave": "sentencia",
+   "imagen": "Pantalla dividida sin corte: a la izquierda la puerta de Bambú con el furgón; a la derecha un mazo de juez en París; el mismo reloj en las dos.",
+   "dicho": "El diecisiete de diciembre, mientras la u def estaba en Bambú, un tribunal de apelación de París dictaba sentencia."
+  },
+  {
+   "texto": "Confirmó la absolución de François Bayrou, ex primer ministro de Francia, en un caso de asistentes parecido.",
+   "clave": "absolución",
+   "imagen": "El mazo cae; un expediente con el rótulo «Bayrou · asistentes» recibe un sello verde: «ABSUELTO»."
+  },
+  {
+   "texto": "Y ese mismo día, el Supremo francés rechazaba las cuestiones de Marine Le Pen.",
+   "clave": "Pen",
+   "imagen": "Al lado, otro expediente, «Le Pen · asistentes», recibe un sello rojo."
+  },
+  {
+   "texto": "Ella sigue condenada en apelación a tres años por malversación, y su recurso se verá el 4 de marzo.",
+   "clave": "condenada",
+   "imagen": "Un calendario con el 4 de marzo rodeado en rojo; tres marcas de años en una regla.",
+   "dicho": "Ella sigue condenada en apelación a tres años por malversación, y su recurso se verá el cuatro de marzo."
+  },
+  {
+   "texto": "Dos casos parecidos. Dos finales opuestos.",
+   "clave": "opuestos",
+   "imagen": "Dos puertas: una abierta con luz, otra con barrotes."
+  },
+  {
+   "texto": "En el de Le Pen, los jueces vieron asistentes pagados por la Eurocámara que trabajaban para el partido.",
+   "clave": "partido",
+   "imagen": "Una nómina con las estrellas europeas, y una flecha que la lleva a una sede de partido francesa."
+  },
+  {
+   "texto": "Uno de ellos era su guardaespaldas.",
+   "clave": "guardaespaldas",
+   "imagen": "En la nómina aparece el dibujo de unas gafas de sol y un pinganillo, sin cara."
+  },
+  {
+   "texto": "Y el Parlamento calculó el perjuicio en millones de euros.",
+   "clave": "millones",
+   "imagen": "Un montón de billetes con las estrellas europeas crece junto al expediente de Le Pen."
+  },
+  {
+   "texto": "Y aquí está el giro: el contrato no decide. Decide qué hacía de verdad el asistente cada día.",
+   "clave": "asistente",
+   "imagen": "El contrato se aparta y debajo aparece una agenda abierta llena de horas."
+  },
+  {
+   "texto": "Y la raya es finísima.",
+   "clave": "raya",
+   "imagen": "Una línea fina de tinta cruza la pantalla de lado a lado."
+  },
+  {
+   "texto": "La norma deja contratar a un asistente local desde solo 5 horas a la semana.",
+   "clave": "5",
+   "imagen": "Un reloj de semana entero, 168 horas, con solo 5 coloreadas en amarillo.",
+   "dicho": "La norma deja contratar a un asistente local desde solo cinco horas a la semana."
+  },
+  {
+   "texto": "Es menos de lo que trabajas tú en un solo día.",
+   "clave": "día",
+   "imagen": "Al lado, tu jornada de un día en una barra más larga que esas 5 horas."
+  },
+  {
+   "texto": "Y ese asistente puede declarar que, además, hace actividades para un partido.",
+   "clave": "además",
+   "imagen": "En la agenda, unas casillas se pintan de otro color con el rótulo «partido · declarado»."
+  },
+  {
+   "texto": "Lo que no puede es que el sobre de Europa pague ese trabajo para el partido.",
+   "clave": "sobre",
+   "imagen": "El sobre de 32.072 € intenta tapar esas casillas y salta una barrera roja."
+  },
+  {
+   "texto": "Así que la pregunta no es si había contrato: es qué hacía esa persona el martes a las once de la mañana.",
+   "clave": "once",
+   "imagen": "Zoom suave a la agenda: martes, 11:00, una casilla en blanco con un signo de interrogación."
+  },
+  {
+   "texto": "Y eso no está en una nómina: está en los correos, en las agendas, en los ordenadores.",
+   "clave": "correos",
+   "imagen": "De la casilla salen sobres de correo, hojas de agenda y una pantalla de ordenador."
+  },
+  {
+   "texto": "Por eso el juez dejó copiar correos y ordenadores.",
+   "clave": "correos",
+   "imagen": "Las barras de progreso de Bambú vuelven y llegan al 100 %; una trituradora de papel queda apagada."
+  },
+  {
+   "texto": "Y aquí es donde todo el mundo se pelea.",
+   "clave": "pelea",
+   "imagen": "Los dos montones de mensajes del principio vuelven a chocar, más grandes."
+  },
+  {
+   "texto": "Entonces, ¿esto es persecución o es justicia?",
+   "clave": "justicia",
+   "capitulo": "¿Persecución o justicia?",
+   "imagen": "Una balanza con un megáfono verde en un plato y un mazo de juez en el otro."
+  },
+  {
+   "texto": "Las dos respuestas se apoyan en hechos.",
+   "clave": "hechos",
+   "imagen": "Debajo de cada plato de la balanza aparece una pila de documentos."
+  },
+  {
+   "texto": "Vox dice que el fiscal europeo español le «debe el puesto» al Gobierno de Pedro Sánchez.",
+   "clave": "puesto",
+   "imagen": "Una silla de despacho con el rótulo «fiscal europeo · España» y un hilo que va hasta la Moncloa."
+  },
+  {
+   "texto": "Y es verdad que en 2023 el Gobierno propuso la terna de la que salió ese fiscal, Ignacio de Lucas.",
+   "clave": "terna",
+   "imagen": "Un BOE de abril de 2023 con tres casillas; una se ilumina.",
+   "dicho": "Y es verdad que en dos mil veintitrés el Gobierno propuso la terna de la que salió ese fiscal, Ignacio de Lucas."
+  },
+  {
+   "texto": "Pero lo nombró el Consejo de la Unión Europea, y el reglamento le prohíbe pedir o aceptar órdenes de ningún país.",
+   "clave": "órdenes",
+   "imagen": "El hilo hacia la Moncloa se corta con unas tijeras con estrellas; en la silla, un cartel: «independiente»."
+  },
+  {
+   "texto": "Y quien autorizó entrar en Bambú fue un juez español de la Audiencia Nacional, no un ministro.",
+   "clave": "juez",
+   "imagen": "El papel con el sello del juzgado vuelve a la puerta de Bambú."
+  },
+  {
+   "texto": "Vox también dice que sus contratos son «perfectamente legales, validados por el propio Parlamento Europeo y por la Seguridad Social».",
+   "clave": "validados",
+   "imagen": "Los dos contratos con dos sellos verdes: estrellas europeas y Seguridad Social."
+  },
+  {
+   "texto": "Y el Parlamento valida el papel: el contrato, el sueldo, la gestoría.",
+   "clave": "papel",
+   "imagen": "Una lupa recorre el contrato y pone tres marcas verdes."
+  },
+  {
+   "texto": "Pero el papel no dice cuántas horas trabajó cada asistente, ni para quién.",
+   "clave": "horas",
+   "imagen": "La lupa pasa a la agenda y las horas salen borrosas."
+  },
+  {
+   "texto": "Y eso, hoy, no lo ha decidido nadie: no hay acusación formal ni contra el partido ni contra sus empleados.",
+   "clave": "nadie",
+   "imagen": "La balanza vuelve al equilibrio; el sello «PRESUNTO» sigue en las carpetas."
+  },
+  {
+   "texto": "Así que las dos cosas pueden ser verdad a la vez.",
+   "clave": "dos",
+   "imagen": "Los dos platos de la balanza quedan exactamente a la misma altura."
+  },
+  {
+   "texto": "¿Qué pesa más para ti: quién propuso al fiscal… o lo que haya en esos correos?",
+   "clave": "correos",
+   "imagen": "En un plato, la silla del fiscal; en el otro, un montón de correos cerrados. La balanza oscila."
+  },
+  {
+   "texto": "¿Y tú qué puedes hacer, además de leer titulares?",
+   "clave": "tú",
+   "capitulo": "Lo que puedes hacer tú",
+   "imagen": "La moneda TU vuelve a primer plano encima de un periódico."
+  },
+  {
+   "texto": "Más de lo que crees, porque esos asistentes no son ningún secreto.",
+   "clave": "secreto",
+   "imagen": "Un archivador gigante se abre y salen fichas con nombres tapados."
+  },
+  {
+   "texto": "Si sabes de un fraude con dinero europeo, denúncialo tú: en el formulario de la Fiscalía Europea o en el canal Infofraude de Hacienda.",
+   "clave": "denúncialo",
+   "imagen": "Una pantalla de ordenador con un formulario azul de estrellas y, al lado, otro con el rótulo «Infofraude»; un sobre sale enviado."
+  },
+  {
+   "texto": "No es anónimo, y una denuncia falsa tiene consecuencias.",
+   "clave": "anónimo",
+   "imagen": "El formulario muestra un recuadro de nombre y un número de registro que se imprime."
+  },
+  {
+   "texto": "Y hoy mismo, entra en la web del Parlamento Europeo, abre la ficha de los eurodiputados españoles y mira la pestaña «Asistentes»: ahí ves, con nombre, a quién pagas.",
+   "clave": "pagas",
+   "solucion": true,
+   "imagen": "Una ficha de eurodiputado en pantalla con la pestaña «Asistentes»; los nombres aparecen tapados con barras amarillas; la moneda TU cae sobre la ficha."
+  },
+  {
+   "texto": "Porque esa moneda de 290 euros sigue rodando, gobierne quien gobierne.",
+   "clave": "rodando",
+   "imagen": "La moneda TU sale de la pantalla y rueda calle arriba, de noche, hacia la puerta de Bambú con el furgón delante: el plano del primer fotograma.",
+   "dicho": "Porque esa moneda de doscientos noventa euros sigue rodando, gobierne quien gobierne."
+  },
+  {
+   "texto": "La inmunidad no impide investigarle: impide procesarle sin permiso.",
+   "clave": "procesarle",
+   "imagen": "La moneda pasa junto al escudo de Buxadé y la puerta con dos cerrojos, ya pequeños en un escaparate de la calle."
+  },
+  {
+   "texto": "Y esto no es una pelea de partidos: es tu dinero.",
+   "clave": "dinero",
+   "imagen": "La moneda choca contra la puerta de Bambú y se para de canto: el mismo encuadre que el segundo 0. Negro en seco."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "UDEF en Vox: es tu dinero, no política.",
+    "dicho": "U def en Vox: es tu dinero, no política.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.33,
+    "nota": "El del guion. 9 palabras dichas (U·def cuenta doble): en el límite. Funciona, pero el «es» sobra y frena el golpe."
+   },
+   {
+    "texto": "UDEF en Vox: tu dinero, no política.",
+    "dicho": "U def en Vox: tu dinero, no política.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "Versión seca del del guion: 8 palabras dichas, ~2,3 s. Nombra el hecho en la 1.ª sílaba, «tu dinero» cae justo cuando la moneda TU rebota hacia cámara, y «no política» choca de frente con la creencia («pelea de partidos que no va contigo»)."
+   },
+   {
+    "texto": "UDEF en Vox: no es política, es tu dinero.",
+    "dicho": "U def en Vox: no es política, es tu dinero.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.33,
+    "descartado": "más de 8 palabras dichas",
+    "nota": "«No es X: es Y» de libro, pero 10 palabras dichas (~2,9 s): pasa de 8. El «No es X: es Y» ya va en el remate."
+   },
+   {
+    "texto": "Tu dinero, no política: UDEF en Vox.",
+    "dicho": "Tu dinero, no política: u def en Vox.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "De tú desde la 1.ª palabra, pero deja el hecho viral (lo que hace parar) para el final y suena a eslogan; al oír «tu dinero» la imagen enseña una puerta con sirenas: encaja peor."
+   },
+   {
+    "texto": "Pagas tú: por eso la UDEF fue a Vox.",
+    "dicho": "Pagas tú: por eso la u def fue a Vox.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.5,
+    "descartado": "tesis incompleta",
+    "nota": "«Pagas tú» golpea, pero es ambiguo (¿pagas a la UDEF?) y no dice «no es política»: tesis a medias."
+   },
+   {
+    "texto": "Tu cartera está en el caso Buxadé.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "descartado": "tesis incompleta",
+    "nota": "Corto (6 palabras), de tú, objeto concreto. Pero «Buxadé» para menos que «UDEF en Vox» hoy y falta el «no es política»: tesis a medias."
+   },
+   {
+    "texto": "Olvida los bandos: UDEF en Vox es tu dinero.",
+    "dicho": "Olvida los bandos: u def en Vox es tu dinero.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "descartado": "artículo en las 3 primeras y más de 8 palabras dichas",
+    "nota": "Buena orden, pero artículo («los») entre las 3 primeras palabras y 9 dichas."
+   },
+   {
+    "texto": "Inmunidad de Buxadé: no le libra de investigarle.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 2
+    },
+    "media": 3.33,
+    "descartado": "no es de tú",
+    "nota": "El choque más técnico (la inmunidad no impide investigar), pero no es de tú y no nombra tu dinero. Mejor como re-gancho del capítulo 3."
+   },
+   {
+    "texto": "32.072 euros al mes: la UDEF, en Vox.",
+    "dicho": "Treinta y dos mil setenta y dos euros al mes: la u def, en Vox.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 2,
+     "choque_creencia": 2,
+     "concrecion": 5,
+     "promesa": 3,
+     "encaje_imagen": 2
+    },
+    "media": 2.83,
+    "descartado": "más de 8 palabras dichas, no es de tú, roza la acusación",
+    "nota": "La cifra en boca dura 3 s ella sola, no es de tú y sugiere que el dinero está «investigado» (acusa sin querer)."
+   },
+   {
+    "texto": "Tu dinero metió a la UDEF en Vox.",
+    "dicho": "Tu dinero metió a la u def en Vox.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.0,
+    "descartado": "acusatorio",
+    "nota": "Para el dedo, pero da a entender que hubo uso indebido de tu dinero: da por hecho un delito. Prohibido (presunción de inocencia)."
+   },
+   {
+    "texto": "Te han vendido una pelea: UDEF en Vox.",
+    "dicho": "Te han vendido una pelea: u def en Vox.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 2,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.5,
+    "descartado": "tesis incompleta",
+    "nota": "Ángulo «te han mentido», de tú. Pero no dice qué es en vez de pelea (tesis a medias) y apunta a «alguien te engaña»: puede leerse como tomar partido."
+   },
+   {
+    "texto": "Fiscalía Europea en Vox: pagas tú, no Sánchez.",
+    "dicho": "Fiscalía Europea en Vox: pagas tú, no Sánchez.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 3
+    },
+    "media": 3.17,
+    "descartado": "toma partido",
+    "nota": "Mete a un político en el gancho: toma partido y confunde. 8 palabras pero «Fiscalía Europea» tarda casi 1 s."
+   }
+  ],
+  "elegido": "UDEF en Vox: tu dinero, no política.",
+  "motivo": "Gana al del guion por un pelo que importa: quita el «es», baja a 8 palabras dichas (~2,3 s) y el golpe de «tu dinero» cae exacto con la moneda TU rebotando hacia cámara. Nombra el hecho viral en la 1.ª sílaba (lo que el que busca «UDEF Vox» reconoce al instante), es de tú en la 5.ª palabra (antes del 1 s), lleva la tesis entera y choca con la creencia de frente. «Tu dinero, no política» (de tú desde la 1.ª palabra) pierde porque esconde el hecho al final y la imagen no le encaja. Matiz de neutralidad: «no política» quiere decir «no va de bandos», no «no es persecución»; el remate y el título lo dejan claro con «no es una pelea de partidos».",
+  "composiciones": [
+   {
+    "f0": "Noche azul marino (#0B1430). La puerta de la sede de Vox en la calle Bambú llena la mitad derecha (x 1000-1800, de arriba abajo), verde oscuro con su rótulo VOX arriba (y≈150-300); a la izquierda, el morro del furgón azul de la UDEF con la sirena azul barriendo la acera mojada. En el fotograma 0 la moneda dorada de 1 € con «TU» YA está chocando contra el pie de la puerta (x≈1150, y≈880: debajo de la franja del subtítulo), con chispa y abolladura.",
+    "s0_1": "0-0,4 s: el golpe (sonido metálico seco) y la puerta tiembla; 0,4-1 s: la moneda rebota HACIA cámara y crece hasta llenar el tercio inferior de cara, «TU» bien legible, justo cuando suena «tu dinero»; la luz azul le cruza la cara.",
+    "s1_3": "1-3 s: la cámara baja e inclina siguiendo la moneda (relevo, sin corte) mientras rueda acera abajo hacia la izquierda; al 2,5 s aparece la cartera abierta en el suelo en el tercio inferior izquierdo, a donde llega con «la cuenta sale de tu cartera». La puerta de Bambú queda detrás, desenfocada.",
+    "puntos": {
+     "sin_sonido": 5,
+     "reaccion": 5,
+     "un_foco": 5,
+     "contraste": 5,
+     "encaje": 5,
+     "lleva_al_resto": 5
+    },
+    "media": 5.0,
+    "nota": "La acción ya ha empezado en el fotograma 0 (golpe), un solo foco (moneda) fuera de la franja del subtítulo, y cada palabra tiene su imagen: «UDEF en Vox» = puerta + sirena, «tu dinero» = moneda TU en primer plano."
+   },
+   {
+    "f0": "Igual que el guion: puerta de Bambú de frente, centrada, con el furgón delante; la moneda entra rodando por la izquierda, pequeña, a la altura de la acera.",
+    "s0_1": "0-1 s: la moneda cruza la pantalla rodando y choca con la puerta al 0,9 s.",
+    "s1_3": "1-3 s: rebota y la cámara la sigue calle abajo hasta la cartera.",
+    "puntos": {
+     "sin_sonido": 4,
+     "reaccion": 3,
+     "un_foco": 3,
+     "contraste": 4,
+     "encaje": 4,
+     "lleva_al_resto": 5
+    },
+    "media": 3.83,
+    "nota": "El golpe llega tarde (0,9 s) y la moneda es pequeña en medio de mucho fondo; la puerta centrada queda tapada por el subtítulo."
+   },
+   {
+    "f0": "Macro: la moneda TU llena el tercio inferior, rodando hacia cámara, con la luz azul y roja reflejada en su canto; fondo desenfocado.",
+    "s0_1": "0-1 s: la cámara se aleja y descubre que rueda hacia la puerta de Bambú con el furgón de la UDEF.",
+    "s1_3": "1-3 s: la moneda choca contra la puerta (1,8 s) y rebota; la cámara empieza a seguirla.",
+    "puntos": {
+     "sin_sonido": 3,
+     "reaccion": 4,
+     "un_foco": 4,
+     "contraste": 5,
+     "encaje": 2,
+     "lleva_al_resto": 4
+    },
+    "media": 3.67,
+    "nota": "Precioso, pero cuando se oye «UDEF en Vox» se ve una moneda sin contexto: no se entiende sin sonido hasta pasado el 1 s."
+   },
+   {
+    "f0": "Plano alto (grúa) sobre la calle Bambú de noche: el furgón con la sirena, la puerta, y un reguero dorado de monedas que entra desde la esquina inferior izquierda.",
+    "s0_1": "0-1 s: el reguero avanza hasta la puerta y la primera moneda choca.",
+    "s1_3": "1-3 s: la cámara baja hasta la altura de la acera y sigue una moneda que rebota.",
+    "puntos": {
+     "sin_sonido": 3,
+     "reaccion": 3,
+     "un_foco": 2,
+     "contraste": 4,
+     "encaje": 3,
+     "lleva_al_resto": 4
+    },
+    "media": 3.17,
+    "nota": "Demasiadas cosas pequeñas a la vez; nadie sabe adónde mirar en el primer medio segundo."
+   }
+  ],
+  "composicion": "F0 (noche azul marino): la puerta verde oscuro de la sede de Vox en Bambú llena la mitad derecha, rótulo VOX arriba, el furgón de la UDEF a la izquierda con la sirena azul barriendo la acera mojada; la moneda dorada de 1 € con «TU» ya está chocando contra el pie de la puerta (y≈880, por debajo de la franja del subtítulo), con chispa.\n0-1 s: golpe metálico seco, la puerta tiembla y la moneda rebota hacia cámara hasta llenar el tercio inferior con «TU» legible justo cuando suena «tu dinero»; la luz azul le cruza la cara.\n1-3 s: la cámara baja e inclina siguiendo la moneda sin corte mientras rueda acera abajo hacia la izquierda, hasta la cartera abierta en el tercio inferior izquierdo («…sale de tu cartera»); Bambú queda detrás desenfocado y arranca el plano continuo hacia el mapa, el Parlamento y el sobre de 32.072 €.",
+  "motivo_composicion": "Es la única de las cuatro en la que la acción ya ocurre en el fotograma 0 (el golpe), con un solo foco grande fuera de la franja del subtítulo y colores vivos sobre fondo oscuro (oro, azul sirena, verde). Cada palabra tiene su imagen (UDEF en Vox = puerta + sirena; tu dinero = moneda TU en primer plano) y lleva sola al resto del plano (la moneda es el relevo hasta la cartera). La del guion llega al golpe tarde y con la moneda pequeña en el centro, tapada por el subtítulo.",
+  "titulos": [
+   {
+    "texto": "UDEF en Vox: no va de partidos, va de tu dinero",
+    "caracteres": 47,
+    "puntos": {
+     "clic": 5,
+     "claridad": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "se_cumple_en_30s": 5
+    },
+    "media": 4.67,
+    "nota": "Tesis entera con «No es X: es Y», nombra el hecho, de tú; se cumple en los 3 primeros segundos (gancho idéntico)."
+   },
+   {
+    "texto": "UDEF en Vox: tu dinero, no política",
+    "caracteres": 35,
+    "puntos": {
+     "clic": 5,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 3,
+     "se_cumple_en_30s": 5
+    },
+    "media": 4.17,
+    "nota": "Igual que el gancho, más corto (35); en miniatura se lee de un vistazo, pero promete menos (¿qué voy a aprender?)."
+   },
+   {
+    "texto": "UDEF en la sede de Vox: qué se investiga de verdad",
+    "caracteres": 50,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 4,
+     "se_cumple_en_30s": 4
+    },
+    "media": 3.67,
+    "nota": "Claro y neutro, pero sin tesis ni tú."
+   },
+   {
+    "texto": "Por qué la Fiscalía Europea fue a Vox (y qué pagas tú)",
+    "caracteres": 54,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 5,
+     "se_cumple_en_30s": 4
+    },
+    "media": 4.17,
+    "nota": "Mucha curiosidad y de tú; «Fiscalía Europea» busca peor que UDEF."
+   },
+   {
+    "texto": "UDEF en Vox: la inmunidad de Buxadé no frena esto",
+    "caracteres": 49,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.83,
+    "nota": "Choca con la creencia de la inmunidad; «esto» es cebo vago."
+   },
+   {
+    "texto": "Buxadé y la inmunidad: lo que de verdad protege (y no)",
+    "caracteres": 54,
+    "puntos": {
+     "clic": 3,
+     "claridad": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.67,
+    "nota": "Bueno para quien busca «inmunidad», pero no nombra UDEF ni tú."
+   },
+   {
+    "texto": "UDEF en Vox: qué se investiga y por qué lo pagas tú",
+    "caracteres": 51,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 5,
+     "se_cumple_en_30s": 4
+    },
+    "media": 4.17,
+    "nota": "Promete las dos cosas; «lo pagas tú» puede leerse como que pagas un fraude: roza."
+   },
+   {
+    "texto": "Fiscalía Europea en Vox: 32.072 € al mes en asistentes",
+    "caracteres": 54,
+    "puntos": {
+     "clic": 3,
+     "claridad": 3,
+     "choque_creencia": 2,
+     "concrecion": 5,
+     "promesa": 3,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.17,
+    "nota": "Cifra concreta pero sin tesis y sugiere que esa cifra está bajo sospecha."
+   },
+   {
+    "texto": "Caso Buxadé: ¿persecución o justicia? Los hechos",
+    "caracteres": 48,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 2,
+     "promesa": 4,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.5,
+    "nota": "Engancha la discusión de redes; sin tú y sin la tesis del vídeo (que no va de bandos)."
+   },
+   {
+    "texto": "Vox, Buxadé y la UDEF: lo que pasa con tu dinero",
+    "caracteres": 48,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 4,
+     "se_cumple_en_30s": 4
+    },
+    "media": 3.67,
+    "nota": "Nombra todo; flojo en tensión."
+   },
+   {
+    "texto": "UDEF en Vox: ni persecución ni pillada, tu dinero",
+    "caracteres": 49,
+    "puntos": {
+     "clic": 4,
+     "claridad": 3,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 3,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.5,
+    "nota": "Neutral y con choque, pero «pillada» es coloquial y confuso."
+   },
+   {
+    "texto": "La UDEF entra en Vox: lo que nadie te ha explicado",
+    "caracteres": 50,
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 2,
+     "promesa": 4,
+     "se_cumple_en_30s": 3
+    },
+    "media": 3.33,
+    "nota": "Cebo genérico («lo que nadie te ha explicado») y «entra» lo discute Vox."
+   }
+  ],
+  "titulo": "UDEF en Vox: no va de partidos, va de tu dinero",
+  "motivo_titulo": "Nombra el hecho viral (UDEF, Vox) al principio para búsqueda y para el que ya lo ha visto en redes, lleva la tesis entera con el «No es X: es Y» de la casa, habla de tú y crea tensión (¿por qué es mi dinero?) sin acusar a nadie. Se cumple en los 3 primeros segundos (el gancho dice lo mismo) y el 32.072 € llega antes del 30. 47 caracteres: cabe entero en móvil.",
+  "miniaturas": [
+   {
+    "idea": "Con el título elegido, «UDEF en Vox: no va de partidos, va de tu dinero», a la herramienta con su cara: el título tiene objeto (dinero) y conflicto (partidos), lo que da a la herramienta material para un texto corto tipo «ES TU DINERO» y la moneda o el billete.",
+    "media": 4.5
+   },
+   {
+    "idea": "Con «UDEF en Vox: tu dinero, no política»: más corto y la herramienta lo pondría casi entero en la imagen, pero «no política» suelto en miniatura puede leerse como opinión.",
+    "media": 4.2
+   },
+   {
+    "idea": "Con «Caso Buxadé: ¿persecución o justicia? Los hechos»: la pregunta da clic de discusión, pero la miniatura tiende a poner la cara de Buxadé o un juicio y se aleja de la tesis; riesgo de parecer tomar partido.",
+    "media": 3.3
+   },
+   {
+    "idea": "Con «Por qué la Fiscalía Europea fue a Vox (y qué pagas tú)»: curiosidad alta, pero demasiado largo para que la herramienta lo traduzca en un texto de 2-3 palabras.",
+    "media": 3.8
+   }
+  ],
+  "miniatura": {
+   "elegida": "vidIQ (o Higgsfield si no hay créditos) con SOLO el título «UDEF en Vox: no va de partidos, va de tu dinero» y la cara del creador, sin prompt."
+  },
+  "segunda_frase": "Sí, parece otra pelea de partidos, pero la cuenta sale de tu cartera.",
+  "remate": "La inmunidad no impide investigarle: impide procesarle sin permiso. Y esto no es una pelea de partidos: es tu dinero.",
+  "avisos_guion": [
+   "F49 y F99 «impide imputar»: desde 2015 la ley española llama «investigado» al antiguo «imputado», así que la frase se puede leer al revés. El art. 71.2 dice «inculpado ni procesado»: mejor «La inmunidad no impide investigarle: impide procesarle sin permiso».",
+   "F21 «Las tres tienen trampa»: incluye «que la manda el Gobierno», y el capítulo 5 acaba diciendo que «las dos cosas pueden ser verdad». Llamar «trampa» a lo que dice Vox es tomar partido. Mejor «Las tres tienen letra pequeña» o cambiar en F20 la segunda creencia por «que todo lo decide el Gobierno».",
+   "F79 «por el riesgo de que se destruyeran pruebas, según Europa Press»: suena a acusación. Mejor «según el auto, citado por Europa Press, por riesgo de que se pierdan pruebas, que es lo que se alega para copiar datos», o quitar el motivo.",
+   "F3/F24: «casi 300», «unos 290» y la etiqueta 288 €. Usa una sola cifra (unos 290). Además es lo que España aporta en bruto: en comentarios dirán que España recibe más de lo que pone (fondos europeos). Puede servir de hueco, pero añade «aunque luego vuelve parte» para que no se pueda tumbar.",
+   "F28 «como pagar un piso entero cada mes»: insinúa despilfarro y es un máximo que vale para cualquier partido; di «como cualquier eurodiputado» o quítalo.",
+   "F64 «del mismo tipo»: mejor «parecido» (F67 ya dice «parecidos»); el caso Bayrou no es igual.",
+   "F29 (se quita): de acuerdo, era la más floja."
+  ],
+  "solucion_nota": "La solución es real, concreta y con fuente primaria (registro de asistentes de europarl, formulario de la EPPO, Infofraude del SNCA). Dos ajustes: 1) «tus eurodiputados» confunde (España es circunscripción única): mejor «los eurodiputados españoles» y nombrar la pestaña «Asistentes»; 2) poner primero lo que puede hacer todo el mundo hoy (mirar) y luego la denuncia, o dejar el orden del guion pero marcar como solucion la frase 97. Nombres de asistentes siempre tapados en la imagen y nunca decir «busca a los de Vox»: mirar, no señalar (nadie está acusado)."
+ }
+}
