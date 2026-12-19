@@ -1,0 +1,171 @@
+{
+ "titulo": "Estirar no salva",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "Si estiras antes de hacer deporte no te lesionas (y si estiras después, no tienes agujetas).",
+ "hueco": "Estirar después tampoco te quita las agujetas: un punto de dolor sobre cien (Cochrane 2011, CD004577). Y en el metaanálisis de 9.002 personas (Afonso et al., Sports Medicine 2026) se lesionaron 20 de cada 100 de los que estiraban y 17 de cada 100 de los que no (OR 0,945, sin diferencia).",
+ "solucion": "Antes de entrenar, 10 minutos de calentamiento moviéndote (trote, zancadas, sentadillas, saltitos) en vez de estirar quieto; y fuerza de piernas dos días por semana.",
+ "solucion_fuente": "Soligard et al., BMJ 2008 (FIFA 11+), https://pmc.ncbi.nlm.nih.gov/articles/PMC2600961 ; Simic et al. 2013, https://pubmed.ncbi.nlm.nih.gov/22316148/ ; Lauersen et al., BJSM 2014, RR 0,315, https://pubmed.ncbi.nlm.nih.gov/24100287/ ; van Dyk et al., BJSM 2019, https://bjsm.bmj.com/content/53/21/1362.info",
+ "investigacion": {
+  "fuentes": 20,
+  "primarias": 9,
+  "datazos": [
+   "★ Afonso et al., Sports Medicine 2026: 9.002 personas, se lesionaron el 20,1 % de los que estiraban y el 17,2 % de los que no (OR 0,945): estirar no es prevención basada en pruebas",
+   "★ Lauersen et al., BJSM 2014: estirar RR 0,963 (nada) y la fuerza RR 0,315: de cada diez lesiones te ahorras siete",
+   "★ Pope et al. 2000: 1.538 reclutas sorteados, todos calentaban; 158 lesiones estirando frente a 175 sin estirar, HR 0,95"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Te lesionas igual aunque estires antes.",
+   "clave": "lesionas",
+   "hook": true
+  },
+  {
+   "texto": "Te lo enseñaron en el colegio, sí, pero el ejército lo puso a prueba.",
+   "clave": "ejército",
+   "hook": true
+  },
+  {
+   "texto": "Mil quinientos treinta y ocho reclutas, sorteados en dos grupos.",
+   "clave": "reclutas"
+  },
+  {
+   "texto": "Todos calentaban, pero solo una mitad estiraba antes.",
+   "clave": "mitad"
+  },
+  {
+   "texto": "Doce semanas después, los que estiraban no se lesionaron menos.",
+   "clave": "menos"
+  },
+  {
+   "texto": "Y encima te quita fuerza, porque tu músculo es como una goma del pelo.",
+   "clave": "goma"
+  },
+  {
+   "texto": "Estírala mucho rato y se queda dada de sí: ya no tira igual.",
+   "clave": "dada"
+  },
+  {
+   "texto": "Pero el estudio más grande llegó este año: nueve mil dos personas.",
+   "clave": "nueve"
+  },
+  {
+   "texto": "Estirando, de cada cien como tú, se lesionaron veinte.",
+   "clave": "veinte"
+  },
+  {
+   "texto": "Sin estirar, diecisiete: estirar no te pone a salvo.",
+   "clave": "diecisiete"
+  },
+  {
+   "texto": "Y estirar después tampoco te quita las agujetas: apenas un punto de dolor sobre cien.",
+   "clave": "agujetas"
+  },
+  {
+   "texto": "Lo que sí te protege es la fuerza: de cada diez lesiones, te ahorras siete.",
+   "clave": "fuerza"
+  },
+  {
+   "texto": "Así que antes, diez minutos moviéndote: trote, zancadas, sentadillas, saltitos.",
+   "clave": "moviéndote",
+   "solucion": true
+  },
+  {
+   "texto": "Y dos días por semana, fuerza de piernas.",
+   "clave": "fuerza",
+   "solucion": true
+  },
+  {
+   "texto": "No te salva una goma más larga: te salva una más fuerte.",
+   "clave": "fuerte"
+  }
+ ],
+ "primera_imagen": "Fotograma 0: una pierna estilizada de perfil cruza la pantalla en el tercio de arriba (y 420-820, fuera de la banda del subtítulo): cadera a la izquierda y talón apoyado en un banco a la derecha, cian sobre azul noche desenfocado; el isquio, por debajo, es una goma roja brillante tensa que ya tiembla, y junto a la corva brilla una fisura roja fina. 0,2-0,6 s, con «Te lesionas», la fisura se abre de golpe en una grieta roja con resplandor y aparece «LESIÓN» en rojo encima (y≈330); con «aunque estires antes» el pie empuja y la goma se tensa más. 1-3 s: la cámara se acerca lenta y continua hacia el isquio (1x a 1,4x, sin cortes) y sigue el plano continuo.",
+ "historia": {
+  "protagonista": "Tú y tu pierna: el músculo que llevas estirando desde el colegio para no lesionarte.",
+  "apuesta": "Sigues lesionándote igual y además pierdes fuerza antes de entrenar, justo cuando empiezas los propósitos de gimnasio de enero.",
+  "abt": "Estiras antes de cada entrenamiento porque te lo enseñaron para no lesionarte, Y lo hace todo el mundo, PERO los estudios con miles de personas dicen que los que estiran no se lesionan menos y que estirar quieto te quita fuerza, POR ESO lo que te protege de verdad es calentar moviéndote y hacer fuerza.",
+  "giro": "Sports Medicine 2026, 9.002 personas: se lesionaron 20 de cada 100 estirando y 17 sin estirar; y la fuerza te ahorra siete de cada diez lesiones. Cae hacia el 58-64 % del vídeo.",
+  "bucle": "El remate («No te salva una goma más larga: te salva una más fuerte») acaba con la misma pierna en el banco, encuadrada como en el fotograma 0, con el isquio grueso y sin grieta; al volver a empezar, «Te lesionas igual aunque estires antes» contesta al remate.",
+  "revision": "1) Sí: estiras para no lesionarte, pero los que estiran no se lesionan menos y pierden fuerza, por eso lo que funciona es moverte y hacer fuerza. 2) Riesgo hacia el 6-8 s: entra «mil quinientos treinta y ocho reclutas» con la cámara alejándose y filas de piernas; hacia el 20, «Y encima te quita fuerza» con la goma del pelo. 3) Sí: el estudio de este año con 9.002 personas, el 20 frente a 17, y que la fuerza ahorra siete de cada diez. 4) Sí: el 20 frente a 17 y las agujetas invitan a discutir; el remate vuelve a la pierna del banco."
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Te lesionas igual aunque estires antes.",
+    "media": 4.83
+   },
+   {
+    "texto": "Estiras quieto antes de correr: te lesionas igual.",
+    "media": 4.67
+   },
+   {
+    "texto": "Estiras antes y te lesionas igual.",
+    "media": 4.5
+   },
+   {
+    "texto": "Rodilla rota, aunque estiraste antes de correr.",
+    "media": 4.33
+   },
+   {
+    "texto": "Estiras antes para nada: no te evita lesiones.",
+    "media": 4.0
+   },
+   {
+    "texto": "Deja de estirar: no te evita lesiones.",
+    "media": 4.0
+   },
+   {
+    "texto": "Te mintieron: estirar antes no evita lesiones.",
+    "media": 3.83
+   },
+   {
+    "texto": "Estirar antes te quita fuerza, no lesiones.",
+    "media": 3.67
+   },
+   {
+    "texto": "Tu estiramiento no te protege de nada.",
+    "media": 3.0
+   },
+   {
+    "texto": "No te salva estirar: te salva la fuerza.",
+    "media": 2.83
+   },
+   {
+    "texto": "Ese estiramiento del colegio no te salva. (descartado: 3 primeras palabras flojas)",
+    "media": 0
+   },
+   {
+    "texto": "Veinte de cada cien se lesionan estirando. (descartado: no es de tú)",
+    "media": 0
+   }
+  ],
+  "elegido": "Te lesionas igual aunque estires antes.",
+  "motivo": "6 palabras (~2 s), tesis entera, de tú desde la primera sílaba, «Te lesionas igual» es dolor y castigo; «igual» es fiel a los datos (no dice «más»); la grieta se abre justo en «lesionas».",
+  "composiciones": [
+   {
+    "texto": "Pierna de perfil en el banco en el tercio de arriba, isquio-goma roja tensa, grieta que se abre en «lesionas», acercamiento lento al isquio",
+    "media": 4.83
+   },
+   {
+    "texto": "El isquio llena la pantalla como goma roja entre dos ganchos, desgarro en «lesionas», la cámara se aleja y era una pierna",
+    "media": 4.0
+   },
+   {
+    "texto": "Dos piernas (una estira, otra no) y a las dos se les abre la grieta",
+    "media": 3.33
+   },
+   {
+    "texto": "Vista cenital de la pierna sobre suelo de hielo que se agrieta",
+    "media": 3.33
+   }
+  ],
+  "composicion": "Fotograma 0: una pierna estilizada de perfil cruza la pantalla en el tercio de arriba (y 420-820, fuera de la banda del subtítulo): cadera a la izquierda y talón apoyado en un banco a la derecha, cian sobre azul noche desenfocado; el isquio, por debajo, es una goma roja brillante tensa que ya tiembla, y junto a la corva brilla una fisura roja fina. 0,2-0,6 s, con «Te lesionas», la fisura se abre de golpe en una grieta roja con resplandor y aparece «LESIÓN» en rojo encima (y≈330); con «aunque estires antes» el pie empuja y la goma se tensa más. 1-3 s: la cámara se acerca lenta y continua hacia el isquio (1x a 1,4x, sin cortes) y sigue el plano continuo.",
+  "motivo_composicion": "Se entiende en 1 s sin sonido (todo el mundo reconoce el estiramiento de isquios en un banco y una grieta roja es dolor), lo que se ve sigue el orden de la frase, un solo foco fuera de la banda del subtítulo y el acercamiento abre el plano continuo sin cambiar de objeto."
+ }
+}
