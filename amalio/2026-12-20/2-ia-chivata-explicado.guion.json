@@ -1,0 +1,139 @@
+{
+  "titulo": "IA chivata (explicado) 🤫",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que lo que le cuentas a una IA en un chat (Muse, la IA de Meta que ya sale en WhatsApp) es privado, como hablar con un amigo de confianza o escribir en un diario.",
+  "hueco": "Si apagas «Intereses», Meta no promete dejar de usar lo que ya sabe de ti (Vishal Shah, jefe de productos de IA de Meta, en Axios; Infobae y MacRumors). Unos dirán que basta con apagarlo; otros, que en Europa la ley no lo dejará.",
+  "primera_imagen": "F0: arriba (y 280-800) el muñeco amarillo con halo habla a un móvil grande de líneas blancas; dentro del móvil la IA, muñeco gris metálico, ya se tapa la boca con la mano y gira la cabeza a la derecha. 0-1 s: del cuchicheo sale una línea blanca fina que viaja abajo a la derecha hasta un muñeco gris con libreta junto a una pantalla de cuadraditos (Instagram, sin logo). 1-3 s: la cámara baja despacio siguiendo la línea, sin corte; en la libreta se escribe «MONTAÑA».",
+  "solucion": "Abre Muse, entra en Ajustes y luego en Conectores; si te aparece «Intereses», revisa el resumen y desconéctalo. Y no le cuentes a la IA nada que no le contarías a un dependiente.",
+  "solucion_fuente": "Blog oficial de Muse, «Introducing the Muse Interests Connector» (https://muse.ai/blog/muse-interests-connector): se ve, se edita y se desconecta desde el conector en Ajustes; Notebookcheck 20/12/2026 (https://www.notebookcheck.net/Meta-s-Muse-will-use-your-chats-for-Instagram-ads-What-about-the-EU.1484084.0.html): Settings > Connectors > Interests, disconnect.",
+  "frases": [
+    {
+      "texto": "Chivata: tu IA de WhatsApp avisa a Instagram.",
+      "dicho": "Chivata: tu i a de WhatsApp avisa a Instagram.",
+      "clave": "chivata",
+      "hook": true
+    },
+    {
+      "texto": "Parece tu confidente, sí. Pero Meta acaba de anunciar que lo que le cuentes servirá para venderte.",
+      "clave": "venderte"
+    },
+    {
+      "texto": "Le preguntas a Muse, la IA de WhatsApp, por una ruta de montaña…",
+      "dicho": "Le preguntas a Miús, la i a de WhatsApp, por una ruta de montaña…",
+      "clave": "montaña"
+    },
+    {
+      "texto": "…y en Instagram te empiezan a salir botas.",
+      "clave": "botas"
+    },
+    {
+      "texto": "Muse apunta tus gustos y lo que quieres comprar, y se lo pasa a Instagram y Facebook.",
+      "dicho": "Miús apunta tus gustos y lo que quieres comprar, y se lo pasa a Instagram y Facebook.",
+      "clave": "apunta"
+    },
+    {
+      "texto": "A los nuevos les viene encendido de serie. Y tira de lo que le contaste antes.",
+      "clave": "encendido"
+    },
+    {
+      "texto": "Es como contarle tus planes a un amigo que cobra comisión de la tienda de la esquina.",
+      "clave": "comisión"
+    },
+    {
+      "texto": "¿Y si lo apagas? Meta no promete olvidar lo que ya sabe.",
+      "clave": "olvidar"
+    },
+    {
+      "texto": "Y los anuncios con lo que le cuentes llegan, como pronto, el 31 de marzo.",
+      "dicho": "Y los anuncios con lo que le cuentes llegan, como pronto, el treinta y uno de marzo.",
+      "clave": "marzo"
+    },
+    {
+      "texto": "Abre Muse, toca Ajustes y luego Conectores. ¿Ves «Intereses»? Desconéctalo.",
+      "dicho": "Abre Miús, toca Ajustes y luego Conectores. ¿Ves «Intereses»? Desconéctalo.",
+      "clave": "desconéctalo",
+      "solucion": true
+    },
+    {
+      "texto": "No es tu confidente: es una chivata con libreta.",
+      "clave": "libreta"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Chivata: tu IA de WhatsApp avisa a Instagram.",
+        "media": 4.83
+      },
+      {
+        "texto": "Ojo: tu IA de WhatsApp es una chivata.",
+        "media": 4.5
+      },
+      {
+        "texto": "Apaga esto: tu IA de WhatsApp se chiva.",
+        "media": 4.0
+      },
+      {
+        "texto": "Tus secretos a la IA acabarán en anuncios.",
+        "media": 3.83
+      },
+      {
+        "texto": "Desconecta esto: tu IA de WhatsApp se chiva.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tu IA de WhatsApp se chiva a Instagram.",
+        "media": null,
+        "descartado": "«de» entre las tres primeras"
+      },
+      {
+        "texto": "No es tu confidente: es un vendedor.",
+        "media": null,
+        "descartado": "no lleva la tesis; pasa al remate"
+      },
+      {
+        "texto": "Te mintieron: tu chat de WhatsApp no es privado.",
+        "media": null,
+        "descartado": "9 palabras y falso (solo los chats con Muse)"
+      },
+      {
+        "texto": "Pregunta por botas a Muse y Instagram te persigue.",
+        "media": null,
+        "descartado": "9 palabras; Muse no suena"
+      },
+      {
+        "texto": "Cuidado con la IA de WhatsApp: se chiva.",
+        "media": null,
+        "descartado": "artículo entre las tres primeras"
+      },
+      {
+        "texto": "Lo que hablas con Muse, Instagram lo sabrá.",
+        "media": null,
+        "descartado": "arranque flojo"
+      }
+    ],
+    "elegido": "Chivata: tu IA de WhatsApp avisa a Instagram.",
+    "motivo": "Tesis entera (a quién se chiva) en 8 palabras; «Chivata» es acusación pura y se dibuja sola (cuchichear tapándose la boca); gana a «Ojo: ... es una chivata» porque nombra Instagram.",
+    "composiciones": [
+      {
+        "texto": "A. El cuchicheo: el amarillo habla a un móvil grande; dentro, la IA gris se tapa la boca y cuchichea; una línea blanca viaja hasta un muñeco gris con libreta junto a una pantalla de cuadraditos; la cámara sigue la línea sin corte.",
+        "media": 4.83
+      },
+      {
+        "texto": "B. Shh y guiño: la IA con el dedo en los labios guiña y pasa una nota; la cámara se abre al vendedor.",
+        "media": 4.17
+      },
+      {
+        "texto": "C. El tubo: línea del móvil (abajo) a la pantalla de cuadraditos (arriba); burbujas suben; la cámara sube.",
+        "media": 4.0
+      }
+    ],
+    "composicion": "A. El cuchicheo",
+    "motivo_composicion": "Cuchichear tapándose la boca es «chivata» sin sonido en 1 s; un solo foco que viaja por la línea; el amarillo no se entera; la libreta lleva a las frases 3-4 y al remate."
+  }
+}
