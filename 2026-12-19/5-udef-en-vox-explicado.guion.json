@@ -1,0 +1,190 @@
+{
+ "titulo": "UDEF en Vox",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "Que lo de la UDEF en Vox es una pelea entre partidos que no va con el espectador.",
+ "hueco": "El mismo 17-12 el tribunal de apelación de París confirmó la absolución de Bayrou por falta de pruebas en un caso de asistentes parecido, mientras Le Pen sigue condenada en apelación: ¿persecución o justicia? Y nadie está acusado en el caso de Vox.",
+ "solucion": "Entrar en la web del Parlamento Europeo, abrir la ficha de los eurodiputados españoles y mirar la pestaña «Asistentes»: salen con nombre los asistentes que se pagan con dinero público.",
+ "solucion_fuente": "Registro de asistentes del Parlamento Europeo: https://www.europarl.europa.eu/meps/en/assistants ; ficha de eurodiputados españoles: https://www.europarl.europa.eu/meps/es/search/advanced?countryCode=ES",
+ "investigacion": {
+  "fuentes": 16,
+  "primarias": 4,
+  "datazos": [
+   "★ Cada eurodiputado puede gastar hasta 32.072 € al mes en asistentes (Decisión de la Mesa, DOUE C/2025/6778) y ese dinero no puede pagar contratos con partidos (Medidas de aplicación del Estatuto, art. 41)",
+   "★ España aportó 13.985 M€ a la UE en 2023 (Hacienda): unos 290 € por persona",
+   "★ El 17-12-2026, mientras la UDEF estaba en Bambú, la cour d'appel de París confirmó la relaxe de Bayrou (France 24, Euronews) y Le Pen sigue condenada en apelación"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "UDEF en Vox: no es pelea, es tu dinero.",
+   "clave": "dinero",
+   "hook": true
+  },
+  {
+   "texto": "Parece cosa de ellos. Pero lo pagas tú.",
+   "clave": "pagas",
+   "hook": true
+  },
+  {
+   "texto": "Unos 290 euros por cabeza viajan cada año a Europa.",
+   "clave": "290",
+   "dicho": "Unos doscientos noventa euros por cabeza viajan cada año a Europa."
+  },
+  {
+   "texto": "Una parte cae en un sobre: hasta 32.072 euros al mes por eurodiputado, para asistentes.",
+   "clave": "sobre",
+   "dicho": "Una parte cae en un sobre: hasta treinta y dos mil setenta y dos euros al mes por eurodiputado, para asistentes."
+  },
+  {
+   "texto": "Con una norma clarísima: ese sobre no puede pagar trabajo para un partido.",
+   "clave": "partido"
+  },
+  {
+   "texto": "Eso fueron a comprobar UDEF y Fiscalía Europea en la sede de Vox: ordenadores, móviles, correos.",
+   "clave": "correos"
+  },
+  {
+   "texto": "Nadie está acusado: todos son inocentes hasta que se demuestre lo contrario.",
+   "clave": "inocentes"
+  },
+  {
+   "texto": "Pero ese mismo día, en París, se cerraba un caso parecido.",
+   "clave": "París"
+  },
+  {
+   "texto": "François Bayrou, ex primer ministro: absuelto.",
+   "clave": "absuelto",
+   "dicho": "Fransuá Bayrú, ex primer ministro: absuelto."
+  },
+  {
+   "texto": "Marine Le Pen, por algo muy parecido, sigue condenada.",
+   "clave": "condenada",
+   "dicho": "Marín Le Pen, por algo muy parecido, sigue condenada."
+  },
+  {
+   "texto": "Mismas normas, dos finales opuestos. ¿Qué los separa?",
+   "clave": "separa"
+  },
+  {
+   "texto": "No es el contrato: es algo que está en esos correos.",
+   "clave": "correos"
+  },
+  {
+   "texto": "Mientras tanto, entra en la web del Parlamento Europeo, pestaña Asistentes:",
+   "clave": "Asistentes",
+   "solucion": true
+  },
+  {
+   "texto": "ahí ves, con nombre, a quién pagas.",
+   "clave": "nombre",
+   "solucion": true
+  },
+  {
+   "texto": "Porque esto no es una pelea de partidos: es tu dinero.",
+   "clave": "dinero"
+  }
+ ],
+ "primera_imagen": "Fotograma 0: Moneda de euro de canto en macro en el tercio superior (y 350-800), con «TU» grabado y nítido bajo luz cálida rasante, sobre veta de madera oscura; al fondo, desenfocado, el sobre kraft con un sello rojo; el subtítulo va sobre la zona oscura de la mesa y la moneda empieza a rodar hacia cámara. 0-1 s: con «UDEF en Vox» la moneda ya rueda hacia cámara sobre la madera; con «tu dinero» se ve «TU» grabado de frente. 1-3 s: la cámara baja y la sigue sin corte mientras va hacia el sobre kraft (plano continuo hasta el 20).",
+ "historia": {
+  "protagonista": "El espectador. Es su dinero: unos 290 € por cabeza al año, de los que sale el sobre para asistentes. Vox, Bayrou y Le Pen son solo los casos que sirven de ejemplo.",
+  "apuesta": "Saber si el dinero que pone cada español paga asistentes de verdad o trabajo para un partido. La norma lo prohíbe y nadie está acusado.",
+  "abt": "Y España manda unos 290 € por cabeza a Europa, y cada eurodiputado puede gastar hasta 32.072 €/mes en asistentes… PERO ese dinero no puede pagar trabajo para un partido, y el mismo día un caso parecido acabó con Bayrou absuelto y Le Pen sigue condenada… POR ESO la clave no es el contrato, y cualquiera puede ver con nombre a quién se paga.",
+  "giro": "Frases 8-10 (París: Bayrou absuelto, Le Pen condenada), hacia el 52 % (unos 30 s); la pregunta abierta de la frase 11 llega hacia el 70 %.",
+  "bucle": "El remate «esto no es una pelea de partidos: es tu dinero» vuelve a la moneda «TU» sobre la madera, en el mismo encuadre del fotograma 0, y al volver a empezar «UDEF en Vox: no es pelea, es tu dinero» lo repite.",
+  "enlace": "Short enlazado al largo «UDEF en Vox: no va de partidos, va de tu dinero» (https://youtu.be/DD7xoIUZ3uk): deja abierta la pregunta que el largo contesta (qué separa un caso legal de uno condenado)."
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "UDEF en Vox: no es pelea, es tu dinero.",
+    "media": 4.0
+   },
+   {
+    "texto": "UDEF en Vox: el dinero investigado es tuyo.",
+    "media": 3.83
+   },
+   {
+    "texto": "UDEF en Vox: no es política, es tu dinero.",
+    "media": 3.67
+   },
+   {
+    "texto": "UDEF en Vox: 290 euros tuyos en juego.",
+    "media": 3.5
+   },
+   {
+    "texto": "UDEF en Vox: tu dinero, no sus siglas.",
+    "media": 3.5
+   },
+   {
+    "texto": "Registro en Vox: no es política, es tu dinero.",
+    "media": 3.5
+   },
+   {
+    "texto": "Vox, UDEF y tu dinero: no es pelea de partidos.",
+    "media": 3.5
+   },
+   {
+    "texto": "UDEF en Vox: no va de partidos, va de tu dinero. (descartado: 11 palabras, pasa de 3 s)",
+    "media": 0
+   },
+   {
+    "texto": "¿Sabías que la UDEF entró en Vox? (descartado: fórmula prohibida, sin tesis)",
+    "media": 0
+   },
+   {
+    "texto": "Le Pen condenada, Bayrou absuelto, y ahora Vox. (descartado: insinúa condena)",
+    "media": 0
+   },
+   {
+    "texto": "La UDEF en Vox busca algo que pagas tú. (descartado: artículo inicial, suena a acusación)",
+    "media": 0
+   },
+   {
+    "texto": "Tu dinero, en la sede de Vox: UDEF dentro. (descartado: acusación implícita)",
+    "media": 0
+   }
+  ],
+  "elegido": "UDEF en Vox: no es pelea, es tu dinero.",
+  "motivo": "8 palabras, menos de 3 s; las tres primeras son el hecho viral; lleva la tesis entera con el «No es X: es Y» y choca de frente con la creencia; «tu dinero» encaja con la moneda grabada «TU»; evita «no es política», discutible, y repite casi literal el remate (bucle).",
+  "composiciones": [
+   {
+    "texto": "A) Moneda de euro de canto en macro en el tercio superior (y 350-800), con «TU» grabado y nítido bajo luz cálida rasante, sobre veta de madera oscura; al fondo, desenfocado, el sobre kraft con un sello rojo; el subtítulo va sobre la zona oscura de la mesa y la moneda empieza a rodar hacia cámara.",
+    "media": 4.5
+   },
+   {
+    "texto": "B) Sobre kraft abierto en primer plano con el sello «32.072 €/MES» nítido; la moneda entra desenfocada desde arriba; el subtítulo sobre el papel.",
+    "media": 3.67
+   },
+   {
+    "texto": "C) Placa metálica «C/ Bambú» con ranura de buzón y luz cálida; la moneda «TU» asoma por la ranura; fondo negro.",
+    "media": 3.5
+   },
+   {
+    "texto": "D) Mano de cerca empujando con el dedo la moneda «TU» hacia cámara; el sobre al fondo.",
+    "media": 3.83
+   }
+  ],
+  "composicion": "Fotograma 0: Moneda de euro de canto en macro en el tercio superior (y 350-800), con «TU» grabado y nítido bajo luz cálida rasante, sobre veta de madera oscura; al fondo, desenfocado, el sobre kraft con un sello rojo; el subtítulo va sobre la zona oscura de la mesa y la moneda empieza a rodar hacia cámara. 0-1 s: con «UDEF en Vox» la moneda ya rueda hacia cámara sobre la madera; con «tu dinero» se ve «TU» grabado de frente. 1-3 s: la cámara baja y la sigue sin corte mientras va hacia el sobre kraft (plano continuo hasta el 20).",
+  "motivo_composicion": "Un solo foco: «TU» grabado se lee en un fotograma y equivale a «dinero» del gancho; el sobre desenfocado anuncia adónde va la moneda sin revelar la cifra antes de la frase 4; deja libre la franja del subtítulo; el movimiento natural (rueda y cae en el sobre) da el seguimiento continuo hasta el 20 sin cortes.",
+  "cambios_guionista": [
+   {
+    "frase": 2,
+    "texto": "Parece cosa de ellos. Pero lo pagas tú."
+   },
+   {
+    "frase": 4,
+    "texto": "Una parte cae en un sobre: hasta 32.072 euros al mes por eurodiputado, para asistentes."
+   },
+   {
+    "frase": 6,
+    "texto": "Eso fueron a comprobar UDEF y Fiscalía Europea en la sede de Vox: ordenadores, móviles, correos."
+   }
+  ],
+  "notas_solucion": "Solución concreta, real y comprobable (la ficha de cada eurodiputado tiene la sección de asistentes con nombres), justo antes del remate. Se ven nombres, no sueldos: «a quién pagas» es exacto. «Mientras tanto» en vez de «Mientras». Remate correcto: «No es X: es Y», cierra el bucle, sin pedir nada."
+ }
+}
