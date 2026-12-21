@@ -1,0 +1,190 @@
+{
+  "titulo": "Tele tramposa (explicado) 📺",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que la tele que sale con mejor nota en las reseñas y los análisis es la que mejor se va a ver en tu salón, porque a la tele la examinan como a cualquier otra y no sabe cuándo la están probando.",
+  "hueco": "LG dice que no es trampa: que esos nombres en el código eran notas de trabajo y que la mejora vale también en casa, y ya lo ha corregido con una actualización (1/12/2026). Unos dirán que es como lo de Volkswagen; otros, que todas las marcas afinan para las pruebas.",
+  "primera_imagen": "Fotograma 0: fondo negro; arriba (y 300-820) una tele grande hecha personaje (pantalla con marco gris-blanco metálico como cabeza, cuerpo y brazos de tubo), sentada en un pupitre dibujado con líneas blancas finas; en su pantalla un cuadrado blanco nítido; con una mano esconde bajo el pupitre una chuleta. 0-1 s: con «Pillan» entra desde la izquierda el haz de una linterna AMARILLA con halo y cae sobre la chuleta; la tele da un respingo y esconde el brazo. 1-3 s: la cámara se aleja suave, sin corte, y aparecen tres pupitres más con teles iguales (cuatro marcas, sin logos); en la pantalla de la primera se enciende un «10» amarillo («perfectas»); abajo, rótulo gris en mayúsculas espaciadas «EXAMEN».",
+  "solucion": "Antes de comprar una tele, búscala en dos o tres análisis distintos y fíate de los que la prueban con series y películas de verdad, no solo con dibujos de prueba.",
+  "solucion_fuente": "Qué!, 21/12/2026 (https://www.que.es/2026/12/21/teles-trucadas-en-reviews/): comparar varias fuentes y preferir pruebas con contenido real; Xataka, 20/12/2026 (https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban): la mejora desaparecía con contenido real; HDTVTest, 16/12/2026 (https://www.hdtvtest.co.uk/news/rtings-says-lg-appears-to-have-gamed-one-of-its-key-benchmark-tests): el fallo solo se vio con una serie real a 25 fps.",
+  "frases": [
+    {
+      "texto": "Pillan teles tramposas que solo aprueban el examen.",
+      "clave": "tramposas",
+      "hook": true
+    },
+    {
+      "texto": "Sacaban sobresaliente, sí. Pero en tu salón, a saltos.",
+      "clave": "salón"
+    },
+    {
+      "texto": "Rtings, una web que pone nota a las teles, encontró su nombre escondido dentro del programa de las teles de LG, Samsung, TCL e Hisense.",
+      "clave": "escondido",
+      "dicho": "Ártings, una web que pone nota a las teles, encontró su nombre escondido dentro del programa de las teles de L G, Samsung, T C L e Hisense."
+    },
+    {
+      "texto": "¿Para qué quiere una tele saber quién la examina?",
+      "clave": "examina"
+    },
+    {
+      "texto": "Una LG reconocía su dibujo de prueba, un cuadrado blanco, y solo entonces la imagen se movía sin tirones.",
+      "clave": "tirones",
+      "dicho": "Una L G reconocía su dibujo de prueba, un cuadrado blanco, y solo entonces la imagen se movía sin tirones."
+    },
+    {
+      "texto": "Con una serie de verdad, la imagen volvía a ir a saltos.",
+      "clave": "saltos"
+    },
+    {
+      "texto": "Es el niño que recoge su cuarto solo cuando oye a su madre en el pasillo.",
+      "clave": "madre"
+    },
+    {
+      "texto": "Y con esas notas eliges qué tele regalar.",
+      "clave": "notas"
+    },
+    {
+      "texto": "LG dice que no es trampa, y ya lo ha corregido con una actualización.",
+      "clave": "trampa",
+      "dicho": "L G dice que no es trampa, y ya lo ha corregido con una actualización."
+    },
+    {
+      "texto": "Rtings ya guarda parte de sus pruebas en secreto.",
+      "clave": "secreto",
+      "dicho": "Ártings ya guarda parte de sus pruebas en secreto."
+    },
+    {
+      "texto": "Antes de comprarla, búscala en dos o tres análisis y fíate de los que la prueban con series y películas de verdad.",
+      "clave": "películas",
+      "solucion": true
+    },
+    {
+      "texto": "No era la mejor tele: era la que se sabía el examen.",
+      "clave": "examen"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Teles trucadas: solo se veían perfectas en el examen.",
+        "descartado": "9 palabras y 'solo' floja entre las tres primeras"
+      },
+      {
+        "texto": "Pillan teles tramposas: perfectas solo en el examen.",
+        "media": 4.7,
+        "puntos": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "texto": "Cuatro marcas trucaron teles para aprobar exámenes.",
+        "media": 3.5,
+        "puntos": [
+          4,
+          4,
+          3,
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "texto": "Te han mentido con las notas de las teles.",
+        "media": 3.2,
+        "puntos": [
+          4,
+          3,
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      {
+        "texto": "Teles tramposas: reconocían el examen y se lucían.",
+        "media": 3.8,
+        "puntos": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          4
+        ]
+      },
+      {
+        "texto": "Trucaron teles para sacar sobresaliente en las reseñas.",
+        "descartado": "'para' floja; 'reseñas' suena a informe"
+      },
+      {
+        "texto": "No era la mejor tele: se sabía el examen.",
+        "descartado": "arranque flojo; sirve de remate"
+      },
+      {
+        "texto": "Haz esto antes de regalar una tele.",
+        "descartado": "sin tesis; cebo"
+      },
+      {
+        "texto": "Esa tele de sobresaliente te engaña en casa.",
+        "descartado": "palabras flojas al inicio"
+      },
+      {
+        "texto": "Pillada la tele: copiaba en el examen.",
+        "descartado": "artículo; 'copiaba' inexacto"
+      },
+      {
+        "texto": "Sobresaliente en examen, suspenso en tu salón.",
+        "descartado": "'en' floja; tú forzado"
+      },
+      {
+        "texto": "Teles copionas: perfectas solo en el examen.",
+        "media": 4.3,
+        "puntos": [
+          4,
+          5,
+          5,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "criterios": [
+      "parar_dedo",
+      "claridad_sin_sonido",
+      "choque_creencia",
+      "concrecion",
+      "promesa",
+      "encaje_imagen"
+    ],
+    "elegido": "Pillan teles tramposas que solo aprueban el examen.",
+    "motivo": "Exacto (reconocían el examen, no copiaban), 'Pillan' es una acción que se dibuja en el primer medio segundo y 'solo en el examen' lleva implícito 'en tu salón, no'.",
+    "composiciones": [
+      {
+        "texto": "A. La chuleta pillada: tele-personaje en un pupitre, linterna amarilla cae sobre la chuleta, respingo; la cámara se aleja y salen cuatro pupitres; '10' amarillo.",
+        "media": 4.8
+      },
+      {
+        "texto": "B. El examinador sale por la puerta y la imagen de la tele empieza a dar tirones.",
+        "media": 3.8
+      },
+      {
+        "texto": "C. Dos teles, nota y realidad, unidas por un trazo; la nota se agrieta.",
+        "media": 3.2
+      }
+    ],
+    "composicion": "Fotograma 0: fondo negro; arriba (y 300-820) una tele grande hecha personaje (pantalla con marco gris-blanco metálico como cabeza, cuerpo y brazos de tubo), sentada en un pupitre dibujado con líneas blancas finas; en su pantalla un cuadrado blanco nítido; con una mano esconde bajo el pupitre una chuleta. 0-1 s: con «Pillan» entra desde la izquierda el haz de una linterna AMARILLA con halo y cae sobre la chuleta; la tele da un respingo y esconde el brazo. 1-3 s: la cámara se aleja suave, sin corte, y aparecen tres pupitres más con teles iguales (cuatro marcas, sin logos); en la pantalla de la primera se enciende un «10» amarillo («perfectas»); abajo, rótulo gris en mayúsculas espaciadas «EXAMEN».",
+    "motivo_composicion": "Chuleta y linterna son el código universal de 'pillado copiando': se entiende sin sonido en 1 s, hay reacción física (el respingo), el amarillo solo en la linterna y el 10, y lleva a las frases 2 y 3.",
+    "nota": "Versión del supervisor «Pillan teles tramposas: perfectas solo en el examen.» medía 3,4 s con la voz; se acorta a «solo aprueban el examen» (misma tesis).",
+    "revision_3s": "Paso 2 (tras el render): 1.ª revisión NO PASA (plano abierto, «examen» no se veía, otras teles a la vista). Arreglado: plano corto de una sola tele (2,9x), rótulo EXAMEN grande desde el fotograma 0 y hoja EXAMEN en el pupitre, las otras tres solo con el alejamiento, los cuatro 10 antes de 2,2 s. 2.ª revisión pedía el plano aún más corto; se dejó la tele grande arriba (el subtítulo va en el centro) y el alejamiento limpio de 1 a 4 entre 1,4 y 2,5 s."
+  }
+}
