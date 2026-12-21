@@ -1,0 +1,1354 @@
+{
+ "titulo": "Michael Myers no corre: caza. Y siempre te alcanza",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "creencia": "Que Michael Myers alcanzando caminando a quien corre es un fallo de guion: que huir corriendo a tope es lo que te salva, que el lento siempre pierde y que el ser humano es un mal corredor.",
+ "hueco": "¿De verdad corríamos para cazar, o para llegar a la carroña antes que las hienas? Y con relevos, perros y vigías, ¿es aguante o trabajo en equipo? (Pickering y Bunn 2007 frente a Lieberman, Bramble, Raichlen y Shea 2007; Morin y Winterhalder 2024.)",
+ "primera_imagen": "Plano por encima del hombro de quien huye, calle de barrio de noche. Fotograma 0: a la izquierda, en primer término y desenfocados, cuello y hombro sudados que jadean (gotas que brillan en naranja, vaho); a la derecha, grande y nítida, la máscara blanca de Michael (≈ 45 % del alto, ojos a y≈280-380, fuera de la franja del subtítulo), con luz naranja de farola por la izquierda, filo azul frío por la derecha, casas oscuras y farolas desenfocadas detrás sobre fondo casi negro. Del 0 al 1 s la máscara ya está dando un paso (vaivén leve, una pisada cada 0,6 s, hojas que crujen) y el hombro sube y baja. Del 1 al 3 s la cámara empuja despacio por encima del hombro mientras la máscara se acerca al mismo ritmo; en «alcanza» ocupa media pantalla. Con la frase 1 la cámara pasa el hombro y baja por el mono azul hasta las botas, y sigue el plano continuo del guion.",
+ "solucion": "Usar el cuerpo para lo que está hecho: 150-300 minutos a la semana de actividad aeróbica moderada (OMS), es decir, caminar a paso vivo 30 minutos, 5 días; y para empezar a ir más allá, alternar andar y trotar.",
+ "solucion_fuente": "https://www.paho.org/es/noticias/26-11-2020-cada-movimiento-cuenta-para-mejorar-salud-dice-oms · https://www.comunidad.madrid/sites/default/files/doc/deporte/adultos.pdf ; NHS, Couch to 5K (alternar andar y correr para empezar): https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/get-running-with-couch-to-5k/",
+ "historia": {
+  "protagonista": "El cuerpo de quien huye: sus piernas que arden, su flato, su piel que suda en agosto; frente a él, la máscara blanca que no corre ni se cansa.",
+  "apuesta": "Si no lo sabe, sigue creyendo que el lento pierde, que huir a tope salva y que su cuerpo es un mal corredor; y deja aparcada en el sofá la herramienta que mejor le funciona.",
+  "abt": "Michael Myers camina y la víctima corre, y todo el mundo lo llama fallo de guion; pero correr a tope es una cerilla y el cuerpo humano está construido para la vela (sudor, respiración libre, muelles), y así cazaban Karoha en el Kalahari y casi 400 relatos desde 1527; por eso Michael no es lento: es el cazador, y quien huye a lo loco es el antílope.",
+  "giro": "El investigador Liebenberg corrió detrás de Karoha a 39-42 °C, dejó de sudar y empezó con golpe de calor; el cazador siguió (35 km en 3 h 35 min). Y lo que se decía una rareza de menos de una docena de casos son casi 400 relatos en 272 lugares, 425 en 2026.",
+  "bucle": "La última frase («Michael no es lento: es el cazador… y el antílope eres tú») vuelve al mismo encuadre macro de la máscara del primer fotograma y responde a la pregunta del gancho; al volver a empezar, «Michael Myers camina… y siempre te alcanza» suena como su continuación.",
+  "capitulos": [
+   {
+    "titulo": "Arranque en frío: el que camina",
+    "pregunta": "¿Por qué Michael Myers camina y siempre alcanza a quien corre?",
+    "abt": "La víctima huye a tope y él camina, pero ella se para sin aire y él no; por eso no es un fallo: es la forma más antigua de cazar.",
+    "star": "Promesa: entender por qué el paso lento gana y por qué huir a lo loco te convierte en presa."
+   },
+   {
+    "titulo": "La Forma y la máscara de 1,98 $",
+    "pregunta": "¿De dónde sale ese andar tan raro?",
+    "abt": "Halloween se rodó con unos 300.000 dólares y su asesino ni se llama Michael en los créditos, pero su andar y su cara nacieron de dos indicaciones y una careta barata; por eso todo el mundo lo llama trampa de guion.",
+    "star": "★ La máscara era una del capitán Kirk de 1,98 $ pintada de blanco; en los créditos es «La Forma»."
+   },
+   {
+    "titulo": "La cerilla y la vela",
+    "pregunta": "¿Qué pasa dentro de unas piernas que corren a tope?",
+    "abt": "Correr a tope da mucha energía, pero es una cerilla que a los 6 segundos ya cambia de combustible y aguanta minutos; por eso el que camina, con su vela, sigue. Pero somos lentísimos: ¿cómo íbamos a cazar corriendo?",
+    "star": "A los 6 segundos ya manda otro combustible; Bolt, unos 44 km/h; guepardo, más de 100."
+   },
+   {
+    "titulo": "El superpoder de sudar",
+    "pregunta": "¿Qué tiene de especial una piel que suda?",
+    "abt": "Sudar en agosto molesta, pero es un botijo con millones de glándulas, 10 veces más que un chimpancé; por eso el animal que huye al sol tiene que jadear… y jadear y galopar a la vez no se puede.",
+    "star": "★ 10 veces más glándulas por palmo de piel que un chimpancé, por un interruptor genético solo humano."
+   },
+   {
+    "titulo": "Respirar libre y los muelles del cuerpo",
+    "pregunta": "¿Por qué un animal no puede jadear mientras galopa?",
+    "abt": "A cuatro patas la respiración va atada a la zancada, pero nosotros respiramos a nuestro aire y traemos gomas y muelles; por eso somos malos esprínteres y buenos corredores de fondo. Pero ¿alguien caza así de verdad?",
+    "star": "★ Del jerbo al rinoceronte: una zancada, una respiración. 26 rasgos, unos 2 millones de años."
+   },
+   {
+    "titulo": "Karoha: 35 km detrás de un kudú",
+    "pregunta": "¿Alguien ha visto de verdad a una persona cazar así?",
+    "abt": "Karoha sale al trote a 39-42 °C detrás de un kudú mucho más rápido, pero la arena chiva su cansancio y el investigador que corre con ellos deja de sudar; por eso la pregunta ya no es si funciona, sino si es una rareza.",
+    "star": "★ GIRO: 35 km en 3 h 35 min medidos con el cuentakilómetros; Liebenberg dejó de sudar y empezó con golpe de calor."
+   },
+   {
+    "titulo": "Casi 400 cazas olvidadas",
+    "pregunta": "¿Y si Karoha fuera la excepción?",
+    "abt": "Los críticos hablaban de menos de una docena de casos, pero en las crónicas desde 1527 aparecen casi 400 en 272 lugares y 425 en 2026, y los rarámuri lo recuerdan; por eso lo nuestro no es ser los más rápidos, es aguantar con calor. Y aun así hay quien dice que se ha contado mal.",
+    "star": "★ Casi 400 relatos en 272 lugares desde 1527; 425 en 2026. Carrera de Gales: los humanos solo han ganado 3 veces al caballo."
+   },
+   {
+    "titulo": "¿Y si es un cuento?",
+    "pregunta": "¿Y si no corríamos para cazar?",
+    "abt": "Pickering y Bunn dicen que no sabíamos rastrear y que los huesos de Olduvai no son de animales agotados, pero otros responden y otros apuntan a la carroña o al equipo; por eso la discusión sigue abierta, mientras las piezas del cuerpo siguen ahí, aparcadas.",
+    "star": "Hueco: ¿cazar, llegar antes que las hienas a la carroña, o trabajo en equipo con relevos, perros y vigías?"
+   },
+   {
+    "titulo": "Qué hacer con este cuerpo",
+    "pregunta": "¿Y qué se hace con un cuerpo hecho para aguantar?",
+    "abt": "No hace falta perseguir un kudú, pero la OMS pide 150-300 minutos a la semana: caminar a paso vivo 30 minutos, 5 días, o alternar andar y trotar; por eso Michael no es lento: es el cazador.",
+    "star": "Solución OMS y remate en bucle con la máscara."
+   }
+  ],
+  "revision": {
+   "1": "Sí: Michael camina y alcanza a quien corre, pero no es trampa: correr a tope es una cerilla y nuestro cuerpo está hecho para la vela; por eso así se ha cazado durante siglos, y quien huye a lo loco es el antílope.",
+   "2": "Los puntos de fuga: el 0:20-0:30 (se acaba la persecución), por eso ahí va la promesa «por qué huir a lo loco te convierte en la presa»; el paso de la película a la ciencia (frase 25: «pasa algo que la película sí respeta»); la transición cuerpo-caso real (frase 78: «¿alguien ha visto de verdad a una persona cazar así?»); antes del giro (frase 96: «el detalle que le da la vuelta a todo»); y tras Karoha (frase 102: «puede ser una rareza, ¿no?»). Cada transición de capítulo termina con una pregunta o un adelanto.",
+   "3": "Sí: el titular promete que caminar caza; no anticipa que el científico que corre detrás deje de sudar y caiga en golpe de calor mientras el cazador sigue, ni que lo que se llamaba rareza de una docena sean casi 400 relatos desde 1527.",
+   "4": "Sí: el remate le devuelve la máscara del primer fotograma y le pone a él de antílope (bucle), y la discusión (cazar, carroña o trabajo en equipo; los 3 triunfos contra el caballo) está hecha para corregirse en comentarios."
+  }
+ },
+ "investigacion": {
+  "fuentes": 30,
+  "primarias": 9,
+  "datazos": [
+   "Liebenberg (Current Anthropology 2006) midió una caza de Karoha: ~35 km en 3 h 35 min a 39-42 °C; el propio investigador dejó de sudar con principios de golpe de calor",
+   "Morin y Winterhalder (Nature Human Behaviour 2024): casi 400 relatos de caza por agotamiento en 272 lugares desde 1527, cuando se hablaba de menos de una docena; 425 en 2026 (J Hum Evol)",
+   "Bramble y Carrier (Science 1983): al galope los cuadrúpedos respiran una vez por zancada, del jerbo al rinoceronte",
+   "Aldea, Kamberov et al. (PNAS 2021): un interruptor genético solo humano del gen EN1 fabrica más glándulas; 10 veces la densidad de chimpancés y macacos",
+   "La máscara de Michael Myers era una del capitán Kirk de 1,98 $ pintada de blanco, y en el guion se llama «La Forma»",
+   "Los kudús machos se cansan antes por el peso de los cuernos; zancada más corta, más arena, paradas más cerca (Liebenberg 2006)",
+   "Carrera hombre contra caballo de Gales: desde 1980 los humanos solo han ganado 3 veces"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.4
+ },
+ "frases": [
+  {
+   "texto": "Michael Myers camina y siempre te alcanza.",
+   "clave": "alcanza",
+   "hook": true,
+   "imagen": "PLANO CONTINUO (0-20 s). Macro de la máscara blanca de Michael Myers llenando el plano: látex con poros y grietas, ojos negros vacíos, luz cálida naranja de farola por la izquierda, fondo negro. Desde la primera palabra, acercamiento lento y constante hacia los ojos."
+  },
+  {
+   "texto": "Parece un fallo de guion, sí. No lo es: es la forma más antigua de cazar.",
+   "clave": "cazar",
+   "hook": true,
+   "imagen": "Sigue: la cámara baja despacio desde la barbilla de la máscara por el cuello del mono azul oscuro (tela con trama y costuras) hasta sus botas negras de cuero gastado; en «cazar», una bota pisa hojas secas que se parten."
+  },
+  {
+   "texto": "Cualquiera saldría corriendo a tope, con el corazón en la garganta.",
+   "clave": "corriendo",
+   "hook": false,
+   "imagen": "Sigue: la cámara se desliza a ras de la acera hacia delante, adelanta las hojas y alcanza unas zapatillas que corren levantando polvo y hojas; travelling lateral pegado a los tobillos."
+  },
+  {
+   "texto": "Unos segundos después, las piernas arden y el aire ya no entra.",
+   "clave": "arden",
+   "hook": false,
+   "imagen": "Sigue: la cámara sube por la pantorrilla sudada hasta el muslo; tendones marcados, gotas que brillan con luz cálida y un brillo rojizo de calor bajo la piel; las zancadas se acortan."
+  },
+  {
+   "texto": "Te paras. Manos en las rodillas. Boca abierta, buscando aire.",
+   "clave": "rodillas",
+   "hook": false,
+   "imagen": "Sigue: las zapatillas frenan; la cámara sube a las manos apoyadas en las rodillas (nudillos, piel brillante) y llega a unos labios abiertos de perfil que sueltan vaho en el aire frío."
+  },
+  {
+   "texto": "Y detrás, sin ninguna prisa, otra vez esos pasos.",
+   "clave": "pasos",
+   "hook": false,
+   "imagen": "Sigue: el foco pasa del vaho al fondo: entre la niebla, las botas negras avanzan, un paso y otro, al mismo ritmo exacto."
+  },
+  {
+   "texto": "Él no ha corrido ni un metro. Ni ha parado.",
+   "clave": "parado",
+   "hook": false,
+   "imagen": "Sigue: la cámara retrocede hasta encuadrar la máscara por encima del hombro sudado de quien huye (primer término desenfocado); la máscara se acerca a velocidad constante."
+  },
+  {
+   "texto": "Hoy vas a entender por qué ese paso lento acaba ganando.",
+   "clave": "lento",
+   "hook": false,
+   "imagen": "Sigue: la máscara llena de nuevo el plano; la cámara se acerca a un ojo negro vacío, en cuyo fondo brilla un reflejo cálido de farola."
+  },
+  {
+   "texto": "Y por qué, cuando huyes a lo loco, te conviertes en la presa.",
+   "clave": "presa",
+   "hook": false,
+   "imagen": "Fundido: de lejos, a contraluz de un atardecer naranja, una silueta corre por una calle larga y otra la sigue caminando, sin cambiar el paso; la cámara se queda quieta."
+  },
+  {
+   "texto": "Tu cuerpo guarda un arma que casi nunca usa.",
+   "clave": "arma",
+   "hook": false,
+   "imagen": "Fundido: macro de piel humana del antebrazo, poros y vello finos, con una gota de sudor que nace y brilla con luz cálida."
+  },
+  {
+   "texto": "Pero antes, ¿de dónde sale ese andar tan raro?",
+   "clave": "andar",
+   "hook": false,
+   "imagen": "Fundido: las botas negras en macro a ras de suelo, sobre asfalto húmedo, levantando el talón despacio; la cámara las sigue de lado."
+  },
+  {
+   "texto": "Halloween, 1978. John Carpenter y Debra Hill la ruedan con unos 300.000 dólares.",
+   "clave": "Halloween",
+   "dicho": "Halloween, mil novecientos setenta y ocho. John Carpenter y Debra Hill la ruedan con unos trescientos mil dólares.",
+   "hook": false,
+   "imagen": "Fundido: macro de una lente de cámara de cine antigua (vidrio, metal arañado) con una calabaza tallada encendida reflejada; etiqueta pequeña «1978» y «300.000 $»."
+  },
+  {
+   "texto": "Recauda 47 millones de dólares solo en Estados Unidos.",
+   "clave": "millones",
+   "dicho": "Recauda cuarenta y siete millones de dólares solo en Estados Unidos.",
+   "hook": false,
+   "imagen": "Sigue: la lente se aleja y aparece una montaña de billetes con textura de papel y tinta verde que crece bajo luz cálida; el número sube hasta «47 M$»."
+  },
+  {
+   "texto": "Y en el guion, el asesino ni siquiera se llama Michael.",
+   "clave": "Michael",
+   "hook": false,
+   "imagen": "Fundido: macro de un guion mecanografiado en papel amarillento, fibras y tinta corrida; la cámara pasa por las letras hasta un hueco en blanco donde estaría el nombre."
+  },
+  {
+   "texto": "En los créditos sale como «La Forma».",
+   "clave": "Forma",
+   "hook": false,
+   "imagen": "Sigue: el papel se oscurece y de la sombra emerge el contorno de la máscara blanca, solo su silueta recortada."
+  },
+  {
+   "texto": "No es un hombre: es una silueta que avanza.",
+   "clave": "silueta",
+   "hook": false,
+   "imagen": "Fundido: a contraluz, en el fondo de un pasillo oscuro, una silueta negra quieta con la máscara blanca apenas visible; avanza un paso hacia cámara."
+  },
+  {
+   "texto": "Nick Castle, el actor bajo la máscara, recuerda que Carpenter casi no le daba indicaciones.",
+   "clave": "indicaciones",
+   "hook": false,
+   "imagen": "Fundido: macro del borde interior de la máscara: el látex grueso, el elástico y, a contraluz, el hueco del ojo con la piel de un párpado humano detrás."
+  },
+  {
+   "texto": "«Camina hasta ahí». «Inclina la cabeza». Y poco más.",
+   "clave": "cabeza",
+   "hook": false,
+   "imagen": "Sigue: la máscara de cerca inclina la cabeza despacio a un lado; la luz cálida resbala por la mejilla blanca."
+  },
+  {
+   "texto": "¿Y la máscara? Sale de una tienda de Hollywood Boulevard.",
+   "clave": "máscara",
+   "hook": false,
+   "imagen": "Fundido: un escaparate de noche, cristal con reflejos de neón cálido, y detrás caretas de goma colgadas, desenfocadas."
+  },
+  {
+   "texto": "Tommy Lee Wallace la compró por 1,98 $.",
+   "clave": "compró",
+   "dicho": "Tommy Lee Wallace la compró por un dólar con noventa y ocho.",
+   "hook": false,
+   "imagen": "Sigue: macro de unas monedas gastadas y un billete arrugado sobre un mostrador de madera; etiqueta «1,98 $»."
+  },
+  {
+   "texto": "Era una careta del capitán Kirk, el de Star Trek.",
+   "clave": "Kirk",
+   "hook": false,
+   "imagen": "Fundido: macro de una careta de goma color carne con pelo castaño pintado, cejas y patillas marcadas, colgada de un gancho; sin rostro real."
+  },
+  {
+   "texto": "La pintó de blanco, le agrandó los ojos y le quitó las cejas y las patillas.",
+   "clave": "blanco",
+   "hook": false,
+   "imagen": "Sigue: un pincel cargado de pintura blanca espesa recorre la careta y la cubre; unas tijeras agrandan los agujeros de los ojos; el pelo de las cejas desaparece bajo el blanco."
+  },
+  {
+   "texto": "Así nació esta cara: sin gesto, sin prisa, sin cansancio.",
+   "clave": "cara",
+   "hook": false,
+   "imagen": "Sigue: la careta pintada se gira hacia cámara y se convierte en la máscara de Michael en macro, el mismo encuadre del principio."
+  },
+  {
+   "texto": "Y desde entonces, medio mundo se queja de lo mismo.",
+   "clave": "queja",
+   "hook": false,
+   "imagen": "Fundido: de lejos, muchas siluetas pequeñas a contraluz frente al resplandor cálido de una pantalla de cine, en una sala oscura."
+  },
+  {
+   "texto": "La víctima corre, él camina… y aun así la pilla. ¡Trampa de guion!",
+   "clave": "Trampa",
+   "hook": false,
+   "imagen": "Fundido: plano cenital de una calle de noche: una silueta corre y deja un rastro de huellas largas; otra camina detrás con huellas cortas y regulares, y las dos líneas se juntan."
+  },
+  {
+   "texto": "Pero dentro de unas piernas que huyen pasa algo que la película sí respeta.",
+   "clave": "piernas",
+   "hook": false,
+   "imagen": "Fundido: macro de un muslo que corre y la cámara entra por la piel a la sección del músculo: fibras rojas brillantes, vasos, luz cálida."
+  },
+  {
+   "texto": "¿Qué pasa ahí dentro cuando sales corriendo a tope?",
+   "clave": "dentro",
+   "hook": false,
+   "imagen": "Sigue: dentro del músculo en sección, las fibras se contraen a toda velocidad y se calientan, con un brillo naranja que crece."
+  },
+  {
+   "texto": "Correr a tope es encender una cerilla.",
+   "clave": "cerilla",
+   "hook": false,
+   "imagen": "Fundido: macro de una cerilla de madera que raspa el lado de la caja; la cabeza roja estalla en llama, chispas, fondo negro."
+  },
+  {
+   "texto": "Arde fuerte, da mucha luz… y se apaga enseguida.",
+   "clave": "apaga",
+   "hook": false,
+   "imagen": "Sigue: la llama de la cerilla ruge, ilumina todo el plano, se encoge y se apaga en un hilo de humo; la madera queda negra y retorcida."
+  },
+  {
+   "texto": "El músculo tira primero de una reserva rapidísima, la fosfocreatina.",
+   "clave": "reserva",
+   "hook": false,
+   "imagen": "Fundido: dentro de una fibra muscular en sección, pequeñas gotas doradas de energía se consumen una tras otra a gran velocidad."
+  },
+  {
+   "texto": "A los 6 segundos, ya manda otro combustible.",
+   "clave": "combustible",
+   "dicho": "A los seis segundos, ya manda otro combustible.",
+   "hook": false,
+   "imagen": "Sigue: las gotas doradas se acaban; un contador avanza «1 s… 6 s» y empieza a entrar un flujo naranja más lento."
+  },
+  {
+   "texto": "Y a esfuerzo máximo, el cuerpo aguanta minutos. No horas.",
+   "clave": "minutos",
+   "hook": false,
+   "imagen": "Sigue: el flujo naranja se adelgaza y la fibra se vuelve oscura y temblorosa."
+  },
+  {
+   "texto": "Caminar es otra cosa. Caminar es una vela.",
+   "clave": "vela",
+   "hook": false,
+   "imagen": "Fundido: macro de una vela de cera con gotas solidificadas; la mecha prende con una llama pequeña y quieta, luz cálida."
+  },
+  {
+   "texto": "Da menos luz, pero puede estar encendida horas.",
+   "clave": "horas",
+   "hook": false,
+   "imagen": "Sigue: la vela se consume muy despacio; la luz se mantiene igual mientras la cera baja un poco."
+  },
+  {
+   "texto": "Por eso el que huye quema su cerilla en la primera calle.",
+   "clave": "quema",
+   "hook": false,
+   "imagen": "Fundido: a la izquierda, unas zapatillas que corren y una cerilla que se apaga a su lado; humo."
+  },
+  {
+   "texto": "Y el que camina sigue ahí, con la vela intacta.",
+   "clave": "intacta",
+   "hook": false,
+   "imagen": "Sigue: la cámara se desliza a la derecha: las botas negras caminan junto a la llama quieta de la vela."
+  },
+  {
+   "texto": "Lo sabe cualquiera que haya salido a correr demasiado rápido.",
+   "clave": "rápido",
+   "hook": false,
+   "imagen": "Fundido: macro de unas zapatillas de deporte sobre asfalto de parque al amanecer, la puntera levantando polvo."
+  },
+  {
+   "texto": "El flato en el costado, la boca seca, parar en la primera esquina.",
+   "clave": "flato",
+   "hook": false,
+   "imagen": "Sigue: una mano aprieta el costado sobre una camiseta empapada (trama de tela, manchas de sudor), y la cámara llega a unos labios secos que jadean."
+  },
+  {
+   "texto": "Y aquí viene lo raro: somos lentísimos.",
+   "clave": "lentísimos",
+   "hook": false,
+   "imagen": "Fundido: de lejos, en una pista roja de tartán a contraluz, una silueta humana que corre muy pequeña."
+  },
+  {
+   "texto": "Usain Bolt, a toda velocidad, llega a unos 44 km/h.",
+   "clave": "velocidad",
+   "dicho": "Usain Bolt, a toda velocidad, llega a unos cuarenta y cuatro kilómetros por hora.",
+   "hook": false,
+   "imagen": "Sigue: macro de unos clavos de zapatilla de velocista golpeando el tartán, granos de goma saltando; etiqueta «44 km/h»."
+  },
+  {
+   "texto": "Un berrendo corre a 88. Un guepardo pasa de 100.",
+   "clave": "guepardo",
+   "dicho": "Un berrendo corre a ochenta y ocho. Un guepardo pasa de cien.",
+   "hook": false,
+   "imagen": "Fundido: macro de patas de antílope pisando tierra y de la zarpa de un guepardo con su pelaje moteado; las etiquetas suben «88», «100+»."
+  },
+  {
+   "texto": "En una carrera corta, cualquiera de ellos nos deja en ridículo.",
+   "clave": "ridículo",
+   "hook": false,
+   "imagen": "Sigue: de lejos, a contraluz, la silueta del guepardo pasa como una mancha y la silueta humana queda atrás."
+  },
+  {
+   "texto": "Entonces, ¿cómo iba a cazar nadie a nada corriendo detrás?",
+   "clave": "cazar",
+   "hook": false,
+   "imagen": "Fundido: macro de un pie descalzo sobre arena caliente del desierto, dedos hundiéndose, granos brillando al sol."
+  },
+  {
+   "texto": "La respuesta no está en las piernas. Está en la piel.",
+   "clave": "piel",
+   "hook": false,
+   "imagen": "Sigue: la cámara sube por el tobillo hasta la piel de la pantorrilla cubierta de gotas de sudor que reflejan el sol."
+  },
+  {
+   "texto": "¿Qué tiene de especial una piel que suda?",
+   "clave": "suda",
+   "hook": false,
+   "imagen": "Sigue: macro extremo de un poro del que sale una gota de sudor brillante, luz cálida, fondo oscuro."
+  },
+  {
+   "texto": "Sales a la calle en agosto y la camiseta se te pega a la espalda.",
+   "clave": "agosto",
+   "hook": false,
+   "imagen": "Fundido: macro de una espalda con una camiseta de algodón mojada pegada a la piel; la mancha de sudor se extiende por la tela."
+  },
+  {
+   "texto": "Eso que tanto molesta es la mejor arma que tienes.",
+   "clave": "arma",
+   "hook": false,
+   "imagen": "Sigue: la cámara entra en la piel: sección de la piel con una glándula sudorípara en espiral que bombea agua hacia arriba."
+  },
+  {
+   "texto": "La mayoría de los mamíferos se enfría jadeando, con la lengua fuera, como un perro.",
+   "clave": "jadeando",
+   "hook": false,
+   "imagen": "Fundido: macro de un hocico de perro con la lengua húmeda fuera, el vaho saliendo a golpes, luz cálida."
+  },
+  {
+   "texto": "Nosotros sudamos por todo el cuerpo.",
+   "clave": "sudamos",
+   "hook": false,
+   "imagen": "Fundido: macro de piel humana de hombro, brazo y cuello cubierta de gotas finas, todas brillando a la vez."
+  },
+  {
+   "texto": "Y eso funciona como un botijo.",
+   "clave": "botijo",
+   "hook": false,
+   "imagen": "Fundido: macro de un botijo de barro poroso con gotas que rezuman por la superficie."
+  },
+  {
+   "texto": "El aire seca el agua de fuera… y se lleva el calor de dentro.",
+   "clave": "calor",
+   "hook": false,
+   "imagen": "Sigue: una corriente de aire roza el botijo; las gotas se evaporan en hilos de vapor y, en sección, el agua de dentro pasa de naranja a azul fresco."
+  },
+  {
+   "texto": "Es ese fresquito cuando sopla aire y tienes la espalda empapada.",
+   "clave": "fresquito",
+   "hook": false,
+   "imagen": "Fundido: la espalda con la camiseta mojada; una ráfaga mueve la tela y la piel se eriza (vello y poros)."
+  },
+  {
+   "texto": "Para eso hacen falta glándulas. Millones de ellas.",
+   "clave": "glándulas",
+   "hook": false,
+   "imagen": "Fundido: sección de piel que se aleja y muestra cada vez más glándulas en espiral, una al lado de otra, como un campo."
+  },
+  {
+   "texto": "De media, 10 veces más por palmo de piel que un chimpancé.",
+   "clave": "chimpancé",
+   "dicho": "De media, diez veces más por palmo de piel que un chimpancé.",
+   "hook": false,
+   "imagen": "Sigue: dos secciones de piel una junto a otra: la de chimpancé, con pelo oscuro denso y pocas glándulas; la humana, llena de ellas; etiqueta «×10»."
+  },
+  {
+   "texto": "Cada palmo de piel es una regadera.",
+   "clave": "regadera",
+   "hook": false,
+   "imagen": "Sigue: macro de la piel humana desde arriba: cientos de poros sueltan gotas a la vez, como el cabezal de una regadera."
+  },
+  {
+   "texto": "Y no es casualidad: en nuestro ADN hay un interruptor, solo humano, que fabrica más glándulas del sudor.",
+   "clave": "interruptor",
+   "dicho": "Y no es casualidad: en nuestro a de ene hay un interruptor, solo humano, que fabrica más glándulas del sudor.",
+   "hook": false,
+   "imagen": "Fundido: macro de una doble hélice de ADN con relieve, como de cristal ámbar; un tramo se enciende en amarillo y de él brotan glándulas nuevas."
+  },
+  {
+   "texto": "Ahora piensa en el animal que huye a pleno sol.",
+   "clave": "sol",
+   "hook": false,
+   "imagen": "Fundido: de lejos, a contraluz de un sol blanco, la silueta de un antílope corriendo por la sabana."
+  },
+  {
+   "texto": "Su cuerpo se calienta con cada zancada, y para soltar ese calor necesita jadear.",
+   "clave": "jadear",
+   "hook": false,
+   "imagen": "Sigue: macro del costado del antílope, pelaje corto con brillo, que sube y baja rápido; el vaho sale a golpes del hocico."
+  },
+  {
+   "texto": "Pero hay un problema que casi nadie conoce.",
+   "clave": "problema",
+   "hook": false,
+   "imagen": "Sigue: la cámara entra por el costado y se ve en sección la caja torácica del antílope, los pulmones rosados apretados."
+  },
+  {
+   "texto": "Jadear y galopar a la vez… no se puede.",
+   "clave": "galopar",
+   "hook": false,
+   "imagen": "Sigue: en la sección, las patas golpean y los pulmones se comprimen al mismo ritmo, como un fuelle atado."
+  },
+  {
+   "texto": "¿Por qué un animal no puede jadear mientras galopa?",
+   "clave": "galopa",
+   "hook": false,
+   "imagen": "Sigue: la sección del antílope al galope en cámara lenta: huesos, vísceras, pulmones, todo moviéndose a la vez."
+  },
+  {
+   "texto": "Porque a cuatro patas, la respiración va atada a la zancada.",
+   "clave": "atada",
+   "hook": false,
+   "imagen": "Sigue: un pulso de luz cálida une cada golpe de pata con una bocanada de los pulmones; una pata, un fuelle."
+  },
+  {
+   "texto": "Una zancada, una respiración. Del jerbo al rinoceronte.",
+   "clave": "rinoceronte",
+   "hook": false,
+   "imagen": "Fundido: macro de una pata pequeña de jerbo sobre arena que se transforma en la pata enorme y rugosa de un rinoceronte, las dos al mismo compás."
+  },
+  {
+   "texto": "Las tripas van y vienen como un pistón y empujan los pulmones al ritmo de las patas.",
+   "clave": "pistón",
+   "hook": false,
+   "imagen": "Fundido: sección del abdomen de un cuadrúpedo: las vísceras se deslizan adelante y atrás como un pistón y aprietan el diafragma contra los pulmones."
+  },
+  {
+   "texto": "No puede respirar a su aire. Respira cuando sus patas le dejan.",
+   "clave": "patas",
+   "hook": false,
+   "imagen": "Sigue: el ritmo de la sección se acelera; los pulmones no llegan a llenarse del todo, pequeñas bocanadas cortas."
+  },
+  {
+   "texto": "Nosotros, de pie, sí podemos.",
+   "clave": "podemos",
+   "hook": false,
+   "imagen": "Fundido: sección de un torso humano erguido, pulmones rosados llenándose del todo, despacio, bajo luz cálida."
+  },
+  {
+   "texto": "Dos pasos y respiro, tres pasos y respiro: como nos venga.",
+   "clave": "respiro",
+   "hook": false,
+   "imagen": "Sigue: abajo, unos pies que trotan; arriba, los pulmones que se llenan a su ritmo, desacompasados de los pasos."
+  },
+  {
+   "texto": "Es lo que haces sin pensarlo cada vez que trotas.",
+   "clave": "trotas",
+   "hook": false,
+   "imagen": "Fundido: macro de unos labios que sueltan vaho al trotar en una mañana fría, al compás lento."
+  },
+  {
+   "texto": "Y el cuerpo trae más piezas para aguantar.",
+   "clave": "piezas",
+   "hook": false,
+   "imagen": "Fundido: la cámara rodea una pierna y una nuca humanas en sección, con tendones y ligamentos brillando como cuerdas tensas."
+  },
+  {
+   "texto": "En la nuca hay una goma, el ligamento nucal, que sujeta la cabeza al trotar.",
+   "clave": "nuca",
+   "hook": false,
+   "imagen": "Sigue: macro de la nuca en sección: un ligamento blanco nacarado, elástico, que se estira y recoge con cada paso."
+  },
+  {
+   "texto": "Igual que la goma de una coleta cuando sales a correr.",
+   "clave": "coleta",
+   "hook": false,
+   "imagen": "Fundido: macro de una goma de pelo apretando una coleta que bota al trotar, el pelo con brillo cálido."
+  },
+  {
+   "texto": "La tienen los caballos, los perros y los guepardos. Los chimpancés, no.",
+   "clave": "chimpancés",
+   "hook": false,
+   "imagen": "Fundido: macro de cuellos en sección uno tras otro (caballo, perro, guepardo) con la cinta blanca del ligamento; el último, de chimpancé, sin ella."
+  },
+  {
+   "texto": "El glúteo mayor casi duerme cuando andas… y se enciende en cuanto corres.",
+   "clave": "glúteo",
+   "hook": false,
+   "imagen": "Fundido: sección de la cadera con el glúteo mayor en rojo apagado al andar; al pasar a correr, el músculo se ilumina en naranja vivo."
+  },
+  {
+   "texto": "Y el tendón de Aquiles hace de muelle: devuelve parte de la energía de cada pisada.",
+   "clave": "muelle",
+   "hook": false,
+   "imagen": "Sigue: la cámara baja al talón: el tendón de Aquiles en sección, fibroso y brillante, se estira al pisar y se recoge como un muelle, soltando un pulso de luz."
+  },
+  {
+   "texto": "En 2004, dos biólogos, Bramble y Lieberman, repasaron 26 rasgos así.",
+   "clave": "rasgos",
+   "dicho": "En dos mil cuatro, dos biólogos, Bramble y Lieberman, repasaron veintiséis rasgos así.",
+   "hook": false,
+   "imagen": "Fundido: silueta de un esqueleto humano corriendo a contraluz; se encienden uno tras otro puntos cálidos en nuca, hombros, cadera, talón; contador hasta «26»."
+  },
+  {
+   "texto": "Su conclusión: somos malos esprínteres… pero muy buenos corredores de fondo.",
+   "clave": "fondo",
+   "hook": false,
+   "imagen": "Sigue: el esqueleto se cubre de músculo y piel y se convierte en una silueta que trota sin parar hacia un horizonte largo."
+  },
+  {
+   "texto": "Y llevamos así unos 2 millones de años.",
+   "clave": "millones",
+   "dicho": "Y llevamos así unos dos millones de años.",
+   "hook": false,
+   "imagen": "Fundido: macro de huellas fosilizadas en roca volcánica, con textura de piedra porosa y luz rasante cálida."
+  },
+  {
+   "texto": "Vale. Eso es lo que dicen los huesos y los tendones.",
+   "clave": "huesos",
+   "hook": false,
+   "imagen": "Sigue: la cámara se aleja de la roca y el plano se llena de arena del desierto bajo un sol blanco."
+  },
+  {
+   "texto": "Pero ¿alguien ha visto de verdad a una persona cazar así?",
+   "clave": "verdad",
+   "hook": false,
+   "imagen": "Sigue: en la arena aparece una huella fresca de pezuña, y al lado, la de un pie descalzo."
+  },
+  {
+   "texto": "Sí. Y no hace falta irse a la prehistoria.",
+   "clave": "prehistoria",
+   "hook": false,
+   "imagen": "Fundido: amanecer naranja en el Kalahari, arbustos secos a contraluz, calor que ondula el aire."
+  },
+  {
+   "texto": "Kalahari central, en Botsuana. Un pueblo que se llama Lone Tree.",
+   "clave": "Kalahari",
+   "hook": false,
+   "imagen": "Sigue: la cámara avanza baja sobre la arena roja hasta la silueta de un árbol solitario a contraluz."
+  },
+  {
+   "texto": "Allí vivía un cazador: Karoha Langwane.",
+   "clave": "cazador",
+   "hook": false,
+   "imagen": "Fundido: macro de unos pies descalzos curtidos sobre arena, la piel gruesa del talón con grietas, luz cálida; sin rostro."
+  },
+  {
+   "texto": "Salen a la hora más calurosa del día. Entre 39 y 42 grados.",
+   "clave": "calurosa",
+   "dicho": "Salen a la hora más calurosa del día. Entre treinta y nueve y cuarenta y dos grados.",
+   "hook": false,
+   "imagen": "Sigue: el sol blanco en lo alto, el aire temblando sobre la arena; etiqueta de termómetro que sube «39… 42 °C»."
+  },
+  {
+   "texto": "Un día de agosto en Sevilla… pero sobre arena blanda.",
+   "clave": "Sevilla",
+   "hook": false,
+   "imagen": "Sigue: macro de un pie que se hunde hasta el tobillo en arena blanda y suelta, granos que resbalan."
+  },
+  {
+   "texto": "Antes de salir, beben toda el agua que pueden.",
+   "clave": "agua",
+   "hook": false,
+   "imagen": "Fundido: macro de agua que cae de un recipiente de calabaza seca, gotas brillando a contraluz."
+  },
+  {
+   "texto": "Van 3 o 4, al trote, leyendo las huellas en la arena.",
+   "clave": "huellas",
+   "dicho": "Van tres o cuatro, al trote, leyendo las huellas en la arena.",
+   "hook": false,
+   "imagen": "Fundido: de lejos, tres o cuatro siluetas trotando en fila a contraluz por la arena; en primer término, huellas de pezuña."
+  },
+  {
+   "texto": "Delante, un kudú: un antílope grande, mucho más rápido que ellos.",
+   "clave": "kudú",
+   "hook": false,
+   "imagen": "Fundido: silueta de un kudú macho a contraluz, con sus cuernos en espiral, que arranca a correr levantando polvo."
+  },
+  {
+   "texto": "Sale disparado. Se para. Jadea. Y ellos siguen trotando.",
+   "clave": "Jadea",
+   "hook": false,
+   "imagen": "Sigue: el kudú se detiene a lo lejos, el costado subiendo y bajando; al fondo, las siluetas trotan sin parar."
+  },
+  {
+   "texto": "Él vuelve a correr. Ellos no paran.",
+   "clave": "paran",
+   "hook": false,
+   "imagen": "Sigue: el kudú arranca de nuevo; macro de unos pies descalzos que trotan con el mismo ritmo de siempre."
+  },
+  {
+   "texto": "Y poco a poco, la arena empieza a chivarse.",
+   "clave": "arena",
+   "hook": false,
+   "imagen": "Fundido: macro de huellas de pezuña en la arena, la cámara las sigue a ras de suelo."
+  },
+  {
+   "texto": "La zancada del kudú se acorta. Levanta más arena. Sus paradas están cada vez más cerca.",
+   "clave": "zancada",
+   "hook": false,
+   "imagen": "Sigue: las huellas se juntan, cada vez más hondas y con más arena revuelta; las marcas de parada aparecen más seguidas."
+  },
+  {
+   "texto": "Los machos se cansan antes: cargan con el peso de los cuernos.",
+   "clave": "cuernos",
+   "hook": false,
+   "imagen": "Fundido: macro de los cuernos en espiral del kudú, queratina con estrías, la cabeza que baja por el peso; jadeo con vaho caliente."
+  },
+  {
+   "texto": "Al final, solo sigue uno. El más en forma.",
+   "clave": "forma",
+   "hook": false,
+   "imagen": "Fundido: de lejos, una sola silueta trota a contraluz detrás de la silueta del kudú, cada vez más cerca."
+  },
+  {
+   "texto": "En 1998, el investigador Liebenberg siguió una de esas cazas y la midió con el cuentakilómetros del coche.",
+   "clave": "cuentakilómetros",
+   "dicho": "En mil novecientos noventa y ocho, el investigador Liebenberg siguió una de esas cazas y la midió con el cuentakilómetros del coche.",
+   "hook": false,
+   "imagen": "Fundido: macro de un cuentakilómetros analógico de coche viejo, cristal polvoriento y rodillos de números que giran."
+  },
+  {
+   "texto": "Unos 35 km en 3 h 35 min.",
+   "clave": "km",
+   "dicho": "Unos treinta y cinco kilómetros en tres horas y treinta y cinco minutos.",
+   "hook": false,
+   "imagen": "Sigue: los rodillos llegan a «35 km» y a su lado un reloj marca «3 h 35 min»."
+  },
+  {
+   "texto": "Como ir de la Puerta del Sol a Alcalá de Henares… detrás de un antílope, a pleno sol.",
+   "clave": "Alcalá",
+   "hook": false,
+   "imagen": "Fundido: de lejos, una línea de huellas que cruza un desierto infinito bajo el sol blanco; la cámara sube y la línea no termina."
+  },
+  {
+   "texto": "Y ahora, el detalle que le da la vuelta a todo.",
+   "clave": "detalle",
+   "hook": false,
+   "imagen": "Fundido: macro de piel clara quemada por el sol en un antebrazo, enrojecida, con unas pocas gotas."
+  },
+  {
+   "texto": "Liebenberg corrió con ellos. Y en pleno desierto, dejó de sudar.",
+   "clave": "sudar",
+   "hook": false,
+   "imagen": "Sigue: las gotas del antebrazo se secan y no salen más; la piel queda seca, roja y tirante; los poros cerrados."
+  },
+  {
+   "texto": "Empezó con los primeros síntomas de un golpe de calor.",
+   "clave": "golpe",
+   "hook": false,
+   "imagen": "Sigue: la cámara entra en la piel en sección: vasos rojos dilatados, glándulas quietas, todo teñido de rojo intenso."
+  },
+  {
+   "texto": "El cuerpo del investigador fallaba. Los cazadores siguieron.",
+   "clave": "siguieron",
+   "hook": false,
+   "imagen": "Fundido: de lejos, a contraluz, una silueta que se detiene y se dobla; al fondo, otra que sigue trotando."
+  },
+  {
+   "texto": "Ese mismo Karoha es el cazador que muchos vieron en un documental de la BBC, narrado por David Attenborough.",
+   "clave": "documental",
+   "dicho": "Ese mismo Karoha es el cazador que muchos vieron en un documental de la be be ce, narrado por David Attenborough.",
+   "hook": false,
+   "imagen": "Fundido: macro de una pantalla de televisor antiguo con su textura de líneas; en ella, la silueta de un cazador corriendo tras un kudú."
+  },
+  {
+   "texto": "Murió en 2021.",
+   "clave": "Murió",
+   "dicho": "Murió en dos mil veintiuno.",
+   "hook": false,
+   "imagen": "Sigue: la pantalla se apaga en un punto de luz; queda una huella de pie descalzo en la arena al atardecer."
+  },
+  {
+   "texto": "Pero una caza en el desierto puede ser una rareza, ¿no?",
+   "clave": "rareza",
+   "hook": false,
+   "imagen": "Sigue: el viento empieza a borrar la huella grano a grano."
+  },
+  {
+   "texto": "¿Y si Karoha fuera la excepción?",
+   "clave": "excepción",
+   "hook": false,
+   "imagen": "Fundido: una sola huella en la arena, aislada, con luz rasante."
+  },
+  {
+   "texto": "Eso decían los críticos: que casos modernos así había, probablemente, menos de una docena.",
+   "clave": "docena",
+   "hook": false,
+   "imagen": "Sigue: junto a la huella aparecen unas pocas más, apenas un puñado; contador «menos de 12»."
+  },
+  {
+   "texto": "En 2024, dos investigadores, Morin y Winterhalder, se pusieron a leer crónicas antiguas.",
+   "clave": "crónicas",
+   "dicho": "En dos mil veinticuatro, dos investigadores, Morin y Winterhalder, se pusieron a leer crónicas antiguas.",
+   "hook": false,
+   "imagen": "Fundido: macro de páginas de libros antiguos, papel amarillento y tinta parda, que pasan solas bajo luz de vela."
+  },
+  {
+   "texto": "Desde 1527 hasta principios del siglo XX.",
+   "clave": "siglo",
+   "dicho": "Desde mil quinientos veintisiete hasta principios del siglo veinte.",
+   "hook": false,
+   "imagen": "Sigue: las páginas se suceden más deprisa, de pergamino grueso a papel fino; etiqueta «1527»."
+  },
+  {
+   "texto": "Encontraron casi 400 relatos de caza por agotamiento, en 272 lugares del mundo.",
+   "clave": "relatos",
+   "dicho": "Encontraron casi cuatrocientos relatos de caza por agotamiento, en doscientos setenta y dos lugares del mundo.",
+   "hook": false,
+   "imagen": "Fundido: un globo terráqueo en relieve, con textura de papel viejo, en el que se encienden puntos cálidos uno tras otro; contadores «≈400» y «272»."
+  },
+  {
+   "texto": "No una docena. Casi 400.",
+   "clave": "docena",
+   "dicho": "No una docena. Casi cuatrocientos.",
+   "hook": false,
+   "imagen": "Sigue: el globo gira y queda cubierto de puntos de luz por todos los continentes."
+  },
+  {
+   "texto": "Con mucho calor, o con nieve con costra que frena al animal, cazar así rendía igual o más que otros métodos.",
+   "clave": "nieve",
+   "hook": false,
+   "imagen": "Fundido: macro de una pezuña que rompe una costra de nieve helada y se hunde; cristales de hielo brillando con luz cálida."
+  },
+  {
+   "texto": "Había relevos de cazadores y vigías que hacían señas desde las colinas.",
+   "clave": "vigías",
+   "hook": false,
+   "imagen": "Fundido: de lejos, sobre una colina a contraluz, la silueta de un vigía con el brazo levantado; abajo, siluetas que trotan."
+  },
+  {
+   "texto": "Y una ventaja en la que nadie piensa: a un animal agotado es más seguro acercarse.",
+   "clave": "agotado",
+   "hook": false,
+   "imagen": "Fundido: silueta de un antílope tumbado y quieto a contraluz, y una silueta humana que se acerca andando despacio."
+  },
+  {
+   "texto": "En 2026, la lista ya va por 425 casos.",
+   "clave": "casos",
+   "dicho": "En dos mil veintiséis, la lista ya va por cuatrocientos veinticinco casos.",
+   "hook": false,
+   "imagen": "Fundido: el globo de puntos vuelve, con unos cuantos más encendiéndose; contador que sube a «425»."
+  },
+  {
+   "texto": "En México, los rarámuri todavía lo recuerdan.",
+   "clave": "rarámuri",
+   "hook": false,
+   "imagen": "Fundido: macro de unas sandalias de suela gruesa con correas de cuero sobre piedra de barranco, luz de atardecer."
+  },
+  {
+   "texto": "En 2020 se entrevistó a 10 corredores de 50 a 90 años que de jóvenes cazaban ciervos a la carrera.",
+   "clave": "ciervos",
+   "dicho": "En dos mil veinte se entrevistó a diez corredores de cincuenta a noventa años que de jóvenes cazaban ciervos a la carrera.",
+   "hook": false,
+   "imagen": "Sigue: macro de unas manos curtidas y arrugadas, piel con surcos, apoyadas en la rodilla; detrás, desenfocada, la silueta de un ciervo."
+  },
+  {
+   "texto": "Hoy, con rifles, casi nadie lo hace.",
+   "clave": "rifles",
+   "hook": false,
+   "imagen": "Fundido: macro de la culata de madera de un rifle viejo apoyada contra una pared de adobe."
+  },
+  {
+   "texto": "¿Y contra un caballo? En Gales, desde 1980, hay una carrera de unos 35 km: personas contra caballos.",
+   "clave": "caballo",
+   "dicho": "¿Y contra un caballo? En Gales, desde mil novecientos ochenta, hay una carrera de unos treinta y cinco kilómetros: personas contra caballos.",
+   "hook": false,
+   "imagen": "Fundido: macro de un casco de caballo herrado golpeando barro en un monte verde y, a su lado, una zapatilla de corredor embarrada."
+  },
+  {
+   "texto": "Los humanos solo han ganado 3 veces.",
+   "clave": "ganado",
+   "dicho": "Los humanos solo han ganado tres veces.",
+   "hook": false,
+   "imagen": "Sigue: de lejos, a contraluz, las siluetas de un caballo con jinete y un corredor en una ladera; marcador «3»."
+  },
+  {
+   "texto": "Así que no, no somos los mejores corredores del planeta.",
+   "clave": "mejores",
+   "hook": false,
+   "imagen": "Sigue: la silueta del caballo se aleja; el corredor sigue, pequeño, en la ladera."
+  },
+  {
+   "texto": "Lo nuestro es aguantar. Y aguantar con calor.",
+   "clave": "aguantar",
+   "hook": false,
+   "imagen": "Fundido: macro de piel sudada al sol, gotas que se evaporan en hilos de vapor, luz cálida fuerte."
+  },
+  {
+   "texto": "Aun así, hay quien dice que todo esto se ha contado mal.",
+   "clave": "mal",
+   "hook": false,
+   "imagen": "Fundido: macro de un hueso fósil sobre tierra seca, con grietas y textura porosa, luz rasante."
+  },
+  {
+   "texto": "¿Y si no corríamos para cazar?",
+   "clave": "corríamos",
+   "hook": false,
+   "imagen": "Sigue: la cámara rodea el hueso fósil despacio, mostrando marcas en su superficie."
+  },
+  {
+   "texto": "En 2007, Pickering y Bunn lo pusieron en duda.",
+   "clave": "duda",
+   "dicho": "En dos mil siete, Pickering y Bunn lo pusieron en duda.",
+   "hook": false,
+   "imagen": "Fundido: macro de una lupa sobre los huesos, el cristal curvando la textura del hueso."
+  },
+  {
+   "texto": "Según ellos, nuestros antepasados no sabían rastrear tan bien como para seguir a un animal durante horas.",
+   "clave": "rastrear",
+   "hook": false,
+   "imagen": "Fundido: huellas de pezuña en la arena que se desvanecen y se pierden entre piedras."
+  },
+  {
+   "texto": "Los cazadores de hoy casi nunca cazan así.",
+   "clave": "nunca",
+   "hook": false,
+   "imagen": "Sigue: la arena queda lisa, sin huellas, bajo el sol."
+  },
+  {
+   "texto": "Si casi nadie lo hace, ¿por qué iba a ser la clave?",
+   "clave": "clave",
+   "hook": false,
+   "imagen": "Sigue: una sola huella humana en la arena lisa, la cámara se acerca a ella."
+  },
+  {
+   "texto": "Y en el yacimiento de Olduvai, los huesos no son de animales agotados.",
+   "clave": "Olduvai",
+   "hook": false,
+   "imagen": "Fundido: macro de huesos fósiles en un barranco de capas de roca rojiza y ocre, luz cálida de tarde."
+  },
+  {
+   "texto": "Lieberman y Bramble les respondieron: la prehistoria no se puede juzgar solo por lo que se ve hoy.",
+   "clave": "prehistoria",
+   "hook": false,
+   "imagen": "Sigue: la cámara sube por las capas de roca, cada una más antigua hacia abajo, hasta la arena de la superficie."
+  },
+  {
+   "texto": "Y hay otra idea: que corríamos para llegar a la carroña antes que las hienas.",
+   "clave": "carroña",
+   "hook": false,
+   "imagen": "Fundido: de lejos, a contraluz, siluetas de hienas que se acercan a un cuerpo tendido y, desde el otro lado, siluetas humanas que llegan corriendo."
+  },
+  {
+   "texto": "Bramble y Lieberman proponen las dos cosas. Y para algunos, la carroña es la buena.",
+   "clave": "carroña",
+   "hook": false,
+   "imagen": "Sigue: la cámara se queda entre los dos grupos de siluetas, que se paran en tensión."
+  },
+  {
+   "texto": "Y otra más: con relevos, perros y vigías, ¿eso es aguante… o es trabajo en equipo?",
+   "clave": "equipo",
+   "hook": false,
+   "imagen": "Fundido: de lejos, a contraluz, una cadena de siluetas en relevo, un perro corriendo a su lado y un vigía en la colina."
+  },
+  {
+   "texto": "Discutan lo que discutan, las piezas siguen ahí: el sudor, la goma de la nuca, el muelle del talón.",
+   "clave": "piezas",
+   "hook": false,
+   "imagen": "Fundido: tres macros que se encadenan con movimiento de cámara: gota de sudor en un poro, ligamento nucal nacarado, tendón de Aquiles que se estira."
+  },
+  {
+   "texto": "Y casi siempre las tenemos aparcadas en el sofá.",
+   "clave": "sofá",
+   "hook": false,
+   "imagen": "Fundido: macro de unos pies con calcetines sobre la tela de un sofá (trama, pelusa), luz cálida de lámpara, quietos."
+  },
+  {
+   "texto": "¿Y qué se hace con un cuerpo hecho para aguantar?",
+   "clave": "aguantar",
+   "hook": false,
+   "imagen": "Sigue: los pies bajan del sofá y se meten en unas zapatillas."
+  },
+  {
+   "texto": "No hace falta perseguir a ningún kudú.",
+   "clave": "kudú",
+   "hook": false,
+   "imagen": "Fundido: macro de unas zapatillas que pisan la acera de un barrio al atardecer, luz cálida, hojas en el suelo."
+  },
+  {
+   "texto": "La OMS pide entre 150 y 300 minutos a la semana de actividad aeróbica moderada.",
+   "clave": "minutos",
+   "dicho": "La o eme ese pide entre ciento cincuenta y trescientos minutos a la semana de actividad aeróbica moderada.",
+   "hook": false,
+   "solucion": true,
+   "imagen": "Sigue: travelling lateral junto a los tobillos al caminar; en el borde, etiqueta «150-300 min/semana»."
+  },
+  {
+   "texto": "Traducido: caminar a paso vivo 30 minutos, 5 días a la semana.",
+   "clave": "caminar",
+   "dicho": "Traducido: caminar a paso vivo treinta minutos, cinco días a la semana.",
+   "hook": false,
+   "solucion": true,
+   "imagen": "Sigue: el mismo paso decidido sobre la acera; un pequeño contador «30 min × 5» avanza con cada día."
+  },
+  {
+   "texto": "Y cuando eso se quede corto, alterna andar y trotar: es la forma más sencilla de empezar a correr.",
+   "clave": "trotar",
+   "hook": false,
+   "solucion": true,
+   "imagen": "Sigue: las zapatillas pasan de andar a un trote suave y vuelven a andar; la pantorrilla brilla con una capa fina de sudor."
+  },
+  {
+   "texto": "Justo lo que hacían aquellos cazadores entre tramo y tramo.",
+   "clave": "tramo",
+   "hook": false,
+   "imagen": "Fundido encadenado: las zapatillas en la acera se funden con unos pies descalzos que trotan en la arena del Kalahari, al mismo ritmo."
+  },
+  {
+   "texto": "Sin cerilla. Con vela.",
+   "clave": "vela",
+   "hook": false,
+   "imagen": "Fundido: macro de la llama quieta de la vela del capítulo 2, que sigue encendida."
+  },
+  {
+   "texto": "La próxima vez que veas esa máscara caminar despacio, ya sabes lo que pasa.",
+   "clave": "máscara",
+   "hook": false,
+   "imagen": "Fundido: las botas negras sobre hojas secas, un paso; la cámara sube por el mono azul oscuro hacia la cara, al revés que al principio."
+  },
+  {
+   "texto": "Michael no es lento: es el cazador… y el antílope eres tú.",
+   "clave": "antílope",
+   "hook": false,
+   "imagen": "Sigue: la máscara blanca en macro llena el plano, el mismo encuadre y la misma luz naranja del primer fotograma; quieta, mirando a cámara. Corte en seco al negro sobre la última palabra (enlaza con el inicio)."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Michael Myers solo camina… y siempre te alcanza.",
+    "puntos": {
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_creencia": 4,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_primera_imagen": 5
+    },
+    "media": 4.67,
+    "nota": "La pregunta del Short de 1,78 M, en afirmación. «Solo» marca la paradoja (lento y aun así gana); 8 palabras, ~2,6 s."
+   },
+   {
+    "texto": "Michael Myers camina… y siempre te alcanza.",
+    "puntos": {
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_creencia": 3,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_primera_imagen": 4
+    },
+    "media": 4.33,
+    "nota": "El actual. Funciona, pero sin «solo» la paradoja es más blanda: caminar no suena a desventaja."
+   },
+   {
+    "texto": "Michael Myers no es lento: es un cazador.",
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_creencia": 5,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_primera_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "Tesis entera y «No es X: es Y», pero gasta el remate (frase 141) y rompe el bucle; deja poca promesa."
+   },
+   {
+    "texto": "Michael Myers nunca corre. Y nunca pierde.",
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_primera_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "Rítmico, pero «pierde» es abstracto y no toca al espectador."
+   },
+   {
+    "texto": "Correr de Michael Myers te convierte en presa.",
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_primera_imagen": 3
+    },
+    "media": 3.67,
+    "nota": "Choca de frente con la creencia, pero empieza en el que huye y la máscara no se ve correr: encaje flojo."
+   },
+   {
+    "texto": "Michael Myers camina. Tú corres. Él gana.",
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_creencia": 3,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_primera_imagen": 4
+    },
+    "media": 3.67,
+    "nota": "Tres golpes, pero el «tú» va metido a la fuerza y «gana» es genérico."
+   },
+   {
+    "texto": "Huyes corriendo, él camina… y te alcanza.",
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 2,
+     "choque_con_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_primera_imagen": 3
+    },
+    "media": 3.33,
+    "nota": "Sin la cara conocida en las primeras palabras: sin sonido no se sabe quién es «él»."
+   },
+   {
+    "texto": "Michael Myers camina como cazaban nuestros antepasados.",
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_con_creencia": 4,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_primera_imagen": 3
+    },
+    "media": 3.33,
+    "nota": "Tono de documental, lejano; gasta el giro de la frase 1."
+   },
+   {
+    "texto": "Ni corre ni se cansa: Michael Myers caza así.",
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_con_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_primera_imagen": 4
+    },
+    "media": 3.5,
+    "nota": "«Ni corre ni se cansa» abre flojo antes del nombre."
+   },
+   {
+    "texto": "Corre todo lo que quieras: Michael Myers camina y te alcanza.",
+    "descartado": "11 palabras: pasa de 3 s."
+   },
+   {
+    "texto": "¿Sabías que Michael Myers nunca corre?",
+    "descartado": "Arranque prohibido («¿Sabías que…?»)."
+   },
+   {
+    "texto": "No es un fallo: Michael Myers caza así.",
+    "descartado": "Las tres primeras palabras («No es un») son flojas."
+   },
+   {
+    "texto": "Las piernas arden y Michael Myers ni suda.",
+    "descartado": "Empieza con artículo y no lleva la tesis."
+   },
+   {
+    "texto": "35 kilómetros caminando: así caza Michael Myers.",
+    "descartado": "Cifra falsa: los 35 km son de Karoha al trote, no de Michael."
+   }
+  ],
+  "elegido": "Michael Myers camina y siempre te alcanza.",
+  "motivo": "Es la pregunta exacta del Short que hizo 1,78 M, dicha en afirmación: las tres primeras palabras son la cara que todo el mundo conoce, «solo camina» planta la paradoja (lento y aun así gana) y «te alcanza» mete al espectador en la persecución sin forzar el «tú». Gana al actual por «solo», que convierte caminar en desventaja aparente; y gana a «Michael Myers no es lento: es un cazador» porque ese gasta el remate y rompe el bucle.",
+  "composiciones": [
+   {
+    "f0": "Por encima del hombro de quien huye: en primer término, a la izquierda, cuello y hombro sudados desenfocados (piel con gotas que brillan en naranja, vaho saliendo de la boca fuera de cuadro); a la derecha, grande (≈ 45 % del alto), la máscara blanca nítida en una calle de barrio de noche, casas oscuras y farolas como bolas naranjas desenfocadas, luz de farola naranja por la izquierda y un filo de luz azul frío de luna por la derecha, fondo casi negro. Ojos de la máscara a y≈280-380, fuera de la franja del subtítulo.",
+    "s0_1": "Ya en el fotograma 0 la máscara avanza: un paso (balanceo leve de la cabeza, ritmo de un paso cada 0,6 s) mientras el hombro sube y baja jadeando; suena la bota sobre hojas.",
+    "s1_3": "La cámara empuja despacio por encima del hombro hacia la máscara, que sigue acercándose al mismo ritmo; en «alcanza» llena media pantalla y en la frase 1 la cámara pasa el hombro y baja por el mono hasta las botas (enlaza con la frase 1 del guion).",
+    "puntos": {
+     "se_entiende_sin_sonido_1s": 5,
+     "reaccion": 5,
+     "un_solo_foco": 4,
+     "contraste_color": 5,
+     "encaje_frase": 5,
+     "lleva_al_resto": 4
+    },
+    "media": 4.67,
+    "nota": "Se lee como persecución sin sonido: alguien jadea y la máscara está detrás. «Camina» se ve (el paso) y «te alcanza» se siente (está detrás de ti). El filo azul da el contraste que la sola luz naranja no da."
+   },
+   {
+    "f0": "Macro de la máscara blanca llenando el plano de frente (como el guion): látex con poros y grietas, ojos negros vacíos a y≈260-380, luz naranja de farola por la izquierda, filo azul frío por la derecha, fondo negro.",
+    "s0_1": "Desde el fotograma 0 la máscara se acerca con el vaivén de un paso; suena la primera pisada.",
+    "s1_3": "Acercamiento lento y constante hacia los ojos; en la frase 1 la cámara baja por el mono hasta las botas.",
+    "puntos": {
+     "se_entiende_sin_sonido_1s": 4,
+     "reaccion": 4,
+     "un_solo_foco": 5,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 5
+    },
+    "media": 4.33,
+    "nota": "Cara reconocible al instante y un solo foco, pero no hay nadie huyendo: «camina» y «te alcanza» no se ven, solo se oyen."
+   },
+   {
+    "f0": "A ras de acera de un barrio de noche: una bota negra de cuero gastado llena la mitad inferior del plano posándose sobre hojas secas; detrás, desenfocada, la calle con farolas naranjas y casas.",
+    "s0_1": "La bota se apoya y las hojas se parten; empieza el segundo paso.",
+    "s1_3": "La cámara sube por la pernera y el mono azul oscuro hasta la máscara, que llega a cuadro en «alcanza».",
+    "puntos": {
+     "se_entiende_sin_sonido_1s": 3,
+     "reaccion": 3,
+     "un_solo_foco": 4,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 4
+    },
+    "media": 3.67,
+    "nota": "«Camina» se ve muy bien, pero la bota sola no es Michael en el primer medio segundo: el nombre se oye antes de verse."
+   },
+   {
+    "f0": "Macro del ojo negro de la máscara llenando el plano, con el reflejo de unas zapatillas que corren por la calle.",
+    "s0_1": "El reflejo de las zapatillas se agita en el ojo.",
+    "s1_3": "La cámara se aleja hasta ver la máscara entera.",
+    "puntos": {
+     "se_entiende_sin_sonido_1s": 2,
+     "reaccion": 3,
+     "un_solo_foco": 3,
+     "contraste_color": 3,
+     "encaje_frase": 3,
+     "lleva_al_resto": 3
+    },
+    "media": 2.83,
+    "nota": "Lo importante (quien huye) sale diminuto dentro del reflejo y el ojo cae en la franja del subtítulo: no se entiende en 1 s."
+   }
+  ],
+  "composicion": "Plano por encima del hombro de quien huye, calle de barrio de noche. Fotograma 0: a la izquierda, en primer término y desenfocados, cuello y hombro sudados que jadean (gotas que brillan en naranja, vaho); a la derecha, grande y nítida, la máscara blanca de Michael (≈ 45 % del alto, ojos a y≈280-380, fuera de la franja del subtítulo), con luz naranja de farola por la izquierda, filo azul frío por la derecha, casas oscuras y farolas desenfocadas detrás sobre fondo casi negro. Del 0 al 1 s la máscara ya está dando un paso (vaivén leve, una pisada cada 0,6 s, hojas que crujen) y el hombro sube y baja. Del 1 al 3 s la cámara empuja despacio por encima del hombro mientras la máscara se acerca al mismo ritmo; en «alcanza» ocupa media pantalla. Con la frase 1 la cámara pasa el hombro y baja por el mono azul hasta las botas, y sigue el plano continuo del guion.",
+  "motivo_composicion": "Es la única que cuenta la frase entera sin sonido en un segundo: alguien jadea y la máscara camina detrás. El macro frontal (la del guion) tiene la cara pero no la persecución; la bota no es Michael en el primer medio segundo; el reflejo en el ojo es pequeño y cae en el subtítulo.",
+  "titulos": [
+   {
+    "texto": "Michael Myers no corre: caza. Y siempre te alcanza",
+    "caracteres": 50,
+    "puntos": {
+     "parar_el_dedo": 5,
+     "claridad": 5,
+     "tesis_y_choque": 5,
+     "se_cumple_en_30s": 5,
+     "tension": 5
+    },
+    "media": 5.0,
+    "nota": "Tesis + tensión, mismas palabras que el gancho, se cumple en la frase 1 (≈4 s)."
+   },
+   {
+    "texto": "Por qué Michael Myers camina y siempre te alcanza",
+    "caracteres": 49,
+    "puntos": {
+     "parar_el_dedo": 5,
+     "claridad": 5,
+     "tesis_y_choque": 3,
+     "se_cumple_en_30s": 5,
+     "tension": 5
+    },
+    "media": 4.6,
+    "nota": "La pregunta del Short; mucha curiosidad, sin tesis."
+   },
+   {
+    "texto": "Michael Myers no es lento: es un cazador",
+    "caracteres": 40,
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad": 5,
+     "tesis_y_choque": 5,
+     "se_cumple_en_30s": 5,
+     "tension": 4
+    },
+    "media": 4.6,
+    "nota": "Tesis limpia; menos tensión, regala el remate."
+   },
+   {
+    "texto": "Michael Myers camina y te alcanza: no es un fallo",
+    "caracteres": 49,
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad": 5,
+     "tesis_y_choque": 4,
+     "se_cumple_en_30s": 5,
+     "tension": 5
+    },
+    "media": 4.6
+   },
+   {
+    "texto": "Michael Myers solo camina… y siempre te alcanza",
+    "caracteres": 47,
+    "puntos": {
+     "parar_el_dedo": 5,
+     "claridad": 5,
+     "tesis_y_choque": 3,
+     "se_cumple_en_30s": 5,
+     "tension": 5
+    },
+    "media": 4.6
+   },
+   {
+    "texto": "Michael Myers nunca corre. Y aun así siempre gana",
+    "caracteres": 49,
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad": 4,
+     "tesis_y_choque": 3,
+     "se_cumple_en_30s": 5,
+     "tension": 4
+    },
+    "media": 4.0
+   },
+   {
+    "texto": "Huir corriendo de Michael Myers es un error",
+    "caracteres": 43,
+    "puntos": {
+     "parar_el_dedo": 4,
+     "claridad": 4,
+     "tesis_y_choque": 5,
+     "se_cumple_en_30s": 4,
+     "tension": 3
+    },
+    "media": 4.0,
+    "nota": "Choca, pero suena a consejo de película de miedo."
+   },
+   {
+    "texto": "Michael Myers caza como los primeros humanos",
+    "caracteres": 44,
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad": 4,
+     "tesis_y_choque": 5,
+     "se_cumple_en_30s": 3,
+     "tension": 4
+    },
+    "media": 3.8,
+    "nota": "Lejano; el «primeros humanos» no se cumple hasta el capítulo 3."
+   },
+   {
+    "texto": "Por qué el que camina alcanza al que corre",
+    "caracteres": 42,
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad": 3,
+     "tesis_y_choque": 4,
+     "se_cumple_en_30s": 4,
+     "tension": 3
+    },
+    "media": 3.4,
+    "nota": "Sin la cara conocida."
+   },
+   {
+    "texto": "La caza más antigua: por qué Michael Myers camina",
+    "caracteres": 49,
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad": 4,
+     "tesis_y_choque": 4,
+     "se_cumple_en_30s": 4,
+     "tension": 4
+    },
+    "media": 3.8
+   },
+   {
+    "texto": "El arma de Michael Myers la llevas en la piel",
+    "caracteres": 45,
+    "puntos": {
+     "parar_el_dedo": 3,
+     "claridad": 3,
+     "tesis_y_choque": 3,
+     "se_cumple_en_30s": 3,
+     "tension": 4
+    },
+    "media": 3.2,
+    "nota": "Promete el sudor, no se cumple en 30 s."
+   }
+  ],
+  "titulo": "Michael Myers no corre: caza. Y siempre te alcanza",
+  "miniaturas": [
+   {
+    "idea": "La cara del creador en primer plano mirando por encima del hombro, asustado; detrás, en la oscuridad, la máscara blanca con luz naranja. Texto: «NO CORRE».",
+    "media": 4.5,
+    "puntos_criterio": "se entiende a 1/10 de tamaño, cara y emoción, un foco, contraste, encaje con el título"
+   },
+   {
+    "idea": "Pantalla partida: a la izquierda manos en las rodillas y piel sudada, a la derecha las botas caminando; el creador en medio señalando. Texto: «ÉL GANA».",
+    "media": 3.5,
+    "puntos_criterio": "se entiende a 1/10 de tamaño, cara y emoción, un foco, contraste, encaje con el título"
+   },
+   {
+    "idea": "El creador sosteniendo la máscara blanca junto a su cara, sorprendido, fondo de calle de noche. Texto: «ES UN CAZADOR».",
+    "media": 3.83,
+    "puntos_criterio": "se entiende a 1/10 de tamaño, cara y emoción, un foco, contraste, encaje con el título"
+   }
+  ],
+  "miniatura": {
+   "herramienta": "Higgsfield (vidIQ sin créditos: 2)",
+   "job": "68546660-4eb5-41df-b33f-9ed8ab187c5a",
+   "modelo": "nano_banana_3",
+   "idea_registro": "La cara del creador mirando por encima del hombro, asustado, con la máscara blanca detrás en la oscuridad y luz naranja (repite la composición del fotograma 0). Solo como registro: la miniatura final la genera la herramienta con el título y su cara."
+  },
+  "nota": "Versión del experto («Michael Myers solo camina… y siempre te alcanza.») recortada: duraba 3,68 s y el gancho debe durar menos de 3 s."
+ }
+}
