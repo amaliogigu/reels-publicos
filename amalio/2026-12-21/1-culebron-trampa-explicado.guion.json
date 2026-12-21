@@ -1,0 +1,146 @@
+{
+  "titulo": "Culebrón trampa (explicado) 💸",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que esos culebrones de un minuto que te salen en Instagram y TikTok (el millonario, la boda falsa, la traición) son vídeos gratis para pasar el rato, y que cortan donde cortan por casualidad.",
+  "hueco": "Terminar una sola serie cuesta unos 28 dólares, más que un mes de Netflix (ReelShort, 60 monedas por capítulo, 55 capítulos de media; GASP). Unos dirán que ellos los ven gratis en redes o viendo anuncios; otros contarán lo que se dejaron.",
+  "primera_imagen": "Fotograma 0: fondo negro puro; dos muñequitos de palo grandes de perfil (cabezas en bola con brillo, tubos gris-blanco metálicos) en la mitad de arriba (y 380-820), inclinándose el uno hacia el otro a dos dedos de besarse (x≈540, y≈620); la franja del subtítulo libre. 0-1 s: siguen acercándose y, con «Cortan», una línea fina AMARILLA #eaf500 con halo se dibuja de arriba abajo entre las dos caras y las congela en seco (temblor de frenazo). 1-3 s: la cámara se aleja despacio sin corte y se ve que la escena está dentro del contorno blanco fino de un móvil vertical; con «cobrarte» cae una moneda amarilla con halo sobre la línea y se escribe abajo el rótulo gris IBM Plex Mono «SIGUIENTE CAPÍTULO · 60 MONEDAS».",
+  "solucion": "Antes de pagar, haz la cuenta de lo que queda (cada capítulo, unos 0,60 $: 60 monedas, con 500 monedas a 4,99 $) y, si ya pagaste, quita la suscripción semanal desde el móvil (iPhone: Ajustes > tu nombre > Suscripciones; Android: Google Play > Pagos y suscripciones).",
+  "solucion_fuente": "Apple, Cancelar una suscripción de Apple (https://support.apple.com/es-es/118428); Google Play, Cancelar, pausar o cambiar una suscripción (https://support.google.com/googleplay/answer/7018481?hl=es); GASP vía Geek Vibes Nation, 60 monedas por capítulo y 500 monedas a 4,99 $ (https://geekvibesnation.com/cost-to-finish-short-drama/); UOC, Elena Neira: el pago a trozos hace difícil prever lo que costará terminar la serie.",
+  "frases": [
+    {
+      "texto": "Cortan esos culebrones en el beso: para cobrarte.",
+      "clave": "cobrarte",
+      "hook": true
+    },
+    {
+      "texto": "Parecen gratis, sí. Pero el capítulo siguiente, el del beso, se paga.",
+      "clave": "paga"
+    },
+    {
+      "texto": "Se llaman microdramas: culebrones de un minuto para el móvil.",
+      "clave": "microdramas"
+    },
+    {
+      "texto": "Estos días hasta han resucitado con IA a Clark Gable, una estrella de cine muerta, para uno.",
+      "clave": "resucitado",
+      "dicho": "Estos días hasta han resucitado con i a a Clark Gable, una estrella de cine muerta, para uno."
+    },
+    {
+      "texto": "Y el truco es siempre el mismo: los primeros capítulos te los regalan en Instagram y TikTok.",
+      "clave": "regalan"
+    },
+    {
+      "texto": "Cada uno acaba en lo más fuerte: el beso, la bofetada, el secreto.",
+      "clave": "bofetada"
+    },
+    {
+      "texto": "Justo ahí, cuando más quieres saberlo, te piden monedas.",
+      "clave": "monedas"
+    },
+    {
+      "texto": "Es la muestra gratis del súper: pruebas una y ya no paras.",
+      "clave": "muestra"
+    },
+    {
+      "texto": "Terminar una sola serie cuesta unos veintiocho dólares. Más que un mes de Netflix.",
+      "clave": "Netflix"
+    },
+    {
+      "texto": "Y hacerlas ya casi no cuesta nada: en China, nueve de cada diez salen de una IA.",
+      "clave": "IA",
+      "dicho": "Y hacerlas ya casi no cuesta nada: en China, nueve de cada diez salen de una i a."
+    },
+    {
+      "texto": "Antes de pagar, haz la cuenta: cada capítulo, más de medio euro. Y quita las suscripciones semanales del móvil.",
+      "clave": "cuenta",
+      "solucion": true
+    },
+    {
+      "texto": "No son series gratis: es un peaje en cada beso.",
+      "clave": "peaje"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Cortan esos culebrones en el beso: para cobrarte.",
+        "media": 4.67
+      },
+      {
+        "gancho": "Beso cortado adrede: así te cobran esos culebrones.",
+        "media": 4.33
+      },
+      {
+        "gancho": "Esos culebrones gratis te cobran cada beso.",
+        "media": 4.17
+      },
+      {
+        "gancho": "Veintiocho dólares cuesta acabar ese culebrón del millonario.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Paran cada beso justo ahí para cobrarte.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Te han mentido: esos culebrones no son gratis.",
+        "media": 3.83
+      },
+      {
+        "gancho": "Pagarías más que Netflix por acabar ese culebrón.",
+        "media": 3.83
+      },
+      {
+        "gancho": "Haz cuentas antes del siguiente capítulo del culebrón.",
+        "media": 2.83
+      },
+      {
+        "gancho": "Cortan el beso a propósito: para cobrarte.",
+        "descartado": "artículo entre las 3 primeras palabras; sin sonido no dice de qué beso"
+      },
+      {
+        "gancho": "Culebrones del millonario: cortan el beso para cobrarte.",
+        "descartado": "«del» entre las 3 primeras"
+      },
+      {
+        "gancho": "Monedas por cada beso: así cobran esos culebrones.",
+        "descartado": "«por» floja; «Monedas» suelto no se entiende"
+      },
+      {
+        "gancho": "No es una serie gratis: es un peaje.",
+        "descartado": "3 primeras flojas; va de remate"
+      },
+      {
+        "gancho": "Clark Gable, resucitado con IA, para cobrarte culebrones.",
+        "descartado": "sin tesis; segundo gancho"
+      },
+      {
+        "gancho": "Enganchan gratis y cortan en el beso: luego pagas.",
+        "descartado": "más de 3 s"
+      }
+    ],
+    "elegido": "Cortan esos culebrones en el beso: para cobrarte.",
+    "motivo": "Verbo agresivo y el objeto que todos han visto, sin artículos en las 3 primeras; lleva la tesis entera (dónde, a propósito, por qué) en ~2,5 s; el beso cortado se dibuja palabra a palabra y cierra en bucle con «un peaje en cada beso».",
+    "composiciones": [
+      {
+        "composicion": "A, el beso que se corta con una línea amarilla y la cámara se aleja al móvil; moneda en «cobrarte».",
+        "media": 4.83
+      },
+      {
+        "composicion": "B, una barrera de peaje con franja roja cae entre las caras; la cámara baja a una ranura de monedas.",
+        "media": 4.33
+      },
+      {
+        "composicion": "C, espectador en el sofá con el móvil; la pantalla se funde a negro y sale un candado.",
+        "media": 3.5
+      }
+    ],
+    "composicion": "Fotograma 0: fondo negro puro; dos muñequitos de palo grandes de perfil (cabezas en bola con brillo, tubos gris-blanco metálicos) en la mitad de arriba (y 380-820), inclinándose el uno hacia el otro a dos dedos de besarse (x≈540, y≈620); la franja del subtítulo libre. 0-1 s: siguen acercándose y, con «Cortan», una línea fina AMARILLA #eaf500 con halo se dibuja de arriba abajo entre las dos caras y las congela en seco (temblor de frenazo). 1-3 s: la cámara se aleja despacio sin corte y se ve que la escena está dentro del contorno blanco fino de un móvil vertical; con «cobrarte» cae una moneda amarilla con halo sobre la línea y se escribe abajo el rótulo gris IBM Plex Mono «SIGUIENTE CAPÍTULO · 60 MONEDAS».",
+    "motivo_composicion": "Se entiende en 1 s sin sonido, acción desde el fotograma 0, un solo foco fuera del subtítulo, cuenta la frase palabra a palabra; la barrera B se guarda para el remate (bucle)."
+  }
+}
