@@ -1,0 +1,174 @@
+{
+  "titulo": "Papá Noel arde",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "Papá Noel es imposible porque no le da tiempo a repartir todos los regalos en una sola noche.",
+  "hueco": "La cuenta famosa (Spy, enero de 1990: trineo a unos 1.040 km/s y renos evaporados en 4,26 milésimas) era una broma con autoría discutida (Richard Waller o Stanley Sandler); y lo que quema no es el rozamiento sino el aire comprimido delante, cosa que muchos discuten en comentarios.",
+  "primera_imagen": "f0: macro del patín de metal de un trineo de madera roja lacada, con el canto del patín empezando a brillar al rojo y una capa de aire incandescente delante | 0-1 s: la cámara avanza despacio por el patín mientras el frente de aire pasa de naranja a blanco y saltan chispas | 1-3 s: sin corte, la laca roja se oscurece con el calor y el centro queda oscuro y libre para el subtítulo",
+  "solucion": "Esta Nochebuena, abrir noradsanta.org en familia para seguir la ruta de Papá Noel en el radar de NORAD (y desde 2025 se puede llamar desde la web).",
+  "solucion_fuente": "NORAD Tracks Santa, https://www.noradsanta.org ; AP vía Star Tribune 2025, https://www.startribune.com/norad-continues-decades-long-tradition-of-tracking-santas-trip-around-the-world/601549818 ; NPR 2014, https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+  "investigacion": {
+    "fuentes": 14,
+    "primarias": 3,
+    "datazos": [
+      "★ NORAD sigue a Papá Noel desde 1955 porque un anuncio de Sears publicó mal un número y los niños llamaron a la línea secreta de CONAD; el coronel Harry Shoup siguió el juego (NPR 2014; Military Times 2025; VA News)",
+      "★ En 2024 la línea de NORAD recibió unas 380.000 llamadas, atendidas por más de 1.000 voluntarios (AP vía Star Tribune 2025; CBS 2025)",
+      "★ Lo que calienta a un objeto que entra a gran velocidad es sobre todo el aire comprimido delante, no el rozamiento (NASA Glenn, «hypersonic»; Smithsonian How Things Fly; Naked Scientists)"
+    ]
+  },
+  "historia": {
+    "protagonista": "Papá Noel y su trineo, puestos a prueba por la física, y el niño que el espectador fue esperándolo.",
+    "apuesta": "Si corriera lo bastante para repartir en una noche no llegaría a ninguna chimenea: el aire lo quemaría como a un meteorito.",
+    "abt": "Todos creemos que Papá Noel no existe porque no le da tiempo Y una noche parece muy poco, PERO el problema no es el reloj sino el aire aplastado delante del trineo, POR TANTO a esa velocidad ardería; y aun así un mando militar lo sigue por radar desde 1955.",
+    "giro": "No es falta de tiempo: es el calor del aire comprimido, lo mismo que calienta la bomba de la bici. Y el ejército lo rastrea de verdad desde 1955 por un número mal impreso.",
+    "bucle": "La última frase («No es que vaya lento: es que, si corriera de verdad…») desemboca en la primera («Papá Noel no llega tarde: arde.»), y la imagen vuelve al patín del trineo al rojo.",
+    "revision": [
+      "El gancho tiene seis palabras, la tesis entera y arranca con «Papá Noel no», sin «¿Sabías que…?».",
+      "La segunda frase concede la creencia y la tercera la reabre; el segundo gancho («el aire») entra hacia el segundo 6-8.",
+      "La comparación de casa es la bomba de la bici y «No es rozamiento: es compresión» repite el «No es X: es Y».",
+      "La broma de Spy y NORAD van en la segunda mitad; la solución va justo antes del remate en bucle y no hay cierre hablado."
+    ]
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Papá Noel no llega tarde: arde.",
+        "media": 4.7
+      },
+      {
+        "texto": "A Papá Noel no le falta tiempo.",
+        "media": 3.6
+      },
+      {
+        "texto": "El aire quemaría a Papá Noel.",
+        "media": 4.1
+      },
+      {
+        "texto": "Papá Noel ardería como un meteorito.",
+        "media": 4.3
+      },
+      {
+        "texto": "No es el tiempo: es el aire.",
+        "media": 3.9
+      },
+      {
+        "texto": "Papá Noel moriría quemado en segundos.",
+        "media": 4.0
+      },
+      {
+        "texto": "El trineo arde antes de la primera chimenea.",
+        "media": 4.2
+      },
+      {
+        "texto": "Papá Noel sí llega: ardiendo.",
+        "media": 3.8
+      },
+      {
+        "texto": "Tiempo le sobra. Lo que le mata, el aire.",
+        "media": 3.5
+      },
+      {
+        "texto": "Los renos se evaporarían en milésimas.",
+        "media": 3.9
+      },
+      {
+        "texto": "Papá Noel es un meteorito con regalos.",
+        "media": 4.0
+      }
+    ],
+    "elegido": "Papá Noel no llega tarde: arde.",
+    "motivo": "Seis palabras, menos de dos segundos. «Papá Noel no» anuncia tema y negación; la tesis entera con el contraste tarde/arde, que se recuerda por la rima; encadena con la frase final del bucle.",
+    "composiciones": [
+      {
+        "texto": "f0: macro del patín de metal de un trineo de madera roja lacada, con el canto del patín empezando a brillar al rojo y una capa de aire incandescente delante | 0-1 s: la cámara avanza despacio por el patín mientras el frente de aire pasa de naranja a blanco y saltan chispas | 1-3 s: sin corte, la laca roja se oscurece con el calor y el centro queda oscuro y libre para el subtítulo",
+        "media": 4.6
+      },
+      {
+        "texto": "f0: macro del hueco de una chimenea de ladrillo visto desde abajo, con hollín y relieve en cada ladrillo y un resplandor naranja arriba | 0-1 s: el resplandor crece como si algo incandescente bajara | 1-3 s: llega un destello blanco, caen chispas y ceniza y el centro queda libre",
+        "media": 4.2
+      },
+      {
+        "texto": "f0: macro de un cascabel dorado de arnés de reno sobre fondo negro | 0-1 s: un frente de aire incandescente lo envuelve y el metal se pone al rojo | 1-3 s: el cascabel empieza a fundirse y gotear con brillo naranja",
+        "media": 4.0
+      }
+    ],
+    "composicion": "f0: macro del patín de metal de un trineo de madera roja lacada, con el canto del patín empezando a brillar al rojo y una capa de aire incandescente delante | 0-1 s: la cámara avanza despacio por el patín mientras el frente de aire pasa de naranja a blanco y saltan chispas | 1-3 s: sin corte, la laca roja se oscurece con el calor y el centro queda oscuro y libre para el subtítulo",
+    "motivo_composicion": "Enseña la tesis literal desde el fotograma 0: el trineo, reconocible al instante, empieza a arder por el aire comprimido delante. Prepara el meteorito sin personajes y deja el centro oscuro para el subtítulo «arde»."
+  },
+  "frases": [
+    {
+      "texto": "Papá Noel no llega tarde: arde.",
+      "clave": "arde",
+      "hook": true
+    },
+    {
+      "texto": "Vale, repartir en una noche suena imposible.",
+      "clave": "imposible"
+    },
+    {
+      "texto": "Pero el problema no es el reloj.",
+      "clave": "reloj"
+    },
+    {
+      "texto": "Es algo que tienes delante ahora mismo: el aire.",
+      "clave": "aire"
+    },
+    {
+      "texto": "A gran velocidad, el aire de delante no se aparta: se aplasta.",
+      "clave": "aplasta"
+    },
+    {
+      "texto": "Y aire aplastado es aire caliente.",
+      "clave": "caliente"
+    },
+    {
+      "texto": "Como la bomba de la bici, que quema cuando inflas una rueda.",
+      "clave": "bomba"
+    },
+    {
+      "texto": "No es rozamiento: es compresión.",
+      "clave": "compresión"
+    },
+    {
+      "texto": "Por eso un meteorito brilla al entrar.",
+      "clave": "meteorito"
+    },
+    {
+      "texto": "En mil novecientos noventa, la revista Spy hizo la cuenta en broma.",
+      "clave": "broma"
+    },
+    {
+      "texto": "El trineo iría a mil kilómetros por segundo.",
+      "clave": "trineo"
+    },
+    {
+      "texto": "Cada reno se evaporaría en cuatro milésimas de segundo.",
+      "clave": "reno"
+    },
+    {
+      "texto": "Y aun así, el ejército lo sigue por radar desde mil novecientos cincuenta y cinco.",
+      "clave": "radar"
+    },
+    {
+      "texto": "Un anuncio publicó mal un número y los niños llamaron a la defensa aérea.",
+      "clave": "número"
+    },
+    {
+      "texto": "En dos mil veinticuatro hubo trescientas ochenta mil llamadas.",
+      "clave": "llamadas"
+    },
+    {
+      "texto": "Esta Nochebuena, abre noradsanta punto org y sigue su ruta en familia.",
+      "clave": "ruta",
+      "solucion": true
+    },
+    {
+      "texto": "No es que vaya lento: es que, si corriera de verdad…",
+      "clave": "verdad"
+    }
+  ]
+}
