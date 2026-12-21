@@ -1,0 +1,186 @@
+{
+ "titulo": "Doña Manolita",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "En Doña Manolita toca más porque es una administración con suerte: merece la pena hacer horas de cola para comprar allí el décimo de Navidad.",
+ "hueco": "Doña Manolita lleva más de 70 Gordos (77 según Cronista, «más de 70» Infobae, «cerca de 80» Gestión) y aun así cada décimo suyo tiene el mismo 1 entre 100.000 que el del bar del barrio; Madrid suma 85 Gordos porque es donde más se vende (El Español 2026, Vozpópuli).",
+ "primera_imagen": "f0: una mano de cerca (piel cálida con poros, nudillos rojos de frío) aprieta un décimo de Navidad de papel crema con relieve en el tercio inferior; detrás, desenfocada en la oscuridad, una fila de manos con décimos iguales y luces rojas y doradas arriba; el centro queda libre para el subtítulo | 0-1 s: el pulgar dobla el borde del décimo y la mano avanza con la cola; un reloj «6 h» corre junto a la muñeca | 1-3 s: travelling lateral lento a lo largo de la fila de décimos iguales: abre el plano continuo hasta el bombo",
+ "solucion": "Comprar el décimo en la administración o el bar de tu barrio (misma probabilidad, 1 entre 100.000, sin horas de cola) y jugar solo lo que puedas perder: de media vuelven 14 de cada 20 €.",
+ "solucion_fuente": "Vozpópuli («no ofrece ninguna ventaja matemática»), https://www.vozpopuli.com/loterias/loteria-navidad/dona-manolita-no-es-la-unica-estas-son-las-administraciones-alternativas-donde-comprar-el-decimo-con-mas-probabilidad-de-que-te-toque-el-gordo-de-la-loteria-de-navidad-.html ; Xataka (el historial «no garantiza nada»), https://www.xataka.com/magnet/secreto-loteria-siempre-toque-dona-manolita-vender-decimos-que-nadie-claro ; SELAE Dossier Navidad 2026 (70 % a premios) ; UCM, https://www.ucm.es/otri/noticias-matematico-loteria-ucm ; Consumer, https://www.consumer.es/economia-domestica/sociedad-consumo/probabilidades-de-que-toque-la-loteria.html",
+ "investigacion": {
+  "fuentes": 21,
+  "primarias": 3,
+  "datazos": [
+   "★ Cada número de la Navidad 2026 se imprime 2.050 veces (205 series × 10 décimos) y se reparte por toda España: el Gordo nunca está en una sola administración (SELAE vía Ondavasca y Zaragozala)",
+   "★ Solo un 13,8 % de los décimos recupera al menos lo jugado (Roams vía Diari Més 2026; ~14 % ABC vía Xataka)",
+   "★ 2026 tiene más series que nunca y la probabilidad de cada número sigue en 1 entre 100.000 (Vozpópuli 2026; Merca2 2026)"
+  ]
+ },
+ "historia": {
+  "protagonista": "El décimo de Navidad que el espectador guarda en la cartera y la cola de horas que hizo (o vio) para comprarlo en Doña Manolita.",
+  "apuesta": "Horas de cola y dinero por una ventaja que no existe: el mismo 1 entre 100.000 estaba en el bar de su barrio.",
+  "abt": "Miles de personas hacen horas de cola en Doña Manolita y allí toca el Gordo una y otra vez, pero cada número se imprime 2.050 veces y cada décimo tiene el mismo 1 entre 100.000 en cualquier sitio; por eso no es suerte, es volumen.",
+  "giro": "Doña Manolita lleva más de 70 Gordos y aun así cada décimo suyo vale lo mismo que el del bar; y ni 14 de cada 100 décimos recuperan lo jugado.",
+  "bucle": "El remate acaba en «otra cola en…» y la primera frase lo completa: «Doña Manolita: seis horas de cola, misma suerte». La imagen vuelve a la mano con el décimo en la cola.",
+  "revision": [
+   "Sí: la gente hace horas de cola porque allí toca más, pero cada décimo tiene 1 entre 100.000 en cualquier sitio; por eso no es suerte, es volumen.",
+   "Hacia el 6-8 s, tras la concesión: entra «dos mil cincuenta veces» y hacia el 10 «el Gordo nunca está en una sola ventanilla», segundo gancho.",
+   "Sí: el titular dice que no da suerte, pero no dice que cada número existe 2.050 veces ni que ni 14 de cada 100 décimos recuperan lo jugado.",
+   "Sí: los más de 70 Gordos frente al 1 entre 100.000 piden discusión, y el remate abierto devuelve a la cola del principio."
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Doña Manolita: seis horas, misma suerte.",
+    "media": 4.75
+   },
+   {
+    "texto": "Seis horas haciendo cola: misma suerte.",
+    "media": 3.67
+   },
+   {
+    "texto": "Doña Manolita: seis horas de cola, misma suerte.",
+    "media": 4.83
+   },
+   {
+    "texto": "Doña Manolita no da suerte: vende más.",
+    "media": 4.17
+   },
+   {
+    "texto": "Setenta Gordos y Doña Manolita no da suerte.",
+    "media": 4.17
+   },
+   {
+    "texto": "No compres en Doña Manolita: misma suerte.",
+    "media": 3.67
+   },
+   {
+    "texto": "Doña Manolita no tiene suerte: tiene volumen.",
+    "media": 3.5
+   },
+   {
+    "texto": "Cola en Doña Manolita: mismo décimo que el bar.",
+    "media": 3.83
+   },
+   {
+    "texto": "Seis horas en Doña Manolita: misma suerte.",
+    "media": 4.33
+   },
+   {
+    "texto": "Cien mil bolas: Doña Manolita no cambia nada.",
+    "media": 3.17
+   },
+   {
+    "texto": "Tu décimo de Doña Manolita vale igual.",
+    "media": 3.0
+   },
+   {
+    "texto": "Te han engañado con Doña Manolita. (descartado: sin tesis)",
+    "media": 0
+   },
+   {
+    "texto": "¿Sabías que Doña Manolita no da suerte? (descartado)",
+    "media": 0
+   },
+   {
+    "texto": "Haz cola en Doña Manolita y pierde seis horas. (descartado: >8 palabras)",
+    "media": 0
+   }
+  ],
+  "elegido": "Doña Manolita: seis horas, misma suerte.",
+  "motivo": "8 palabras, <3 s; nombre que todo el mundo conoce más una cifra; se entiende sin contexto la víspera del sorteo; tesis entera; identifica por la cola vivida o vista sin forzar el «tú»; encaja con la primera imagen. Recortado a 6 palabras («de cola» fuera) porque leído duraba 3,23 s; la cola se ve en la imagen.",
+  "composiciones": [
+   {
+    "texto": "f0: una mano de cerca (piel cálida con poros, nudillos rojos de frío) aprieta un décimo de Navidad de papel crema con relieve en el tercio inferior; detrás, desenfocada en la oscuridad, una fila de manos con décimos iguales y luces rojas y doradas arriba; el centro queda libre para el subtítulo | 0-1 s: el pulgar dobla el borde del décimo y la mano avanza con la cola; un reloj «6 h» corre junto a la muñeca | 1-3 s: travelling lateral lento a lo largo de la fila de décimos iguales: abre el plano continuo hasta el bombo",
+    "media": 4.83
+   },
+   {
+    "texto": "Dos manos frente a frente con décimos idénticos, una con luz dorada y otra fría; la cámara se acerca a los números iguales y baja a una bola.",
+    "media": 3.0
+   },
+   {
+    "texto": "Vista cenital de la cola de noche con luces navideñas; timelapse de noche a amanecer; grúa hasta una mano.",
+    "media": 3.5
+   }
+  ],
+  "composicion": "f0: una mano de cerca (piel cálida con poros, nudillos rojos de frío) aprieta un décimo de Navidad de papel crema con relieve en el tercio inferior; detrás, desenfocada en la oscuridad, una fila de manos con décimos iguales y luces rojas y doradas arriba; el centro queda libre para el subtítulo | 0-1 s: el pulgar dobla el borde del décimo y la mano avanza con la cola; un reloj «6 h» corre junto a la muñeca | 1-3 s: travelling lateral lento a lo largo de la fila de décimos iguales: abre el plano continuo hasta el bombo",
+  "motivo_composicion": "Dice palabra a palabra el gancho (horas de cola y un décimo igual a los demás) con un solo foco y la acción en el fotograma 0; deja el centro libre al subtítulo; piel y papel en relieve; el travelling abre el plano continuo."
+ },
+ "frases": [
+  {
+   "texto": "Doña Manolita: seis horas, misma suerte.",
+   "clave": "suerte",
+   "hook": true
+  },
+  {
+   "texto": "Sí, allí toca muchísimo, pero tu décimo no lo sabe.",
+   "clave": "décimo"
+  },
+  {
+   "texto": "Cada número existe dos mil cincuenta veces, repartido por España.",
+   "clave": "España"
+  },
+  {
+   "texto": "Así que el Gordo nunca está en una sola ventanilla.",
+   "clave": "ventanilla"
+  },
+  {
+   "texto": "En el bombo, tu número es una bola entre cien mil.",
+   "clave": "bola"
+  },
+  {
+   "texto": "Este año hay más series, y sigue igual.",
+   "clave": "igual"
+  },
+  {
+   "texto": "Es como la rifa del colegio.",
+   "clave": "rifa"
+  },
+  {
+   "texto": "Quien compra cincuenta papeletas gana más veces.",
+   "clave": "cincuenta"
+  },
+  {
+   "texto": "Pero cada papeleta vale lo mismo.",
+   "clave": "mismo"
+  },
+  {
+   "texto": "Doña Manolita no tiene suerte: vende muchísimos números.",
+   "clave": "vende"
+  },
+  {
+   "texto": "Cuando sale cualquiera, probablemente lo vendió ella.",
+   "clave": "ella"
+  },
+  {
+   "texto": "Por eso lleva más de setenta Gordos.",
+   "clave": "setenta"
+  },
+  {
+   "texto": "Y su décimo vale lo mismo que el del bar.",
+   "clave": "bar"
+  },
+  {
+   "texto": "Ni catorce de cada cien décimos recuperan lo jugado.",
+   "clave": "catorce"
+  },
+  {
+   "texto": "Cómpralo en el bar de tu barrio: misma suerte, sin cola.",
+   "clave": "barrio",
+   "solucion": true
+  },
+  {
+   "texto": "Y juega solo lo que puedas perder.",
+   "clave": "perder"
+  },
+  {
+   "texto": "No es suerte: es volumen. Y aun así, otra cola en…",
+   "clave": "volumen"
+  }
+ ]
+}
