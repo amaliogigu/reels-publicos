@@ -1,0 +1,177 @@
+{
+ "titulo": "Michael Myers camina",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que Michael Myers alcance a todos andando es un fallo de guion: el que corre más siempre escapa.",
+ "hueco": "La cacería falló cuatro de seis veces: se puede discutir si andar caza de verdad o si fue suerte (Hora et al. 2025; Bunn y Pickering).",
+ "primera_imagen": "La máscara blanca de Michael Myers llena el ancho sobre negro, en macro, cuencas negras hacia y=600, luz naranja lateral; avanza desde el fotograma 0 con balanceo de paso lento y un resplandor rojo de brasa le sube desde la barbilla en «te cuece vivo»; la cámara se acerca suave a la cuenca, cuyo negro resulta ser la mancha negra de la cara del órix, sin corte.",
+ "solucion": "Alternar correr y andar para ganar aguante: un minuto corriendo y minuto y medio andando, tres días por semana.",
+ "solucion_fuente": "NHS Couch to 5K, semana 1: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/ · Warwickshire County Council: https://www.warwickshire.gov.uk/news/article/6665/couch-to-5k · OMS: https://www.who.int/es/news-room/fact-sheets/detail/physical-activity",
+ "historia": {
+  "protagonista": "El antílope que huye: el rápido que se cree a salvo, como todos los que corren delante de Michael Myers.",
+  "apuesta": "Descubrir que ser más rápido no salva: decide quién aguanta el calor, y ese aguante se entrena.",
+  "abt": "El antílope corre mucho más que el hombre y debería escapar, pero al galope no puede jadear y se recalienta, por eso el que viene casi siempre andando lo alcanza antes de que se enfríe.",
+  "giro": "El órix cae a las dos horas a 44 grados y el hombre, a 39, había corrido menos de un tercio del tiempo; y aun así la caza falló cuatro de seis veces.",
+  "bucle": "«No es calma: es caza» (los pasos que suenan detrás) enlaza con «Michael Myers no es lento: te cuece vivo» y el mismo encuadre de la máscara.",
+  "revision": {
+   "1": "Sí.",
+   "2": "Segundos 10-14 (el jadeo): el costado al rojo como un motor y las botas que llegan.",
+   "3": "Sí: 44 grados frente a 39 y menos de un tercio corriendo.",
+   "4": "Sí: bucle, cuatro de seis y la pregunta del Kalahari."
+  }
+ },
+ "investigacion": {
+  "fuentes": 17,
+  "primarias": 3,
+  "datazos": [
+   "Primera medición del cuerpo durante la caza (Hora et al., J Hum Evol 2025): órix a 44 °C, cazador a 39 °C o menos",
+   "El cazador solo corrió el 31 % del tiempo en la cacería del órix sano, de 2 h; fallaron 4 de 6"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Michael Myers no es lento: te cuece vivo.",
+    "media": 4.7
+   },
+   {
+    "texto": "Michael Myers no te persigue: te recalienta.",
+    "media": 4.3
+   },
+   {
+    "texto": "Michael Myers no es lento: es incansable.",
+    "media": 4.2
+   },
+   {
+    "texto": "Michael Myers no es lento: es letal.",
+    "media": 3.8
+   },
+   {
+    "texto": "Corre de Michael Myers y caerás tú.",
+    "media": 3.8
+   },
+   {
+    "texto": "Huir corriendo te mata: Michael Myers lo sabe.",
+    "media": 3.8
+   },
+   {
+    "texto": "Te han mentido: Michael Myers no hace trampa.",
+    "media": 3.7
+   },
+   {
+    "texto": "Cuarenta y cuatro grados: así mata quien camina.",
+    "media": 3.5
+   },
+   {
+    "texto": "Matar andando no es cine: es real.",
+    "media": 3.5
+   },
+   {
+    "texto": "Correr no te salva: te fríe por dentro.",
+    "media": 3.5
+   },
+   {
+    "texto": "Reventó huyendo de un hombre que andaba.",
+    "media": 3.3
+   },
+   {
+    "texto": "Haz esto si te persigue Michael Myers.",
+    "media": 2.8
+   }
+  ],
+  "elegido": "Michael Myers no es lento: te cuece vivo.",
+  "motivo": "Más corto y físico que «te recalienta», rompe la creencia de que es lento y se paga con los 44 grados.",
+  "composiciones": [
+   {
+    "idea": "La cuenca de la máscara que se vuelve antílope",
+    "media": 4.8
+   },
+   {
+    "idea": "La nuca que suda con la máscara detrás",
+    "media": 4.0
+   },
+   {
+    "idea": "La bota en la arena que sube hasta la máscara",
+    "media": 3.8
+   }
+  ],
+  "composicion": "La máscara blanca de Michael Myers llena el ancho sobre negro, en macro, cuencas negras hacia y=600, luz naranja lateral; avanza desde el fotograma 0 con balanceo de paso lento y un resplandor rojo de brasa le sube desde la barbilla en «te cuece vivo»; la cámara se acerca suave a la cuenca, cuyo negro resulta ser la mancha negra de la cara del órix, sin corte.",
+  "motivo_composicion": "Se reconoce en el fotograma 0 y resuelve el plano continuo por el negro de la cuenca."
+ },
+ "frases": [
+  {
+   "texto": "Michael Myers no es lento: te cuece vivo.",
+   "clave": "cuece",
+   "hook": true
+  },
+  {
+   "texto": "Parece un fallo de guion, pero esa caza existe.",
+   "clave": "caza"
+  },
+  {
+   "texto": "Este antílope deja atrás a cualquier hombre.",
+   "clave": "antílope"
+  },
+  {
+   "texto": "Pero al galope no puede jadear: se recalienta.",
+   "clave": "recalienta"
+  },
+  {
+   "texto": "Como un coche que nunca apaga el motor.",
+   "clave": "motor"
+  },
+  {
+   "texto": "Huye dos kilómetros y medio y para a jadear.",
+   "clave": "para"
+  },
+  {
+   "texto": "Pero el hombre llega andando antes de que se enfríe.",
+   "clave": "andando"
+  },
+  {
+   "texto": "Y cada huida es más corta.",
+   "clave": "corta"
+  },
+  {
+   "texto": "En el Namib, uno sano cayó a las dos horas.",
+   "clave": "cayó"
+  },
+  {
+   "texto": "Ardía a cuarenta y cuatro grados.",
+   "clave": "cuatro"
+  },
+  {
+   "texto": "El hombre, sudando, seguía a treinta y nueve.",
+   "clave": "sudando"
+  },
+  {
+   "texto": "Y corrió menos de un tercio del tiempo.",
+   "clave": "tercio"
+  },
+  {
+   "texto": "Eso sí: fallaron cuatro de seis cacerías.",
+   "clave": "fallaron"
+  },
+  {
+   "texto": "En el Kalahari, un científico corrió con los cazadores.",
+   "clave": "científico"
+  },
+  {
+   "texto": "Su cuerpo falló y el de ellos no: ¿por qué?",
+   "clave": "falló"
+  },
+  {
+   "texto": "Aguantar se entrena: corre un minuto, anda minuto y medio, tres días por semana.",
+   "clave": "entrena",
+   "solucion": true
+  },
+  {
+   "texto": "Si detrás suenan pasos tranquilos, no es calma: es caza.",
+   "clave": "caza"
+  }
+ ]
+}
