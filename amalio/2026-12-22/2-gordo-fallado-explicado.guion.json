@@ -1,0 +1,158 @@
+{
+  "titulo": "Gordo fallado (explicado) 🎲",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que si le pides un número a ChatGPT para la Lotería te da uno al azar, o hasta uno con más papeletas que el que elegirías tú: que la máquina «sabe».",
+  "hueco": "ChatGPT le dio a Infobae el 73.284 como «ganador indiscutible» (y a la vez dijo que todos los números tienen la misma probabilidad), y a El Debate el 73.426: casi el mismo. Habrá quien diga que a él le dio otro distinto, o que le pide uno del 1 al 50 y no le sale el 27.",
+  "primera_imagen": "A: fotograma 0, muñeco de palo gris metálico con el móvil (y 1100-1420); del móvil sube un haz de líneas finas a un cartel metálico gris «73.284» (y 420-640); por arriba ya entra cayendo una bola amarillo fosforito enorme con halo y «11.076». 0-1 s: la bola aplasta el cartel en «fallado», los dígitos saltan como bolitas grises, el muñeco da un respingo; la bola rebota y queda arriba. 1-3 s: la cámara baja suave al muñeco; el móvil escupe tres cartelitos «73…» iguales como fotocopias en «copia»; a la izquierda un bombo de líneas blancas quieto en «no sortea».",
+  "solucion": "Para el próximo sorteo, coger el primer décimo que te den en la administración: todos los números tienen la misma probabilidad, una entre cien mil; pedírselo a una IA no la cambia.",
+  "solucion_fuente": "El Debate, 21/12/2026 (https://www.eldebate.com/loteria-de-navidad/20261221/numeros-inteligencia-artificial-predice-gordo-loteria-navidad-2026-cnsm_493839.html): «Todos los números tienen exactamente las mismas posibilidades de salir»; Última Hora, 19/12/2026 (https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/19/2756537/chatgpt-elige-cinco-numeros-para-loteria-navidad-2026-cuales-son-favoritos.html): ningún número «tiene más probabilidades»; Infobae, 15/12/2026: ChatGPT, Claude y Gemini lo admiten.",
+  "frases": [
+    {
+      "texto": "Gordo fallado.",
+      "clave": "fallado",
+      "hook": true
+    },
+    {
+      "texto": "La IA copia, no sortea.",
+      "dicho": "La i a copia, no sortea.",
+      "clave": "copia",
+      "hook": true
+    },
+    {
+      "texto": "Mala suerte, sí. Pero ese número no salió de un bombo: salió de lo que escribimos todos.",
+      "clave": "bombo"
+    },
+    {
+      "texto": "Pídele un número del uno al cincuenta: ChatGPT, Gemini y Claude suelen decir el mismo. Veintisiete.",
+      "clave": "veintisiete"
+    },
+    {
+      "texto": "No tira un dado: repite el número que más elegimos las personas.",
+      "clave": "repite"
+    },
+    {
+      "texto": "Es como gritar «di un número» en un bar lleno y quedarte con el que más se oye.",
+      "clave": "bar"
+    },
+    {
+      "texto": "Por eso, a dos periódicos distintos les dio casi el mismo para el Gordo: setenta y tres mil y pico.",
+      "clave": "setenta"
+    },
+    {
+      "texto": "Y hoy ha salido el once mil setenta y seis. Ni se le parece.",
+      "clave": "once"
+    },
+    {
+      "texto": "Aun así, cada diciembre salen titulares con el número de la IA. Es el anzuelo perfecto: suena a que alguien sabe algo.",
+      "clave": "anzuelo",
+      "dicho": "Aun así, cada diciembre salen titulares con el número de la i a. Es el anzuelo perfecto: suena a que alguien sabe algo."
+    },
+    {
+      "texto": "Para el próximo sorteo, coge el primer décimo que te den: todos tienen la misma suerte, una entre cien mil.",
+      "clave": "décimo",
+      "solucion": true
+    },
+    {
+      "texto": "No es una predicción: es tu corazonada, copiada por una máquina.",
+      "clave": "corazonada"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Gordo fallado: la IA copia, no sortea.",
+        "media": 4.5
+      },
+      {
+        "gancho": "Veintisiete: toda IA repite tu número.",
+        "media": 4
+      },
+      {
+        "gancho": "Falló ChatGPT, falló Gemini: copian, no sortean.",
+        "media": 4
+      },
+      {
+        "gancho": "Pediste número, perdiste: ChatGPT copia, no sortea.",
+        "media": 3.67
+      },
+      {
+        "gancho": "Cero aciertos: ChatGPT copia números, no sortea.",
+        "media": 3.67
+      },
+      {
+        "gancho": "Setenta y tres mil: ChatGPT repite, no sortea.",
+        "media": 3.67
+      },
+      {
+        "gancho": "ChatGPT no sortea: copia lo que tú elegirías.",
+        "media": 3.5
+      },
+      {
+        "gancho": "Mentira gorda: ChatGPT no elige al azar.",
+        "media": 3.33
+      },
+      {
+        "gancho": "Le pediste el Gordo a ChatGPT y ni se acercó.",
+        "media": 0,
+        "descartado": "10 palabras; «Le pediste el» flojo, con artículo"
+      },
+      {
+        "gancho": "Once mil setenta y seis. ChatGPT, ni cerca.",
+        "media": 0,
+        "descartado": "sin tesis"
+      },
+      {
+        "gancho": "Tiraste dinero: ChatGPT no sabe elegir al azar.",
+        "media": 0,
+        "descartado": "no defendible"
+      },
+      {
+        "gancho": "Haz esto: pídele un número a ChatGPT.",
+        "media": 0,
+        "descartado": "sin tesis ni Gordo"
+      },
+      {
+        "gancho": "Timo navideño: el número de la IA.",
+        "media": 0,
+        "descartado": "artículo en las 3 primeras, sin tesis"
+      },
+      {
+        "gancho": "Engañado por ChatGPT: tu Gordo nunca fue azar.",
+        "media": 0,
+        "descartado": "«por» flojo"
+      },
+      {
+        "gancho": "¿Sabías que ChatGPT siempre dice veintisiete?",
+        "media": 0,
+        "descartado": "arranque prohibido"
+      }
+    ],
+    "elegido": "Gordo fallado: la IA copia, no sortea.",
+    "motivo": "«Gordo fallado» golpea desde la primera sílaba y es la noticia de hoy; casi toda España ha fallado hoy, así que se identifica sin forzar el tú; lleva la tesis entera («copia, no sortea»).",
+    "composiciones": [
+      {
+        "texto": "A: la bola amarilla del 11.076 aplasta el cartel 73.284 que sale del móvil del muñeco; dígitos saltan; respingo; fotocopias 73… y bombo quieto.",
+        "media": 4.5
+      },
+      {
+        "texto": "B: bombo de líneas a la izquierda, muñeco copiando 27 27 27 de un cuaderno a la derecha.",
+        "media": 3.33
+      },
+      {
+        "texto": "C: bola 11.076 arriba, móvil 73.284 abajo, contador de distancia.",
+        "media": 3.33
+      },
+      {
+        "texto": "D: coro de 5 muñecos con bocadillo 27.",
+        "media": 3.5
+      }
+    ],
+    "composicion": "A: fotograma 0, muñeco de palo gris metálico con el móvil (y 1100-1420); del móvil sube un haz de líneas finas a un cartel metálico gris «73.284» (y 420-640); por arriba ya entra cayendo una bola amarillo fosforito enorme con halo y «11.076». 0-1 s: la bola aplasta el cartel en «fallado», los dígitos saltan como bolitas grises, el muñeco da un respingo; la bola rebota y queda arriba. 1-3 s: la cámara baja suave al muñeco; el móvil escupe tres cartelitos «73…» iguales como fotocopias en «copia»; a la izquierda un bombo de líneas blancas quieto en «no sortea».",
+    "motivo_composicion": "Literal (el Gordo real aplasta el número de la IA), acción desde el fotograma 0, un solo foco que baja: bola, cartel, muñeco; y el bucle sale solo (la bola vuelve a entrar al final)."
+  }
+}
