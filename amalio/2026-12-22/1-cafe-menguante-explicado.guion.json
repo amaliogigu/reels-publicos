@@ -1,0 +1,150 @@
+{
+  "titulo": "Café menguante (explicado) ☕",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que si la caja de cápsulas cuesta lo mismo y trae las mismas diez, pagas lo mismo por el mismo café: que si algo sabe distinto es culpa de la cafetera.",
+  "hueco": "Nespresso dice que la receta nueva, con un tostado en dos etapas, saca más sabor con menos café (Fortune, 18/12/2026). Unos dirán que no notan nada; otros, que ahora sabe a agua.",
+  "primera_imagen": "C2: cápsula enorme metálica (y 150-820) con una cuchara gigante que ya entra en el fotograma 0; 0-1 s se lleva un montón de café y el nivel cae bajo la línea amarilla fosforito del nivel de antes; 1-3 s a la derecha una etiqueta de precio gris con «=» amarillo que no se mueve, abajo (y>1100) «125 g → 108 g» con el 108 en amarillo y un muñeco de palo con su taza que mira el hueco.",
+  "solucion": "Comparar el precio por kilo (que la tienda está obligada a enseñar), no el precio por caja, y revisar de vez en cuando el peso de lo que compras siempre: así la caja encogida no se esconde.",
+  "solucion_fuente": "OCU, Reduflación (https://www.ocu.org/consumo-familia/supermercados/noticias/reduflacion) y Contra la reduflación (https://www.ocu.org/consumo-familia/supermercados/noticias/contra-reduflacion); Maldita, Qué es la reduflación (https://maldita.es/malditateexplica/20221024/reduflacion-mismo-producto-precio-menos-cantidad/).",
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Nespresso vacía tus cápsulas: mismo precio, menos café.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Nespresso vacía tus cápsulas y te cobra igual.",
+        "media": 4.5
+      },
+      {
+        "gancho": "Nespresso encoge tus cápsulas y te cobra igual.",
+        "media": 4.2
+      },
+      {
+        "gancho": "Pesa tu caja de cápsulas: te falta café.",
+        "media": 3.8
+      },
+      {
+        "gancho": "Diez cápsulas, mismo precio, diecisiete gramos menos.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Pagas café que tu cápsula ya no trae.",
+        "media": 3.5
+      },
+      {
+        "gancho": "Cápsulas más vacías, mismo precio: Nespresso lo confirma.",
+        "media": 3.7
+      },
+      {
+        "gancho": "Te están robando café en cada cápsula.",
+        "media": 0,
+        "descartado": "sin «mismo precio»: tesis incompleta"
+      },
+      {
+        "gancho": "No es tu cafetera: es tu cápsula, vaciada.",
+        "media": 0,
+        "descartado": "3 primeras palabras flojas; va al remate"
+      },
+      {
+        "gancho": "Tu café sabe a agua: Nespresso le quitó café.",
+        "media": 0,
+        "descartado": "9 palabras"
+      },
+      {
+        "gancho": "Catorce por ciento menos café, misma caja, mismo precio.",
+        "media": 0,
+        "descartado": "9 palabras, sin identificación"
+      },
+      {
+        "gancho": "Diecisiete gramos menos de café, al mismo precio.",
+        "media": 0,
+        "descartado": "sin cápsula ni marca"
+      }
+    ],
+    "elegido": "Nespresso vacía tus cápsulas y te cobra igual.",
+    "motivo": "«Vacía» es lo que enseña la primera imagen y «te cobra igual» es más personal que «mismo precio»; gana a «encoge» porque en pantalla la cápsula no encoge, baja el café.",
+    "composiciones": [
+      {
+        "texto": "C1: cápsula llena con línea amarilla; el polvo se hunde; rótulo 125 g → 108 g y muñeco con manos en la cabeza.",
+        "media": 4.3
+      },
+      {
+        "texto": "C2: cápsula enorme con una cuchara gigante que ya entra en el fotograma 0 y se lleva café; el nivel cae bajo la línea amarilla; ticket con «=» amarillo; rótulo 125 g → 108 g; muñeco que mira el hueco.",
+        "media": 4.8
+      },
+      {
+        "texto": "C3: balanza con cápsula de antes y de ahora; dos precios iguales.",
+        "media": 3.5
+      },
+      {
+        "texto": "C4: muñeco bebe y pone cara de asco.",
+        "media": 3.2
+      }
+    ],
+    "composicion": "C2: cápsula enorme metálica (y 150-820) con una cuchara gigante que ya entra en el fotograma 0; 0-1 s se lleva un montón de café y el nivel cae bajo la línea amarilla fosforito del nivel de antes; 1-3 s a la derecha una etiqueta de precio gris con «=» amarillo que no se mueve, abajo (y>1100) «125 g → 108 g» con el 108 en amarillo y un muñeco de palo con su taza que mira el hueco.",
+    "motivo_composicion": "Dice sin sonido las dos mitades del gancho (la cuchara vacía y el «=» cobra igual), se mueve desde el fotograma 0 y tiene un solo foco."
+  },
+  "frases": [
+    {
+      "texto": "Nespresso vacía tus cápsulas y te cobra igual.",
+      "clave": "vacía",
+      "hook": true
+    },
+    {
+      "texto": "Las mismas diez cápsulas, sí. Pero diecisiete gramos menos de café.",
+      "clave": "diecisiete"
+    },
+    {
+      "texto": "Una clienta notó que su café de cada mañana sabía distinto.",
+      "clave": "distinto"
+    },
+    {
+      "texto": "Limpió la cafetera. Nada.",
+      "clave": "cafetera"
+    },
+    {
+      "texto": "Miró la caja: antes, ciento veinticinco gramos. Ahora, ciento ocho.",
+      "clave": "ocho"
+    },
+    {
+      "texto": "Nespresso lo ha confirmado: mismo precio. Y en su web de España, el Odacio ha encogido igual.",
+      "clave": "España"
+    },
+    {
+      "texto": "Se llama reduflación: el paquete encoge y el precio no se mueve.",
+      "clave": "reduflación"
+    },
+    {
+      "texto": "Es el camarero que te pone la caña un dedo más baja y te cobra lo mismo.",
+      "clave": "caña"
+    },
+    {
+      "texto": "Y cuela porque miramos el precio, no el peso: una subida nos duele cuatro veces más que una caja que encoge.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Nespresso dice que es una receta mejor, con un tostado nuevo que saca más sabor.",
+      "clave": "sabor"
+    },
+    {
+      "texto": "Pero el café en grano ha bajado más de un treinta por ciento desde su récord.",
+      "clave": "treinta"
+    },
+    {
+      "texto": "Truco de la OCU: compara el precio por kilo, no por caja. Ahí la caja encogida no se esconde.",
+      "clave": "kilo",
+      "solucion": true,
+      "dicho": "Truco de la o cu: compara el precio por kilo, no por caja. Ahí la caja encogida no se esconde."
+    },
+    {
+      "texto": "No es tu cafetera: es tu cápsula, más vacía y al mismo precio.",
+      "clave": "cápsula"
+    }
+  ]
+}

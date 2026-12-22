@@ -1,0 +1,1623 @@
+{
+  "titulo": "El zigzag no ahorra ni un metro, y la costa no tiene medida",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "formato": "horizontal",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.4
+  },
+  "creencia": "Que si haces los escalones del zigzag lo bastante pequeños, la escalera acaba siendo la diagonal y mide lo mismo (por eso callejear girando en cada esquina hacia el destino «ataja», y por eso el dibujo de «π = 4» parece demostrar algo); y que la costa de un país tiene una longitud fija que se busca en Google.",
+  "hueco": "Que si los escalones son infinitamente pequeños la escalera ES la diagonal y tiene que medir 141: la forma converge pero la longitud no es continua y en el límite solo puede caer (Wikipedia, Staircase paradox; Univ. de Kentucky, Pointwise_Convergence_Length); hay quien dice que no es paradoja sino un error al pasar al límite, y en el mundo real no hay escalones infinitos (átomos, píxeles). Segundo hueco: A Coruña con más costa que Andalucía (956 frente a 910 km, El Debate citando al IGN) o al revés (MAPA 2017: Andalucía 2.138, A Coruña 1.120).",
+  "primera_imagen": "F0: ciudad de noche desde arriba con la cuadrícula girada 45° (como Manhattan, girada respecto al norte): las manzanas son rombos en relieve con tejados texturados y farolas cálidas que llenan toda la pantalla. La diagonal de la manzana queda horizontal en el tercio inferior (y≈800, de x≈240 a x≈1680) y la ruta amarilla es un zigzag de dientes de sierra alrededor de ella (y≈710-890, por debajo de los subtítulos). En el fotograma 0 una cabeza de luz amarilla ya está girando la primera esquina, con una estela brillante detrás y el resto del zigzag apenas insinuado delante; arriba, pastilla amarilla «200 m» contando desde 0 y pastilla verde «141 m» colocada pero aún apagada. 0-1 s: la luz recorre el zigzag girando en cada esquina (los «mil giros» que se oyen) y la pastilla amarilla sube metro a metro. 1-3 s: llega a la meta (punto rojo) y la pastilla se planta en «200 m» justo con «ni un metro ahorrado»; la cámara hace un travelling lateral suave siguiendo la luz y baja un 5 % muy despacio, y sigue sin corte hacia la frase 2 (la escalera se parte en más escalones y se pega a la diagonal).",
+  "solucion": "En una cuadrícula, cualquier ruta que solo te acerca al destino mide lo mismo: elige sin culpa la que tenga sombra, menos semáforos o mejor acera. El único atajo de verdad es cortar en diagonal (una plaza, un parque, una avenida diagonal): hasta un 29 % menos. Si tu camino diario tiene una plaza en medio, crúzala.",
+  "solucion_fuente": "Geometría del taxi (toda ruta que solo acerca mide lo mismo): Wikipedia, Taxicab geometry https://en.wikipedia.org/wiki/Taxicab_geometry y AMS Feature Column https://www.ams.org/featurecolumn/archive/taxi.html. La diagonal ahorra un 29 % (141 frente a 200): Wikipedia, Staircase paradox https://en.wikipedia.org/wiki/Staircase_paradox y Univ. de Kentucky https://www.ms.uky.edu/~droyster/APCalculus/Pointwise_Convergence_Length.pdf.",
+  "historia": {
+    "protagonista": "La ruta de cada día del espectador por su ciudad (su calle, su paseo), y la misma trampa escondida en la pantalla que mira y en la costa donde veranea.",
+    "apuesta": "Si no lo sabe, sigue zigzagueando convencido de que ataja y regala hasta un 29 % del camino que una plaza en diagonal le ahorraría; y se cree que una cifra de costa (o la línea de su pantalla) es la verdad.",
+    "abt": "Hacemos los escalones del zigzag cada vez más pequeños Y la ruta ya parece la diagonal, PERO sigue midiendo 200 y no 141, porque lo que cuenta no es la forma sino la dirección de cada trozo; POR ESO pi no vale 4, cada línea de la pantalla es una escalera, la costa de España mide de 4.964 a 10.300 km según la regla, y el único atajo real es cortar en diagonal.",
+    "giro": "La trampa al revés (capítulos 5-6, hacia el 60 %): en la costa, cuanto más corta la regla, más larga sale (Richardson: la misma frontera, 987 o 1.214 km; Gran Bretaña 2.800/3.400; Mandelbrot 1967), y la costa de España va de 4.964 a 10.300 km; Sevilla, sin playa, tiene 599,9 km; A Coruña tiene más costa que Andalucía… o al revés.",
+    "bucle": "El remate vuelve al plano del arranque (la ciudad de noche, la ruta amarilla en escalera, el contador): «No es la forma: es la dirección. Mil giros, y el contador, otra vez, en doscientos», que enlaza con «Mil giros callejeando: cero metros ahorrados».",
+    "capitulos": [
+      {
+        "titulo": "Mil giros, cero metros",
+        "pregunta": "¿Hacer escalones más pequeños acorta la ruta?",
+        "abt": "La ruta en escalera parece la diagonal Y los escalones se vuelven invisibles, PERO el contador no baja de 200, POR ESO hay una trampa que vamos a seguir hasta la costa.",
+        "star": "Promesa: la pantalla, el «π = 4» y la costa de España (4.964 / 7.905 / 8.000 / 10.300 km)."
+      },
+      {
+        "titulo": "Los 59 metros que no desaparecen",
+        "pregunta": "¿De dónde salen los 59 metros que la escalera nunca pierde?",
+        "abt": "Cada escalera que solo te acerca suma 100 en horizontal y 100 en vertical Y da igual cuántos escalones tenga, PERO desde lejos ya es la diagonal; POR ESO la forma llega y la longitud no (en el límite solo puede caer).",
+        "star": "200 m con 2, 10, 100 o un millón de escalones; la diagonal ahorra un 29 % (de cada 10 minutos, casi 3)."
+      },
+      {
+        "titulo": "La geometría del taxi",
+        "pregunta": "¿Cómo se mide en una ciudad donde solo se va por calles?",
+        "abt": "En una cuadrícula la distancia es horizontal más vertical (Minkowski, Menger 1952) Y hasta el círculo se vuelve rombo, PERO los pies abren caminos en diagonal sin hacer cuentas; POR ESO la única diagonal que ahorra es la que corta.",
+        "star": "★ Menger 1952 y el «círculo» rombo; Manhattan 1811 girada 29°; Cerdà, 4.800 chaflanes y la Diagonal; ★ caminos del deseo (15 pasadas, la nieve de Finlandia, Stuttgart)."
+      },
+      {
+        "titulo": "Pi vale cuatro",
+        "pregunta": "¿Por qué Arquímedes sí llegó a pi y el cuadrado doblado no?",
+        "abt": "El cuadrado doblado se pega al círculo Y el perímetro sigue en 4, PERO Arquímedes con 96 lados acertó; POR ESO lo que decide no es la forma sino la dirección de cada trozo.",
+        "star": "★ Las esquinas de Arquímedes están sobre el círculo y cada lado apunta como la curva; la escalera, solo → y ↑. 3,1408 < π < 3,1429."
+      },
+      {
+        "titulo": "La pantalla que miente",
+        "pregunta": "¿Cómo dibuja una pantalla una línea inclinada si solo tiene cuadraditos?",
+        "abt": "La pantalla solo tiene cuadraditos Y Bresenham decidió en 1962 cuál encender en cada paso, PERO cada línea inclinada sigue siendo una escalera; POR ESO la trampa está delante del espectador, y en algún sitio pasa justo al revés.",
+        "star": "★ Bresenham, IBM San José, 1962, plotter, sin multiplicar ni dividir; publicado en 1965."
+      },
+      {
+        "titulo": "La frontera que medía dos cosas",
+        "pregunta": "¿Cómo puede la misma frontera medir 987 km y 1.214 km?",
+        "abt": "Richardson buscaba guerras en las fronteras Y encontró que España y Portugal no coincidían, PERO no era un error: con reglas más cortas la costa crece; POR ESO Mandelbrot dijo en 1967 que una costa no tiene longitud definida. (GIRO)",
+        "star": "★ 987 / 1.214 km (sin decir cuál); Gran Bretaña 2.800 / 3.400; Mandelbrot 1967, fractal 1975."
+      },
+      {
+        "titulo": "¿Cuánto mide la costa de España?",
+        "pregunta": "¿Cuánto mide la costa de España?",
+        "abt": "Hay cuatro cifras oficiales o de prensa Y la mayor dobla a la menor, PERO ninguna miente: cada una usa su regla; POR ESO Sevilla tiene 599,9 km sin playa y A Coruña gana o pierde contra Andalucía según quién mida.",
+        "star": "★ 4.964 / 7.905 / ~8.000 / 10.300 km; ★ Sevilla 599,9 km; ★ A Coruña 956 frente a Andalucía 910 (y Portugal 943), y al revés con el MAPA: 2.138 frente a 1.120."
+      },
+      {
+        "titulo": "El farol de papel",
+        "pregunta": "¿Puede un trozo de papel tener área infinita?",
+        "abt": "El farol de Schwarz se hace con triangulitos sobre el cilindro Y debería acercarse a su área, PERO según cómo se afine se arruga hacia infinito; POR ESO la trampa no es un juego: importa en gráficos y en ingeniería.",
+        "star": "★ Schwarz 1880 (y Peano a la vez): el área puede ir a la del cilindro… o a infinito."
+      },
+      {
+        "titulo": "La discusión y el único atajo",
+        "pregunta": "Si los escalones son infinitamente pequeños, ¿no es ya la diagonal?",
+        "abt": "La forma sí llega a la diagonal Y la objeción tiene su parte de razón, PERO la longitud en el límite puede caer de golpe y en la calle no hay escalones infinitos; POR ESO toda ruta que acerca mide igual y el único atajo es cortar en diagonal.",
+        "star": "Solución: elige por sombra, semáforos o acera; corta por la plaza: hasta un 29 % menos."
+      }
+    ],
+    "revision": "1) Sí: el zigzag parece la diagonal, PERO mide 200 y no 141 porque cuenta la dirección de cada trozo, POR ESO pi no es 4, la pantalla dibuja escaleras, la costa de España no tiene una cifra y el único atajo es cortar en diagonal. 2) Riesgos: hacia el 0:20-0:35 (sale de la ciudad): la promesa cambia de mundo cada frase y nombra la costa de España; en el 1:00 (contexto): la pregunta de los 59 metros que faltan; en cada paso de capítulo hay un re-gancho («hay ciudades enteras que viven dentro de esta trampa», «un dibujo famoso que demuestra que pi vale cuatro», «la tienes delante ahora mismo», «en la playa a la que vas cada verano», «¿cuánto mide la costa de España?», «lo siguiente es peor», «aquí es donde mucha gente salta»). El tramo más flojo es el de Bresenham (datos de historia): se ha dejado en una pregunta física («¿al lado, o al lado y uno arriba?») y se cierra devolviendo la trampa a la pantalla del espectador. 3) Sí: quien conoce el Short espera la escalera; no espera que la misma trampa, al revés, haga que una frontera mida 987 o 1.214 km, que la costa de España vaya de 4.964 a 10.300 km y que Sevilla, sin playa, tenga 599,9 km. 4) Sí: se discute en dos frentes (¿paradoja o error al pasar al límite?; ¿A Coruña o Andalucía?) y el remate cae en el mismo plano y la misma frase del principio («Mil giros… doscientos»), que invita a volver a verlo."
+  },
+  "investigacion": {
+    "fuentes": 29,
+    "primarias": 6,
+    "datazos": [
+      "Arquímedes sí acierta y la escalera no: sus esquinas están sobre el círculo y cada lado apunta como la curva; la escalera solo va en horizontal o en vertical (Wikipedia Staircase paradox; Arquímedes, Medida del círculo)",
+      "Geometría del taxi: nombre de Karl Menger en 1952 (folleto de una exposición en Chicago); el «círculo» es un rombo (Wikipedia; AMS Feature Column)",
+      "Caminos del deseo: unas 15 pasadas; Finlandia mira las huellas en la primera nevada; Stuttgart los cerró y reaparecieron (99% Invisible; UNSW; Discover)",
+      "Bresenham, IBM San José, 1962: al lado o al lado y arriba, sin multiplicar ni dividir; publicado en 1965 (IBM Systems Journal; Computer History Museum)",
+      "Richardson: la frontera España-Portugal, 987 km en un país y 1.214 en el otro (Wikipedia Coastline paradox; Atlas Obscura; HKUST)",
+      "La costa de España según quién mida: 4.964 (CIA), 7.905 (prensa), ~8.000 (MITECO), 10.300 km (MAPA)",
+      "Sevilla, sin playa, 599,9 km de dominio público marítimo-terrestre (MAPA 2017)",
+      "A Coruña 956 km frente a Andalucía 910 (y Portugal continental 943) con una medida; con el MAPA, Andalucía 2.138 y A Coruña 1.120 (El Debate; El Español; MAPA 2017)",
+      "El farol de Schwarz (1880): el área puede tender a la del cilindro o a infinito; Peano a la vez (Wikipedia; MathWorld)"
+    ]
+  },
+  "frases": [
+    {
+      "texto": "Mil giros callejeando y ni un metro ahorrado.",
+      "clave": "metro",
+      "hook": true,
+      "capitulo": 0,
+      "imagen": "A (cenital girada 45°). F0: ciudad de noche desde arriba con la cuadrícula girada 45° (como Manhattan, girada respecto al norte): las manzanas son rombos en relieve con tejados texturados y farolas cálidas que llenan toda la pantalla. La diagonal de la manzana queda horizontal en el tercio inferior (y≈800, de x≈240 a x≈1680) y la ruta amarilla es un zigzag de dientes de sierra alrededor de ella (y≈710-890, por debajo de los subtítulos). En el fotograma 0 una cabeza de luz amarilla ya está girando la primera esquina, con una estela brillante detrás y el resto del zigzag apenas insinuado delante; arriba, pastilla amarilla «200 m» contando desde 0 y pastilla verde «141 m» colocada pero aún apagada. 0-1 s: la luz recorre el zigzag girando en cada esquina (los «mil giros» que se oyen) y la pastilla amarilla sube metro a metro. 1-3 s: llega a la meta (punto rojo) y la pastilla se planta en «200 m» justo con «ni un metro ahorrado»; la cámara hace un travelling lateral suave siguiendo la luz y baja un 5 % muy despacio, y sigue sin corte hacia la frase 2 (la escalera se parte en más escalones y se pega a la diagonal). Arranca el plano continuo hasta el segundo 20."
+    },
+    {
+      "texto": "Parece que vas en diagonal, sí, pero el contador no baja.",
+      "clave": "contador",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A. Mismo plano: la escalera se parte sola en más escalones y la ruta ya se ve casi diagonal; el contador «200 m» late una vez y no cambia."
+    },
+    {
+      "texto": "Doscientos metros rodeando; ciento cuarenta y uno por en medio.",
+      "clave": "ciento",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A. Mismo plano: bajo el zigzag se enciende una línea verde recta (la diagonal de la manzana, horizontal en pantalla) y la pastilla verde «141 m» de arriba se enciende al lado de la amarilla «200 m»."
+    },
+    {
+      "texto": "Y ahora, haz los escalones más pequeños.",
+      "clave": "pequeños",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A. Mismo plano, la cámara sigue bajando: la ruta amarilla se redibuja con 10 escalones; contador «10 escalones · 200 m»."
+    },
+    {
+      "texto": "Diez escalones: doscientos metros. Cien escalones: doscientos.",
+      "clave": "Cien",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A. Mismo plano: 10 escalones → 100 escalones; el contador de escalones sube y el de metros se queda en «200 m»."
+    },
+    {
+      "texto": "Un millón, invisibles: doscientos metros clavados.",
+      "clave": "millón",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A. Mismo plano: «1.000.000 escalones»; desde arriba la ruta amarilla es una raya recta pegada a la diagonal blanca; etiquetas «200 m» frente a «141 m», lado a lado."
+    },
+    {
+      "texto": "Esa trampa está en cada línea inclinada de tu pantalla.",
+      "clave": "pantalla",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "A→C sin corte (transformación): la cámara baja hasta tocar la raya amarilla y, de cerquísima, resulta hecha de cuadraditos de luz; los cuadraditos se vuelven subpíxeles rojo/verde/azul en relieve: una línea inclinada de píxeles encendidos, escalonada."
+    },
+    {
+      "texto": "Convierte pi en cuatro, y hace que nadie sepa cuánto mide la costa de España.",
+      "clave": "costa",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "Fundido a B: en la arena, un cuadrado de alambre alrededor de un círculo trazado con palo, etiqueta «π = 4»; fundido a F: mapa en relieve de la península con cuatro cifras de costa que aparecen una tras otra (4.964 · 7.905 · 8.000 · 10.300 km) y un «?»."
+    },
+    {
+      "texto": "Al final sabrás dónde está el único atajo de verdad de tu calle.",
+      "clave": "atajo",
+      "hook": false,
+      "capitulo": 0,
+      "imagen": "Fundido a A: la ciudad de noche; una plaza entre manzanas se ilumina y una ruta amarilla la cruza en diagonal, recta, con un contador que baja."
+    },
+    {
+      "texto": "Lo cree casi todo el mundo, y suena lógico.",
+      "clave": "lógico",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La ciudad de noche, la misma manzana con la escalera fina pegada a la diagonal; la cámara se aleja despacio."
+    },
+    {
+      "texto": "Si los escalones son lo bastante pequeños, la escalera acaba siendo la diagonal.",
+      "clave": "diagonal",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La escalera amarilla se funde visualmente con la diagonal blanca hasta que parecen una sola raya."
+    },
+    {
+      "texto": "Y si es la diagonal, tendría que medir ciento cuarenta y uno.",
+      "clave": "tendría",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Sobre la raya única aparece «141 m?» con interrogación parpadeando."
+    },
+    {
+      "texto": "Pero entonces, ¿de dónde salen los cincuenta y nueve metros que nunca desaparecen?",
+      "clave": "cincuenta",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La etiqueta real «200 m» empuja a la de «141 m»; entre las dos se enciende «+59 m» en rojo."
+    },
+    {
+      "texto": "Una manzana de cien metros por lado, casi como las del Eixample.",
+      "clave": "Eixample",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Cotas «100 m» en dos lados de la manzana; una nota pequeña «Eixample: ~113 m»."
+    },
+    {
+      "texto": "Rodeándola, de esquina a esquina: cien a la derecha y cien hacia arriba.",
+      "clave": "rodeándola",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La ruta amarilla recorre primero el lado de abajo (contador 0→100) y luego el de la derecha (100→200)."
+    },
+    {
+      "texto": "Doscientos metros.",
+      "clave": "Doscientos",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. El contador se planta en «200 m», grande, en el centro."
+    },
+    {
+      "texto": "Ahora gira en cada esquina, como hace todo el mundo para ir en diagonal.",
+      "clave": "gira",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Cuadrícula de 4×4 manzanas: la ruta amarilla zigzaguea girando en cada cruce hacia el destino."
+    },
+    {
+      "texto": "Cada tramo hacia la derecha se suma a los otros tramos hacia la derecha.",
+      "clave": "suma",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Los tramos horizontales de la ruta se iluminan en amarillo intenso y se deslizan hasta ponerse en fila abajo."
+    },
+    {
+      "texto": "Y juntos dan exactamente cien.",
+      "clave": "cien",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La fila de tramos horizontales forma una barra con la etiqueta «100 m»."
+    },
+    {
+      "texto": "Cada tramo hacia arriba, igual: otros cien.",
+      "clave": "arriba",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Los tramos verticales se deslizan y se apilan en una columna: «100 m»."
+    },
+    {
+      "texto": "Da igual cómo los repartas: dos escalones, diez, cien o un millón.",
+      "clave": "millón",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La ruta cambia de 2 a 10, 100 y 1.000.000 escalones; la barra y la columna siguen igual de largas."
+    },
+    {
+      "texto": "Los trozos se hacen diminutos, pero la suma no se entera: doscientos.",
+      "clave": "suma",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Zoom suave a la ruta: escalones diminutos; el contador «200 m» no se mueve."
+    },
+    {
+      "texto": "Y la diagonal, ciento cuarenta y uno: un veintinueve por ciento menos.",
+      "clave": "veintinueve",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La diagonal blanca se enciende recta sobre la manzana: «141 m · −29 %»."
+    },
+    {
+      "texto": "De cada diez minutos de paseo, la diagonal te ahorra casi tres.",
+      "clave": "tres",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Diez marcas de minuto a lo largo de la ruta en escalera; sobre la diagonal, solo siete: tres se apagan."
+    },
+    {
+      "texto": "Lo raro es otra cosa.",
+      "clave": "raro",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La cámara sube y se aleja; la escalera fina y la diagonal se ven como una sola raya."
+    },
+    {
+      "texto": "Desde lejos, la escalera y la diagonal ya son la misma raya.",
+      "clave": "misma",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. Desde muy arriba no se distinguen; las dos etiquetas «200 m» y «141 m» siguen enganchadas a la misma raya."
+    },
+    {
+      "texto": "La forma llega a la diagonal; la longitud, no.",
+      "clave": "longitud",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La raya se ilumina como «forma ✓»; la etiqueta «200 m» se queda «longitud ✗»."
+    },
+    {
+      "texto": "Y hay ciudades enteras que viven dentro de esta trampa, con su propia geometría.",
+      "clave": "geometría",
+      "hook": false,
+      "capitulo": 1,
+      "imagen": "A. La cámara se eleva: la cuadrícula se extiende hasta el horizonte, toda de noche, con taxis como puntos de luz por las calles."
+    },
+    {
+      "texto": "En un taxi no se mide en línea recta: se mide en calles.",
+      "clave": "calles",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Un punto de luz (el taxi) avanza por la cuadrícula; su ruta deja una estela amarilla en ángulos rectos y un contador de calles."
+    },
+    {
+      "texto": "Lo que avanzas en horizontal, más lo que avanzas en vertical.",
+      "clave": "más",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Etiquetas «3 manzanas →» + «2 manzanas ↑» = «5»."
+    },
+    {
+      "texto": "Minkowski ya la estudiaba hacia 1910, pero el nombre se lo puso Karl Menger en 1952.",
+      "clave": "Menger",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Sobre la calzada, pintado, «1910» y luego, junto al cruce, un folleto de papel en relieve que cae: «Menger · 1952 · Chicago»."
+    },
+    {
+      "texto": "Fue en un folleto para una exposición de geometría en Chicago.",
+      "clave": "folleto",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. El folleto en relieve sobre el asfalto, iluminado por una farola."
+    },
+    {
+      "texto": "El folleto se titulaba «Te gustará la geometría».",
+      "clave": "gustará",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. El folleto se abre; en su portada se lee «You Will Like Geometry»."
+    },
+    {
+      "texto": "Y en esa geometría pasa algo salvaje con los círculos.",
+      "clave": "círculos",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Desde arriba, un punto de salida en un cruce; la cámara se aleja para ver las manzanas de alrededor."
+    },
+    {
+      "texto": "Los cruces a cinco manzanas de tu portal no forman un círculo: forman un rombo.",
+      "clave": "rombo",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Un círculo de luz alrededor de un portal; se encienden los cruces a 5 manzanas contando calles y el círculo se deforma hasta un rombo que brilla sobre la ciudad de noche."
+    },
+    {
+      "texto": "Así se mueve uno en Manhattan.",
+      "clave": "Manhattan",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. La cuadrícula se transforma en Manhattan: manzanas alargadas, avenidas largas."
+    },
+    {
+      "texto": "Su cuadrícula se trazó en 1811, y está girada unos veintinueve grados respecto al norte.",
+      "clave": "veintinueve",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. La cuadrícula gira 29° bajo una flecha de norte fija; aparece el arco «29°» y «1811»."
+    },
+    {
+      "texto": "En Barcelona, Cerdà cortó las cuatro esquinas de cada manzana a cuarenta y cinco grados.",
+      "clave": "esquinas",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. La ciudad se transforma en el Eixample: manzanas cuadradas cuyas cuatro esquinas se recortan en chaflán, «45°»."
+    },
+    {
+      "texto": "Son los chaflanes: hasta cuatro mil ochocientos, pensados para ver y para girar.",
+      "clave": "chaflanes",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Los chaflanes se iluminan uno tras otro hacia el horizonte; contador hasta «4.800»."
+    },
+    {
+      "texto": "Y cruzando todo el Eixample, una avenida que rompe la cuadrícula: la Diagonal.",
+      "clave": "Diagonal",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. Una avenida ancha atraviesa las manzanas en diagonal, iluminada; etiqueta «Diagonal»."
+    },
+    {
+      "texto": "Pero el atajo más honesto no lo dibujó ningún urbanista.",
+      "clave": "urbanista",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "A. La cámara baja hacia un parque oscuro entre manzanas."
+    },
+    {
+      "texto": "Lo dibujan los pies.",
+      "clave": "pies",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. Fundido al césped de cerca: hierba en relieve con gotas; unos pies (solo zapatillas) pisan en diagonal."
+    },
+    {
+      "texto": "En cualquier parque, alguien corta por el césped en diagonal.",
+      "clave": "césped",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. Huellas que cruzan el césped en diagonal entre dos caminos de baldosa en ángulo recto."
+    },
+    {
+      "texto": "Con unas quince pasadas, ya puede aparecer un camino de tierra.",
+      "clave": "quince",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. Contador de pasadas 1→15; la hierba se aplasta y se abre una franja de tierra."
+    },
+    {
+      "texto": "Se llaman caminos del deseo.",
+      "clave": "deseo",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. El camino de tierra en diagonal, nítido, con luz cálida rasante."
+    },
+    {
+      "texto": "En Finlandia miran las huellas de la primera nevada para trazar los caminos.",
+      "clave": "nevada",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. El césped se cubre de nieve; aparecen huellas que dibujan las líneas de paso en diagonal."
+    },
+    {
+      "texto": "Y en Stuttgart los cerraron, y volvieron a aparecer casi en el mismo sitio.",
+      "clave": "Stuttgart",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. Una valla corta el camino; la hierba crece; el camino vuelve a abrirse en el mismo sitio, al lado de la valla."
+    },
+    {
+      "texto": "Los pies lo saben sin hacer cuentas: la escalera no acorta, la diagonal sí.",
+      "clave": "saben",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. Vista desde arriba: caminos de baldosa en escalera frente al camino del deseo recto."
+    },
+    {
+      "texto": "Entonces, ¿por qué cuesta tanto creer que la escalera no es la diagonal?",
+      "clave": "creer",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "D. La cámara se acerca a la tierra del camino; los granos se vuelven arena (transición a B)."
+    },
+    {
+      "texto": "Porque hay un dibujo famoso que lo usa para demostrar que pi vale cuatro.",
+      "clave": "cuatro",
+      "hook": false,
+      "capitulo": 2,
+      "imagen": "B. Arena de cerca con surcos de palo; se lee «π = 4» trazado en la arena."
+    },
+    {
+      "texto": "Un círculo de un metro de diámetro, trazado en la arena.",
+      "clave": "arena",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Un palo traza un círculo en la arena; cota «1 m»."
+    },
+    {
+      "texto": "A su alrededor, un cuadrado de un metro por lado: perímetro, cuatro.",
+      "clave": "cuatro",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Un alambre de metal forma un cuadrado que encierra el círculo; etiqueta «perímetro = 4»."
+    },
+    {
+      "texto": "Ahora dobla las esquinas hacia dentro: el perímetro sigue en cuatro.",
+      "clave": "dobla",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Las cuatro esquinas del alambre se doblan hacia dentro hasta tocar la curva; el contador sigue «4»."
+    },
+    {
+      "texto": "Dóblalas otra vez, y otra, y otra.",
+      "clave": "otra",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. El alambre se dobla en esquinas cada vez más pequeñas; «4 · 4 · 4»."
+    },
+    {
+      "texto": "El cuadrado se pega al círculo hasta que no se distinguen.",
+      "clave": "pega",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. El alambre en dientes de sierra diminutos se pega al surco del círculo."
+    },
+    {
+      "texto": "Así que el círculo mide cuatro, y pi vale cuatro.",
+      "clave": "pi",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Se ilumina «π = 4» sobre la arena."
+    },
+    {
+      "texto": "Es mentira, claro: pi vale tres coma catorce.",
+      "clave": "mentira",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. «π = 4» se tacha; aparece «π = 3,14…»."
+    },
+    {
+      "texto": "Lo inquietante: el truco parece calcado al de Arquímedes.",
+      "clave": "Arquímedes",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. La cámara se aleja: en la misma arena, otro círculo con un polígono dentro, trazado con palo."
+    },
+    {
+      "texto": "Arquímedes también encerró el círculo entre polígonos de lados rectos.",
+      "clave": "polígonos",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Polígonos de lados rectos dentro y fuera del círculo, en surcos de arena."
+    },
+    {
+      "texto": "Empezó con un hexágono, seis lados.",
+      "clave": "hexágono",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Un hexágono inscrito, con sus vértices sobre el círculo; «6»."
+    },
+    {
+      "texto": "Y fue doblando: doce, veinticuatro, cuarenta y ocho, noventa y seis.",
+      "clave": "noventa",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. El polígono dobla sus lados: 12, 24, 48, 96; contador de lados."
+    },
+    {
+      "texto": "Con noventa y seis lados, atrapó a pi en tres coma catorce.",
+      "clave": "atrapó",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. El polígono de 96 casi no se distingue del círculo; «3,1408 < π < 3,1429»."
+    },
+    {
+      "texto": "Él acertó, y el cuadrado no.",
+      "clave": "acertó",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. A un lado el polígono de 96 con «✓»; al otro el alambre en dientes con «π = 4 ✗»."
+    },
+    {
+      "texto": "Mira hacia dónde apunta cada trozo.",
+      "clave": "apunta",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Flechitas sobre cada trozo: en el polígono, siguiendo la curva; en el alambre, solo → y ↑."
+    },
+    {
+      "texto": "En los polígonos de Arquímedes, las esquinas están sobre el círculo.",
+      "clave": "sobre",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Los vértices del polígono brillan justo encima del surco del círculo."
+    },
+    {
+      "texto": "Y cada lado va casi en la misma dirección que la curva.",
+      "clave": "dirección",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Cada lado del polígono con su flecha casi paralela a la tangente del círculo."
+    },
+    {
+      "texto": "En el cuadrado doblado, cada trozo solo va en horizontal o en vertical.",
+      "clave": "horizontal",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Zoom al alambre: tramos solo horizontales y verticales; flechas → y ↑."
+    },
+    {
+      "texto": "Nunca en la dirección del círculo, por pequeño que sea.",
+      "clave": "Nunca",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Más zoom: los dientes, aunque diminutos, siguen en ángulo recto contra la curva."
+    },
+    {
+      "texto": "Es nuestra escalera de la ciudad, enrollada.",
+      "clave": "enrollada",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. El alambre en dientes de sierra se ve igual que la ruta amarilla en escalera, enrollada sobre el círculo."
+    },
+    {
+      "texto": "No es la forma lo que decide cuánto mide: es la dirección de cada trozo.",
+      "clave": "dirección",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "B. Las flechas → y ↑ del alambre se iluminan en rojo; las del polígono, en verde."
+    },
+    {
+      "texto": "Y esa escalera de trozos que apuntan mal la tienes delante ahora mismo.",
+      "clave": "delante",
+      "hook": false,
+      "capitulo": 3,
+      "imagen": "C. Fundido a la pantalla de cerca: subpíxeles rojo/verde/azul en relieve, una línea inclinada de píxeles encendidos."
+    },
+    {
+      "texto": "Una pantalla no sabe dibujar una línea inclinada.",
+      "clave": "inclinada",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. La línea inclinada de píxeles vista de cerca: escalones evidentes."
+    },
+    {
+      "texto": "Solo tiene cuadraditos de luz en filas y columnas, como las manzanas de una ciudad.",
+      "clave": "cuadraditos",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. La rejilla de píxeles en relieve, que recuerda a la cuadrícula de manzanas desde arriba."
+    },
+    {
+      "texto": "Acércate a cualquier raya inclinada: es una escalera de píxeles.",
+      "clave": "escalera",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Dolly hacia la línea: cada escalón de píxeles encendidos se distingue."
+    },
+    {
+      "texto": "Alguien tuvo que decidir qué cuadradito encender en cada paso.",
+      "clave": "decidir",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Un píxel se enciende, el siguiente duda entre dos posiciones (dos contornos parpadean)."
+    },
+    {
+      "texto": "Fue Jack Bresenham, en IBM, en San José, en 1962.",
+      "clave": "Bresenham",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Fundido a una mesa: un plotter con plumilla sobre papel; etiqueta «IBM · San José · 1962»."
+    },
+    {
+      "texto": "Para un plotter: una plumilla que dibujaba sobre papel.",
+      "clave": "plumilla",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. La plumilla avanza a saltos dibujando una línea inclinada en el papel."
+    },
+    {
+      "texto": "Su método solo se hace una pregunta en cada paso.",
+      "clave": "pregunta",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. La plumilla se para; sobre el papel, dos puntos candidatos: «→» y «↗»."
+    },
+    {
+      "texto": "¿El siguiente punto va al lado, o al lado y uno arriba?",
+      "clave": "arriba",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Se elige uno; la plumilla deja un trazo corto; se repite."
+    },
+    {
+      "texto": "Sin multiplicar ni dividir nada.",
+      "clave": "multiplicar",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Un «×» y un «÷» tachados junto al papel; la plumilla sigue rápida."
+    },
+    {
+      "texto": "Lo publicó en 1965.",
+      "clave": "1965",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Del papel se vuelve a los subpíxeles: la misma línea escalonada en la pantalla; «1965»."
+    },
+    {
+      "texto": "Y aquí está la trampa otra vez.",
+      "clave": "trampa",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Sobre los bordes de los píxeles encendidos se dibuja en amarillo el contorno en escalera."
+    },
+    {
+      "texto": "Si recorres los bordes de esos cuadraditos, mides la escalera, no la diagonal.",
+      "clave": "bordes",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. El contorno amarillo con contador «200» y, encima, la diagonal ideal «141»."
+    },
+    {
+      "texto": "La pantalla no dibuja rayas: dibuja escaleras tan finas que el ojo las perdona.",
+      "clave": "perdona",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. La cámara se aleja hasta que la línea de píxeles parece una raya limpia."
+    },
+    {
+      "texto": "Hasta aquí, la escalera siempre mide más de lo que parece.",
+      "clave": "siempre",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Contador «200 m» fijo sobre la línea de píxeles, que ya parece recta."
+    },
+    {
+      "texto": "Pero hay un sitio donde pasa justo al revés.",
+      "clave": "revés",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "C. Los píxeles azules de la pantalla se funden en agua (transición a E)."
+    },
+    {
+      "texto": "Donde cuanto más fino mides, más larga sale la cosa.",
+      "clave": "larga",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "E. Agua y roca desde arriba: un acantilado; una regla larga apoyada en la costa."
+    },
+    {
+      "texto": "Y está en la playa a la que vas cada verano.",
+      "clave": "playa",
+      "hook": false,
+      "capitulo": 4,
+      "imagen": "E. La cámara sigue la orilla: una cala con arena clara, olas en relieve, luz cálida de atardecer."
+    },
+    {
+      "texto": "Antes de 1951, Richardson quería saber si las fronteras largas traían más guerras.",
+      "clave": "guerras",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. Fundido al mapa en relieve de la península de noche; «Richardson · antes de 1951»."
+    },
+    {
+      "texto": "Y se topó con la raya entre España y Portugal.",
+      "clave": "raya",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. La frontera entre España y Portugal se enciende en amarillo de norte a sur."
+    },
+    {
+      "texto": "Un país decía que medía novecientos ochenta y siete kilómetros.",
+      "clave": "novecientos",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. A un lado de la raya aparece «987 km»."
+    },
+    {
+      "texto": "El otro, mil doscientos catorce.",
+      "clave": "catorce",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. Al otro lado aparece «1.214 km»."
+    },
+    {
+      "texto": "La misma raya, doscientos veintisiete kilómetros de diferencia.",
+      "clave": "diferencia",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. Entre las dos cifras, en rojo: «+227 km»."
+    },
+    {
+      "texto": "El truco estaba en la regla.",
+      "clave": "regla",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Fundido a la costa de roca y agua desde arriba; un compás de punta de metal se apoya en el borde."
+    },
+    {
+      "texto": "Mide una costa con un compás que da pasos de cien kilómetros.",
+      "clave": "compás",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. El compás camina dando pasos largos sobre el acantilado, saltándose las calas; contador de pasos."
+    },
+    {
+      "texto": "Gran Bretaña sale con unos dos mil ochocientos.",
+      "clave": "Bretaña",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Contador «≈ 2.800 km», etiqueta «reglas de 100 km»."
+    },
+    {
+      "texto": "Con pasos de cincuenta, unos tres mil cuatrocientos.",
+      "clave": "cincuenta",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. El compás se cierra a la mitad y da el doble de pasos; contador «≈ 3.400 km»."
+    },
+    {
+      "texto": "Cada paso corto se mete en calas que el largo se saltaba.",
+      "clave": "calas",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Detalle: la punta del compás entra en una cala que el paso largo cruzaba por encima."
+    },
+    {
+      "texto": "Es nuestra escalera, pero al revés: aquí, cuanto más fino, más mide.",
+      "clave": "revés",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Reglas cada vez más cortas, contador que sube y sube."
+    },
+    {
+      "texto": "En 1967, Mandelbrot lo publicó en Science: «¿Cuánto mide la costa de Gran Bretaña?»",
+      "clave": "Mandelbrot",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Sobre el agua, una página de revista en relieve: «Science · 1967 · How Long Is the Coast of Britain?»."
+    },
+    {
+      "texto": "Su respuesta: una costa no tiene una longitud definida.",
+      "clave": "definida",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. La costa se ramifica en entrantes dentro de entrantes; el contador de km tiembla sin pararse."
+    },
+    {
+      "texto": "Ocho años después le puso nombre a esas formas: fractales.",
+      "clave": "fractales",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "E. Zoom continuo a la orilla: cada cala tiene calas más pequeñas; «1975 · fractal»."
+    },
+    {
+      "texto": "Y si eso le pasa a Gran Bretaña, ¿cuánto mide la costa de España?",
+      "clave": "España",
+      "hook": false,
+      "capitulo": 5,
+      "imagen": "F. Fundido al mapa en relieve de la península; la costa española se ilumina entera."
+    },
+    {
+      "texto": "Búscalo y saldrán cuatro respuestas.",
+      "clave": "cuatro",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. El mapa de la península; cuatro etiquetas vacías esperan junto a la costa."
+    },
+    {
+      "texto": "La CIA dice cuatro mil novecientos sesenta y cuatro kilómetros.",
+      "clave": "CIA",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «CIA · 4.964 km»."
+    },
+    {
+      "texto": "Algunos periódicos, siete mil novecientos cinco.",
+      "clave": "periódicos",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «Prensa · 7.905 km»."
+    },
+    {
+      "texto": "El Ministerio para la Transición Ecológica, unos ocho mil.",
+      "clave": "ocho",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «MITECO · ≈ 8.000 km»."
+    },
+    {
+      "texto": "Y el Ministerio de Agricultura, diez mil trescientos.",
+      "clave": "diez",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «MAPA · 10.300 km»."
+    },
+    {
+      "texto": "Más del doble que la primera cifra, para la misma costa.",
+      "clave": "doble",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Las barras 4.964 y 10.300 lado a lado: una el doble que la otra."
+    },
+    {
+      "texto": "Ninguna miente: cada una mide con una regla distinta.",
+      "clave": "regla",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. La costa del mapa se redibuja cada vez más fina, entrando en rías y ríos."
+    },
+    {
+      "texto": "La del Ministerio de Agricultura entra hasta por los ríos.",
+      "clave": "ríos",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. La línea de la costa oficial remonta el Guadalquivir hacia el interior."
+    },
+    {
+      "texto": "Por eso, en su tabla, Sevilla tiene casi seiscientos kilómetros de dominio marítimo.",
+      "clave": "Sevilla",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Zoom a Sevilla y al Guadalquivir; «Sevilla · 599,9 km»."
+    },
+    {
+      "texto": "Sevilla, joder, sin una sola playa.",
+      "clave": "playa",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. La provincia de Sevilla sin mar abierto; el río brillando hasta la ciudad."
+    },
+    {
+      "texto": "El Guadalquivir y sus marismas cuentan como mar hasta la misma ciudad.",
+      "clave": "marismas",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Las marismas del Guadalquivir en relieve se iluminan en azul hasta Sevilla."
+    },
+    {
+      "texto": "Y la pelea gorda es otra.",
+      "clave": "pelea",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. La cámara viaja por el mapa hacia el noroeste, hacia Galicia."
+    },
+    {
+      "texto": "Según una medida atribuida al Instituto Geográfico, A Coruña tiene más costa que toda Andalucía.",
+      "clave": "Coruña",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. A Coruña con sus rías se ilumina; Andalucía entera, al sur, también."
+    },
+    {
+      "texto": "Novecientos cincuenta y seis kilómetros contra novecientos diez.",
+      "clave": "contra",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «A Coruña 956 km» frente a «Andalucía 910 km»."
+    },
+    {
+      "texto": "Más incluso que todo Portugal continental.",
+      "clave": "Portugal",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «Portugal continental 943 km» aparece al lado."
+    },
+    {
+      "texto": "Las rías entran y salen, y cada entrada suma.",
+      "clave": "rías",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Zoom a las rías gallegas: la línea de costa entra y sale."
+    },
+    {
+      "texto": "Pero con la medida del Ministerio es al revés.",
+      "clave": "revés",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Las etiquetas se borran y se reescriben."
+    },
+    {
+      "texto": "Andalucía, dos mil ciento treinta y ocho. A Coruña, mil ciento veinte.",
+      "clave": "Andalucía",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. «Andalucía 2.138 km» · «A Coruña 1.120 km»."
+    },
+    {
+      "texto": "Las dos cifras son de verdad, cada una con su regla.",
+      "clave": "verdad",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. Las dos parejas de cifras, una encima de otra, con su regla dibujada al lado."
+    },
+    {
+      "texto": "Así que la pregunta no es cuánto mide tu costa: es con qué la mides.",
+      "clave": "mides",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "F. La costa entera de la península brilla; una regla y un compás sobre ella."
+    },
+    {
+      "texto": "Y si la longitud se escapa así, lo siguiente es peor.",
+      "clave": "peor",
+      "hook": false,
+      "capitulo": 6,
+      "imagen": "G. Fundido: en la oscuridad se enciende un farol cilíndrico de papel."
+    },
+    {
+      "texto": "Hasta el área puede irse a infinito.",
+      "clave": "infinito",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. El farol de papel con luz cálida dentro; etiqueta «área → ∞ ?»."
+    },
+    {
+      "texto": "En 1880, Schwarz lo enseñó con un farol de papel.",
+      "clave": "farol",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. El farol gira despacio; «Schwarz · 1880»."
+    },
+    {
+      "texto": "Un cilindro hecho solo de triangulitos, con todas las esquinas sobre el cilindro.",
+      "clave": "triangulitos",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. El papel está plegado en triangulitos; sus esquinas tocan un cilindro transparente."
+    },
+    {
+      "texto": "Como los polígonos de Arquímedes, pero en tres dimensiones.",
+      "clave": "Arquímedes",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. Junto al farol, el fantasma del polígono de la arena."
+    },
+    {
+      "texto": "Con triángulos más pequeños, el área debería acercarse a la del cilindro.",
+      "clave": "cilindro",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. Los pliegues se multiplican; contador de área que se acerca al del cilindro."
+    },
+    {
+      "texto": "A veces lo hace.",
+      "clave": "veces",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. Contador estable, «≈ área del cilindro ✓»."
+    },
+    {
+      "texto": "Pero según cómo los afines, el papel se arruga en pliegues cada vez más finos.",
+      "clave": "arruga",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. Más pliegues, más estrechos y más altos: el papel se arruga como un acordeón."
+    },
+    {
+      "texto": "Y el área no se acerca a nada: crece sin parar, hacia infinito.",
+      "clave": "infinito",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. El contador de área se dispara hacia «∞»; la luz se cuela por mil pliegues."
+    },
+    {
+      "texto": "Peano lo encontró a la vez.",
+      "clave": "Peano",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. «Peano» aparece junto a «Schwarz»."
+    },
+    {
+      "texto": "Y no es un juego de pizarra: importa en los gráficos por ordenador y en ingeniería.",
+      "clave": "gráficos",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. La malla de triangulitos del farol se vuelve una malla de pantalla (C) con píxeles."
+    },
+    {
+      "texto": "El mismo pecado que la escalera: trocitos pegados a la forma que apuntan mal.",
+      "clave": "pecado",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "G. Primer plano de un pliegue: el triangulito inclinado contra la superficie del cilindro."
+    },
+    {
+      "texto": "Y aquí es donde mucha gente salta.",
+      "clave": "salta",
+      "hook": false,
+      "capitulo": 7,
+      "imagen": "A. Fundido a la ciudad de noche: la escalera fina pegada a la diagonal, «200 m» y «141 m»."
+    },
+    {
+      "texto": "«Si los escalones son infinitamente pequeños, la escalera es la diagonal, y tiene que medir ciento cuarenta y uno.»",
+      "clave": "infinitamente",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La escalera amarilla se funde con la diagonal; «141 m» intenta tapar a «200 m»."
+    },
+    {
+      "texto": "Es la objeción seria, y tiene su parte de razón.",
+      "clave": "razón",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Las dos etiquetas, en equilibrio, una al lado de la otra."
+    },
+    {
+      "texto": "La forma sí llega a la diagonal: eso nadie lo discute.",
+      "clave": "forma",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La raya ✓ «forma»."
+    },
+    {
+      "texto": "La longitud, no: en el límite puede caer de golpe, nunca subir.",
+      "clave": "longitud",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. «200 · 200 · 200 …» y salto a «141»; una flecha hacia abajo, ninguna hacia arriba."
+    },
+    {
+      "texto": "Doscientos en cada paso, ciento cuarenta y uno al final: ese salto es la paradoja.",
+      "clave": "salto",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. El salto se marca en rojo en el contador."
+    },
+    {
+      "texto": "Y en el mundo real no existen escalones infinitamente pequeños.",
+      "clave": "real",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "C. Fundido a la pantalla de cerca: los píxeles tienen un tamaño mínimo y no se dividen más."
+    },
+    {
+      "texto": "Antes se acaban los átomos o los píxeles.",
+      "clave": "átomos",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "C. El último píxel, indivisible, con su relieve."
+    },
+    {
+      "texto": "Hay matemáticos que ni siquiera lo llaman paradoja: lo llaman un error al pasar al límite.",
+      "clave": "error",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Fundido a la ciudad: sobre la ruta, dos etiquetas enfrentadas, «paradoja» y «error»."
+    },
+    {
+      "texto": "Y ahora, lo que sirve mañana en tu calle.",
+      "clave": "calle",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La cámara baja a una cuadrícula de calles con aceras, árboles y semáforos."
+    },
+    {
+      "texto": "En una cuadrícula, cualquier ruta que solo te acerca mide exactamente lo mismo.",
+      "clave": "mismo",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Tres rutas amarillas distintas, todas en escalera hacia el destino, con el mismo contador.",
+      "solucion": true
+    },
+    {
+      "texto": "Así que elige sin culpa la que tenga sombra, menos semáforos o mejor acera.",
+      "clave": "sombra",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Una de las tres rutas pasa bajo árboles y por menos semáforos y se ilumina más.",
+      "solucion": true
+    },
+    {
+      "texto": "El único atajo de verdad es cortar en diagonal.",
+      "clave": "diagonal",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Entre las manzanas aparece una plaza; la ruta la cruza en diagonal.",
+      "solucion": true
+    },
+    {
+      "texto": "Una plaza, un parque, una avenida en diagonal: hasta un veintinueve por ciento menos.",
+      "clave": "plaza",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Plaza, parque y avenida diagonal se iluminan; contador «−29 %».",
+      "solucion": true
+    },
+    {
+      "texto": "Si tu camino de cada día tiene una plaza en medio, crúzala.",
+      "clave": "crúzala",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Unos pies (solo zapatillas) cruzan la plaza en diagonal.",
+      "solucion": true
+    },
+    {
+      "texto": "La ruta amarilla sigue ahí, de noche, con sus mil giros.",
+      "clave": "amarilla",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La cámara sube a la vista cenital del arranque: la misma manzana, la misma ruta amarilla en escalera."
+    },
+    {
+      "texto": "Desde arriba ya parece una raya perfecta.",
+      "clave": "perfecta",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La escalera, de un millón de escalones, parece la diagonal."
+    },
+    {
+      "texto": "Pero cada trozo sigue apuntando a un lado o hacia arriba, nunca hacia donde vas.",
+      "clave": "nunca",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. Zoom suave: flechas → y ↑ en los escalones; la llegada al fondo."
+    },
+    {
+      "texto": "No es la forma: es la dirección.",
+      "clave": "dirección",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. La diagonal blanca «141 m» se enciende al lado de la escalera."
+    },
+    {
+      "texto": "Mil giros, y el contador, otra vez, en doscientos.",
+      "clave": "doscientos",
+      "hook": false,
+      "capitulo": 8,
+      "imagen": "A. El mismo encuadre del primer fotograma: la ruta amarilla en escalera y el contador «200 m» encendido."
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Mil giros callejeando: ni un metro ahorrado.",
+        "puntos": {
+          "parar_dedo": 5,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 5,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje_imagen": 5
+        },
+        "media": 4.67,
+        "nota": "7 palabras (~2,3 s). «Ni un metro» es la frase del Short de 1,19 M; «Mil giros callejeando» es la experiencia del espectador y lo que se ve (la luz girando esquina tras esquina)."
+      },
+      {
+        "texto": "Mil giros callejeando: cero metros ahorrados.",
+        "puntos": {
+          "parar_dedo": 5,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 5,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje_imagen": 4
+        },
+        "media": 4.33,
+        "nota": "El que traía el guion. «Cero» choca con lo que se lee en pantalla (la pastilla «200 m»): sin sonido, cero frente a 200 confunde un instante."
+      },
+      {
+        "texto": "Ir en zigzag por la ciudad no te ahorra ni un metro, aunque des mil giros y parezca que vas en diagonal.",
+        "puntos": {
+          "parar_dedo": 0,
+          "claridad_sin_sonido": 0,
+          "choque_creencia": 0,
+          "concrecion": 0,
+          "promesa": 0,
+          "encaje_imagen": 0
+        },
+        "media": 0,
+        "nota": "DESCARTADO: el gancho del Short entero, 21 palabras (~6 s) y arranque flojo («Ir en»). Su esencia queda repartida entre la frase 1 y la 2."
+      },
+      {
+        "texto": "Zigzaguear por la ciudad no ahorra ni un metro.",
+        "puntos": {
+          "parar_dedo": 0,
+          "claridad_sin_sonido": 0,
+          "choque_creencia": 0,
+          "concrecion": 0,
+          "promesa": 0,
+          "encaje_imagen": 0
+        },
+        "media": 0,
+        "nota": "DESCARTADO: versión corta del Short, pero las 3 primeras palabras incluyen «por la» (flojas)."
+      },
+      {
+        "texto": "Zigzag, mil giros: ni un metro ahorrado.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 5,
+          "concrecion": 4,
+          "promesa": 3,
+          "encaje_imagen": 5
+        },
+        "media": 4.17,
+        "nota": "Pasa (3 primeras fuertes, 7 palabras), pero telegráfico y sin la calle: identifica menos que «callejeando»."
+      },
+      {
+        "texto": "Tus piernas pagan cada zigzag: cero metros ahorrados.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 3,
+          "choque_creencia": 4,
+          "concrecion": 4,
+          "promesa": 3,
+          "encaje_imagen": 3
+        },
+        "media": 3.5,
+        "nota": "Dolor físico; «pagan» sugiere que cuesta más que rodear (no es así: cuesta lo mismo) y el «tus» queda forzado."
+      },
+      {
+        "texto": "Mil esquinas girando: ni un metro de atajo.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 5,
+          "concrecion": 4,
+          "promesa": 4,
+          "encaje_imagen": 4
+        },
+        "media": 4.17,
+        "nota": "Casi empata con el ganador, pero «esquinas girando» suena menos natural que «giros callejeando»."
+      },
+      {
+        "texto": "Doscientos metros zigzagueando; ciento cuarenta y uno cortando.",
+        "puntos": {
+          "parar_dedo": 3,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 3,
+          "concrecion": 5,
+          "promesa": 3,
+          "encaje_imagen": 4
+        },
+        "media": 3.67,
+        "nota": "La cifra pura: 9 sílabas solo en «ciento cuarenta y uno», pasa de 3 s y no dice la tesis (que no ahorra), solo la compara."
+      },
+      {
+        "texto": "Te han engañado: callejear en zigzag no ataja.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 4,
+          "concrecion": 3,
+          "promesa": 4,
+          "encaje_imagen": 3
+        },
+        "media": 3.67,
+        "nota": "Acusación sin culpable: nadie se lo ha dicho, es intuición propia. Roza la mentira."
+      },
+      {
+        "texto": "Haz zigzag mil veces: sigues andando doscientos.",
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 3,
+          "choque_creencia": 4,
+          "concrecion": 4,
+          "promesa": 3,
+          "encaje_imagen": 4
+        },
+        "media": 3.67,
+        "nota": "La orden; «sigues andando doscientos» no se entiende sin saber doscientos de qué ni frente a qué."
+      },
+      {
+        "texto": "No es atajo: el zigzag mide igual.",
+        "puntos": {
+          "parar_dedo": 0,
+          "claridad_sin_sonido": 0,
+          "choque_creencia": 0,
+          "concrecion": 0,
+          "promesa": 0,
+          "encaje_imagen": 0
+        },
+        "media": 0,
+        "nota": "DESCARTADO: «No es atajo» abre con dos palabras flojas; el «No es X: es Y» ya está en el remate."
+      },
+      {
+        "texto": "Cero metros ahorra tu zigzag callejero.",
+        "puntos": {
+          "parar_dedo": 3,
+          "claridad_sin_sonido": 4,
+          "choque_creencia": 4,
+          "concrecion": 4,
+          "promesa": 3,
+          "encaje_imagen": 4
+        },
+        "media": 3.67,
+        "nota": "Orden forzado, suena a traducción."
+      },
+      {
+        "texto": "Mil giros en diagonal: doscientos metros igual.",
+        "puntos": {
+          "parar_dedo": 3,
+          "claridad_sin_sonido": 3,
+          "choque_creencia": 4,
+          "concrecion": 5,
+          "promesa": 3,
+          "encaje_imagen": 4
+        },
+        "media": 3.67,
+        "nota": "«En diagonal» como hecho y no como apariencia: dice lo contrario de lo que pasa y obliga a pensar."
+      }
+    ],
+    "elegido": "Mil giros callejeando: ni un metro ahorrado.",
+    "motivo": "Gana por la imagen y por el Short: «ni un metro» es la frase del gancho que hizo 1,19 M y se dice igual en 7 palabras (~2,3 s); las 3 primeras («Mil giros callejeando») son fuertes y son lo que el espectador hace y lo que ve en pantalla (la luz girando cada esquina). Al que traía el guion le gana porque «cero metros» choca con la pastilla «200 m» que se lee sin sonido, y «ni un metro ahorrado» es como lo diría una persona. El «No es X: es Y» ya va en el remate.",
+    "composiciones": [
+      {
+        "texto": "A (la que traía el guion). F0: ciudad de noche cenital, cuadrícula recta; la escalera amarilla de 4 escalones ya dibujada entre salida (verde) y llegada (rojo) en esquinas opuestas de una manzana que ocupa el centro; «200 m» junto a la ruta. 0-1 s: nada se mueve salvo el inicio del dolly. 1-3 s: dolly muy lento hacia abajo.",
+        "puntos": {
+          "se_entiende_sin_sonido_1s": 3,
+          "reaccion": 2,
+          "un_solo_foco": 3,
+          "contraste_color": 4,
+          "encaje_frase": 3,
+          "lleva_al_plano": 5
+        },
+        "media": 3.33,
+        "nota": "Casi imagen quieta en el primer segundo, y la escalera cruza la franja de subtítulos (y≈480-600): el subtítulo tapa la mitad de la ruta."
+      },
+      {
+        "texto": "B. F0: ciudad de noche desde arriba con la cuadrícula girada 45° (como Manhattan, girada respecto al norte): las manzanas son rombos en relieve con tejados texturados y farolas cálidas que llenan toda la pantalla. La diagonal de la manzana queda horizontal en el tercio inferior (y≈800, de x≈240 a x≈1680) y la ruta amarilla es un zigzag de dientes de sierra alrededor de ella (y≈710-890, por debajo de los subtítulos). En el fotograma 0 una cabeza de luz amarilla ya está girando la primera esquina, con una estela brillante detrás y el resto del zigzag apenas insinuado delante; arriba, pastilla amarilla «200 m» contando desde 0 y pastilla verde «141 m» colocada pero aún apagada. 0-1 s: la luz recorre el zigzag girando en cada esquina (los «mil giros» que se oyen) y la pastilla amarilla sube metro a metro. 1-3 s: llega a la meta (punto rojo) y la pastilla se planta en «200 m» justo con «ni un metro ahorrado»; la cámara hace un travelling lateral suave siguiendo la luz y baja un 5 % muy despacio, y sigue sin corte hacia la frase 2 (la escalera se parte en más escalones y se pega a la diagonal).",
+        "puntos": {
+          "se_entiende_sin_sonido_1s": 5,
+          "reaccion": 4,
+          "un_solo_foco": 5,
+          "contraste_color": 5,
+          "encaje_frase": 5,
+          "lleva_al_plano": 5
+        },
+        "media": 4.83,
+        "nota": "Todo lo importante fuera de la franja central (zigzag abajo, cifras arriba); la palabra «zigzag» se vuelve literal en pantalla; acción desde el fotograma 0."
+      },
+      {
+        "texto": "C. F0: primerísimo plano cenital de un solo cruce bajo una farola, la cabeza de luz amarilla a mitad de giro. 0-1 s: gira dos esquinas más. 1-3 s: la cámara sube despacio y revela la escalera entera y las pastillas «200 m» / «141 m».",
+        "puntos": {
+          "se_entiende_sin_sonido_1s": 3,
+          "reaccion": 3,
+          "un_solo_foco": 3,
+          "contraste_color": 4,
+          "encaje_frase": 4,
+          "lleva_al_plano": 4
+        },
+        "media": 3.5,
+        "nota": "Bonito, pero sin sonido no se entiende la comparación hasta el 2-3 s, y la subida tendría que ser rápida para llegar a tiempo."
+      },
+      {
+        "texto": "D. F0: la misma manzana cenital con dos luces saliendo a la vez de la misma esquina: una rodea (en L) y otra va en zigzag. 0-1 s: carrera. 1-3 s: llegan empatadas, las dos con «200 m»; la diagonal verde «141 m» se enciende después; dolly lento hacia abajo.",
+        "puntos": {
+          "se_entiende_sin_sonido_1s": 4,
+          "reaccion": 5,
+          "un_solo_foco": 5,
+          "contraste_color": 5,
+          "encaje_frase": 4,
+          "lleva_al_plano": 4
+        },
+        "media": 4.5,
+        "nota": "Cuenta exactamente «ni un metro ahorrado» (empate con rodear), pero son dos focos a la vez y la escalera sigue cruzando la franja de subtítulos."
+      }
+    ],
+    "composicion": "B. F0: ciudad de noche desde arriba con la cuadrícula girada 45° (como Manhattan, girada respecto al norte): las manzanas son rombos en relieve con tejados texturados y farolas cálidas que llenan toda la pantalla. La diagonal de la manzana queda horizontal en el tercio inferior (y≈800, de x≈240 a x≈1680) y la ruta amarilla es un zigzag de dientes de sierra alrededor de ella (y≈710-890, por debajo de los subtítulos). En el fotograma 0 una cabeza de luz amarilla ya está girando la primera esquina, con una estela brillante detrás y el resto del zigzag apenas insinuado delante; arriba, pastilla amarilla «200 m» contando desde 0 y pastilla verde «141 m» colocada pero aún apagada. 0-1 s: la luz recorre el zigzag girando en cada esquina (los «mil giros» que se oyen) y la pastilla amarilla sube metro a metro. 1-3 s: llega a la meta (punto rojo) y la pastilla se planta en «200 m» justo con «ni un metro ahorrado»; la cámara hace un travelling lateral suave siguiendo la luz y baja un 5 % muy despacio, y sigue sin corte hacia la frase 2 (la escalera se parte en más escalones y se pega a la diagonal).",
+    "motivo_composicion": "B mantiene lo que funcionó del Short (ciudad de noche desde arriba, ruta amarilla luminosa en escalera, 200 m frente a 141 m) pero girando la cuadrícula 45° la diagonal queda horizontal y el zigzag vive en el tercio inferior: nada importante cae en la franja de subtítulos (y≈480-600) y las cifras van arriba. La acción empieza en el fotograma 0 (la luz ya está girando), la palabra «zigzag» se ve literal y la cámara solo hace un travelling lateral y un descenso muy lento que enlazan con la frase 2 sin corte. A y C fallan en el primer segundo (quieta o sin contexto) y D tiene dos focos.",
+    "titulos": [
+      {
+        "texto": "El zigzag no ahorra ni un metro, y la costa no tiene medida",
+        "caracteres": 59,
+        "puntos": {
+          "tesis": 5,
+          "tension": 5,
+          "claridad": 5,
+          "concrecion": 4,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.83
+      },
+      {
+        "texto": "Ni un metro: la trampa del zigzag, de tu calle a la costa",
+        "caracteres": 57,
+        "puntos": {
+          "tesis": 4,
+          "tension": 4,
+          "claridad": 4,
+          "concrecion": 3,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.17
+      },
+      {
+        "texto": "Ir en zigzag no te ahorra ni un metro: la trampa de π = 4",
+        "caracteres": 57,
+        "puntos": {
+          "tesis": 5,
+          "tension": 4,
+          "claridad": 4,
+          "concrecion": 4,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.5
+      },
+      {
+        "texto": "Ir en zigzag no ahorra ni un metro (y π tampoco vale 4)",
+        "caracteres": 55,
+        "puntos": {
+          "tesis": 5,
+          "tension": 4,
+          "claridad": 4,
+          "concrecion": 4,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.5
+      },
+      {
+        "texto": "El zigzag nunca ataja: 200 metros contra 141",
+        "caracteres": 44,
+        "puntos": {
+          "tesis": 5,
+          "tension": 3,
+          "claridad": 5,
+          "concrecion": 5,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.67
+      },
+      {
+        "texto": "Por qué ir en zigzag no ahorra ni un metro",
+        "caracteres": 42,
+        "puntos": {
+          "tesis": 5,
+          "tension": 3,
+          "claridad": 5,
+          "concrecion": 3,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.33
+      },
+      {
+        "texto": "Un millón de escalones y sigue midiendo 200 metros",
+        "caracteres": 50,
+        "puntos": {
+          "tesis": 3,
+          "tension": 4,
+          "claridad": 3,
+          "concrecion": 5,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 4.17
+      },
+      {
+        "texto": "La trampa del zigzag: por qué π no vale 4 y la costa no mide",
+        "caracteres": 60,
+        "puntos": {
+          "tesis": 4,
+          "tension": 4,
+          "claridad": 3,
+          "concrecion": 3,
+          "honesto": 5,
+          "se_cumple_en_30s": 4
+        },
+        "media": 3.83
+      },
+      {
+        "texto": "Callejear en zigzag no ahorra nada: el único atajo real",
+        "caracteres": 55,
+        "puntos": {
+          "tesis": 5,
+          "tension": 4,
+          "claridad": 5,
+          "concrecion": 3,
+          "honesto": 5,
+          "se_cumple_en_30s": 3
+        },
+        "media": 4.17
+      },
+      {
+        "texto": "La paradoja de la escalera: por qué el zigzag no ataja",
+        "caracteres": 54,
+        "puntos": {
+          "tesis": 3,
+          "tension": 3,
+          "claridad": 4,
+          "concrecion": 2,
+          "honesto": 5,
+          "se_cumple_en_30s": 5
+        },
+        "media": 3.67
+      },
+      {
+        "texto": "Mil giros, ni un metro: la trampa que mide mal España",
+        "caracteres": 53,
+        "puntos": {
+          "tesis": 3,
+          "tension": 4,
+          "claridad": 3,
+          "concrecion": 3,
+          "honesto": 4,
+          "se_cumple_en_30s": 4
+        },
+        "media": 3.5
+      },
+      {
+        "texto": "Ir en zigzag no ahorra ni un metro (y la costa no tiene medida)",
+        "caracteres": 63,
+        "puntos": {
+          "tesis": 0,
+          "tension": 0,
+          "claridad": 0,
+          "concrecion": 0,
+          "honesto": 0,
+          "se_cumple_en_30s": 0
+        },
+        "media": 0,
+        "nota": "DESCARTADO: 63 caracteres"
+      }
+    ],
+    "titulo": "El zigzag no ahorra ni un metro, y la costa no tiene medida",
+    "motivo_titulo": "Lleva la tesis del Short («no ahorra ni un metro») y la promesa nueva más rara (la costa sin medida, Mandelbrot), sin mentir; 59 caracteres; se cumple en los primeros 30 s (frases 1-8: 200 frente a 141 y «nadie sabe cuánto mide la costa de España»).",
+    "miniaturas": [
+      {
+        "idea": "Su cara de incredulidad a la izquierda; a la derecha, la ciudad de noche desde arriba con el zigzag amarillo y dos cifras enormes «200 m» (amarilla) y «141 m» (verde).",
+        "puntos": {
+          "se_lee_en_pequeno": 5,
+          "curiosidad": 4,
+          "encaje_titulo": 4
+        },
+        "media": 4.33
+      },
+      {
+        "idea": "Su cara señalando un mapa en relieve de España con la costa amarilla brillante y un «¿? km» gigante.",
+        "puntos": {
+          "se_lee_en_pequeno": 4,
+          "curiosidad": 5,
+          "encaje_titulo": 4
+        },
+        "media": 4.33
+      },
+      {
+        "idea": "Su cara mirando a cámara, a un lado el zigzag amarillo sobre la ciudad; al otro, la costa en zigzag: la misma línea en dos mundos.",
+        "puntos": {
+          "se_lee_en_pequeno": 3,
+          "curiosidad": 5,
+          "encaje_titulo": 5
+        },
+        "media": 4.33
+      },
+      {
+        "idea": "Cuadrado de alambre alrededor de un círculo con «π = 4» tachado y su cara de sospecha.",
+        "puntos": {
+          "se_lee_en_pequeno": 4,
+          "curiosidad": 4,
+          "encaje_titulo": 2
+        },
+        "media": 3.33
+      }
+    ],
+    "miniatura": {
+      "idea_registro": "Su cara de incredulidad a la izquierda; a la derecha, la ciudad de noche desde arriba con el zigzag amarillo y dos cifras enormes «200 m» (amarilla) y «141 m» (verde). (Solo registro: la miniatura la genera vidIQ/Higgsfield con el título y su cara, guia/video-largo.md §3.)",
+      "herramienta": "Higgsfield (vidIQ sin créditos: 2)",
+      "job": "303ba8cf-8494-4844-b004-340ad3a3cb7b",
+      "modelo": "nano_banana_3"
+    },
+    "solucion_revisada": "Se queda como está (frases 146-150): concreta, real y practicable hoy (elegir ruta por sombra, semáforos o acera; cruzar la plaza en diagonal), con la cifra del vídeo (−29 %) y dos fuentes por dato (Taxicab geometry + AMS; Staircase paradox + Univ. de Kentucky). Va justo antes del remate y responde a la promesa de la frase 9. Segunda frase («Parece que vas en diagonal, sí, pero el contador no baja») concede y reabre, y recoge el «parezca que vas en diagonal» del Short: se queda. El remate («No es la forma: es la dirección. Mil giros, y el contador, otra vez, en doscientos») cierra el bucle con «Mil giros callejeando: ni un metro ahorrado» y lleva el «No es X: es Y»: se queda."
+  }
+}
