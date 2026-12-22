@@ -1,0 +1,207 @@
+{
+  "titulo": "Orzuelo y anillo (explicado) 😧",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "El anillo de oro frotado (o la llave hueca) de la abuela cura el orzuelo.",
+  "hueco": "Ni siquiera el calor está probado: la revisión Cochrane 2017 (Lindsley et al., CD007742.pub4) no encontró ningún ensayo serio de ningún tratamiento del orzuelo; casi todos se curan solos, por eso «a la abuela le funcionaba».",
+  "primera_imagen": "C1: macro del párpado cerrado a pantalla llena (piel cálida con poros y vello, fondo oscuro), pestañas negras colgando del borde y el orzuelo rojo y tenso con la punta amarilla en y≈1150; el anillo de oro caliente ya en el plano arriba a la derecha bajando. 0-1 s: se posa rodeando el bulto (elipse) y su halo naranja se derrama. 1-3 s: la cámara empuja despacio hacia el bulto; con «es calor» el halo naranja entra en la piel; sigue empujando hasta dentro (plano continuo).",
+  "solucion": "Paño limpio con agua templada sobre el párpado cerrado, 5-10 minutos, varias veces al día; nunca apretarlo; al médico si en una semana no mejora o se ve borroso.",
+  "solucion_fuente": "NHS https://www.nhs.uk/conditions/stye/ ; Mayo Clinic https://www.mayoclinic.org/es/diseases-conditions/sty/diagnosis-treatment/drc-20378022 ; AAO https://www.aao.org/eye-health/ask-ophthalmologist-q/can-i-use-warm-compresses-on-my-stye-more-than-10- ; Clínica Universidad de Navarra https://www.cun.es/enfermedades-tratamientos/enfermedades/orzuelo",
+  "investigacion": {
+    "fuentes": 22,
+    "primarias": 6,
+    "datazos": [
+      "★ Cochrane 2017: ningún ensayo prueba ningún tratamiento del orzuelo, ni el calor; la mayoría se curan solos",
+      "★ AAO: hacen falta 2-3 minutos de calor seguido para fundir la grasa del párpado; un anillo frotado se enfría antes",
+      "★ 9 de cada 10 orzuelos son Staphylococcus aureus, que 1 de cada 3 lleva en la nariz (StatPearls 2024; Sakr 2018)"
+    ]
+  },
+  "historia": {
+    "protagonista": "El párpado del espectador con su orzuelo, y el anillo de oro de la abuela que llega a «curarlo».",
+    "apuesta": "Si lo aprieta o confía en el anillo, el pus se va hacia dentro y dura más; si sabe que lo que actúa es el calor seguido, se lo trata bien en casa.",
+    "abt": "El anillo de la abuela «cura» el orzuelo, Y el orzuelo es una bacteria de la nariz atrapada en una glándula de grasa taponada, PERO el anillo se enfría en segundos y ni el calor está probado, POR ESO «funcionaba»: casi todos se curan solos; lo sensato es un paño templado sin apretar.",
+    "giro": "Cochrane 2017 no encontró ningún ensayo que pruebe ningún remedio, ni siquiera el calor (frase 11-12, ~58 %).",
+    "bucle": "«El único oro del orzuelo es una bacteria de tu nariz»: la bacteria dorada, la cámara sale y el anillo vuelve a bajar como en el fotograma 0; «Orzuelo, anillo frotado…» suena como respuesta.",
+    "revision": [
+      "Sí: el anillo «cura», pero se enfría en segundos y ni el calor está probado; por eso funcionaba (se curan solos) y lo sensato es un paño templado sin apretar.",
+      "Fugas en 3-7 s (lo sostiene «mira qué hay dentro» y la cámara entrando) y 20-25 s (el dolor y la mantequilla).",
+      "Sí: quien sabía que «es el calor» no espera que ni el calor esté probado ni que el oro sea la bacteria.",
+      "Sí: invita a discutir («a mí me funcionó») y el remate en «oro» empalma con el anillo del principio."
+    ]
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Anillo al orzuelo: no es oro, es calor.",
+        "media": 4.67,
+        "descartado": ""
+      },
+      {
+        "texto": "Orzuelo, anillo frotado: no es oro. Es calor.",
+        "media": 4.67,
+        "descartado": ""
+      },
+      {
+        "texto": "Anillo frotado, orzuelo curado: mentira. Es calor.",
+        "media": 4.17,
+        "descartado": ""
+      },
+      {
+        "texto": "Anillo frotado al orzuelo: el oro no cura.",
+        "media": 4.0,
+        "descartado": ""
+      },
+      {
+        "texto": "Orzuelo y anillo caliente: el oro da igual.",
+        "media": 3.83,
+        "descartado": ""
+      },
+      {
+        "texto": "Oro contra orzuelo: el oro no hace nada.",
+        "media": 3.33,
+        "descartado": ""
+      },
+      {
+        "texto": "Orzuelo, anillo de oro: no es oro, es calor. (9 palabras)",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Anillo caliente al orzuelo: no es oro, es calor. (9 palabras)",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Ni oro ni llave: tu orzuelo es una bacteria.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Frotar el anillo de la abuela no cura.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Te han mentido con el anillo del orzuelo.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Nunca aprietes un orzuelo: el pus va dentro.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Bacteria de la nariz: eso es tu orzuelo.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "Orzuelo: el anillo no cura, se cura solo.",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      },
+      {
+        "texto": "¿Sabías que el anillo de oro no cura?",
+        "media": 0,
+        "descartado": "no cumple lo obligatorio"
+      }
+    ],
+    "elegido": "Anillo al orzuelo: no es oro, es calor.",
+    "motivo": "El orden de las palabras es el de la imagen (orzuelo → anillo), lleva el «No es X: es Y» y el orzuelo identifica desde la primera palabra. Acortado de «Orzuelo, anillo frotado: no es oro, es calor.» (3,06 s en la voz) para que dure menos de 3 s, con la misma tesis y el mismo orden de la imagen (el anillo llega al orzuelo).",
+    "composiciones": [
+      {
+        "texto": "C1: el anillo baja y se posa rodeando el bulto; la cámara empuja hacia dentro",
+        "media": 4.67
+      },
+      {
+        "texto": "C2: el anillo frotándose sobre una tela, luego el párpado",
+        "media": 3.5
+      },
+      {
+        "texto": "C3: el bulto de muy cerca y la cámara se abre",
+        "media": 4.0
+      }
+    ],
+    "composicion": "C1: macro del párpado cerrado a pantalla llena (piel cálida con poros y vello, fondo oscuro), pestañas negras colgando del borde y el orzuelo rojo y tenso con la punta amarilla en y≈1150; el anillo de oro caliente ya en el plano arriba a la derecha bajando. 0-1 s: se posa rodeando el bulto (elipse) y su halo naranja se derrama. 1-3 s: la cámara empuja despacio hacia el bulto; con «es calor» el halo naranja entra en la piel; sigue empujando hasta dentro (plano continuo).",
+    "motivo_composicion": "Se entiende sin sonido en medio segundo (párpado, orzuelo, anillo de la abuela), dice la frase palabra a palabra y el empuje entra sin corte en el bulto."
+  },
+  "frases": [
+    {
+      "texto": "Anillo al orzuelo: no es oro, es calor.",
+      "clave": "calor",
+      "hook": true
+    },
+    {
+      "texto": "Sí, a tu abuela le funcionaba… pero mira qué hay dentro.",
+      "clave": "dentro",
+      "hook": true
+    },
+    {
+      "texto": "Una bacteria que vive en la nariz.",
+      "clave": "nariz"
+    },
+    {
+      "texto": "Estafilococo dorado: uno de cada tres lo lleva ahí.",
+      "clave": "dorado"
+    },
+    {
+      "texto": "Encuentra una glándula de grasa taponada, junto a una pestaña.",
+      "clave": "taponada"
+    },
+    {
+      "texto": "Tus defensas acuden en masa y fabrican pus.",
+      "clave": "pus"
+    },
+    {
+      "texto": "Y empuja la piel finísima del párpado: duele.",
+      "clave": "duele"
+    },
+    {
+      "texto": "Esa grasa es como mantequilla: fría, se atasca.",
+      "clave": "mantequilla"
+    },
+    {
+      "texto": "Para fundirla, dos o tres minutos de calor seguido.",
+      "clave": "minutos"
+    },
+    {
+      "texto": "Un anillo frotado se enfría en segundos.",
+      "clave": "segundos"
+    },
+    {
+      "texto": "Pero ni el calor está probado.",
+      "clave": "probado"
+    },
+    {
+      "texto": "Cochrane revisó todos los estudios: ni un ensayo serio.",
+      "clave": "ensayo",
+      "dicho": "Cócran revisó todos los estudios: ni un ensayo serio."
+    },
+    {
+      "texto": "Casi todos se curan solos: por eso «funcionaba».",
+      "clave": "solos"
+    },
+    {
+      "texto": "Lo que aconsejan los médicos: paño limpio y templado, cinco o diez minutos, varias veces al día.",
+      "clave": "templado",
+      "solucion": true
+    },
+    {
+      "texto": "Y nunca lo aprietes: el pus va hacia dentro.",
+      "clave": "aprietes"
+    },
+    {
+      "texto": "Si en una semana no mejora o ves borroso, al médico.",
+      "clave": "médico"
+    },
+    {
+      "texto": "El único oro del orzuelo es una bacteria de tu nariz.",
+      "clave": "oro"
+    }
+  ]
+}
