@@ -1,0 +1,1386 @@
+{
+ "titulo": "Estás haciendo mal el pino contra la pared",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.4
+ },
+ "creencia": "El pino se aprende de espaldas a la pared, dando una patada, y es cuestión de fuerza en los brazos: la pared ayuda.",
+ "hueco": "El plátano no siempre es un error: en el circo, sobre aparatos, y en capoeira («bananeira») se arquea a propósito, y hay entrenadores que defienden la pared de espaldas para la patada; y los dedos de araña de toda la vida frente a la palma plana con dedos juntos (un solo estudio, 31 gimnastas).",
+ "primera_imagen": "EL GOLPE. Fotograma 0: plano medio de perfil y a media altura. La pared de yeso naranja llena el tercio derecho (x≈1450-1920), con su textura y la luz cálida rozándola. El suelo de madera está abajo (línea del suelo y≈950) y el fondo es oscuro. Las manos de la figura ya están en la madera, a un paso largo de la pared (x≈1050-1150, y≈880-940, fuera de la franja de subtítulos), y la figura está de espaldas a la pared, a mitad de la patada: camiseta amarilla, mallas moradas y la pierna de atrás saliendo disparada en diagonal hacia arriba, con estela de movimiento. 0-1 s: a los 0,5 s los talones se estrellan contra el yeso en el tercio de arriba (x≈1480, y≈180-330), con un golpe seco y una nube de polvo blanco que cae por la pared; el cuerpo rebota y la espalda se hunde en plátano, con la tripa suelta. La sombra de la figura se proyecta en el yeso naranja (a la derecha, fuera de los subtítulos) y dibuja el plátano. 1-3 s: sin corte, la cámara se acerca despacio y baja en una diagonal suave: recorre la sombra en plátano de la pared y llega a las muñecas dobladas a 90° sobre la madera, con la piel tensa y los nudillos marcados (tercio de abajo, y≈760-900) para la frase 2.",
+ "solucion": "De cara a la pared (pecho a la pared): plancha con los pies junto a la pared, subir caminando, manos a un palmo, mirada entre las manos, todo en línea, 20-30 s tres veces; antes, aprender a bajar con la salida de rueda lateral (girar una mano); si la muñeca duele, parar.",
+ "solucion_fuente": "GMB https://gmb.io/freestanding-handstand/ · Art of Manliness https://www.artofmanliness.com/strength/fitness/build-ability-full-handstand/ · GetFitCraft https://getfitcraft.com/es/guides/how-to-do-a-handstand · Vitónica https://www.vitonica.com/entrenamiento/controla-tu-cuerpo-haciendo-pino-pared-esta-progresion-para-principiantes · Skool/Awesome Ninja https://chat.skool.com/awesome-ninja-fitness/why-you-fall-the-second-you-leave-the-wall-in-handstands · salida: Yoga International https://yogainternational.com/article/view/how-to-safely-fall-out-of-a-handstand/ · CrossFit Invictus https://www.crossfitinvictus.com/?p=45623 · mirada: revisión 2025 https://pmc.ncbi.nlm.nih.gov/articles/PMC12745452/ · dolor de muñeca: metaanálisis 2025 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12804664/",
+ "historia": {
+  "protagonista": "El cuerpo del espectador cabeza abajo contra la pared de casa: sus muñecas, su cadera, su espalda en plátano.",
+  "apuesta": "Si sigue entrenando de espaldas, entrena justo el error: meses de pino que se caen en medio segundo al quitar la pared (y muñecas cargadas para nada).",
+  "abt": "Casi todo el mundo aprende el pino de espaldas a la pared y cree que es cuestión de brazos, PERO el pino se aguanta con las muñecas como de pie se aguanta con los tobillos y la cadera solo trabaja el 0,2 % del tiempo, POR ESO el plátano de espaldas (que pone a trabajar la cadera) nunca enseña a aguantar, y de cara a la pared sí.",
+  "giro": "La cadera de un gimnasta solo corrige el 0,2 % del tiempo (siete segundos de una hora) y cuando entra en juego el equilibrio se hunde: el plátano es entrenar justo la pieza que un buen pino deja quieta (capítulo 3, ~45-55 % del vídeo, rematado en el 4 con «pino» = «muy derecho»).",
+  "bucle": "La última imagen es la del principio (manos en la madera, pared de yeso) pero de cara y recto como un lápiz; «pino quiere decir muy derecho» + «La pared no es para apoyarte: es para enseñarte a ir recto.» devuelve al gancho «Estás haciendo mal el pino contra la pared».",
+  "capitulos": [
+   {
+    "n": 0,
+    "titulo": "El pino que siempre se cae",
+    "pregunta": "¿Por qué el pino de espaldas se viene abajo en cuanto quitas la pared?",
+    "abt": "Das la patada a ciegas Y los talones chocan con la pared, PERO la espalda se dobla y la pared carga con todo, POR ESO al quitarla te caes; la promesa: por qué, y cómo aguantarlo recto."
+   },
+   {
+    "n": 1,
+    "titulo": "Plátano o lápiz",
+    "pregunta": "¿Qué cambia si te das la vuelta y miras a la pared?",
+    "abt": "Todo el mundo aprende de espaldas y cree que es cuestión de brazos, PERO los gimnastas entrenan de cara y quedan rectos como un lápiz, POR ESO aguantan solos; queda abierto el porqué de verdad."
+   },
+   {
+    "n": 2,
+    "titulo": "Las manos hacen de pies",
+    "pregunta": "Si no son los brazos, ¿qué aguanta el pino?",
+    "abt": "De pie el tobillo corrige el 95 % del tiempo Y en el pino la muñeca el 88 %, PERO la mano es más corta que el pie, POR ESO cada corrección es más fina y el pino se aguanta desde abajo; queda abierto el cuándo."
+   },
+   {
+    "n": 3,
+    "titulo": "Un parpadeo y siete segundos",
+    "pregunta": "¿Cuándo corrige el cuerpo, y qué hace mientras la cadera?",
+    "abt": "Las muñecas corrigen con un parpadeo de retraso Y hombros y caderas se quedan bloqueados, PERO la cadera solo trabaja el 0,2 % y si entra el equilibrio se hunde, POR ESO el plátano entrena el error."
+   },
+   {
+    "n": 4,
+    "titulo": "Pino quiere decir recto",
+    "pregunta": "¿Por qué se llama «pino»?",
+    "abt": "Pino es un árbol Y también un adjetivo, «muy derecho», PERO en Brasil lo llaman «bananeira», POR ESO el español nombró el lápiz y el portugués el plátano, el arco que ya pintaban hace 4.000 años."
+   },
+   {
+    "n": 5,
+    "titulo": "Dedos de araña y ojos",
+    "pregunta": "¿Está bien el consejo de los dedos de araña?",
+    "abt": "Todo entrenador dice dedos de araña, PERO 31 gimnastas controlaron mejor con la palma plana, Y cerrar los ojos hunde el equilibrio, POR ESO la mirada va entre las manos."
+   },
+   {
+    "n": 6,
+    "titulo": "Una hora y cuarto cabeza abajo",
+    "pregunta": "¿Cuánto se puede aguantar, y qué cuesta?",
+    "abt": "Un acróbata aguantó 1 h 15 min 13 s tras un año de entrenamiento, PERO todo ese peso va a dos muñecas y a la mitad de los gimnastas adolescentes les duelen, POR ESO bajar bien importa tanto como subir."
+   },
+   {
+    "n": 7,
+    "titulo": "En defensa del plátano",
+    "pregunta": "¿Y si el plátano no siempre es un error?",
+    "abt": "En el circo y en capoeira se arquea a propósito Y hay quien defiende la pared de espaldas para la patada, PERO ese arco se sostiene con fuerza y el del principiante lo sostiene el yeso, POR ESO de espaldas solo se aprende la patada."
+   },
+   {
+    "n": 8,
+    "titulo": "Cómo hacerlo bien",
+    "pregunta": "¿Cómo se aprende a aguantar de verdad?",
+    "abt": "Todo cabe en un trozo de pared, PERO de cara: manos a un palmo, mirada entre ellas, 20-30 s tres veces y la salida en rueda lateral, POR ESO la pared no está para apoyarte: está para enseñarte a ir recto."
+   }
+  ],
+  "revision": "1) Sí: «Todo el mundo aprende el pino de espaldas a la pared, pero el pino se aguanta con las muñecas y la cadera casi no trabaja, por eso el plátano de espaldas nunca enseña a aguantar». 2) Riesgos: hacia 0:35-0:45 (paso del arranque al capítulo 1, que repite lo del Short): lo sostiene la promesa doble (parpadeo, diccionario) y el «durante meses sale perfecto… el primer día sin pared, medio segundo»; hacia 1:40 (entrada del laboratorio): arranca con algo que el espectador hace sin saberlo (los dedos de los pies apretando); hacia 4:30 (historia Han/Egipto, el tramo más lejano): corto y atado al plátano («ese arco va a volver») y re-gancho a los dedos de araña; hacia 7:00 (muñeca que duele): termina en «hay quien defiende el plátano, con parte de razón». 3) Sí: quien vio el Short sabe que de cara sale mejor, pero no que la muñeca hace de tobillo, que la cadera solo trabaja siete segundos de cada hora ni que «pino» significa «muy derecho» frente a «bananeira». 4) Sí: el remate vuelve a la primera imagen y a la frase del Short; para discutir quedan el plátano del circo/capoeira frente al de la pared y los dedos de araña frente a la palma plana."
+ },
+ "investigacion": {
+  "fuentes": 30,
+  "primarias": 8,
+  "datazos": [
+   "Las manos hacen de tobillos: muñeca 88,3 % del tiempo en el pino quieto (75,8 % con empujones) frente al tobillo 95,2 % de pie (Blenkinsop 2017; revisión 2025; Yeadon y Trewartha 2003)",
+   "La cadera solo el 0,2 % del tiempo, y cuando entra, el equilibrio se hunde (Kerwin y Trewartha 2001; Blenkinsop 2017; revisión 2025)",
+   "Un parpadeo de retraso: las muñecas corrigen con 160-240 ms, hombros y caderas fijos (Yeadon y Trewartha 2003)",
+   "Pino² = «muy derecho» (RAE) y en capoeira «bananeira» (Wikipedia Handstand)",
+   "Palmas planas y dedos juntos y estirados ganaron a los dedos de araña en 31 gimnastas (Milosis y Siatras 2023)",
+   "1 h 15 min 13 s, Néstor Santiago González, Bogotá, 2-ago-2026 (Guinness)",
+   "Cerrar los ojos hunde el equilibrio (revisión 2025)"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Estás haciendo mal el pino contra la pared.",
+   "clave": "mal",
+   "capitulo": 0,
+   "imagen": "Primer plano a ras de suelo de madera: dos manos con venas y nudillos apoyadas, y detrás una pared de yeso; dos pies descalzos a punto de despegar, de espaldas a ella.",
+   "hook": true
+  },
+  {
+   "texto": "Sí, de espaldas sube cualquiera, pero así nunca se aguanta sin pared.",
+   "clave": "espaldas",
+   "capitulo": 0,
+   "imagen": "La cámara sigue a ras de suelo; una sombra de cuerpo se alarga por la madera hacia la pared."
+  },
+  {
+   "texto": "Primero llega la patada a ciegas, sin ver dónde acaban los pies.",
+   "clave": "patada",
+   "capitulo": 0,
+   "imagen": "Panea hacia arriba siguiendo una pierna que sale disparada hacia atrás, el talón borroso."
+  },
+  {
+   "texto": "Y los talones se estrellan contra la pared, de golpe.",
+   "clave": "talones",
+   "capitulo": 0,
+   "imagen": "Los talones chocan contra el yeso; salta un poco de polvo blanco de la pared."
+  },
+  {
+   "texto": "Para no caerse, la espalda se dobla como un plátano.",
+   "clave": "plátano",
+   "capitulo": 0,
+   "imagen": "La cámara baja por las piernas hasta la espalda arqueada; su sombra en la pared tiene forma de plátano."
+  },
+  {
+   "texto": "La tripa se suelta, y la pared carga con todo el peso.",
+   "clave": "pared",
+   "capitulo": 0,
+   "imagen": "Primer plano de la tripa floja y los riñones hundidos; flechas de peso que van a parar al yeso."
+  },
+  {
+   "texto": "Quita la pared, y el cuerpo entero se viene abajo.",
+   "clave": "abajo",
+   "capitulo": 0,
+   "imagen": "La cámara se aleja: la pared se aparta deslizándose y el cuerpo se desploma sobre la madera."
+  },
+  {
+   "texto": "Y no es por falta de brazos.",
+   "clave": "porqué",
+   "capitulo": 0,
+   "imagen": "Plano del cuerpo caído en el suelo; la cámara se acerca despacio a sus muñecas."
+  },
+  {
+   "texto": "Al acabar, sabrás aguantarlo recto, y por qué tus manos funcionan como pies.",
+   "clave": "manos",
+   "capitulo": 0,
+   "imagen": "Las dos manos en el suelo, y a su lado aparece la sombra de dos pies con la misma postura."
+  },
+  {
+   "texto": "Y qué tiene que ver un parpadeo con no caerse.",
+   "clave": "parpadeo",
+   "capitulo": 0,
+   "imagen": "Las manos quietas en el suelo; arriba, en la pared, se refleja un ojo que parpadea."
+  },
+  {
+   "texto": "Y por qué el diccionario ya lo avisaba.",
+   "clave": "diccionario",
+   "capitulo": 0,
+   "imagen": "En el yeso de la pared aparece grabada, poco a poco, la palabra «pino»."
+  },
+  {
+   "texto": "Casi todo el mundo aprende igual: de espaldas, y a patadas.",
+   "clave": "patadas",
+   "capitulo": 1,
+   "imagen": "Una fila de siluetas en un gimnasio, todas dando patadas contra la misma pared."
+  },
+  {
+   "texto": "Y casi todo el mundo cree que el pino es cuestión de brazos fuertes.",
+   "clave": "brazos",
+   "capitulo": 1,
+   "imagen": "Dos brazos musculados temblando cabeza abajo, con sudor brillando en la piel."
+  },
+  {
+   "texto": "Pero los gimnastas entrenan al revés: mirando a la pared.",
+   "clave": "mirando",
+   "capitulo": 1,
+   "imagen": "El cuerpo gira: ahora el pecho mira a la pared de yeso."
+  },
+  {
+   "texto": "Manos en el suelo, pies en la pared, y suben caminando hacia atrás.",
+   "clave": "caminando",
+   "capitulo": 1,
+   "imagen": "Pies descalzos subiendo la pared paso a paso, dejando huellas en el yeso."
+  },
+  {
+   "texto": "Las manos se acercan hasta quedar a un palmo de la pared.",
+   "clave": "palmo",
+   "capitulo": 1,
+   "imagen": "Una mano abierta, de canto, mide la distancia entre las manos y la pared: un palmo."
+  },
+  {
+   "texto": "El pecho casi la roza, y el cuerpo queda recto como un lápiz.",
+   "clave": "lápiz",
+   "capitulo": 1,
+   "imagen": "Un lápiz de madera gigante aparece junto al cuerpo, con la misma línea exacta."
+  },
+  {
+   "texto": "Hombros sobre las muñecas, caderas sobre los hombros, talones sobre las caderas.",
+   "clave": "hombros",
+   "capitulo": 1,
+   "imagen": "Tres puntos de luz que se alinean uno sobre otro: hombros, caderas, talones."
+  },
+  {
+   "texto": "Ahora trabajan la tripa y los hombros, no la pared.",
+   "clave": "tripa",
+   "capitulo": 1,
+   "imagen": "La tripa y los hombros se iluminan en naranja; la pared se queda apagada."
+  },
+  {
+   "texto": "Por eso, cuando los pies se separan, el cuerpo se aguanta solo.",
+   "clave": "solo",
+   "capitulo": 1,
+   "imagen": "Los pies se despegan del yeso un dedo y el cuerpo sigue en pie, inmóvil."
+  },
+  {
+   "texto": "De espaldas, en cambio, el peso se vuelca en los riñones.",
+   "clave": "riñones",
+   "capitulo": 1,
+   "imagen": "Vuelta al plátano: una mancha roja de carga en la zona baja de la espalda."
+  },
+  {
+   "texto": "Las caderas se salen, los hombros se cierran, y la pared lo sujeta todo.",
+   "clave": "caderas",
+   "capitulo": 1,
+   "imagen": "Flechas: caderas hacia fuera, hombros cerrados hacia dentro, y la pared empujando de vuelta."
+  },
+  {
+   "texto": "Hasta las guías que la defienden lo admiten: de espaldas, el cuerpo se hunde en forma de plátano.",
+   "clave": "hunde",
+   "capitulo": 1,
+   "imagen": "Una guía de papel abierta con un dibujo del cuerpo en plátano marcado con una cruz."
+  },
+  {
+   "texto": "Durante meses, el pino sale perfecto contra la pared.",
+   "clave": "meses",
+   "capitulo": 1,
+   "imagen": "Un calendario pasando hojas junto al cuerpo en plátano, siempre pegado al yeso."
+  },
+  {
+   "texto": "Y el primer día sin pared, se cae a la primera.",
+   "clave": "primera",
+   "capitulo": 1,
+   "imagen": "La pared se aparta y el cuerpo se derrumba al instante sobre la madera."
+  },
+  {
+   "texto": "De cara, en cambio, se entrena el pino de verdad: el que va sin pared.",
+   "clave": "parece",
+   "capitulo": 1,
+   "imagen": "Dos cuerpos: uno de cara a la pared y otro sin pared, con la misma línea recta superpuesta."
+  },
+  {
+   "texto": "Hasta aquí, el truco. Pero el porqué de verdad es mucho más raro.",
+   "clave": "raro",
+   "capitulo": 1,
+   "imagen": "La cámara se aleja del gimnasio y la escena se queda en penumbra."
+  },
+  {
+   "texto": "Lo midieron en un laboratorio, y el pino no se aguanta con los brazos.",
+   "clave": "laboratorio",
+   "capitulo": 1,
+   "imagen": "Una placa metálica en el suelo con cables; dos manos se apoyan encima."
+  },
+  {
+   "texto": "Al echarte un poco hacia delante, tus pies hacen algo que no notas.",
+   "clave": "delante",
+   "capitulo": 2,
+   "imagen": "Un cuerpo de pie inclinándose levemente hacia delante, visto de lado."
+  },
+  {
+   "texto": "Los dedos de los pies aprietan el suelo, solos, sin pensarlo.",
+   "clave": "dedos",
+   "capitulo": 2,
+   "imagen": "Primer plano de un pie descalzo: los dedos se clavan en la madera y se blanquean las yemas."
+  },
+  {
+   "texto": "Es el tobillo corrigiendo, como quien sostiene una escoba de pie en la palma.",
+   "clave": "tobillo",
+   "capitulo": 2,
+   "imagen": "Una mano sostiene un palo de escoba en vertical sobre la palma, haciendo pequeños ajustes."
+  },
+  {
+   "texto": "De pie, el tobillo hace casi todo: el noventa y cinco por ciento del tiempo.",
+   "clave": "noventa y cinco",
+   "capitulo": 2,
+   "imagen": "Un tobillo iluminado y un contador que sube hasta 95 %."
+  },
+  {
+   "texto": "A doce gimnastas de nivel nacional les midieron lo mismo, pero cabeza abajo.",
+   "clave": "doce",
+   "capitulo": 2,
+   "imagen": "Doce siluetas de gimnastas en fila, haciendo el pino a la vez."
+  },
+  {
+   "texto": "Más de diez años entrenando, y capaces de aguantar treinta segundos.",
+   "clave": "treinta",
+   "capitulo": 2,
+   "imagen": "Un cronómetro de pared que llega a 30 s sobre un gimnasta inmóvil."
+  },
+  {
+   "texto": "Y el resultado fue casi un espejo.",
+   "clave": "espejo",
+   "capitulo": 2,
+   "imagen": "El cuerpo de pie y el cuerpo en pino, uno encima del otro, reflejados."
+  },
+  {
+   "texto": "En el pino quieto, la muñeca corrige casi nueve de cada diez segundos.",
+   "clave": "muñeca",
+   "capitulo": 2,
+   "imagen": "Una muñeca iluminada y un contador que sube hasta 88 %."
+  },
+  {
+   "texto": "Y cuando les daban empujones, la muñeca seguía mandando: más de tres cuartas partes del tiempo.",
+   "clave": "empujones",
+   "capitulo": 2,
+   "imagen": "Una mano enguantada empuja el hombro del gimnasta; la muñeca se ilumina y el contador marca 75 %."
+  },
+  {
+   "texto": "El hombro, apenas un seis por mil del tiempo.",
+   "clave": "hombro",
+   "capitulo": 2,
+   "imagen": "El hombro con un contador que se queda en 0,6 %, casi apagado."
+  },
+  {
+   "texto": "Lo que de pie hace el tobillo, cabeza abajo lo hace la muñeca.",
+   "clave": "cabeza abajo",
+   "capitulo": 2,
+   "imagen": "El tobillo y la muñeca, lado a lado, se iluminan con el mismo color."
+  },
+  {
+   "texto": "Las manos se convierten en pies.",
+   "clave": "pies",
+   "capitulo": 2,
+   "imagen": "Las manos en el suelo y, superpuesta, la silueta de dos pies con la misma postura."
+  },
+  {
+   "texto": "Sus dedos aprietan el suelo, igual que los dedos de los pies.",
+   "clave": "aprietan",
+   "capitulo": 2,
+   "imagen": "Primer plano de las yemas de los dedos de la mano clavándose en la madera."
+  },
+  {
+   "texto": "Dicho de otra forma: el pino se aguanta desde abajo, no desde los brazos.",
+   "clave": "abajo",
+   "capitulo": 2,
+   "imagen": "La cámara baja de los brazos temblorosos a las muñecas encendidas."
+  },
+  {
+   "texto": "Con un problema: la mano es más corta que el pie.",
+   "clave": "corta",
+   "capitulo": 2,
+   "imagen": "Una mano y un pie, uno junto al otro, sobre una regla de madera."
+  },
+  {
+   "texto": "Menos suelo debajo, menos margen para equivocarse.",
+   "clave": "margen",
+   "capitulo": 2,
+   "imagen": "La zona de apoyo bajo la mano dibujada como una baldosa pequeña."
+  },
+  {
+   "texto": "Por eso los adultos más estables tienen más activos los músculos que doblan la muñeca.",
+   "clave": "músculos",
+   "capitulo": 2,
+   "imagen": "Antebrazo con la piel translúcida: los músculos de la cara interna se encienden."
+  },
+  {
+   "texto": "Y si se dobla el codo, el equilibrio se va del todo.",
+   "clave": "codo",
+   "capitulo": 2,
+   "imagen": "Un codo cede un poco y todo el cuerpo se tuerce hacia un lado."
+  },
+  {
+   "texto": "Bajo las manos hay un punto que no para quieto: donde cae la presión.",
+   "clave": "punto",
+   "capitulo": 2,
+   "imagen": "Un punto de luz roja que baila sobre la madera entre los dedos."
+  },
+  {
+   "texto": "Y encima, el centro del peso del cuerpo, que también se mueve.",
+   "clave": "centro",
+   "capitulo": 2,
+   "imagen": "Un punto azul a la altura de la cadera, oscilando despacio."
+  },
+  {
+   "texto": "Los dos se persiguen, como un perro y su dueño atados a la misma correa.",
+   "clave": "correa",
+   "capitulo": 2,
+   "imagen": "Un perro y su dueño con la correa tensa, y debajo los dos puntos, rojo y azul, unidos por una línea."
+  },
+  {
+   "texto": "Y por cómo bailan esos puntos, se puede adivinar cuánto va a durar el pino.",
+   "clave": "adivinar",
+   "capitulo": 2,
+   "imagen": "Las dos estelas de luz dibujando una gráfica, y un cronómetro que se adelanta."
+  },
+  {
+   "texto": "Pero lo más raro no es dónde corrige el cuerpo, sino cuándo.",
+   "clave": "cuándo",
+   "capitulo": 2,
+   "imagen": "La cámara se acerca a la muñeca y aparece la esfera de un reloj detrás."
+  },
+  {
+   "texto": "En un laboratorio inglés grabaron a cuatro gimnastas corrigiendo su pino.",
+   "clave": "cuatro",
+   "capitulo": 3,
+   "imagen": "Cuatro gimnastas en pino sobre placas de fuerza, con cámaras alrededor."
+  },
+  {
+   "texto": "Todos usaban la muñeca, y todos llegaban tarde.",
+   "clave": "tarde",
+   "capitulo": 3,
+   "imagen": "Una muñeca que se mueve justo después de que el cuerpo se inclina."
+  },
+  {
+   "texto": "Entre ciento sesenta y doscientas cuarenta milésimas de retraso.",
+   "clave": "milésimas",
+   "capitulo": 3,
+   "imagen": "Un contador de milésimas que corre de 160 a 240."
+  },
+  {
+   "texto": "Lo que dura un parpadeo.",
+   "clave": "parpadeo",
+   "capitulo": 3,
+   "imagen": "Un párpado cerrándose y abriéndose a cámara lenta."
+  },
+  {
+   "texto": "Las muñecas corrigen lo que pasó hace un parpadeo, como un reflejo.",
+   "clave": "reflejo",
+   "capitulo": 3,
+   "imagen": "El cuerpo se inclina, y un instante después la muñeca empuja de vuelta."
+  },
+  {
+   "texto": "No da tiempo a pensarlo: lo decide el cuerpo solo.",
+   "clave": "solo",
+   "capitulo": 3,
+   "imagen": "Una línea de luz que sube de la muñeca y se queda en la médula, sin llegar a la cabeza."
+  },
+  {
+   "texto": "Igual que al llevar una bandeja llena de vasos: la mano va detrás del temblor.",
+   "clave": "bandeja",
+   "capitulo": 3,
+   "imagen": "Una mano sosteniendo una bandeja con vasos de agua que tiemblan."
+  },
+  {
+   "texto": "Y mientras, hombros y caderas no se mueven: se quedan bloqueados.",
+   "clave": "bloqueados",
+   "capitulo": 3,
+   "imagen": "Hombros y caderas con un candado dibujado encima; todo lo demás quieto."
+  },
+  {
+   "texto": "El cuerpo entero va de una pieza, como un palo de escoba.",
+   "clave": "escoba",
+   "capitulo": 3,
+   "imagen": "El cuerpo en pino y, al lado, el palo de escoba recto sobre la palma."
+  },
+  {
+   "texto": "Y aquí viene la pieza que lo estropea todo.",
+   "clave": "nadie",
+   "capitulo": 3,
+   "imagen": "La cámara baja hasta las caderas del gimnasta."
+  },
+  {
+   "texto": "¿Cuánto tiempo usa la cadera un gimnasta para equilibrarse?",
+   "clave": "cadera",
+   "capitulo": 3,
+   "imagen": "La cadera iluminada en rojo, con un signo de interrogación de luz encima."
+  },
+  {
+   "texto": "El cero coma dos por ciento.",
+   "clave": "cero coma dos",
+   "capitulo": 3,
+   "imagen": "Un contador gigante que se queda en 0,2 %."
+  },
+  {
+   "texto": "De una hora entera de pino, siete segundos.",
+   "clave": "siete",
+   "capitulo": 3,
+   "imagen": "Un reloj de una hora donde solo una rendija de siete segundos está pintada en rojo."
+  },
+  {
+   "texto": "Lo vieron ya en dos mil uno, con una placa que mide la fuerza.",
+   "clave": "placa",
+   "capitulo": 3,
+   "imagen": "Una placa metálica atornillada al suelo y dos cámaras antiguas grabando."
+  },
+  {
+   "texto": "Y vieron que, cuando la cadera entraba en juego, el equilibrio se hundía.",
+   "clave": "hundía",
+   "capitulo": 3,
+   "imagen": "Una cadera se dobla y la línea del cuerpo se tuerce como una rama."
+  },
+  {
+   "texto": "Ahora, de vuelta al plátano.",
+   "clave": "vuelta",
+   "capitulo": 3,
+   "imagen": "Regreso a la pared de yeso y al cuerpo arqueado de espaldas."
+  },
+  {
+   "texto": "Doblar la espalda es poner a trabajar justo la cadera.",
+   "clave": "doblar",
+   "capitulo": 3,
+   "imagen": "La curva del plátano y la cadera iluminada en rojo en el vértice."
+  },
+  {
+   "texto": "La única pieza que un buen pino deja quieta.",
+   "clave": "quieta",
+   "capitulo": 3,
+   "imagen": "El lápiz recto y el plátano uno al lado del otro; la cadera del lápiz, apagada."
+  },
+  {
+   "texto": "Y los que menos saben son justo los que más mueven la cadera.",
+   "clave": "menos",
+   "capitulo": 3,
+   "imagen": "Una cadera que oscila a un lado y a otro, dejando estela."
+  },
+  {
+   "texto": "Con más vaivén, y la cadera haciendo de bisagra floja.",
+   "clave": "vaivén",
+   "capitulo": 3,
+   "imagen": "Un cuerpo de principiante oscilando como un péndulo con la cadera doblándose."
+  },
+  {
+   "texto": "En dos mil veinticinco, una revisión juntó veintiún estudios del pino.",
+   "clave": "veintiún",
+   "capitulo": 3,
+   "imagen": "Veintiuna hojas de estudios abanicadas sobre la madera."
+  },
+  {
+   "texto": "Y lo confirma: en los mejores pinos, la cadera casi no se mueve.",
+   "clave": "confirma",
+   "capitulo": 3,
+   "imagen": "Una cadera inmóvil con un candado, sobre las hojas de estudios."
+  },
+  {
+   "texto": "Así que de espaldas a la pared no se aprende el pino: se entrena el error.",
+   "clave": "error",
+   "capitulo": 3,
+   "imagen": "El cuerpo en plátano contra la pared, con la cadera marcada en rojo."
+  },
+  {
+   "texto": "Lo curioso es que el propio idioma ya lo sabía.",
+   "clave": "idioma",
+   "capitulo": 3,
+   "imagen": "La cámara se aleja y en la pared de yeso aparece la palabra «pino» grabada."
+  },
+  {
+   "texto": "Abre el diccionario por la palabra «pino».",
+   "clave": "diccionario",
+   "capitulo": 4,
+   "imagen": "Un diccionario de papel gordo abriéndose sobre una mesa de madera."
+  },
+  {
+   "texto": "Hay un árbol, sí, pero debajo se esconde otra palabra.",
+   "clave": "árbol",
+   "capitulo": 4,
+   "imagen": "Junto a la entrada, un pino dibujado; debajo, una segunda línea brillando."
+  },
+  {
+   "texto": "Pino, como adjetivo, significa «muy derecho».",
+   "clave": "derecho",
+   "capitulo": 4,
+   "imagen": "La palabra «muy derecho» resaltada con amarillo en la página."
+  },
+  {
+   "texto": "De ahí sale «empinar»: ponerse derecho.",
+   "clave": "empinar",
+   "capitulo": 4,
+   "imagen": "La palabra «empinar» partida en «en» y «pino», con una flecha."
+  },
+  {
+   "texto": "Y estar «en pino» era estar en pie, derecho, sin caer.",
+   "clave": "en pie",
+   "capitulo": 4,
+   "imagen": "Una figura de pie, firme, dibujada en tinta al margen de la página."
+  },
+  {
+   "texto": "Por eso una cuesta muy empinada es una cuesta casi de pie.",
+   "clave": "cuesta",
+   "capitulo": 4,
+   "imagen": "Una calle de pueblo empinadísima, casi vertical, con sus adoquines."
+  },
+  {
+   "texto": "Así que hacer el pino, en español, es literalmente ponerse recto.",
+   "clave": "recto",
+   "capitulo": 4,
+   "imagen": "La figura del margen gira cabeza abajo y queda recta como un lápiz."
+  },
+  {
+   "texto": "En Brasil lo llaman justo al revés.",
+   "clave": "Brasil",
+   "capitulo": 4,
+   "imagen": "La página pasa a un libro en portugués con tapas verdes."
+  },
+  {
+   "texto": "En capoeira, el pino es la «bananeira»: la platanera.",
+   "clave": "bananeira",
+   "capitulo": 4,
+   "imagen": "Una platanera con racimos de plátanos curvados."
+  },
+  {
+   "texto": "El español le puso nombre al lápiz, y el portugués, al plátano.",
+   "clave": "lápiz",
+   "capitulo": 4,
+   "imagen": "Un lápiz y un plátano, uno a cada lado de la pantalla."
+  },
+  {
+   "texto": "Y el nombre brasileño describe justo lo que hace casi todo el mundo contra la pared.",
+   "clave": "describe",
+   "capitulo": 4,
+   "imagen": "La platanera se funde con la silueta arqueada contra la pared de yeso."
+  },
+  {
+   "texto": "Y cabeza abajo llevamos miles de años.",
+   "clave": "miles",
+   "capitulo": 4,
+   "imagen": "El plátano se convierte en una figurita de barro cabeza abajo."
+  },
+  {
+   "texto": "En la China de los Han modelaban en barro acróbatas haciendo el pino.",
+   "clave": "Han",
+   "capitulo": 4,
+   "imagen": "Figuritas de cerámica rojiza de acróbatas apoyados en las manos, con grietas y polvo.",
+   "dicho": "En la China de los Jan modelaban en barro acróbatas haciendo el pino."
+  },
+  {
+   "texto": "Figuritas que se enterraban en las tumbas, para acompañar a los muertos.",
+   "clave": "tumbas",
+   "capitulo": 4,
+   "imagen": "Las figuritas colocadas en el suelo de una tumba, a la luz de una lámpara de aceite."
+  },
+  {
+   "texto": "Y en Egipto, en las tumbas de Beni Hasan, hay acróbatas pintados cabeza abajo.",
+   "clave": "Egipto",
+   "capitulo": 4,
+   "imagen": "Una pared de piedra con pinturas de acróbatas cabeza abajo, ocre y azul desconchados."
+  },
+  {
+   "texto": "Hace unos cuatro mil años, curvados en arco, nada que ver con un lápiz.",
+   "clave": "arco",
+   "capitulo": 4,
+   "imagen": "Primer plano de una figura pintada con el cuerpo arqueado sobre la piedra."
+  },
+  {
+   "texto": "Ese arco, el del plátano, va a volver dentro de un rato.",
+   "clave": "volver",
+   "capitulo": 4,
+   "imagen": "La cámara se aleja de la pintura y la curva del cuerpo brilla un instante."
+  },
+  {
+   "texto": "Pero antes, un consejo de toda la vida que puede estar mal.",
+   "clave": "consejo",
+   "capitulo": 4,
+   "imagen": "Dos manos se posan sobre la madera del gimnasio, dedos abiertos."
+  },
+  {
+   "texto": "Cualquier entrenador lo dice: dedos abiertos, como una araña.",
+   "clave": "araña",
+   "capitulo": 5,
+   "imagen": "Una mano con los dedos muy abiertos y curvados, como patas de araña."
+  },
+  {
+   "texto": "La mano en forma de tienda de campaña, agarrando el suelo.",
+   "clave": "tienda",
+   "capitulo": 5,
+   "imagen": "La palma levantada en forma de tienda, con sombra debajo."
+  },
+  {
+   "texto": "Parece lógico: dedos que agarran, como garras.",
+   "clave": "garras",
+   "capitulo": 5,
+   "imagen": "Las yemas de los dedos arañando la madera, con las uñas blancas."
+  },
+  {
+   "texto": "Pero treinta y un gimnastas jóvenes subieron a una alfombra que mide la presión.",
+   "clave": "treinta y un",
+   "capitulo": 5,
+   "imagen": "Una alfombra de sensores con puntos de colores que se encienden bajo las manos."
+  },
+  {
+   "texto": "Y el mejor control salió con la palma plana y los dedos juntos y estirados.",
+   "clave": "palma",
+   "capitulo": 5,
+   "imagen": "Una mano totalmente plana, dedos pegados, con la huella encendida en la alfombra."
+  },
+  {
+   "texto": "Como una pala, no como una araña.",
+   "clave": "pala",
+   "capitulo": 5,
+   "imagen": "Una pala de madera junto a la mano plana, misma forma."
+  },
+  {
+   "texto": "Es un solo estudio, y muchos entrenadores siguen con la araña.",
+   "clave": "estudio",
+   "capitulo": 5,
+   "imagen": "Las dos manos, araña y pala, una frente a otra sobre la madera."
+  },
+  {
+   "texto": "Pero tiene lógica: más palma en el suelo, más sitio para corregir.",
+   "clave": "sitio",
+   "capitulo": 5,
+   "imagen": "La huella de la mano plana, más grande, iluminada en verde."
+  },
+  {
+   "texto": "Y luego están los ojos.",
+   "clave": "ojos",
+   "capitulo": 5,
+   "imagen": "La cámara sube del suelo a la cara de un gimnasta cabeza abajo, ojos abiertos."
+  },
+  {
+   "texto": "Al cerrarlos, el pino se vuelve mucho más inestable.",
+   "clave": "cerrarlos",
+   "capitulo": 5,
+   "imagen": "Los párpados se cierran y el cuerpo empieza a balancearse."
+  },
+  {
+   "texto": "La mirada no es un adorno: es parte del equilibrio.",
+   "clave": "mirada",
+   "capitulo": 5,
+   "imagen": "Una línea de luz que va de los ojos al suelo, entre las manos."
+  },
+  {
+   "texto": "Por eso los gimnastas miran al suelo, entre las manos.",
+   "clave": "suelo",
+   "capitulo": 5,
+   "imagen": "Un punto marcado en la madera, justo entre las dos manos."
+  },
+  {
+   "texto": "Los ojos le dan al cuerpo una referencia fija, como el horizonte en un barco.",
+   "clave": "horizonte",
+   "capitulo": 5,
+   "imagen": "Una línea de horizonte quieta mientras un barco se balancea."
+  },
+  {
+   "texto": "Mirar los pies, o la pared, mueve la cabeza, y con ella, todo lo demás.",
+   "clave": "cabeza",
+   "capitulo": 5,
+   "imagen": "La cabeza se gira hacia la pared y la línea del cuerpo se tuerce detrás."
+  },
+  {
+   "texto": "Y ahora, con todo esto bien hecho, ¿cuánto se puede aguantar?",
+   "clave": "aguantar",
+   "capitulo": 5,
+   "imagen": "Un cronómetro de gimnasio se pone a cero sobre la pared."
+  },
+  {
+   "texto": "En agosto de este año, en Bogotá, un acróbata colombiano lo llevó al límite.",
+   "clave": "Bogotá",
+   "capitulo": 6,
+   "imagen": "Un escenario con luces y un acróbata en pino en el centro."
+  },
+  {
+   "texto": "Néstor Santiago González aguantó el pino una hora, quince minutos y trece segundos.",
+   "clave": "una hora",
+   "capitulo": 6,
+   "imagen": "Un cronómetro que corre hasta 1:15:13."
+  },
+  {
+   "texto": "Un capítulo entero de una serie, cabeza abajo.",
+   "clave": "serie",
+   "capitulo": 6,
+   "imagen": "Una tele encendida con una barra de capítulo que avanza, al lado del acróbata."
+  },
+  {
+   "texto": "Superó el récord de Valeriia Davydenko, de Ucrania: una hora y diez minutos.",
+   "clave": "récord",
+   "capitulo": 6,
+   "imagen": "Dos cronómetros, uno en 1:10:03 y otro en 1:15:13."
+  },
+  {
+   "texto": "Ese acróbata tiene tres récords Guinness, y para este entrenó un año entero.",
+   "clave": "tres",
+   "capitulo": 6,
+   "imagen": "Tres placas doradas de récord colgadas en una pared de ladrillo."
+  },
+  {
+   "texto": "Cuenta que al principio notaba las piernas frías y dormidas.",
+   "clave": "piernas",
+   "capitulo": 6,
+   "imagen": "Las piernas del acróbata en lo alto, con un tono azulado y escarcha dibujada."
+  },
+  {
+   "texto": "Todo ese tiempo, el peso entero del cuerpo encima de dos muñecas.",
+   "clave": "peso",
+   "capitulo": 6,
+   "imagen": "Una flecha enorme de peso que baja por el cuerpo hasta las dos muñecas."
+  },
+  {
+   "texto": "Y ahí está el precio.",
+   "clave": "precio",
+   "capitulo": 6,
+   "imagen": "Primer plano de una muñeca doblada hacia atrás, la piel tensa."
+  },
+  {
+   "texto": "A la mitad de los gimnastas adolescentes les duele la muñeca.",
+   "clave": "mitad",
+   "capitulo": 6,
+   "imagen": "Una fila de jóvenes gimnastas; uno de cada dos se lleva la mano a la muñeca."
+  },
+  {
+   "texto": "Se juntaron nueve estudios, y sale lo mismo: uno de cada dos.",
+   "clave": "nueve",
+   "capitulo": 6,
+   "imagen": "Nueve hojas de estudio apiladas, y un círculo partido justo por la mitad."
+  },
+  {
+   "texto": "La muñeca echada hacia atrás, cargando el cuerpo, una y otra vez.",
+   "clave": "atrás",
+   "capitulo": 6,
+   "imagen": "La muñeca en extensión, repetida en bucle, con la carga marcada en naranja."
+  },
+  {
+   "texto": "Es la bisagra que más trabaja en el pino, y la que antes avisa.",
+   "clave": "bisagra",
+   "capitulo": 6,
+   "imagen": "Una bisagra de puerta, de metal gastado, junto a la muñeca."
+  },
+  {
+   "texto": "En el pino, la muñeca hace a la vez de tobillo, de suelo y de freno.",
+   "clave": "freno",
+   "capitulo": 6,
+   "imagen": "La muñeca con tres etiquetas luminosas: tobillo, suelo, freno."
+  },
+  {
+   "texto": "Por eso aprender a bajar importa tanto como aprender a subir.",
+   "clave": "bajar",
+   "capitulo": 6,
+   "imagen": "Un cuerpo que baja del pino de lado, sin golpe, hasta la madera."
+  },
+  {
+   "texto": "Y aun así, hay quien defiende el plátano, con parte de razón.",
+   "clave": "razón",
+   "capitulo": 6,
+   "imagen": "Vuelta a la pared de yeso: el cuerpo arqueado, ahora con un foco encima."
+  },
+  {
+   "texto": "En el circo, muchos acróbatas hacen el pino con la espalda curvada a propósito.",
+   "clave": "circo",
+   "capitulo": 7,
+   "imagen": "Una carpa de circo y un acróbata arqueado sobre un aparato de dos bloques."
+  },
+  {
+   "texto": "Sobre aparatos, ese arco les da más control de piernas y tronco.",
+   "clave": "aparatos",
+   "capitulo": 7,
+   "imagen": "El acróbata arqueado, con piernas y tronco marcados en verde, sin temblar."
+  },
+  {
+   "texto": "La capoeira lo llama «bananeira» con orgullo.",
+   "clave": "capoeira",
+   "capitulo": 7,
+   "imagen": "Una figura de capoeira en pino arqueado en una plaza."
+  },
+  {
+   "texto": "Y hay entrenadores que defienden la pared de espaldas para practicar la patada de subida.",
+   "clave": "entrenadores",
+   "capitulo": 7,
+   "imagen": "Una pierna lanzándose hacia la pared, a cámara lenta."
+  },
+  {
+   "texto": "En eso tienen razón: la patada hay que aprenderla en algún sitio.",
+   "clave": "sitio",
+   "capitulo": 7,
+   "imagen": "La patada llega a la pared y se para sin golpe."
+  },
+  {
+   "texto": "Y la verdad es que muchos subimos así la primera vez.",
+   "clave": "primera vez",
+   "capitulo": 7,
+   "imagen": "Un salón de casa con un sofá, y alguien dando la primera patada contra la pared."
+  },
+  {
+   "texto": "Pero el arco de un acróbata está colocado, sostenido con fuerza.",
+   "clave": "fuerza",
+   "capitulo": 7,
+   "imagen": "El acróbata de circo con los músculos de espalda y tripa encendidos."
+  },
+  {
+   "texto": "El de quien aprende de espaldas es la pared sujetando el cuerpo.",
+   "clave": "sujetando",
+   "capitulo": 7,
+   "imagen": "El plátano contra la pared, con la tripa apagada y el yeso cargando."
+  },
+  {
+   "texto": "A uno lo aguanta su cuerpo; al otro lo aguanta el yeso.",
+   "clave": "yeso",
+   "capitulo": 7,
+   "imagen": "Pantalla partida: el acróbata y el principiante, uno junto al otro."
+  },
+  {
+   "texto": "El plátano colocado es un arte; el plátano por accidente, una muleta.",
+   "clave": "muleta",
+   "capitulo": 7,
+   "imagen": "Una muleta de madera apoyada contra la pared de yeso."
+  },
+  {
+   "texto": "La pared de espaldas sirve para la patada, no para aprender a aguantar.",
+   "clave": "patada",
+   "capitulo": 7,
+   "imagen": "El principiante se gira despacio hasta quedar de cara a la pared."
+  },
+  {
+   "texto": "El arco de verdad se gana después, cuando el lápiz ya sale solo.",
+   "clave": "después",
+   "capitulo": 7,
+   "imagen": "El lápiz recto se curva despacio hasta un arco sostenido, sin pared."
+  },
+  {
+   "texto": "Y entonces, ¿cómo se aprende a aguantar de verdad?",
+   "clave": "aprende",
+   "capitulo": 7,
+   "imagen": "La pared de yeso vacía, con la marca de dos manos a un palmo."
+  },
+  {
+   "texto": "Todo esto cabe en un trozo de pared de casa.",
+   "clave": "casa",
+   "capitulo": 8,
+   "imagen": "Un pasillo de casa con un trozo de pared libre y un suelo de madera."
+  },
+  {
+   "texto": "Date la vuelta: de cara a la pared, manos a un palmo, sube caminando con los pies.",
+   "clave": "cara",
+   "capitulo": 8,
+   "imagen": "Las manos a un palmo del yeso y la línea de luz de la mirada entre ellas.",
+   "solucion": true
+  },
+  {
+   "texto": "Mirada entre las manos y todo en línea: veinte o treinta segundos, tres veces.",
+   "clave": "línea",
+   "capitulo": 8,
+   "imagen": "Una línea recta de luz que atraviesa muñecas, hombros, caderas y talones; contador hasta 30 s."
+  },
+  {
+   "texto": "Y antes de subir, aprende a bajar girando una mano; si la muñeca duele, para.",
+   "clave": "salir",
+   "capitulo": 8,
+   "imagen": "Una mano gira y el cuerpo baja de lado hasta el suelo de madera, suave."
+  },
+  {
+   "texto": "Por algo «pino» quiere decir «muy derecho».",
+   "clave": "derecho",
+   "capitulo": 8,
+   "imagen": "El cuerpo recto como un lápiz contra la pared de yeso, el pecho casi rozándola."
+  },
+  {
+   "texto": "La pared no es para apoyarte: es para enseñarte a ir recto.",
+   "clave": "recto",
+   "capitulo": 8,
+   "imagen": "Los pies se despegan del yeso y el cuerpo se queda recto solo, frente a la pared del primer plano."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Estás haciendo mal el pino contra la pared.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.5,
+    "nota": "El actual. 8 palabras, 14 sílabas (~2,4 s). Es la tesis del Short de 895.000 vistas comprimida. «Estás haciendo mal»: acusación directa sobre algo que el espectador ha hecho (el «tú» va en el verbo, natural). «pino» y «pared» se ven en el fotograma 0 y «pared» cae justo con el golpe de los talones."
+   },
+   {
+    "texto": "Todos hicimos mal el pino contra la pared.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.17,
+    "nota": "Identifica sin «tú» (el recuerdo de niño), pero en pasado: suena a anécdota, no a algo que se está haciendo mal hoy. Menos urgencia."
+   },
+   {
+    "texto": "Espalda de plátano: así nunca aguantarás el pino.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.17,
+    "nota": "Muy visual y concreto, pero «de» entre las 3 primeras palabras y le falta la pared: sin sonido no se sabe que el problema es ponerse de espaldas."
+   },
+   {
+    "texto": "Así nunca aguantarás el pino sin pared.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.0,
+    "nota": "«Así» señala lo que se ve (buen encaje), pero la tesis queda a medias: dice la consecuencia, no qué está mal."
+   },
+   {
+    "texto": "Estás haciendo mal el pino: date la vuelta.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 5,
+     "encaje_imagen": 3
+    },
+    "media": 3.83,
+    "nota": "Promete la solución y recuerda al Short, pero la regala en el segundo 2 y no encaja con un fotograma de espaldas a la pared."
+   },
+   {
+    "texto": "Ese pino contra la pared te está engañando.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.67,
+    "nota": "Intriga, pero «engañando» es vago: no dice en qué falla."
+   },
+   {
+    "texto": "Quita la pared y tu pino se derrumba.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "nota": "Orden fuerte y consecuencia física, pero no dice que el error sea ponerse de espaldas; el choque con la creencia es flojo."
+   },
+   {
+    "texto": "No es fuerza: el pino va de muñecas.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 2
+    },
+    "media": 3.67,
+    "nota": "El «No es X: es Y» más fuerte del vídeo, pero no encaja con un plano de la pared y suena a dato, no a algo que le pasa a él. Mejor para un capítulo."
+   },
+   {
+    "texto": "Pino de espaldas: así entrenas el error.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "nota": "Claro, pero «entrenas el error» es abstracto y frío para el segundo 2, y sin «pared» pierde la imagen."
+   },
+   {
+    "texto": "Talones contra la pared: así nunca aprendes.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 5
+    },
+    "media": 3.67,
+    "nota": "Encaja palabra a palabra con la imagen, pero no dice «pino»: sin sonido la frase no se entiende sola."
+   },
+   {
+    "texto": "Meses de pino contra la pared, para nada.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.5,
+    "nota": "Duele al que entrena, pero deja fuera al que solo lo probó de niño (la mayoría)."
+   },
+   {
+    "texto": "Estás haciendo el pino al revés.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 2,
+     "promesa": 3,
+     "encaje_imagen": 3
+    },
+    "media": 3.17,
+    "nota": "Juego de palabras (el pino ya es al revés) que confunde: sin sonido no se sabe qué está al revés. Además, «el» es la tercera palabra."
+   },
+   {
+    "texto": "El pino contra la pared es una trampa.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.5,
+    "nota": "Descartado por REGLAS §2: empieza por artículo («El pino contra»)."
+   }
+  ],
+  "elegido": "Estás haciendo mal el pino contra la pared.",
+  "motivo": "Gana a «Todos hicimos mal el pino contra la pared» (4,17) porque acusa en presente: «Estás haciendo mal» son las tres palabras más fuertes posibles para algo que el espectador ha hecho o hace, y el «tú» va dentro del verbo, como se diría hablando, sin forzarlo. Es la tesis del Short que ya hizo 895.000 vistas, en 8 palabras y unos 2,4 s. Sin sonido se entiende con el subtítulo y la figura de espaldas a la pared, y «pared» cae justo con el golpe de los talones en el yeso. Además es el título del vídeo, así que el clic se confirma en el segundo 0.",
+  "composiciones": [
+   {
+    "texto": "EL GOLPE. Fotograma 0: plano medio de perfil y a media altura. La pared de yeso naranja llena el tercio derecho (x≈1450-1920), con su textura y la luz cálida rozándola. El suelo de madera está abajo (línea del suelo y≈950) y el fondo es oscuro. Las manos de la figura ya están en la madera, a un paso largo de la pared (x≈1050-1150, y≈880-940, fuera de la franja de subtítulos), y la figura está de espaldas a la pared, a mitad de la patada: camiseta amarilla, mallas moradas y la pierna de atrás saliendo disparada en diagonal hacia arriba, con estela de movimiento. 0-1 s: a los 0,5 s los talones se estrellan contra el yeso en el tercio de arriba (x≈1480, y≈180-330), con un golpe seco y una nube de polvo blanco que cae por la pared; el cuerpo rebota y la espalda se hunde en plátano, con la tripa suelta. La sombra de la figura se proyecta en el yeso naranja (a la derecha, fuera de los subtítulos) y dibuja el plátano. 1-3 s: sin corte, la cámara se acerca despacio y baja en una diagonal suave: recorre la sombra en plátano de la pared y llega a las muñecas dobladas a 90° sobre la madera, con la piel tensa y los nudillos marcados (tercio de abajo, y≈760-900) para la frase 2.",
+    "puntos": {
+     "se_entiende_1s": 5,
+     "reaccion": 5,
+     "un_foco": 4,
+     "contraste": 5,
+     "encaje_frase": 5,
+     "lleva_al_resto": 5
+    },
+    "media": 4.83
+   },
+   {
+    "texto": "A RAS DE SUELO. Fotograma 0: primer plano a ras de la madera. Las dos manos llenan el tercio de abajo, con venas, nudillos y la vena del barniz; al fondo, la pared naranja desenfocada. 0-1 s: un pie descalzo pasa como un rayo hacia arriba y sale de cuadro; la madera vibra y cae polvo de yeso desde arriba. 1-3 s: la cámara sube despacio por el cuerpo hasta los talones pegados al yeso y la espalda en plátano.",
+    "puntos": {
+     "se_entiende_1s": 3,
+     "reaccion": 4,
+     "un_foco": 4,
+     "contraste": 4,
+     "encaje_frase": 3,
+     "lleva_al_resto": 5
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "LA CAÍDA. Fotograma 0: plano entero de perfil de la figura ya en plátano contra la pared, con los talones en el yeso. 0-1 s: la pared se desliza hacia la derecha y la figura se desploma sobre la madera. 1-3 s: la cámara se acerca al cuerpo caído.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 5,
+     "un_foco": 4,
+     "contraste": 4,
+     "encaje_frase": 3,
+     "lleva_al_resto": 3
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "PLÁTANO Y LÁPIZ. Fotograma 0: plano entero de perfil de la figura en plátano contra la pared, con una línea recta de luz superpuesta que marca cómo debería ir. 0-1 s: la línea se tuerce y se enrojece al llegar a la cadera. 1-3 s: travelling lento por la curva.",
+    "puntos": {
+     "se_entiende_1s": 4,
+     "reaccion": 2,
+     "un_foco": 3,
+     "contraste": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 3
+    },
+    "media": 3.33
+   }
+  ],
+  "composicion": "EL GOLPE. Fotograma 0: plano medio de perfil y a media altura. La pared de yeso naranja llena el tercio derecho (x≈1450-1920), con su textura y la luz cálida rozándola. El suelo de madera está abajo (línea del suelo y≈950) y el fondo es oscuro. Las manos de la figura ya están en la madera, a un paso largo de la pared (x≈1050-1150, y≈880-940, fuera de la franja de subtítulos), y la figura está de espaldas a la pared, a mitad de la patada: camiseta amarilla, mallas moradas y la pierna de atrás saliendo disparada en diagonal hacia arriba, con estela de movimiento. 0-1 s: a los 0,5 s los talones se estrellan contra el yeso en el tercio de arriba (x≈1480, y≈180-330), con un golpe seco y una nube de polvo blanco que cae por la pared; el cuerpo rebota y la espalda se hunde en plátano, con la tripa suelta. La sombra de la figura se proyecta en el yeso naranja (a la derecha, fuera de los subtítulos) y dibuja el plátano. 1-3 s: sin corte, la cámara se acerca despacio y baja en una diagonal suave: recorre la sombra en plátano de la pared y llega a las muñecas dobladas a 90° sobre la madera, con la piel tensa y los nudillos marcados (tercio de abajo, y≈760-900) para la frase 2.",
+  "motivo_composicion": "«El golpe» es la única que da una reacción física (el impacto seco y el polvo) en el primer medio segundo y que cuenta la frase palabra a palabra: «mal» con la patada a ciegas y «contra la pared» con los talones en el yeso. Mantiene un solo foco fuera de la franja de subtítulos (impacto arriba a la derecha, la sombra en plátano sobre la pared naranja a la derecha y las muñecas abajo), con alto contraste (amarillo y morado sobre el naranja cálido y el fondo oscuro), y sin corte desemboca en las muñecas, que son el tema de todo el vídeo. «A ras de suelo» tarda 2 s en enseñar la pared, y «La caída» gasta el «quita la pared» de la frase 7. Consecuencia para el plano continuo: como el choque ya ocurre en el 0,5 s, en las frases 3-4 la figura cae, vuelve a dar la patada y la cámara la ve de cerca (el talón borroso y el polvo), sin corte.",
+  "titulos": [
+   {
+    "texto": "Estás haciendo mal el pino contra la pared",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.5,
+    "caracteres": 42
+   },
+   {
+    "texto": "Por qué el pino de espaldas a la pared nunca funciona",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.17,
+    "caracteres": 53
+   },
+   {
+    "texto": "Deja de hacer el pino de espaldas a la pared",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 5
+    },
+    "media": 4.17,
+    "caracteres": 44
+   },
+   {
+    "texto": "Por qué te caes al quitar la pared en el pino",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.17,
+    "caracteres": 45
+   },
+   {
+    "texto": "Pino contra la pared: lo estás haciendo al revés",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 4.0,
+    "caracteres": 48
+   },
+   {
+    "texto": "El error del pino contra la pared que todos cometemos",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.0,
+    "caracteres": 53
+   },
+   {
+    "texto": "Así nunca aprenderás a hacer el pino sin pared",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "caracteres": 46
+   },
+   {
+    "texto": "El pino no se aguanta con los brazos (se aguanta con esto)",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 5,
+     "encaje_imagen": 2
+    },
+    "media": 3.67,
+    "caracteres": 58
+   },
+   {
+    "texto": "El pino se hace de cara a la pared, no de espaldas",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 2,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "caracteres": 50
+   },
+   {
+    "texto": "Plátano o lápiz: por qué tu pino se cae sin pared",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "caracteres": 49
+   },
+   {
+    "texto": "Llevas toda la vida haciendo mal el pino",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 2,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.67,
+    "caracteres": 40
+   },
+   {
+    "texto": "Las manos hacen de pies: la ciencia del pino",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 2
+    },
+    "media": 3.33,
+    "caracteres": 44
+   }
+  ],
+  "titulo": "Estás haciendo mal el pino contra la pared",
+  "miniaturas": [
+   {
+    "texto": "vidIQ con solo el título «Estás haciendo mal el pino contra la pared» y su cara. Tres palabras de imagen inmediata (MAL, PINO, PARED): la herramienta tiende a poner su cara de reproche junto a un pino torcido contra una pared y un aspa.",
+    "puntos": {
+     "parar_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.5
+   },
+   {
+    "texto": "Con el título «Por qué te caes al quitar la pared en el pino»: da una escena de caída clara, pero el texto es largo para una miniatura y la acusación se diluye.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "Con el título «Pino contra la pared: lo estás haciendo al revés»: «AL REVÉS» queda bien en grande, pero es ambiguo (el pino ya es al revés) y se aleja del gancho.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 3
+    },
+    "media": 3.5
+   },
+   {
+    "texto": "Con el título «Deja de hacer el pino de espaldas a la pared»: orden clara, pero «de espaldas» se dibuja mal en miniatura y pierde el MAL.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.83
+   }
+  ],
+  "miniatura": "vidIQ (o Higgsfield si no hay créditos) con solo el título «Estás haciendo mal el pino contra la pared» y la cara del creador, según guia/video-largo.md §3."
+ }
+}
