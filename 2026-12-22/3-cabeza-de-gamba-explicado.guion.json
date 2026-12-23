@@ -1,0 +1,183 @@
+{
+ "titulo": "Cabeza de gamba (explicado) 😧",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "cuenta": "datazos",
+ "creencia": "El jugo de la cabeza de la gamba es lo mejor, el sabor, la sustancia, y chuparla en Nochebuena no tiene ningún riesgo.",
+ "hueco": "«Una vez al año no pasa nada»: una noche no envenena (El Debate 2025), pero se suma en el riñón 10-30 años (BfR) y el adulto europeo ya ronda el cadmio tolerable semanal (EFSA 2009); y el caldo de cabezas también lleva cadmio, aunque menos (Maldita dic-2024).",
+ "solucion": "Comerse la cola (la carne blanca), dejar la cabeza en el plato y no hacer el caldo con las cabezas; la AESAN recomienda limitar la carne oscura de la cabeza.",
+ "solucion_fuente": "AESAN 2011, recomendaciones de consumo de crustáceos (limitar la carne oscura de la cabeza; cabeza = 4 veces la ingesta del abdomen); Maldita dic-2024 (no usar las cabezas para caldo); Consumer 2019.",
+ "investigacion": {
+  "fuentes": 17,
+  "primarias": 6,
+  "datazos": [
+   "El jugo naranja es el hepatopáncreas, hígado y páncreas del animal, el filtro que guarda los metales (FSA; PMC9609339)",
+   "El cadmio se queda en el riñón 10-30 años (BfR) y el adulto europeo ya come casi todo lo tolerable semanal (EFSA 2009)",
+   "Itai-itai: el cadmio de una mina en el arroz de Toyama ablandó y rompió huesos (Wikipedia; Aoshima 2017)"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Cien veces más cadmio: el jugo que chupas.",
+   "clave": "cadmio",
+   "hook": true
+  },
+  {
+   "texto": "Sabe a Nochebuena, sí, pero casi nadie sabe qué es.",
+   "clave": "Nochebuena",
+   "hook": true
+  },
+  {
+   "texto": "Dentro de la cabeza, no es grasa ni sesos.",
+   "clave": "sesos"
+  },
+  {
+   "texto": "Es el hepatopáncreas: su hígado y su páncreas.",
+   "clave": "hepatopáncreas"
+  },
+  {
+   "texto": "Filtra lo que come, como la campana extractora.",
+   "clave": "campana"
+  },
+  {
+   "texto": "Chuparla es lamer ese filtro.",
+   "clave": "lamer"
+  },
+  {
+   "texto": "Ocho miligramos por kilo en la cabeza.",
+   "clave": "ocho"
+  },
+  {
+   "texto": "En la cola, cero coma cero ocho: cien veces menos.",
+   "clave": "cola"
+  },
+  {
+   "texto": "Como la cabeza tiene poca carne, comérsela da cuatro veces el cadmio de la cola sola.",
+   "clave": "cuatro"
+  },
+  {
+   "texto": "Pero lo peor: ese cadmio no se va.",
+   "clave": "peor"
+  },
+  {
+   "texto": "Se queda en el riñón de diez a treinta años.",
+   "clave": "riñón"
+  },
+  {
+   "texto": "En Japón, el cadmio de una mina en el arroz ablandó huesos.",
+   "clave": "huesos"
+  },
+  {
+   "texto": "Se rompían; la llamaron itai-itai: «ay, ay».",
+   "clave": "itai-itai",
+   "dicho": "Se rompían; la llamaron itái itái: «ay, ay»."
+  },
+  {
+   "texto": "«Una vez al año no pasa nada», dice el cuñado.",
+   "clave": "cuñado"
+  },
+  {
+   "texto": "Pero se suma, y un adulto ya come casi todo el cadmio tolerable de la semana.",
+   "clave": "suma"
+  },
+  {
+   "texto": "Mañana, la cola al plato; la cabeza, ni chupada ni al caldo.",
+   "clave": "caldo",
+   "solucion": true
+  },
+  {
+   "texto": "No es el jugo que chupas: es su filtro.",
+   "clave": "filtro"
+  }
+ ],
+ "historia": {
+  "protagonista": "El jugo naranja de la cabeza de la gamba, lo que media España chupa en la mesa de Nochebuena creyendo que es lo mejor",
+  "apuesta": "Meterse cada Navidad cuatro veces más cadmio del necesario, un metal que se queda en el riñón de 10 a 30 años",
+  "abt": "Y la cabeza de la gamba es lo que más sabe a Nochebuena, pero ese jugo naranja es su filtro, con cien veces más cadmio que la cola y que no se va del riñón en décadas, por eso se come la cola y la cabeza se queda en el plato y fuera del caldo",
+  "giro": "El cadmio no se va: se queda en el riñón de 10 a 30 años (BfR), y en Japón ablandó huesos hasta romperlos (itai-itai)",
+  "bucle": "El gancho dice «el jugo que chupas» y el remate lo desmonta con las mismas palabras: «No es el jugo que chupas: es su filtro», con el jugo naranja de la cabeza abierta del principio",
+  "revision": {
+   "1": "Sí: la cabeza sabe a Nochebuena, pero su jugo es el filtro del cadmio y no se va del riñón, por eso se come la cola y la cabeza se deja.",
+   "2": "Hacia el 6-7, al pasar el gancho: ahí «no es grasa ni sesos» con la cámara ya dentro; en el 9-10 «hepatopáncreas» como segundo gancho.",
+   "3": "Sí: el titular es «cien veces más cadmio», casi nadie sabe que dura 10-30 años en el riñón ni lo del itai-itai.",
+   "4": "Sí: el cuñado del «una vez al año» y lo del caldo abren discusión, y el remate devuelve al gancho."
+  }
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Cien veces más cadmio: el jugo que chupas.",
+    "media": 4.67
+   },
+   {
+    "gancho": "Cien veces más cadmio: ese jugo de gamba.",
+    "media": 4.5
+   },
+   {
+    "gancho": "Hígado de gamba: eso chupas en Nochebuena.",
+    "media": 4.33
+   },
+   {
+    "gancho": "Cien veces más cadmio: la cabeza de gamba.",
+    "media": 4.33
+   },
+   {
+    "gancho": "No es jugo: es el filtro de cadmio.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Treinta años en el riñón: jugo de gamba.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Cadmio de Nochebuena: el jugo de la gamba.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Haz esto mañana: deja la cabeza de gamba.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Lamer un filtro: eso es chupar la gamba.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Chupas su filtro de cadmio: cabeza de gamba.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Lo mejor de la gamba: cien veces cadmio.",
+    "media": 3.5,
+    "descartado": "3 primeras palabras flojas"
+   },
+   {
+    "gancho": "Riñón y huesos: el precio del jugo de gamba.",
+    "media": 3.5,
+    "descartado": "9 palabras"
+   }
+  ],
+  "elegido": "Cien veces más cadmio: el jugo que chupas.",
+  "motivo": "Nombra el gesto que hará el espectador mañana sin forzar el tú; cifra y metal en las 3 primeras palabras; 8 palabras; tesis entera; encaja con el jugo saliendo de la cabeza.",
+  "composiciones": [
+   {
+    "composicion": "Gamba roja gigante en diagonal sobre negro; la cabeza se despega y brota jugo naranja bajo el centro; la cámara avanza hacia la abertura; etiqueta ×100 cadmio",
+    "media": 4.83
+   },
+   {
+    "composicion": "Labios de cerca sorbiendo la cabeza de gamba; la cámara sube a la cabeza y entra",
+    "media": 4.5
+   },
+   {
+    "composicion": "Plato de Nochebuena en picado con gambas; cae una gota naranja; la cámara baja a la cabeza",
+    "media": 3.67
+   },
+   {
+    "composicion": "Dentro de la masa naranja con puntos metálicos; la cámara retrocede hasta la gamba",
+    "media": 3.5
+   }
+  ],
+  "composicion": "Una gamba roja cocida gigante llena la pantalla en diagonal sobre fondo casi negro, con luz cálida rasante. Desde el fotograma 0 la cabeza se despega y brota un hilo espeso de jugo naranja brillante, justo bajo el centro. La cámara avanza lenta y sin corte hacia la abertura hasta entrar en la masa naranja. Etiqueta «×100 cadmio» hacia el segundo 1,5.",
+  "motivo_composicion": "Se entiende sin sonido en medio segundo, un solo foco (el hilo naranja), máximo contraste rojo-naranja sobre negro, encaja palabra a palabra y lleva sin corte al plano por dentro; los labios dibujados son arriesgados."
+ },
+ "primera_imagen": "Una gamba roja cocida gigante llena la pantalla en diagonal sobre fondo casi negro, con luz cálida rasante. Desde el fotograma 0 la cabeza se despega y brota un hilo espeso de jugo naranja brillante, justo bajo el centro. La cámara avanza lenta y sin corte hacia la abertura hasta entrar en la masa naranja. Etiqueta «×100 cadmio» hacia el segundo 1,5."
+}
