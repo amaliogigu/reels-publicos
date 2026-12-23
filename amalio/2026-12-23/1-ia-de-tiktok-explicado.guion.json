@@ -1,0 +1,142 @@
+{
+ "titulo": "IA de TikTok (explicado) 🤖",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que lo que subes a TikTok sigue siendo solo tuyo y solo sirve para que lo vean tus seguidores; y que lo de entrenar la IA con tus vídeos pasa en Estados Unidos, no en España.",
+ "hueco": "Qué! (22/12/2026) y otros medios, citando a Infobae, dicen que «la cláusula no alcanza a España ni al resto de Europa»; pero las condiciones oficiales de TikTok para el Espacio Económico Europeo, en español y en vigor el 14/01/2027, sí la incluyen (cláusula 4.9). Unos dirán que en España no pasa; el texto oficial dice que sí.",
+ "primera_imagen": "Fotograma 0: fondo negro puro; la cabeza del muñeco de palo, blanca metálica, ocupa la parte de arriba (y≈200-820) y mira a cámara como en un selfie. 0-1 s: en «cara», un contorno amarillo fosforito se despega de su cara como una copia (la original se queda) y vuela hacia arriba a la derecha con ondas de voz amarillas. 1-3 s: la cámara se aleja suave, sin corte: aparecen el brazo con el móvil en alto y una máquina enorme de líneas blancas finas que se traga la copia.",
+ "solucion": "Antes del 14 de enero, entrar en el formulario de privacidad de TikTok, escribir que te opones a que usen tus vídeos para entrenar su IA por el artículo 21 del RGPD, y guardar la respuesta.",
+ "solucion_fuente": "Pryv, guía TikTok 14/01/2027 (https://www.pryv.ai/guides/tiktok-january-14-2027-privacy-policy-ai); Creator Tribune (https://creatortribune.com/tiktok-terms-of-service-2027/); AEPD, derecho de oposición (https://www.aepd.es/derechos-y-deberes/conoce-tus-derechos/derecho-de-oposicion); formulario: https://www.tiktok.com/legal/report/privacy",
+ "frases": [
+  {
+   "texto": "Regalas tu cara a la IA de TikTok.",
+   "clave": "cara",
+   "hook": true,
+   "dicho": "Regalas tu cara a la i a de TikTok."
+  },
+  {
+   "texto": "Lo subes para tus seguidores, sí. Pero desde el catorce de enero, también le das permiso para entrenar su inteligencia artificial.",
+   "clave": "permiso"
+  },
+  {
+   "texto": "Y lo aceptas sin firmar nada: basta con seguir usando la app.",
+   "clave": "aceptas"
+  },
+  {
+   "texto": "Está en su letra pequeña, la que nadie lee.",
+   "clave": "pequeña"
+  },
+  {
+   "texto": "Entrenar es como enseñar a hablar a un niño: le pones miles de vídeos hasta que aprende cómo son las caras y cómo suenan las voces.",
+   "clave": "niño"
+  },
+  {
+   "texto": "Y ese permiso es gratis, vale en todo el mundo y se lo puede pasar a otras empresas.",
+   "clave": "gratis"
+  },
+  {
+   "texto": "¿Que no quieres? No hay ningún botón para decir que no.",
+   "clave": "botón"
+  },
+  {
+   "texto": "Su única salida, según TikTok: borrar tu cuenta.",
+   "clave": "borrar"
+  },
+  {
+   "texto": "Muchos periódicos dicen que en España no pasa. Pero el texto de TikTok para Europa lo pone en el punto cuatro punto nueve.",
+   "clave": "Europa"
+  },
+  {
+   "texto": "Así ganan las apps gratis: no pagas con dinero, pagas con lo que subes.",
+   "clave": "pagas"
+  },
+  {
+   "texto": "Haz esto antes del catorce: en el formulario de privacidad de TikTok, escribe que te opones por el artículo veintiuno de la ley europea de datos, y guarda la respuesta.",
+   "clave": "opones",
+   "solucion": true
+  },
+  {
+   "texto": "No es un vídeo para tus seguidores: es una clase gratis para su IA.",
+   "clave": "clase",
+   "dicho": "No es un vídeo para tus seguidores: es una clase gratis para su i a."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Regalas tu cara a la IA de TikTok.",
+    "media": 4.83
+   },
+   {
+    "texto": "Tu cara gratis para la IA de TikTok.",
+    "media": 4.33
+   },
+   {
+    "texto": "Cara, voz, vídeos: gratis para la IA de TikTok.",
+    "media": 4.17
+   },
+   {
+    "texto": "Pagas TikTok con tu cara y tu voz.",
+    "media": 4.0
+   },
+   {
+    "texto": "Firmas sin leer: tu cara, gratis para TikTok.",
+    "media": 3.67
+   },
+   {
+    "texto": "Te han mentido: en España TikTok también entrena IA.",
+    "media": 3.5
+   },
+   {
+    "texto": "Catorce de enero: tu cara, gratis para TikTok.",
+    "media": 3.17
+   },
+   {
+    "texto": "Tu cara y tu voz entrenan la IA de TikTok.",
+    "descartado": "«y» floja; «entrenan» se pasa de los datos"
+   },
+   {
+    "texto": "Borra tu cuenta o TikTok entrena con tu cara.",
+    "descartado": "contradice la solución"
+   },
+   {
+    "texto": "Haz esto antes del 14 o TikTok usa tu cara.",
+    "descartado": "más de 3 s"
+   },
+   {
+    "texto": "No es tu vídeo: es comida para su IA.",
+    "descartado": "arranque flojo"
+   },
+   {
+    "texto": "Gratis, mundial y transferible: así cedes tus vídeos.",
+    "descartado": "jerga"
+   },
+   {
+    "texto": "Cada vídeo que subes es un permiso para su IA.",
+    "descartado": "«que» floja"
+   }
+  ],
+  "elegido": "Regalas tu cara a la IA de TikTok.",
+  "motivo": "Verbo que acusa sin forzar el tú; «regalas» desmiente que lo que subes es solo tuyo y es la licencia gratis en palabras de abuela; «cara» se dibuja tal cual; 2,4 s; no se pasa de los datos.",
+  "composiciones": [
+   {
+    "texto": "C1 la máquina",
+    "media": 4.0
+   },
+   {
+    "texto": "C2 la cara copiada",
+    "media": 4.83
+   },
+   {
+    "texto": "C3 el botón de publicar",
+    "media": 3.67
+   }
+  ],
+  "composicion": "Fotograma 0: fondo negro puro; la cabeza del muñeco de palo, blanca metálica, ocupa la parte de arriba (y≈200-820) y mira a cámara como en un selfie. 0-1 s: en «cara», un contorno amarillo fosforito se despega de su cara como una copia (la original se queda) y vuela hacia arriba a la derecha con ondas de voz amarillas. 1-3 s: la cámara se aleja suave, sin corte: aparecen el brazo con el móvil en alto y una máquina enorme de líneas blancas finas que se traga la copia.",
+  "motivo_composicion": "Un solo foco desde el fotograma 0 (la cara a cámara), acción en el primer medio segundo que es lo que se oye, y acaba en la imagen de la máquina sin corte. La copia deja la cara original: no insinúa clonación."
+ }
+}
