@@ -1,1 +1,2 @@
 especiales/*-entero.mp4 filter=lfs diff=lfs merge=lfs -text
+2026-12-23/7-*.mp4 filter=lfs diff=lfs merge=lfs -text
