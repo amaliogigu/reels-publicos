@@ -1,0 +1,166 @@
+{
+ "titulo": "Bola del Sol",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "Tragas uvas mirando un invento para barcos.",
+   "clave": "barcos",
+   "hook": true
+  },
+  {
+   "texto": "Esa bola cae en Nochevieja, sí, pero nació para los marineros.",
+   "clave": "Nochevieja"
+  },
+  {
+   "texto": "Antes de zarpar, miraban una bola en lo alto de un mástil.",
+   "clave": "mástil"
+  },
+  {
+   "texto": "Al caer, ponían su reloj en hora: un minuto de error podían ser casi 28 kilómetros.",
+   "clave": "minuto",
+   "dicho": "Al caer, ponían su reloj en hora: un minuto de error podían ser casi veintiocho kilómetros."
+  },
+  {
+   "texto": "Madrid no tenía mar, pero cada reloj daba una hora distinta.",
+   "clave": "Madrid"
+  },
+  {
+   "texto": "Por eso, en 1856, pusieron en la Puerta del Sol una bola que caía al mediodía.",
+   "clave": "mediodía",
+   "dicho": "Por eso, en mil ochocientos cincuenta y seis, pusieron en la Puerta del Sol una bola que caía al mediodía."
+  },
+  {
+   "texto": "El reloj llegó diez años después, y lo regaló un exiliado.",
+   "clave": "regaló"
+  },
+  {
+   "texto": "¿Y las uvas? La costumbre no nació en Alicante en 1909.",
+   "clave": "uvas",
+   "dicho": "¿Y las uvas? La costumbre no nació en Alicante en mil novecientos nueve."
+  },
+  {
+   "texto": "Quince años antes ya eran un capricho de ricos, con champán.",
+   "clave": "ricos"
+  },
+  {
+   "texto": "Hoy la bola la sueltan a mano, 28 segundos antes de las doce.",
+   "clave": "mano",
+   "dicho": "Hoy la bola la sueltan a mano, veintiocho segundos antes de las doce."
+  },
+  {
+   "texto": "Y la segunda campanada ya es año nuevo: once de las doce uvas se comen en enero.",
+   "clave": "segunda"
+  },
+  {
+   "texto": "Así que, si la bola baja, no se come. Y si el toque es doble, tampoco.",
+   "clave": "baja",
+   "solucion": true
+  },
+  {
+   "texto": "Se empieza con el primer golpe solo y grave.",
+   "clave": "grave",
+   "solucion": true
+  },
+  {
+   "texto": "Esa bola no es un adorno: es un reloj.",
+   "clave": "reloj"
+  }
+ ],
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "La bola de la Puerta del Sol es un adorno de Nochevieja y las doce uvas las inventaron unos agricultores de Alicante en 1909.",
+ "hueco": "La bola cae en Madrid desde 1856, diez años antes que el reloj, y las uvas ya salen en la prensa en enero de 1894, quince años antes de Alicante: ¿para qué servía entonces la bola?",
+ "solucion": "Si la bola baja, no se come (quedan 28 segundos); si el toque es doble, tampoco (son los cuartos); se empieza con el primer golpe solo y grave. A niños y mayores, uvas peladas, sin pepitas y en trozos.",
+ "solucion_fuente": "https://www.eldebate.com/espana/madrid/20251221/interior-reloj-sol-cuando-suena-ultima-campanada-satisfaccion-total-nosotros_366191.html · SEORL-CCC en https://www.redaccionmedica.com (27-12-2018)",
+ "primera_imagen": "Fotograma 0: bola dorada enorme con luz cálida en el tercio superior, ya cayendo por su mástil; abajo, uvas verdes mojadas sobre azul noche. La cámara sigue a una uva hacia abajo y el fondo resulta ser un mar con velero.",
+ "historia": {
+  "protagonista": "Quien mira la bola el 31 con las uvas en la mano.",
+  "apuesta": "Empezar a comer cuando no toca y tragarse una historia falsa.",
+  "abt": "Comemos uvas mirando una bola que parece un adorno, pero nació para poner en hora los barcos; por eso Madrid la copió y por eso avisa antes de las doce.",
+  "giro": "Once de las doce uvas se comen ya en enero.",
+  "bucle": "«Esa bola no es un adorno: es un reloj» responde al «invento para barcos» y vuelve al fotograma 0.",
+  "revision": {
+   "1": "Sí.",
+   "2": "El punto débil era la frase del exiliado: el reloj entra en su hueco mientras se dice.",
+   "3": "Sí: Alicante no fue el origen.",
+   "4": "Sí: once uvas en enero."
+  }
+ },
+ "investigacion": {
+  "fuentes": 28,
+  "primarias": 6,
+  "datazos": [
+   "La bola (1856) es diez años anterior al reloj (1866)",
+   "Once de las doce uvas se comen ya en enero"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Tragas uvas mirando un invento para barcos.",
+    "media": 4.6
+   },
+   {
+    "texto": "Naufragaban barcos: por eso cae esa bola",
+    "media": 4.1
+   },
+   {
+    "texto": "Salvaba barcos la bola de tus uvas",
+    "media": 4.1
+   },
+   {
+    "texto": "Miras cada Nochevieja un invento para marineros",
+    "media": 3.9
+   },
+   {
+    "texto": "Esa bola no es un adorno: salvaba barcos",
+    "media": 3.6
+   },
+   {
+    "texto": "Once uvas te las comes en enero",
+    "media": 3.6
+   },
+   {
+    "texto": "Mentira: Alicante no inventó tus doce uvas",
+    "media": 3.5
+   },
+   {
+    "texto": "Marineros perdidos inventaron tu bola de Nochevieja",
+    "media": 3.4
+   },
+   {
+    "texto": "Veintiocho segundos antes, alguien suelta la bola",
+    "media": 3.3
+   },
+   {
+    "texto": "Comes uvas gracias a barcos a la deriva",
+    "media": 3.2
+   },
+   {
+    "texto": "Madrid copió a los barcos tu Nochevieja",
+    "media": 3.1
+   }
+  ],
+  "elegido": "Tragas uvas mirando un invento para barcos.",
+  "motivo": "Junta lo cotidiano (uvas) con lo inesperado (barcos) y se entiende sin sonido.",
+  "composiciones": [
+   {
+    "texto": "La bola cae hacia las uvas y el fondo resulta ser el mar con un velero",
+    "media": 4.6
+   },
+   {
+    "texto": "Uva con la bola y el barco reflejados",
+    "media": 4.0
+   },
+   {
+    "texto": "Velero contra las rocas",
+    "media": 3.9
+   }
+  ],
+  "composicion": "La bola cae hacia las uvas y, sin corte, el fondo resulta ser un mar oscuro con un velero.",
+  "motivo_composicion": "Empieza en movimiento y la imagen da el giro justo al decir «barcos»."
+ }
+}

@@ -1,0 +1,1160 @@
+{
+ "titulo": "La bola de las uvas se inventó para salvar barcos",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "Suelta esa uva: la bola es un reloj.",
+   "clave": "uva",
+   "hook": true
+  },
+  {
+   "texto": "Parece un adorno, sí, y media España la mira con doce uvas en la mano.",
+   "clave": "uvas"
+  },
+  {
+   "texto": "Pero la bola se inventó para que los barcos no se perdieran en el mar.",
+   "clave": "barcos"
+  },
+  {
+   "texto": "En Madrid no caía a medianoche: caía a mediodía, y todos los días.",
+   "clave": "mediodía"
+  },
+  {
+   "texto": "Y empezó a caer diez años antes de que existiera el reloj que tiene debajo.",
+   "clave": "antes"
+  },
+  {
+   "texto": "Lo más raro es que, cuando baja, todavía no hay que comer nada.",
+   "clave": "nada"
+  },
+  {
+   "texto": "Y de las doce uvas, once se comen ya en el año nuevo.",
+   "clave": "once"
+  },
+  {
+   "texto": "Aquí está la historia entera: quién trajo esa bola y quién regaló ese reloj.",
+   "clave": "trajo"
+  },
+  {
+   "texto": "Por qué son doce uvas, y no tres, ni siete, que también se intentó.",
+   "clave": "doce"
+  },
+  {
+   "texto": "Por qué una costumbre de ricos acabó en la plaza de todos.",
+   "clave": "acabó"
+  },
+  {
+   "texto": "Y qué hacen en Japón, en Dinamarca o en Ecuador cuando les llega la medianoche.",
+   "clave": "Japón"
+  },
+  {
+   "texto": "Todo empieza dentro de la torre, con una mano en una palanca.",
+   "clave": "palanca"
+  },
+  {
+   "texto": "Ahí arriba, en Nochevieja, solo hay relojeros trabajando.",
+   "clave": "relojeros"
+  },
+  {
+   "texto": "Son de los pocos que esa noche no comen las uvas.",
+   "clave": "uvas"
+  },
+  {
+   "texto": "Mucha gente cree que la bola baja sola, o que alguien aprieta un botón.",
+   "clave": "botón"
+  },
+  {
+   "texto": "Pues no: la sueltan a mano.",
+   "clave": "mano"
+  },
+  {
+   "texto": "Exactamente 28 segundos antes de las doce.",
+   "clave": "28",
+   "dicho": "Exactamente veintiocho segundos antes de las doce."
+  },
+  {
+   "texto": "La bola tarda siete segundos en caer.",
+   "clave": "siete"
+  },
+  {
+   "texto": "Y no la baja ningún motor: cae por su propio peso.",
+   "clave": "peso"
+  },
+  {
+   "texto": "Al bajar tira de un cable, y ese cable mueve los martillos de las campanas.",
+   "clave": "cable"
+  },
+  {
+   "texto": "Por eso suena ese carrillón tan alegre: lo está tocando la bola.",
+   "clave": "carrillón"
+  },
+  {
+   "texto": "Quedan 21 segundos.",
+   "clave": "21",
+   "dicho": "Quedan veintiún segundos."
+  },
+  {
+   "texto": "Entonces llegan los cuartos: cuatro toques, y cada toque es doble.",
+   "clave": "cuartos"
+  },
+  {
+   "texto": "Ahí está la trampa en la que ha caído medio país.",
+   "clave": "trampa"
+  },
+  {
+   "texto": "Los cuartos no son uvas: son el último aviso.",
+   "clave": "aviso"
+  },
+  {
+   "texto": "Después sí: doce golpes graves, uno cada tres segundos.",
+   "clave": "doce"
+  },
+  {
+   "texto": "Debajo, tres pesas enormes empujan toda la maquinaria: una de 50 kilos y dos de más de 120.",
+   "clave": "kilos",
+   "dicho": "Debajo, tres pesas enormes empujan toda la maquinaria: una de cincuenta kilos y dos de más de ciento veinte."
+  },
+  {
+   "texto": "Y un péndulo de tres metros marca el paso, un golpe cada dos segundos.",
+   "clave": "péndulo"
+  },
+  {
+   "texto": "Le preguntaron al relojero cuál era el plan B si se partía una rueda.",
+   "clave": "rueda"
+  },
+  {
+   "texto": "Contestó que el plan B era echarse a llorar.",
+   "clave": "llorar"
+  },
+  {
+   "texto": "Es una máquina de 1866, y solo se desvía unos segundos a la semana.",
+   "clave": "semana",
+   "dicho": "Es una máquina de mil ochocientos sesenta y seis, y solo se desvía unos segundos a la semana."
+  },
+  {
+   "texto": "Pero si el reloj es tan bueno, ¿para qué necesita una bola?",
+   "clave": "necesita"
+  },
+  {
+   "texto": "Para entenderlo hay que salir de Madrid e irse al mar.",
+   "clave": "mar"
+  },
+  {
+   "texto": "Hace dos siglos, un barco en medio del océano sabía muy bien a qué altura estaba.",
+   "clave": "barco"
+  },
+  {
+   "texto": "Le bastaba con mirar el sol.",
+   "clave": "sol"
+  },
+  {
+   "texto": "Lo que no sabía era cuánto se había movido de lado.",
+   "clave": "lado"
+  },
+  {
+   "texto": "Y para saberlo necesitaba una sola cosa: la hora exacta del puerto.",
+   "clave": "hora"
+  },
+  {
+   "texto": "Un minuto de error en el reloj podían ser casi 28 kilómetros en el mapa.",
+   "clave": "minuto",
+   "dicho": "Un minuto de error en el reloj podían ser casi veintiocho kilómetros en el mapa."
+  },
+  {
+   "texto": "Suficiente para acabar en las rocas.",
+   "clave": "rocas"
+  },
+  {
+   "texto": "Así que antes de zarpar había que poner en hora el reloj del barco.",
+   "clave": "poner"
+  },
+  {
+   "texto": "¿Con una campana? No servía.",
+   "clave": "campana"
+  },
+  {
+   "texto": "El sonido va lento: a un kilómetro, la campanada llega tres segundos tarde.",
+   "clave": "sonido"
+  },
+  {
+   "texto": "La luz, en cambio, llega al instante.",
+   "clave": "luz"
+  },
+  {
+   "texto": "En 1818, un capitán escocés, Robert Wauchope, tuvo una idea sencillísima.",
+   "clave": "Wauchope",
+   "dicho": "En mil ochocientos dieciocho, un capitán escocés, Robert Uóchop, tuvo una idea sencillísima."
+  },
+  {
+   "texto": "Subir una bola enorme a lo alto de un mástil y dejarla caer a una hora fija.",
+   "clave": "mástil"
+  },
+  {
+   "texto": "Desde la cubierta, con un catalejo, bastaba con ver el momento en que empezaba a bajar.",
+   "clave": "catalejo"
+  },
+  {
+   "texto": "La probaron en Portsmouth en 1829.",
+   "clave": "1829",
+   "dicho": "La probaron en Pórsmuz en mil ochocientos veintinueve."
+  },
+  {
+   "texto": "Y en 1833 pusieron la famosa, la roja, en el observatorio de Greenwich, en Londres.",
+   "clave": "Greenwich",
+   "dicho": "Y en mil ochocientos treinta y tres pusieron la famosa, la roja, en el observatorio de Grínich, en Londres."
+  },
+  {
+   "texto": "Caía a la una de la tarde, y no a las doce.",
+   "clave": "una"
+  },
+  {
+   "texto": "Porque a las doce los astrónomos estaban ocupados mirando el sol.",
+   "clave": "astrónomos"
+  },
+  {
+   "texto": "Funcionó tan bien que la copiaron puertos de medio mundo.",
+   "clave": "puertos"
+  },
+  {
+   "texto": "También en España: en San Fernando, en Cádiz, la suya avisaba a los barcos de la bahía desde 1878.",
+   "clave": "Cádiz",
+   "dicho": "También en España: en San Fernando, en Cádiz, la suya avisaba a los barcos de la bahía desde mil ochocientos setenta y ocho."
+  },
+  {
+   "texto": "Y hoy la bola de San Fernando sigue cayendo, cada día, a la una.",
+   "clave": "hoy"
+  },
+  {
+   "texto": "La de Greenwich lleva casi dos siglos: ahora mismo descansa, porque el edificio está en obras.",
+   "clave": "obras",
+   "dicho": "La de Grínich lleva casi dos siglos: ahora mismo descansa, porque el edificio está en obras."
+  },
+  {
+   "texto": "Lo que no se entiende es otra cosa: ¿qué hacía una bola para barcos en Madrid, a 300 kilómetros de la playa?",
+   "clave": "Madrid",
+   "dicho": "Lo que no se entiende es otra cosa: ¿qué hacía una bola para barcos en Madrid, a trescientos kilómetros de la playa?"
+  },
+  {
+   "texto": "En Madrid no naufragaba ningún barco: naufragaba la hora.",
+   "clave": "naufragaba"
+  },
+  {
+   "texto": "La Puerta del Sol se guiaba por el reloj de una iglesia, la del Buen Suceso.",
+   "clave": "iglesia"
+  },
+  {
+   "texto": "En 1854 la derribaron, y la gente seguía levantando la cabeza para mirar un agujero.",
+   "clave": "derribaron",
+   "dicho": "En mil ochocientos cincuenta y cuatro la derribaron, y la gente seguía levantando la cabeza para mirar un agujero."
+  },
+  {
+   "texto": "Pusieron otro reloj en el edificio de enfrente, con tres esferas.",
+   "clave": "tres"
+  },
+  {
+   "texto": "Y cada esfera daba una hora distinta.",
+   "clave": "distinta"
+  },
+  {
+   "texto": "La prensa se reía: cada uno puede escoger la que más le acomode.",
+   "clave": "prensa"
+  },
+  {
+   "texto": "Un vendedor de cerillas pasó a las doce, vio que marcaba las diez y media, y le cantó una copla.",
+   "clave": "marcaba"
+  },
+  {
+   "texto": "Le pedía al reloj que no se desgobernara como el gobierno.",
+   "clave": "gobierno"
+  },
+  {
+   "texto": "Y entonces, en 1856, llegó el aviso oficial.",
+   "clave": "1856",
+   "dicho": "Y entonces, en mil ochocientos cincuenta y seis, llegó el aviso oficial."
+  },
+  {
+   "texto": "Desde el 1 de diciembre habría una señal en lo alto de ese mismo edificio.",
+   "clave": "diciembre",
+   "dicho": "Desde el uno de diciembre habría una señal en lo alto de ese mismo edificio."
+  },
+  {
+   "texto": "Cinco minutos antes de las doce del mediodía subiría una bola negra.",
+   "clave": "negra"
+  },
+  {
+   "texto": "La colgaron de una torre de telégrafo que ya no usaba nadie.",
+   "clave": "telégrafo"
+  },
+  {
+   "texto": "Y a las doce en punto, el Observatorio Astronómico mandaba una corriente eléctrica.",
+   "clave": "Observatorio"
+  },
+  {
+   "texto": "La corriente soltaba un gatillo, y la bola caía.",
+   "clave": "gatillo"
+  },
+  {
+   "texto": "Quien tenía reloj lo sacaba del bolsillo y lo ponía en hora: ahora.",
+   "clave": "ahora"
+  },
+  {
+   "texto": "Era lo que hoy hace el móvil sin que nadie se entere.",
+   "clave": "móvil"
+  },
+  {
+   "texto": "Así que Madrid puso una bola porque ningún reloj coincidía con otro.",
+   "clave": "coincidía"
+  },
+  {
+   "texto": "Cuándo saltó de aquella torre al reloj de hoy, ni los historiadores se ponen de acuerdo.",
+   "clave": "historiadores"
+  },
+  {
+   "texto": "Lo que está claro es que a la bola le faltaba un buen reloj debajo.",
+   "clave": "faltaba"
+  },
+  {
+   "texto": "Y ese reloj lo iba a regalar un hombre que había salido de España huyendo.",
+   "clave": "huyendo"
+  },
+  {
+   "texto": "Se llamaba José Rodríguez Losada, y nació en un pueblo de León, en Iruela.",
+   "clave": "Losada"
+  },
+  {
+   "texto": "La leyenda dice que de niño cuidaba ganado, perdió un animal y no se atrevió a volver a casa.",
+   "clave": "atrevió"
+  },
+  {
+   "texto": "De eso no hay papeles.",
+   "clave": "papeles"
+  },
+  {
+   "texto": "De lo que sí los hay es de que era militar y liberal, justo cuando Fernando VII perseguía a los liberales.",
+   "clave": "liberal",
+   "dicho": "De lo que sí los hay es de que era militar y liberal, justo cuando Fernando Séptimo perseguía a los liberales."
+  },
+  {
+   "texto": "Escapó a Londres sin nada.",
+   "clave": "Londres"
+  },
+  {
+   "texto": "Y cuentan que empezó limpiando el taller de un relojero.",
+   "clave": "relojero"
+  },
+  {
+   "texto": "Acabó siendo el dueño.",
+   "clave": "dueño"
+  },
+  {
+   "texto": "Su tienda estaba en Regent Street, y sus cronómetros guiaban los barcos de la Armada española.",
+   "clave": "cronómetros",
+   "dicho": "Su tienda estaba en Ríyent Strit, y sus cronómetros guiaban los barcos de la Armada española."
+  },
+  {
+   "texto": "O sea: el hombre que ponía en hora los barcos iba a poner en hora la Puerta del Sol.",
+   "clave": "barcos"
+  },
+  {
+   "texto": "Vio aquel reloj desastroso y ofreció uno nuevo, gratis.",
+   "clave": "gratis"
+  },
+  {
+   "texto": "Tardó tres años en construirlo.",
+   "clave": "años"
+  },
+  {
+   "texto": "El reloj llegó a Madrid en barco y en tren, y se quedó más de un año embalado en un patio.",
+   "clave": "patio"
+  },
+  {
+   "texto": "Nadie sabía muy bien qué hacer con él.",
+   "clave": "nadie"
+  },
+  {
+   "texto": "Lo colocaron por fin el 19 de noviembre de 1866, el día del santo de la reina Isabel II.",
+   "clave": "1866",
+   "dicho": "Lo colocaron por fin el diecinueve de noviembre de mil ochocientos sesenta y seis, el día del santo de la reina Isabel Segunda."
+  },
+  {
+   "texto": "Losada murió en Londres menos de cuatro años después.",
+   "clave": "murió"
+  },
+  {
+   "texto": "Su reloj ha sobrevivido a una guerra civil, con un obús en la esfera.",
+   "clave": "guerra"
+  },
+  {
+   "texto": "Una vez se soltó una pesa, atravesó el suelo y acabó en el despacho de abajo.",
+   "clave": "despacho"
+  },
+  {
+   "texto": "Y ahí sigue, con casi todas sus piezas originales.",
+   "clave": "piezas"
+  },
+  {
+   "texto": "En 1952 quisieron comprarlo para Caracas, y Madrid dijo que no.",
+   "clave": "Caracas",
+   "dicho": "En mil novecientos cincuenta y dos quisieron comprarlo para Caracas, y Madrid dijo que no."
+  },
+  {
+   "texto": "Bola, reloj y plaza ya estaban juntos. Faltaba que alguien trajera las uvas.",
+   "clave": "Faltaba"
+  },
+  {
+   "texto": "Esta parte casi todo el mundo se la sabe: en 1909 sobraron uvas en Alicante.",
+   "clave": "1909",
+   "dicho": "Esta parte casi todo el mundo se la sabe: en mil novecientos nueve sobraron uvas en Alicante."
+  },
+  {
+   "texto": "Y los agricultores se inventaron lo de la suerte para venderlas.",
+   "clave": "inventaron"
+  },
+  {
+   "texto": "Es una historia redonda.",
+   "clave": "historia"
+  },
+  {
+   "texto": "Y es falsa.",
+   "clave": "falsa"
+  },
+  {
+   "texto": "Porque hay periódicos de quince años antes que ya hablan de las uvas.",
+   "clave": "hablan"
+  },
+  {
+   "texto": "El 1 de enero de 1894, un diario de Madrid las llamaba las uvas bienhechoras.",
+   "clave": "1894",
+   "dicho": "El uno de enero de mil ochocientos noventa y cuatro, un diario de Madrid las llamaba las uvas bienhechoras."
+  },
+  {
+   "texto": "Y decía de dónde venía la moda: de Francia.",
+   "clave": "Francia"
+  },
+  {
+   "texto": "La gente rica despedía el año con uvas y champán, como en París.",
+   "clave": "champán"
+  },
+  {
+   "texto": "Pero nadie tenía claro cuántas había que comer.",
+   "clave": "cuántas"
+  },
+  {
+   "texto": "Ese mismo día, otro periódico hablaba de tres: una por la alegría, otra por la salud y otra por el dinero.",
+   "clave": "alegría"
+  },
+  {
+   "texto": "Y una crónica cuenta que unas señoras se comieron siete en un teatro.",
+   "clave": "siete"
+  },
+  {
+   "texto": "¿Por qué ganaron las doce?",
+   "clave": "ganaron"
+  },
+  {
+   "texto": "Porque doce son las campanadas, y doce son los meses.",
+   "clave": "campanadas"
+  },
+  {
+   "texto": "Con doce, la uva dejaba de ser un postre y se convertía en un juego contra el reloj.",
+   "clave": "juego"
+  },
+  {
+   "texto": "En 1897 ya estaba escrita la regla: doce uvas, empezando con la primera campanada.",
+   "clave": "primera",
+   "dicho": "En mil ochocientos noventa y siete ya estaba escrita la regla: doce uvas, empezando con la primera campanada."
+  },
+  {
+   "texto": "Las llamaban las uvas milagrosas.",
+   "clave": "milagrosas"
+  },
+  {
+   "texto": "En 1903 ya se comían en Tenerife.",
+   "clave": "Tenerife",
+   "dicho": "En mil novecientos tres ya se comían en Tenerife."
+  },
+  {
+   "texto": "Lo de Alicante llegó después: no inventó la costumbre, la vendió mejor que nadie.",
+   "clave": "costumbre"
+  },
+  {
+   "texto": "Pero falta lo más importante: si era cosa de ricos, en su casa y con champán, ¿cómo acabó en la calle?",
+   "clave": "ricos"
+  },
+  {
+   "texto": "La explicación más repetida empieza con otra noche: la de Reyes.",
+   "clave": "Reyes"
+  },
+  {
+   "texto": "En el Madrid de entonces había una broma pesada con los recién llegados a la ciudad.",
+   "clave": "llegados"
+  },
+  {
+   "texto": "Les decían que los Reyes Magos estaban a punto de llegar, y que había que salir a buscarlos.",
+   "clave": "buscarlos"
+  },
+  {
+   "texto": "Los paseaban de noche con una escalera al hombro, entre cencerros y cuernos.",
+   "clave": "cencerros"
+  },
+  {
+   "texto": "Era un escándalo enorme, cada 5 de enero.",
+   "clave": "escándalo",
+   "dicho": "Era un escándalo enorme, cada cinco de enero."
+  },
+  {
+   "texto": "En 1882, el alcalde José Abascal se hartó.",
+   "clave": "alcalde",
+   "dicho": "En mil ochocientos ochenta y dos, el alcalde José Abascal se hartó."
+  },
+  {
+   "texto": "Quien quisiera salir a esperar a los Reyes tenía que pagar un duro.",
+   "clave": "duro"
+  },
+  {
+   "texto": "Cinco pesetas, que para un obrero era un dineral.",
+   "clave": "dineral"
+  },
+  {
+   "texto": "Así que la gente se quedó sin su noche de jaleo.",
+   "clave": "quedó"
+  },
+  {
+   "texto": "Y buscó otra: la Nochevieja, que era gratis.",
+   "clave": "Nochevieja"
+  },
+  {
+   "texto": "Bajaron a la Puerta del Sol con un puñado de uvas, a burlarse de los señores del champán.",
+   "clave": "burlarse"
+  },
+  {
+   "texto": "Y allí había un reloj enorme que todo el mundo podía ver y oír.",
+   "clave": "reloj"
+  },
+  {
+   "texto": "Ojo: esto es lo que cuenta la tradición, y encaja con las fechas, pero ningún papel lo demuestra del todo.",
+   "clave": "demuestra"
+  },
+  {
+   "texto": "Lo que sí está escrito es que la plaza se llenó, y que había tanto ruido que algún año ni se oyeron las campanadas.",
+   "clave": "ruido"
+  },
+  {
+   "texto": "Luego llegó la radio, con un micrófono al pie de la torre.",
+   "clave": "radio"
+  },
+  {
+   "texto": "Y la radio hizo algo más: con sus pitidos exactos, jubiló a las bolas de medio mundo.",
+   "clave": "pitidos"
+  },
+  {
+   "texto": "Ya nadie necesitaba mirar un mástil para poner en hora su reloj.",
+   "clave": "mástil"
+  },
+  {
+   "texto": "La de la Puerta del Sol se salvó por algo que en ningún puerto habían inventado.",
+   "clave": "salvó"
+  },
+  {
+   "texto": "Tenía trabajo una noche al año: avisar a todo el mundo de que llegaba su turno.",
+   "clave": "turno"
+  },
+  {
+   "texto": "Y en 1962, la televisión.",
+   "clave": "1962",
+   "dicho": "Y en mil novecientos sesenta y dos, la televisión."
+  },
+  {
+   "texto": "De pronto, la plaza cabía en un salón.",
+   "clave": "salón"
+  },
+  {
+   "texto": "Por eso en España se hace así: un solo reloj puso a todo un país a tragar al mismo compás.",
+   "clave": "compás"
+  },
+  {
+   "texto": "Aunque esas uvas, en realidad, no deberían existir en diciembre.",
+   "clave": "diciembre"
+  },
+  {
+   "texto": "La uva se recoge al final del verano y en otoño.",
+   "clave": "verano"
+  },
+  {
+   "texto": "Entonces, ¿de dónde salen las de Nochevieja?",
+   "clave": "Nochevieja"
+  },
+  {
+   "texto": "De un valle de Alicante, el Vinalopó, y de una bolsa de papel.",
+   "clave": "Vinalopó"
+  },
+  {
+   "texto": "Hacia 1919, un agricultor, Manuel Bonmatí, tapó sus racimos para salvarlos de una plaga.",
+   "clave": "1919",
+   "dicho": "Hacia mil novecientos diecinueve, un agricultor, Manuel Bonmatí, tapó sus racimos para salvarlos de una plaga."
+  },
+  {
+   "texto": "Y se llevó un regalo que no esperaba.",
+   "clave": "regalo"
+  },
+  {
+   "texto": "Dentro del papel, la uva maduraba más despacio y llegaba entera a diciembre.",
+   "clave": "despacio"
+  },
+  {
+   "texto": "Desde entonces se embolsan a mano, racimo a racimo.",
+   "clave": "racimo"
+  },
+  {
+   "texto": "Esa noche se comen unos dos millones de kilos.",
+   "clave": "millones"
+  },
+  {
+   "texto": "Cada una de esas uvas ha pasado al menos dos meses a oscuras.",
+   "clave": "oscuras"
+  },
+  {
+   "texto": "Bola, reloj, uvas y tele: todo listo. ¿Qué podía salir mal?",
+   "clave": "listo"
+  },
+  {
+   "texto": "Nochevieja de 1989.",
+   "clave": "1989",
+   "dicho": "Nochevieja de mil novecientos ochenta y nueve."
+  },
+  {
+   "texto": "La presentadora Marisa Naranjo está encerrada en una habitación, sin poder oír bien la plaza.",
+   "clave": "Marisa"
+  },
+  {
+   "texto": "Suenan las campanadas, y ella dice que son los cuartos.",
+   "clave": "cuartos"
+  },
+  {
+   "texto": "Media España se queda esperando, con la uva en la mano.",
+   "clave": "esperando"
+  },
+  {
+   "texto": "Cuando se dan cuenta, el año ya ha empezado.",
+   "clave": "empezado"
+  },
+  {
+   "texto": "Años después contó que quería morirse, y que no ha vuelto a comer las uvas.",
+   "clave": "morirse",
+   "dicho": "Años después contó que quería morirse, y que no ha vuelto a comer las uvas."
+  },
+  {
+   "texto": "Pero la peor fue la de 1996.",
+   "clave": "1996",
+   "dicho": "Pero la peor fue la de mil novecientos noventa y seis."
+  },
+  {
+   "texto": "Acababan de restaurar el reloj entero, y había quedado perfecto.",
+   "clave": "restaurar"
+  },
+  {
+   "texto": "Ese era el problema.",
+   "clave": "problema"
+  },
+  {
+   "texto": "Un rato antes de las doce apareció el relojero de siempre, un hombre mayor, con un palo en la mano.",
+   "clave": "siempre"
+  },
+  {
+   "texto": "Dijo que venía a ponérselo a las ruedas.",
+   "clave": "ponérselo"
+  },
+  {
+   "texto": "No le dejaron subir.",
+   "clave": "dejaron"
+  },
+  {
+   "texto": "Y nadie entendió que aquel palo era el secreto.",
+   "clave": "secreto"
+  },
+  {
+   "texto": "Porque ese reloj, si lo dejas solo, da las doce en unos 17 segundos.",
+   "clave": "17",
+   "dicho": "Porque ese reloj, si lo dejas solo, da las doce en unos diecisiete segundos."
+  },
+  {
+   "texto": "El relojero llevaba 21 años frenándolo así, para que diera tiempo a masticar.",
+   "clave": "masticar",
+   "dicho": "El relojero llevaba veintiún años frenándolo así, para que diera tiempo a masticar."
+  },
+  {
+   "texto": "Aquella noche no lo frenó nadie, y media España se atragantó.",
+   "clave": "atragantó"
+  },
+  {
+   "texto": "Desde entonces, el reloj lleva un freno puesto a propósito.",
+   "clave": "propósito"
+  },
+  {
+   "texto": "O sea: esas doce campanadas suenan casi el doble de lentas de lo que pide la máquina.",
+   "clave": "lentas"
+  },
+  {
+   "texto": "El reloj no marca el ritmo de las uvas: las uvas marcan el ritmo del reloj.",
+   "clave": "marcan"
+  },
+  {
+   "texto": "Y hubo una noche en que no lo oyó nadie desde la plaza: la de 2020.",
+   "clave": "2020",
+   "dicho": "Y hubo una noche en que no lo oyó nadie desde la plaza: la de dos mil veinte."
+  },
+  {
+   "texto": "Por la pandemia, la Puerta del Sol estaba cerrada y vacía.",
+   "clave": "vacía"
+  },
+  {
+   "texto": "Arriba, los relojeros soltaron la bola igual, a su hora, para nadie y para todos.",
+   "clave": "arriba"
+  },
+  {
+   "texto": "Aquí la medianoche se mastica; en otros países se salta, se rompe o se quema.",
+   "clave": "medianoche"
+  },
+  {
+   "texto": "Primera parada, Nueva York, porque su bola es prima de la nuestra.",
+   "clave": "prima"
+  },
+  {
+   "texto": "En 1907, el dueño del New York Times se quedó sin permiso para los fuegos artificiales.",
+   "clave": "1907",
+   "dicho": "En mil novecientos siete, el dueño del Niu York Taims se quedó sin permiso para los fuegos artificiales."
+  },
+  {
+   "texto": "Así que bajó una bola de hierro y madera, con cien bombillas.",
+   "clave": "bajó"
+  },
+  {
+   "texto": "La idea salía de aquellas bolas que daban la hora.",
+   "clave": "bolas"
+  },
+  {
+   "texto": "Hoy pesa casi seis toneladas y lleva más de 32.000 luces.",
+   "clave": "lleva",
+   "dicho": "Hoy pesa casi seis toneladas y lleva más de treinta y dos mil luces."
+  },
+  {
+   "texto": "Y ojo a la diferencia: allí el año empieza cuando la bola llega abajo; aquí, la bola solo avisa.",
+   "clave": "abajo"
+  },
+  {
+   "texto": "Solo ha faltado dos años, 1942 y 1943, con la ciudad a oscuras por la guerra.",
+   "clave": "oscuras",
+   "dicho": "Solo ha faltado dos años, mil novecientos cuarenta y dos y mil novecientos cuarenta y tres, con la ciudad a oscuras por la guerra."
+  },
+  {
+   "texto": "La gente fue igual: guardó un momento de silencio, y sonaron unas campanas grabadas.",
+   "clave": "silencio"
+  },
+  {
+   "texto": "En Japón no hay prisa: los templos dan 108 campanadas.",
+   "clave": "Japón",
+   "dicho": "En Japón no hay prisa: los templos dan ciento ocho campanadas."
+  },
+  {
+   "texto": "Una por cada deseo que, según el budismo, nos hace sufrir.",
+   "clave": "budismo"
+  },
+  {
+   "texto": "Y en muchos templos la última se guarda para después de medianoche.",
+   "clave": "última"
+  },
+  {
+   "texto": "En Dinamarca se suben a una silla y saltan al año nuevo, literalmente.",
+   "clave": "Dinamarca"
+  },
+  {
+   "texto": "Y rompen platos en la puerta de sus amigos: cuantos más añicos, más te quieren.",
+   "clave": "platos"
+  },
+  {
+   "texto": "En Escocia importa quién cruza tu puerta primero.",
+   "clave": "Escocia"
+  },
+  {
+   "texto": "Da suerte que sea alto, moreno, y que traiga un trozo de carbón para que no falte calor en casa.",
+   "clave": "carbón"
+  },
+  {
+   "texto": "En Ecuador queman el año: hacen un muñeco con ropa vieja, y a medianoche le prenden fuego.",
+   "clave": "Ecuador"
+  },
+  {
+   "texto": "En Italia llaman al dinero comiendo lentejas, porque parecen monedas.",
+   "clave": "Italia"
+  },
+  {
+   "texto": "En Grecia la moneda es de verdad: la esconden dentro de un bizcocho.",
+   "clave": "Grecia"
+  },
+  {
+   "texto": "Y revientan una granada contra el suelo: cuantos más granos, más suerte.",
+   "clave": "granada"
+  },
+  {
+   "texto": "En Filipinas ponen doce frutas redondas en la mesa, y se llenan los bolsillos de monedas.",
+   "clave": "Filipinas"
+  },
+  {
+   "texto": "En Río de Janeiro se visten de blanco y saltan siete olas.",
+   "clave": "blanco"
+  },
+  {
+   "texto": "Es una ofrenda a Iemanjá, la diosa del mar, y la llevaron a la playa los fieles de la umbanda.",
+   "clave": "Iemanjá",
+   "dicho": "Es una ofrenda a Yemanyá, la diosa del mar, y la llevaron a la playa los fieles de la umbanda."
+  },
+  {
+   "texto": "Y en Alemania ven cada año el mismo cortometraje de humor, en inglés, desde hace medio siglo.",
+   "clave": "Alemania"
+  },
+  {
+   "texto": "Las doce uvas también cruzaron el charco: se comen en México, en Perú y en muchos países más.",
+   "clave": "México"
+  },
+  {
+   "texto": "En Portugal comen doce también, pero pasas.",
+   "clave": "pasas"
+  },
+  {
+   "texto": "Fuego, monedas, olas o campanas: en el fondo, todos hacen lo mismo.",
+   "clave": "mismo"
+  },
+  {
+   "texto": "Empujar el año viejo y pedirle algo al nuevo.",
+   "clave": "pedirle"
+  },
+  {
+   "texto": "Lo raro de España es que lo hacemos masticando, y al ritmo de un reloj.",
+   "clave": "reloj"
+  },
+  {
+   "texto": "Y aquí viene la discusión de todas las cenas.",
+   "clave": "discusión"
+  },
+  {
+   "texto": "¿Cuándo empieza el año: con la primera campanada o con la última?",
+   "clave": "cuándo"
+  },
+  {
+   "texto": "Casi todos dirían que con la última, cuando la gente se abraza.",
+   "clave": "última"
+  },
+  {
+   "texto": "Pero el reloj marca las doce con la primera.",
+   "clave": "primera"
+  },
+  {
+   "texto": "Lo explica el propio relojero: la primera es el último instante del año, o el primero del nuevo.",
+   "clave": "relojero"
+  },
+  {
+   "texto": "La segunda, según el reloj, ya es año nuevo.",
+   "clave": "segunda"
+  },
+  {
+   "texto": "Así que once de las doce uvas se comen en enero.",
+   "clave": "once"
+  },
+  {
+   "texto": "Y cuando llega el abrazo, el año tiene ya más de medio minuto de vida.",
+   "clave": "minuto"
+  },
+  {
+   "texto": "Y en Canarias aún no ha empezado: allí falta una hora.",
+   "clave": "Canarias"
+  },
+  {
+   "texto": "Por eso, en 2018, el reloj de la Puerta del Sol se retrasó a propósito y dio las doce dos veces.",
+   "clave": "2018",
+   "dicho": "Por eso, en dos mil dieciocho, el reloj de la Puerta del Sol se retrasó a propósito y dio las doce dos veces."
+  },
+  {
+   "texto": "Dos Nocheviejas en la misma plaza, la misma noche.",
+   "clave": "noche"
+  },
+  {
+   "texto": "Se puede defender que lo que cuenta es la última. Pero entonces el reloj sobra.",
+   "clave": "defender"
+  },
+  {
+   "texto": "Con todo esto, la noche del 31 se vuelve facilísima.",
+   "clave": "facilísima",
+   "dicho": "Con todo esto, la noche del treinta y uno se vuelve facilísima."
+  },
+  {
+   "texto": "Si la bola baja, no se come: quedan 28 segundos.",
+   "clave": "baja",
+   "dicho": "Si la bola baja, no se come: quedan veintiocho segundos.",
+   "solucion": true
+  },
+  {
+   "texto": "Si el toque es doble, tampoco: son los cuartos, y hay cuatro.",
+   "clave": "doble",
+   "solucion": true
+  },
+  {
+   "texto": "Se empieza con el primer golpe solo y grave, y luego una uva cada tres segundos.",
+   "clave": "grave",
+   "solucion": true
+  },
+  {
+   "texto": "Y lo serio: los médicos piden que los menores de cinco años no coman uvas enteras.",
+   "clave": "menores"
+  },
+  {
+   "texto": "A los niños y a los mayores, peladas, sin pepitas y en trozos.",
+   "clave": "peladas",
+   "solucion": true
+  },
+  {
+   "texto": "No es solo cosa de críos: pasados los 65, el riesgo de atragantarse sube.",
+   "clave": "críos",
+   "dicho": "No es solo cosa de críos: pasados los sesenta y cinco, el riesgo de atragantarse sube."
+  },
+  {
+   "texto": "Si se escapa una, tranquilidad: antes de ser doce fueron tres.",
+   "clave": "fueron"
+  },
+  {
+   "texto": "Así que este año, cuando baje, media España mirará hacia arriba como miraban los marineros.",
+   "clave": "marineros"
+  },
+  {
+   "texto": "Para lo mismo: saber qué hora es, todos a la vez.",
+   "clave": "hora"
+  },
+  {
+   "texto": "Esa bola no es un adorno: es un reloj.",
+   "clave": "reloj"
+  }
+ ],
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.42
+ },
+ "formato": "horizontal",
+ "capitulos": [
+  {
+   "titulo": "Un reloj disfrazado",
+   "frase": 1
+  },
+  {
+   "titulo": "Los 28 segundos de la bola",
+   "frase": 12
+  },
+  {
+   "titulo": "La bola que salvaba barcos",
+   "frase": 33
+  },
+  {
+   "titulo": "Una ciudad sin hora",
+   "frase": 56
+  },
+  {
+   "titulo": "El regalo de un exiliado",
+   "frase": 76
+  },
+  {
+   "titulo": "La mentira de las uvas",
+   "frase": 96
+  },
+  {
+   "titulo": "La burla que se hizo tradición",
+   "frase": 115
+  },
+  {
+   "titulo": "La uva que duerme en una bolsa",
+   "frase": 138
+  },
+  {
+   "titulo": "Las noches que salieron mal",
+   "frase": 148
+  },
+  {
+   "titulo": "La misma medianoche en otros países",
+   "frase": 171
+  },
+  {
+   "titulo": "¿Uvas del año viejo o del nuevo?",
+   "frase": 199
+  },
+  {
+   "titulo": "Cómo no fallar ni una uva",
+   "frase": 211
+  },
+  {
+   "titulo": "Remate",
+   "frase": 219
+  }
+ ],
+ "creencia": "La bola de la Puerta del Sol es un adorno de Nochevieja y las doce uvas las inventaron unos agricultores de Alicante en 1909.",
+ "hueco": "La bola cae en Madrid desde 1856, diez años antes que el reloj, y las uvas ya salen en la prensa en enero de 1894, quince años antes de Alicante: ¿para qué servía entonces la bola?",
+ "solucion": "Si la bola baja, no se come (quedan 28 segundos); si el toque es doble, tampoco (son los cuartos); se empieza con el primer golpe solo y grave. A niños y mayores, uvas peladas, sin pepitas y en trozos.",
+ "solucion_fuente": "https://www.eldebate.com/espana/madrid/20251221/interior-reloj-sol-cuando-suena-ultima-campanada-satisfaccion-total-nosotros_366191.html · SEORL-CCC en https://www.redaccionmedica.com (27-12-2018)",
+ "primera_imagen": "Fotograma 0: una uva verde enorme y mojada cayendo hacia un plato con otras once, abajo a la izquierda; arriba a la derecha, la bola dorada en su mástil sobre azul noche. La uva golpea, rebota y la cámara sube hasta la bola que baja.",
+ "control": {
+  "saltar": [
+   "duracion"
+  ],
+  "porque": "el video largo que dure 16 minutos"
+ },
+ "historia": {
+  "protagonista": "Quien está en casa el 31 con la uva en la mano, mirando una bola que no sabe para qué sirve.",
+  "apuesta": "Atragantarse, empezar antes de tiempo o seguir creyendo una historia falsa en la cena.",
+  "abt": "España come doce uvas mirando una bola que parece un adorno, pero esa bola nació para dar la hora a los barcos y llegó a Madrid antes que el reloj; por eso cae cuando cae, y por eso once de las doce uvas se comen en enero.",
+  "giro": "En 1996 el reloj recién restaurado dio las doce en 17 segundos porque nadie dejó subir al relojero con su palo: son las uvas las que marcan el ritmo del reloj.",
+  "bucle": "«Esa bola no es un adorno: es un reloj» contesta a «suelta esa uva: la bola es un reloj», y las doce uvas del plato acaban de esfera.",
+  "revision": {
+   "1": "Sí: un adorno que nació para barcos, por eso Madrid sin hora lo copió.",
+   "2": "El riesgo es la lista de países y la vida de Losada: cada país cambia de imagen y vuela en el mapa.",
+   "3": "Sí: Alicante no fue el origen y el reloj está frenado para masticar.",
+   "4": "Sí: ¿la primera o la última campanada? se discute en la cena."
+  }
+ },
+ "investigacion": {
+  "fuentes": 28,
+  "primarias": 6,
+  "datazos": [
+   "La bola (1856) es diez años anterior al reloj (1866)",
+   "La primera campanada es ya el cambio de año: once de las doce uvas se comen en enero",
+   "El reloj da las doce en unos 17 segundos si nadie lo frena (1996); el relojero lo frenaba con un palo",
+   "En enero de 1894 la prensa hablaba de tres y de siete uvas, quince años antes de Alicante",
+   "La bola de Sol y la de Times Square descienden de las bolas de los puertos",
+   "Las señales horarias de la radio jubilaron las bolas del mundo"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Suelta esa uva: la bola es un reloj.",
+    "media": 4.6
+   },
+   {
+    "texto": "Engulles doce uvas mirando una bola para barcos",
+    "media": 4.3
+   },
+   {
+    "texto": "Suelta esa uva: todavía no son las doce",
+    "media": 4.1
+   },
+   {
+    "texto": "Once uvas tuyas llegan al año siguiente",
+    "media": 3.8
+   },
+   {
+    "texto": "Tragas doce uvas y once son de enero",
+    "media": 3.8
+   },
+   {
+    "texto": "Nadie mastica todavía: la bola solo avisa",
+    "media": 3.7
+   },
+   {
+    "texto": "Veintiocho segundos: eso separa bola y uvas",
+    "media": 3.4
+   },
+   {
+    "texto": "Mentira redonda: las uvas no nacieron en Alicante",
+    "media": 3.3
+   },
+   {
+    "texto": "Masticas al ritmo de un reloj frenado",
+    "media": 3.3
+   },
+   {
+    "texto": "Esa bola no es un adorno: es un reloj",
+    "media": 3.2
+   },
+   {
+    "texto": "Atragantaron a media España por un palo",
+    "media": 3.0
+   }
+  ],
+  "elegido": "Suelta esa uva: la bola es un reloj.",
+  "motivo": "Es una orden, pilla al espectador con la uva en la mano, lleva la tesis y anticipa la solución.",
+  "composiciones": [
+   {
+    "texto": "Uva gigante que cae y descubre la bola bajando",
+    "media": 4.6
+   },
+   {
+    "texto": "Doce uvas como esfera con la sombra de la bola",
+    "media": 4.0
+   },
+   {
+    "texto": "La bola se abre y tiene engranajes",
+    "media": 3.8
+   }
+  ],
+  "composicion": "Uva gigante que cae en primer término y, sin corte, la cámara sube hasta la bola que ya está bajando.",
+  "motivo_composicion": "Movimiento claro desde el fotograma 0 y las dos cosas del gancho (uva y bola) en el mismo encuadre.",
+  "titulos": [
+   {
+    "texto": "La bola de las uvas se inventó para salvar barcos",
+    "media": 4.6
+   },
+   {
+    "texto": "La bola de la Puerta del Sol no es un adorno",
+    "media": 4.2
+   },
+   {
+    "texto": "Por qué España come 12 uvas (y no fue por Alicante)",
+    "media": 4.2
+   },
+   {
+    "texto": "Once de tus doce uvas te las comes en enero",
+    "media": 4.1
+   },
+   {
+    "texto": "Las 12 uvas: la historia que te contaron es falsa",
+    "media": 4.0
+   },
+   {
+    "texto": "Lo que pasa 28 segundos antes de las uvas",
+    "media": 3.9
+   },
+   {
+    "texto": "Por qué cae una bola antes de las 12 uvas",
+    "media": 3.9
+   },
+   {
+    "texto": "Nochevieja: por qué miramos una bola y comemos 12 uvas",
+    "media": 3.8
+   },
+   {
+    "texto": "El año en que media España se atragantó con las uvas",
+    "media": 3.7
+   },
+   {
+    "texto": "El secreto del reloj de la Puerta del Sol",
+    "media": 3.5
+   },
+   {
+    "texto": "Uvas y campanadas: la historia completa",
+    "media": 2.9
+   }
+  ],
+  "titulo": "La bola de las uvas se inventó para salvar barcos",
+  "miniaturas": [
+   {
+    "texto": "Cara junto a la bola enorme cayendo sobre un barco",
+    "media": 4.5
+   },
+   {
+    "texto": "Cara con una uva y «NO LA COMAS»",
+    "media": 4.0
+   },
+   {
+    "texto": "Cara junto a la bola partida, Sol y mar",
+    "media": 3.8
+   }
+  ],
+  "miniatura": "Cara junto a la bola enorme cayendo sobre un barco"
+ }
+}
