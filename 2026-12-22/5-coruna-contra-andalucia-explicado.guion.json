@@ -1,0 +1,165 @@
+{
+ "titulo": "Costa con regla",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Que toda Andalucía tiene muchísima más costa que una sola provincia gallega, y que la longitud de una costa es un número fijo.",
+ "hueco": "Quién gana depende de la tabla: 956 km de A Coruña frente a 910 de Andalucía (medida atribuida al IGN) o 1.120 frente a 2.138 (dominio público marítimo-terrestre, anuario del MAPA 2017), y ahí Sevilla suma 599,9 km por el río.",
+ "primera_imagen": "El mapa de noche en relieve; el hilo dorado de la costa de A Coruña, ya medio despegado de las rías, cruza la pantalla hacia y=600 y el azul de Andalucía, entero, está tenso en y=1480. El dorado se tensa de un tirón desde el fotograma 0 y la cámara sigue su punta hasta que adelanta a la azul.",
+ "solucion": "Para comparar dos rutas, medirlas siempre con la misma app o el mismo reloj: cada uno une los puntos GPS con rectas a su manera.",
+ "solucion_fuente": "Strava, Why is my activity's distance different than my friend's: https://support.strava.com/en-us/articles/15401805-why-is-my-activity-s-distance-different-than-my-friend-s · Strava, How distance is calculated: https://support.strava.com/en-us/articles/15401893-how-distance-is-calculated · TrainingPeaks: https://help.trainingpeaks.com/hc/en-us/articles/204070064-What-is-the-difference-between-every-second-and-smart-recording",
+ "historia": {
+  "protagonista": "El mapa de España que todos llevamos en la cabeza, con su costa convertida en hilo.",
+  "apuesta": "Si no se sabe con qué regla se midió, cualquier comparación engaña, también la de las rutas propias.",
+  "abt": "A Coruña tiene más costa que Andalucía y parece definitivo, pero la longitud depende de la regla, por eso con otra tabla Andalucía gana casi por el doble.",
+  "giro": "Con la tabla del Ministerio se invierte el resultado, y Sevilla, sin playa, suma casi 600 km.",
+  "bucle": "«Gana quien elige la regla» devuelve a «A Coruña tiene más costa»: el hilo dorado vuelve a tensarse.",
+  "revision": {
+   "1": "Sí, es el abt.",
+   "2": "Hacia el 9-11, tras las cifras: ahí las rías se despliegan y luego «Pero el truco» reabre.",
+   "3": "Sí: el titular da ganadora a A Coruña y el giro lo invierte.",
+   "4": "Sí: gallegos y andaluces discutirán qué tabla vale."
+  }
+ },
+ "investigacion": {
+  "fuentes": 15,
+  "primarias": 3,
+  "datazos": [
+   "Con la tabla del MAPA, Sevilla, sin playa, tiene 599,9 km de dominio público marítimo-terrestre, más que Cádiz (493,1) o Málaga (180)",
+   "La frontera España-Portugal medía 987 km en un país y 1.214 en el otro (Richardson; Mandelbrot, Science 1967)"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "A Coruña humilla en costa a Andalucía.",
+    "media": 4.8
+   },
+   {
+    "texto": "Humillada Andalucía: A Coruña tiene más costa.",
+    "media": 4.7
+   },
+   {
+    "texto": "Humillada: A Coruña gana en costa a toda Andalucía.",
+    "media": 4.3
+   },
+   {
+    "texto": "Pierde Andalucía entera: A Coruña tiene más costa.",
+    "media": 4.3
+   },
+   {
+    "texto": "Paliza gallega: A Coruña supera en costa a Andalucía.",
+    "media": 4.2
+   },
+   {
+    "texto": "Estira ambas costas: A Coruña gana a Andalucía.",
+    "media": 4.0
+   },
+   {
+    "texto": "Cuarenta y seis kilómetros hunden a Andalucía.",
+    "media": 3.5
+   },
+   {
+    "texto": "Mentira andaluza: A Coruña tiene más costa.",
+    "media": 3.8
+   },
+   {
+    "texto": "Suspendes geografía: A Coruña tiene más costa que Andalucía.",
+    "media": 4.0
+   },
+   {
+    "texto": "Te han mentido: ninguna costa tiene medida fija.",
+    "media": 3.0
+   },
+   {
+    "texto": "No gana Andalucía: gana A Coruña.",
+    "media": 3.7
+   },
+   {
+    "texto": "Desgarra esta costa: mide más que Andalucía.",
+    "media": 3.8
+   }
+  ],
+  "elegido": "A Coruña humilla en costa a Andalucía.",
+  "motivo": "La tesis entera en siete palabras; la versión con «Humillada» delante duraba 3,2 s con su voz.",
+  "composiciones": [
+   {
+    "idea": "El hilo ya arrancado",
+    "media": 4.8
+   },
+   {
+    "idea": "Las rías en primer plano",
+    "media": 4.0
+   },
+   {
+    "idea": "Tira y afloja",
+    "media": 3.7
+   }
+  ],
+  "composicion": "El mapa de noche en relieve; el hilo dorado de la costa de A Coruña, ya medio despegado de las rías, cruza la pantalla hacia y=600 y el azul de Andalucía, entero, está tenso en y=1480. El dorado se tensa de un tirón desde el fotograma 0 y la cámara sigue su punta hasta que adelanta a la azul.",
+  "motivo_composicion": "Es la única que enseña al ganador dentro del gancho."
+ },
+ "frases": [
+  {
+   "texto": "A Coruña humilla en costa a Andalucía.",
+   "clave": "humilla",
+   "hook": true
+  },
+  {
+   "texto": "Suena a mentira, pero estira las dos costas como un hilo.",
+   "clave": "hilo"
+  },
+  {
+   "texto": "Novecientos cincuenta y seis kilómetros contra novecientos diez.",
+   "clave": "kilómetros"
+  },
+  {
+   "texto": "Una provincia contra una comunidad entera.",
+   "clave": "provincia"
+  },
+  {
+   "texto": "Porque cada ría entra, sale, y todo suma.",
+   "clave": "ría"
+  },
+  {
+   "texto": "Pero el truco no es la costa: es la regla.",
+   "clave": "regla"
+  },
+  {
+   "texto": "Con pasos largos, te saltas rías enteras.",
+   "clave": "saltas"
+  },
+  {
+   "texto": "Con pasos cortos, entras en cada cala, y la costa crece.",
+   "clave": "crece"
+  },
+  {
+   "texto": "Por eso España y Portugal medían su frontera con doscientos veintisiete kilómetros de diferencia.",
+   "clave": "frontera"
+  },
+  {
+   "texto": "Y ahora, la venganza: con la tabla del Ministerio, Andalucía gana por casi el doble.",
+   "clave": "venganza"
+  },
+  {
+   "texto": "Porque ahí cuentan hasta los ríos: Sevilla, sin playa, suma casi seiscientos kilómetros.",
+   "clave": "Sevilla"
+  },
+  {
+   "texto": "Pero callejeando en cuadrícula, mil giros no te ahorran ni un metro: ¿por qué?",
+   "clave": "giros"
+  },
+  {
+   "texto": "Para comparar dos rutas, mídelas siempre con la misma app.",
+   "clave": "app",
+   "solucion": true
+  },
+  {
+   "texto": "No es quién tiene más costa: es quién elige la regla.",
+   "clave": "elige"
+  }
+ ]
+}
