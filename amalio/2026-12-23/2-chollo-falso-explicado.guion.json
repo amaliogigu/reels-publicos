@@ -1,0 +1,136 @@
+{
+ "titulo": "Chollo falso (explicado) 🎁",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que si un anuncio sale en Instagram, Facebook o TikTok es porque la red lo ha revisado y no deja anunciarse a estafadores; y que una tienda con el logo de una marca famosa es esa marca.",
+ "hueco": "Según documentos internos de Meta publicados por Reuters (noviembre de 2025), Meta solo bloquea a un anunciante si su sistema está seguro al 95 % de que es un fraude; si no, le cobra más por anunciarse. Meta responde que es una visión selectiva y que las denuncias por anuncios-estafa han bajado un 58 %. Habrá quien diga que las redes sí revisan los anuncios.",
+ "primera_imagen": "Fotograma 0: muñeco de palo metálico grande en plano medio de tres cuartos; cabeza y móvil amarillo con la caja de regalo y «-80%» arriba (y≈250-820), cuerpo y manos abajo; el pulgar ya baja sobre «Comprar». 0-1 s («Pagaste… Nada llegó»): pulsa, la caja vuela hacia su pecho y se deshace en líneas blancas; las manos se cierran sobre nada. 1-3 s («Instagram sí cobró»): las líneas se juntan en una moneda amarilla que sube; la cámara la sigue suave hacia arriba hasta una caja registradora de líneas finas que hace «clin».",
+ "solucion": "Nunca comprar desde el anuncio: escribir tú la web oficial de la marca en el navegador y buscar allí la oferta; si no está en la web oficial, no existe. Y si una tienda no tiene CIF, dirección ni teléfono, no comprar.",
+ "solucion_fuente": "INCIBE, análisis de una web de venta falsa (https://www.incibe.es/ciudadania/blog/detectando-fraudes-analisis-de-una-web-de-venta-falsa) y compras seguras (https://www.incibe.es/ciudadania/tematicas/compras-seguras-online); Stratesys vía iPhoneWorld: «acceder directamente a las páginas oficiales» (https://www.iphoneworld.com.es/stratesys-alerta-de-cinco-estafas-en-el-black-friday-18-000-anuncios-fraudulentos-de-la-pasada-campana/)",
+ "frases": [
+  {
+   "texto": "Pagaste. Nada llegó. Instagram sí cobró.",
+   "clave": "cobró",
+   "hook": true
+  },
+  {
+   "texto": "Salía en Instagram, sí, con el logo de una marca y un ochenta por ciento menos. Pero no había ninguna tienda.",
+   "clave": "ninguna"
+  },
+  {
+   "texto": "Y lo peor no es la tienda: es quién cobra por enseñártela.",
+   "clave": "cobra"
+  },
+  {
+   "texto": "Facua acaba de avisar: estas Navidades hay tiendas falsas anunciándose en redes.",
+   "clave": "falsas"
+  },
+  {
+   "texto": "Es como un puesto con el cartel de una tienda famosa: pagas, y al día siguiente ya no está.",
+   "clave": "puesto"
+  },
+  {
+   "texto": "El año pasado, Maldita contó más de dieciocho mil anuncios así, con logos de LEGO, Lacoste o Pandora.",
+   "clave": "dieciocho"
+  },
+  {
+   "texto": "El truco: un anuncio no es gratis. Instagram cobra por enseñártelo.",
+   "clave": "cobra"
+  },
+  {
+   "texto": "Según papeles internos de Meta, solo echa a quien se anuncia si está segura al noventa y cinco por ciento de que estafa.",
+   "clave": "noventa"
+  },
+  {
+   "texto": "Si no lo está, le cobra más por anunciarse. Meta dice que eso está sacado de contexto.",
+   "clave": "más"
+  },
+  {
+   "texto": "Haz esto: nunca compres desde el anuncio. Escribe tú la web de la marca; si el chollo no está allí, es mentira.",
+   "clave": "marca",
+   "solucion": true
+  },
+  {
+   "texto": "No era un regalo: era un anuncio. Y ese, Instagram sí lo cobró.",
+   "clave": "anuncio"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Pagaste. Nada llegó. Instagram sí cobró.",
+    "media": 4.67
+   },
+   {
+    "texto": "Tu regalo nunca llega; Instagram ya cobró.",
+    "media": 4.5
+   },
+   {
+    "texto": "Pagaste ese chollo; Instagram cobró al estafador.",
+    "media": 4.0
+   },
+   {
+    "texto": "Estafaron tu regalo e Instagram cobró el anuncio.",
+    "media": 3.83
+   },
+   {
+    "texto": "Pagaste tu regalo; el anuncio era la estafa.",
+    "media": 3.83
+   },
+   {
+    "texto": "Instagram cobra más a quien te estafa.",
+    "media": 3.5
+   },
+   {
+    "texto": "Pagaste un regalo que no existe.",
+    "descartado": "artículo en las 3 primeras palabras; tesis a medias"
+   },
+   {
+    "texto": "Cuidado: ese chollo de Instagram no existe.",
+    "descartado": "tesis a medias"
+   },
+   {
+    "texto": "Haz esto antes de comprar ese chollo.",
+    "descartado": "sin tesis"
+   },
+   {
+    "texto": "No es un chollo: es una estafa pagada.",
+    "descartado": "3 primeras palabras flojas"
+   },
+   {
+    "texto": "Te han mentido: nadie revisó ese anuncio.",
+    "descartado": "falso: Meta sí revisa"
+   },
+   {
+    "texto": "Lego, Lacoste, Pandora: ninguna te vendió eso.",
+    "descartado": "tesis a medias"
+   },
+   {
+    "texto": "Noventa y cinco por ciento: lo que Instagram tolera.",
+    "descartado": "palabra floja y cifra abstracta"
+   }
+  ],
+  "elegido": "Pagaste. Nada llegó. Instagram sí cobró.",
+  "motivo": "Tres golpes con la tesis entera (tu dinero, la nada, la red que gana); el «sí» enfrenta tu pérdida con quien gana; cada golpe es una acción de la primera imagen.",
+  "composiciones": [
+   {
+    "texto": "C1 muñeco que paga, caja que se deshace, moneda a la registradora",
+    "media": 4.83
+   },
+   {
+    "texto": "C2 cenital de las manos con móvil gigante",
+    "media": 3.83
+   },
+   {
+    "texto": "C3 pantalla partida víctima/estafador",
+    "media": 3.33
+   }
+  ],
+  "composicion": "Fotograma 0: muñeco de palo metálico grande en plano medio de tres cuartos; cabeza y móvil amarillo con la caja de regalo y «-80%» arriba (y≈250-820), cuerpo y manos abajo; el pulgar ya baja sobre «Comprar». 0-1 s («Pagaste… Nada llegó»): pulsa, la caja vuela hacia su pecho y se deshace en líneas blancas; las manos se cierran sobre nada. 1-3 s («Instagram sí cobró»): las líneas se juntan en una moneda amarilla que sube; la cámara la sigue suave hacia arriba hasta una caja registradora de líneas finas que hace «clin».",
+  "motivo_composicion": "Un solo foco que baja y sube sin pasar por la franja del subtítulo; cada palabra tiene su acción y lleva sin corte a la parte del truco."
+ }
+}
