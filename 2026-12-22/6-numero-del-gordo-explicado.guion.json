@@ -1,0 +1,173 @@
+{
+ "titulo": "Numero del Gordo",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "creencia": "Hay números o terminaciones con más probabilidad de ser el Gordo, y el cinco es el de la suerte.",
+ "hueco": "Si las bolas pesan lo mismo, ¿por qué el cinco lleva 32 Gordos y el uno solo 8? (Público; lista 1812-2026)",
+ "primera_imagen": "Fotograma 0: bola de boj color miel con 32365 grabado (el último 5 encendido en rojo anaranjado) en macro, centro (540,490), radio 330, rodando; debajo, su décimo crema con LOTERÍA; detrás, el bombo de alambre dorado desenfocado sobre marrón vino. Un contador llega a 32 GORDOS y la cámara se aleja hasta que asoma la bola del 1.",
+ "solucion": "Para el Niño, dos décimos de números distintos doblan la opción (2 entre 100.000); dos iguales, no.",
+ "solucion_fuente": "https://www.publico.es/sociedad/probabilidad-hay-te-toque-gordo-navidad.html · https://www.vozpopuli.com/loterias/loteria-navidad/loteria-de-navidad-es-mejor-comprar-diferentes-numeros-o-varios-decimos-del-mismo.html · RTVC",
+ "historia": {
+  "protagonista": "El décimo de quien elige la terminación de la suerte, el cinco: lo hemos hecho o visto hacer todos en la administración.",
+  "apuesta": "Elegir el décimo del Niño por una suerte que no existe y gastar en dos iguales creyendo que así toca más.",
+  "abt": "El cinco ha dado 32 Gordos y el uno solo 8, pero las bolas pesan lo mismo y el cinco no sale desde 2008; por eso ningún número tiene más probabilidad y lo único que dobla la opción es llevar dos distintos.",
+  "giro": "La terminación que más ha tocado lleva 18 sorteos seguidos sin salir (2009-2026).",
+  "bucle": "«No es el cinco quien elige» desmiente «el cinco te engaña» y la bola 32365 vuelve al encuadre del fotograma 0.",
+  "revision": {
+   "1": "Sí.",
+   "2": "Segundos 15-20: la balanza en suspenso y enseguida la búsqueda del último cinco.",
+   "3": "Sí: casi nadie añade que el 5 no sale desde 2008.",
+   "4": "Sí: 32 contra 8 queda para discutir y el final desmiente el principio."
+  }
+ },
+ "investigacion": {
+  "fuentes": 17,
+  "primarias": 3,
+  "datazos": [
+   "El 5, la terminación con más Gordos (32), lleva 18 sorteos seguidos sin salir: el último, 32.365 en 2008",
+   "El 1 solo ha dado 8 Gordos desde 1812"
+  ]
+ },
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Treinta y dos Gordos: el cinco te engaña.",
+    "media": 4.7
+   },
+   {
+    "texto": "Lotería acabada en cinco: treinta y dos Gordos.",
+    "media": 4.2
+   },
+   {
+    "texto": "Gordo de Navidad: el cinco te está engañando.",
+    "media": 4.2
+   },
+   {
+    "texto": "Dieciocho años sin un Gordo acabado en cinco.",
+    "media": 4.0
+   },
+   {
+    "texto": "¿Décimo acabado en cinco? El Gordo no distingue.",
+    "media": 3.8
+   },
+   {
+    "texto": "Persigues el Gordo acabado en cinco: error.",
+    "media": 3.8
+   },
+   {
+    "texto": "Cinco manda: treinta y dos Gordos acaban así.",
+    "media": 3.7
+   },
+   {
+    "texto": "No es suerte: el cinco solo acumula Gordos.",
+    "media": 3.2
+   },
+   {
+    "texto": "Pesan lo mismo: ningún número atrae al Gordo.",
+    "media": 3.2
+   },
+   {
+    "texto": "Tres gramos: el cinco pesa igual que todos.",
+    "media": 3.2
+   }
+  ],
+  "elegido": "Treinta y dos Gordos: el cinco te engaña.",
+  "motivo": "Cifra, Gordos y desmentido en ocho palabras, sin afirmar que el 5 tenga más probabilidad.",
+  "composiciones": [
+   {
+    "idea": "Bola 32365 en macro sobre su décimo",
+    "media": 4.8
+   },
+   {
+    "idea": "Dentro del bombo, una bola con el 5 encendido",
+    "media": 4.2
+   },
+   {
+    "idea": "La bola baja por la trompeta dorada",
+    "media": 3.8
+   },
+   {
+    "idea": "Dos bolas ya en la balanza",
+    "media": 2.8
+   }
+  ],
+  "composicion": "Fotograma 0: bola de boj color miel con 32365 grabado (el último 5 encendido en rojo anaranjado) en macro, centro (540,490), radio 330, rodando; debajo, su décimo crema con LOTERÍA; detrás, el bombo de alambre dorado desenfocado sobre marrón vino. Un contador llega a 32 GORDOS y la cámara se aleja hasta que asoma la bola del 1.",
+  "motivo_composicion": "Un solo foco sobre el subtítulo y el décimo dice lotería sin sonido."
+ },
+ "frases": [
+  {
+   "texto": "Treinta y dos Gordos: el cinco te engaña.",
+   "clave": "cinco",
+   "hook": true
+  },
+  {
+   "texto": "Es la terminación que más ha tocado, sí, pero ¿tiene más probabilidad?",
+   "clave": "probabilidad"
+  },
+  {
+   "texto": "El uno, en más de dos siglos, solo ocho.",
+   "clave": "ocho"
+  },
+  {
+   "texto": "Parece que el bombo tiene favoritos.",
+   "clave": "favoritos"
+  },
+  {
+   "texto": "Pero pon las dos bolas en una balanza.",
+   "clave": "balanza"
+  },
+  {
+   "texto": "Ni se inclina: tres gramos cada una.",
+   "clave": "gramos"
+  },
+  {
+   "texto": "Misma madera, mismo tamaño, mismo láser.",
+   "clave": "madera"
+  },
+  {
+   "texto": "Y ahora busca el último Gordo acabado en cinco.",
+   "clave": "último"
+  },
+  {
+   "texto": "Dos mil ocho.",
+   "clave": "ocho"
+  },
+  {
+   "texto": "Desde entonces, dieciocho sorteos seguidos sin un cinco.",
+   "clave": "dieciocho"
+  },
+  {
+   "texto": "Aquel décimo ya es mayor de edad.",
+   "clave": "mayor"
+  },
+  {
+   "texto": "El de este año acaba en seis: once mil setenta y seis.",
+   "clave": "seis"
+  },
+  {
+   "texto": "¿El número con más probabilidad? Ninguno: todos, una entre cien mil.",
+   "clave": "Ninguno"
+  },
+  {
+   "texto": "Para el Niño, si compras dos décimos, que sean de números distintos: doblan la opción.",
+   "clave": "distintos",
+   "solucion": true
+  },
+  {
+   "texto": "Con dos iguales cobras el doble, pero la opción es la misma.",
+   "clave": "iguales"
+  },
+  {
+   "texto": "Y sigue siendo casi nada: dos entre cien mil.",
+   "clave": "nada"
+  },
+  {
+   "texto": "No es el cinco quien elige: es un bombo ciego.",
+   "clave": "bombo"
+  }
+ ]
+}
