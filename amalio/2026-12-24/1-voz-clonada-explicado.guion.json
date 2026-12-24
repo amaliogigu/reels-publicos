@@ -1,0 +1,142 @@
+{
+ "titulo": "Voz clonada (explicado) 📞",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que a tu hijo o a tu madre los reconocerías por la voz en cualquier parte: si al teléfono suena su voz, es él.",
+ "hueco": "Que bastan tres segundos de audio: en una prueba de McAfee (2023), 3 s dieron una copia con un 85 % de parecido. Mucha gente dirá que con tres segundos es imposible que suene igual (es una sola prueba del fabricante, defendible con su informe).",
+ "primera_imagen": "C4: en el fotograma 0 el hijo metálico ya habla arriba (y 250-800) y le sale una onda amarilla; 0-1 s: un corchete amarillo '3 S' recorta un trozo de la onda; 1-2 s: el trozo entra en un muñeco de alambre hueco que se enciende y habla con la misma onda; 2-3 s: la cámara baja sin cortes siguiendo la onda hasta el móvil de la madre (y 1100-1700), que sonríe; por el centro solo pasa la línea fina de la onda",
+ "solucion": "Esta noche, en la cena de Nochebuena, acordar una palabra clave en familia; si alguien con la voz de un familiar pide dinero y no la sabe, colgar y llamarle tú al número de siempre (confirmar por otro canal antes de pagar).",
+ "solucion_fuente": "Policía Nacional (palabra clave de seguridad, vía Hola: https://www.hola.com/al-dia/20251117867912/estafa-voz-clonada-ia-policia-palabra-clave-seguridad/); INCIBE, caso real de voz de familiar con IA y palabra clave (vía Genbeta: https://www.genbeta.com/seguridad/nos-preocupaba-ha-pasado-estafadores-recurren-a-llamadas-voces-clonadas-ia-para-intentar-sacarnos-dinero/amp); AEPD, confirmar por otro canal antes de enviar dinero (https://www.aepd.es/prensa-y-comunicacion/blog/24-consejos-aepd-para-proteger-tu-privacidad-estas-fiestas)",
+ "frases": [
+  {
+   "texto": "Tres segundos bastan para clonar a tu hijo.",
+   "clave": "clonar",
+   "hook": true
+  },
+  {
+   "texto": "Suena igual que él, sí. Pero es una máquina… y te está pidiendo dinero.",
+   "clave": "máquina"
+  },
+  {
+   "texto": "Estos días lo avisan el INCIBE y la Agencia de Protección de Datos: una voz conocida ya no es garantía.",
+   "clave": "garantía"
+  },
+  {
+   "texto": "Y el audio se lo diste tú: tu «Feliz Navidad» por WhatsApp, o un vídeo en redes.",
+   "clave": "Navidad",
+   "dicho": "Y el audio se lo diste tú: tu «Feliz Navidad» por guasap, o un vídeo en redes."
+  },
+  {
+   "texto": "Es como un imitador de la tele: te oye un momento y ya te copia la voz.",
+   "clave": "imitador"
+  },
+  {
+   "texto": "En una prueba de McAfee, la de los antivirus, con tres segundos la copia se parecía un ochenta y cinco por ciento.",
+   "clave": "ochenta",
+   "dicho": "En una prueba de Mac Afi, la de los antivirus, con tres segundos la copia se parecía un ochenta y cinco por ciento."
+  },
+  {
+   "texto": "Y siete de cada diez personas no se ven capaces de distinguirla.",
+   "clave": "siete"
+  },
+  {
+   "texto": "El truco es marketing puro: una voz en la que confías y mucha prisa.",
+   "clave": "prisa"
+  },
+  {
+   "texto": "«Mamá, me han robado el móvil, hazme un Bizum ya». La voz quita la duda; la prisa no te deja pensar.",
+   "clave": "Bizum"
+  },
+  {
+   "texto": "Haz esto esta noche, en la cena: inventad una palabra clave en familia. Si alguien con su voz te pide dinero y no la sabe, cuelga y llámale tú al número de siempre.",
+   "clave": "clave",
+   "solucion": true
+  },
+  {
+   "texto": "Porque bastan tres segundos: esa voz no es tu hijo, es su «Feliz Navidad» usado contra ti.",
+   "clave": "contra"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Tres segundos bastan para clonar a tu hijo.",
+    "media": 4.5
+   },
+   {
+    "texto": "\"Mamá, Bizum ya.\" No es tu hijo: es IA.",
+    "media": 4.33
+   },
+   {
+    "texto": "Tres segundos. Tu voz clonada. Tu madre pagando.",
+    "media": 3.83
+   },
+   {
+    "texto": "Feliz Navidad, mamá… y era una máquina.",
+    "media": 3.67
+   },
+   {
+    "texto": "Estafa brutal: la voz de tu hijo, falsa.",
+    "media": 3.33
+   },
+   {
+    "texto": "Tres segundos de tu «Feliz Navidad» bastan para clonarte.",
+    "descartado": "9 palabras y «de» flojo"
+   },
+   {
+    "texto": "Te han mentido: la voz de tu hijo no prueba nada.",
+    "descartado": "10 palabras"
+   },
+   {
+    "texto": "Esa voz de tu hijo no es él: es una máquina.",
+    "descartado": "10 palabras"
+   },
+   {
+    "texto": "Clonan la voz de tu hijo en tres segundos.",
+    "descartado": "artículo entre las 3 primeras"
+   },
+   {
+    "texto": "Con tres segundos de audio clonan a tu hijo.",
+    "descartado": "«Con» flojo"
+   },
+   {
+    "texto": "Haz esto esta noche o te clonarán la voz.",
+    "descartado": "sin tesis"
+   },
+   {
+    "texto": "Tu hijo te llama. No es él.",
+    "descartado": "sin IA ni cifra"
+   },
+   {
+    "texto": "Ochenta y cinco por ciento igual: tu hijo, clonado.",
+    "descartado": "9 palabras"
+   }
+  ],
+  "elegido": "Tres segundos bastan para clonar a tu hijo.",
+  "motivo": "8 palabras, arranca fuerte, lleva la tesis entera y el dato discutible; choca con «lo reconocería por la voz» y encaja con la onda que se duplica.",
+  "composiciones": [
+   {
+    "texto": "C1: madre con el móvil, contador 00:03, la onda se divide en dos y la copia se pliega en muñeco de alambre",
+    "media": 4.0
+   },
+   {
+    "texto": "C2: pantalla partida hijo grabando / copia llamando",
+    "media": 3.33
+   },
+   {
+    "texto": "C3: móvil gigante con «HIJO», anillo de 3 s, al alejarse quien llama es una figura de alambre",
+    "media": 4.33
+   },
+   {
+    "texto": "C4: en el fotograma 0 el hijo metálico ya habla arriba (y 250-800) y le sale una onda amarilla; 0-1 s: un corchete amarillo '3 S' recorta un trozo de la onda; 1-2 s: el trozo entra en un muñeco de alambre hueco que se enciende y habla con la misma onda; 2-3 s: la cámara baja sin cortes siguiendo la onda hasta el móvil de la madre (y 1100-1700), que sonríe; por el centro solo pasa la línea fina de la onda",
+    "media": 4.5
+   }
+  ],
+  "composicion": "C4: en el fotograma 0 el hijo metálico ya habla arriba (y 250-800) y le sale una onda amarilla; 0-1 s: un corchete amarillo '3 S' recorta un trozo de la onda; 1-2 s: el trozo entra en un muñeco de alambre hueco que se enciende y habla con la misma onda; 2-3 s: la cámara baja sin cortes siguiendo la onda hasta el móvil de la madre (y 1100-1700), que sonríe; por el centro solo pasa la línea fina de la onda",
+  "motivo_composicion": "Cuenta sin sonido toda la cadena (le recortan 3 s de voz, sale una copia, la madre se lo cree), un solo foco cada vez, subtítulo libre, y acaba donde empieza la frase 2. Sin rojo."
+ }
+}
