@@ -1,0 +1,1259 @@
+{
+ "titulo": "Por qué un corte de papel duele tanto (no lo dejes al aire)",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.4
+ },
+ "creencia": "Un corte de papel es una herida mínima; si duele tanto es porque exageramos, y lo mejor es dejarlo al aire para que haga costra.",
+ "hueco": "La revista corta más que el folio (65 micras frente a unas 100 del folio de 80 g, DTU 2024) y la costra no protege: retrasa la curación (Winter 1962).",
+ "primera_imagen": "Fotograma 0: la yema vista de frente llena el ancho de la pantalla, crestas de la huella brillantes en ámbar sobre fondo casi negro; el filo blanco de la hoja de revista entra en diagonal (~20°) desde arriba a la izquierda y ya está hundido en la piel, en el tercio inferior, por debajo del subtítulo.\n0-1 s: la hoja se desliza hacia la derecha y detrás se abre la raja roja, fina, cruzando las crestas, casi sin sangre («Corte de papel»).\nHasta 3 s: la cámara avanza despacio y sube siguiendo el filo, que queda grande en el tercio inferior derecho y empieza a verse dentado («sierra»); al fondo de la raja asoma un brillo amarillo («hasta los nervios»), y el plano sigue sin corte hacia los dientes.",
+ "solucion": "Lavar el corte con agua, poner una capa fina de vaselina para que no haga costra, taparlo con una tirita para que no se abra al doblar el dedo y cambiarla cada día; si la rojez se extiende, sale pus o el dolor va a más, al médico.",
+ "solucion_fuente": "AAD https://www.aad.org/public/everyday-care/injured-skin/burns/treat-minor-cuts · Mayo Clinic https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711",
+ "historia": {
+  "protagonista": "La yema del dedo de quien mira: la que se raja al pasar una página, con más nervios que casi ningún otro sitio del cuerpo.",
+  "apuesta": "Si no sabe lo que pasa ahí dentro, seguirá pensando que es un quejica y curándose el corte al aire, que es justo lo que más lo retrasa.",
+  "abt": "Un corte de papel es un rasguño de nada y casi ni sangra, pero duele más que heridas mucho más grandes, dos veces y durante días; por eso hay que mirarlo por dentro: una sierra de fibras de 65 micras que entra a 20 grados en el sitio con más nervios del cuerpo y se para justo donde acaban, sin sangre que los tape; y por eso se cura antes tapado que al aire.",
+  "giro": "El corte duele tanto porque se queda corto: llega justo hasta donde acaban las terminaciones del dolor, no rompe vasos (sin coágulo que las tape) y no es tan hondo como para apagarlas; un corte más profundo podría doler menos.",
+  "bucle": "La última frase deja la hoja de revista sobre la mesa «esperando la siguiente yema» y el último plano es el primero (la yema con la hoja apoyada), así que al volver a empezar suena «Duele, quema, escuece…» sin costura.",
+  "capitulos": [
+   {
+    "n": 0,
+    "titulo": "Duele, quema, escuece",
+    "pregunta": "¿Cómo puede doler tanto algo tan pequeño?",
+    "abt": "Todo el mundo cree que es una herida mínima y que exageramos, pero el dolor no mide el tamaño de la herida; por eso hay que mirar el filo."
+   },
+   {
+    "n": 1,
+    "titulo": "El papel es una sierra",
+    "pregunta": "¿Cómo corta algo tan blando como una hoja?",
+    "abt": "El papel parece liso y blando, pero su borde es una fila de dientes de fibra (con arcilla en las revistas); por eso hace muchos cortes a la vez... y aun así unas veces corta y otras se dobla."
+   },
+   {
+    "n": 2,
+    "titulo": "65 micras y 20 grados",
+    "pregunta": "¿Por qué unas veces corta y otras no?",
+    "abt": "En la DTU cortaron gelatina con más de 50 tiras, pero solo cortaban en una ventana estrecha: 65 micras (un pelo, una revista) a 20 grados; por eso hasta un bisturí de papel corta pollo... y el papel elige el peor sitio."
+   },
+   {
+    "n": 3,
+    "titulo": "Justo en la yema",
+    "pregunta": "¿Por qué siempre en el dedo?",
+    "abt": "El papel corta donde lo tocamos, pero la yema tiene 241 sensores por cm² frente a 58 en la palma y el doble de fibras, con su propio trozo de cerebro; por eso duele más... pero lo peor es hasta dónde corta."
+   },
+   {
+    "n": 4,
+    "titulo": "La profundidad exacta",
+    "pregunta": "¿Hasta dónde entra el corte?",
+    "abt": "Los nervios del dolor suben hasta la capa granulosa y los vasos se quedan en la dermis, pero el papel se para justo entre los dos: sin sangre ni coágulo, con los nervios enteros; por eso un corte más hondo podría doler menos."
+   },
+   {
+    "n": 5,
+    "titulo": "El dolor llega dos veces",
+    "pregunta": "¿Por qué llega un pinchazo y luego un quemazón?",
+    "abt": "Del dedo al cerebro hay cables rápidos (40 m/s) y lentos (a paso de persona), pero apretar el dedo hace que el tacto cierre la compuerta de Melzack y Wall; por eso alivia... solo un rato."
+   },
+   {
+    "n": 6,
+    "titulo": "Por qué sigue doliendo días",
+    "pregunta": "¿Por qué no se calla en días?",
+    "abt": "El cóctel químico de la herida sube la sensibilidad de las alarmas, pero además el dedo no para y el corte se abre al doblarlo; por eso escuece días... y casi todos lo empeoran."
+   },
+   {
+    "n": 7,
+    "titulo": "¿Al aire o tapado?",
+    "pregunta": "¿Al aire o tapado? ¿Revista o folio?",
+    "abt": "Todo el mundo deja el corte al aire para que haga costra, pero Winter (1962) vio que la costra retrasa y tapado se cierra hasta el doble de rápido; por eso: agua, vaselina, tirita... y la revista, no el folio, está en el punto peor."
+   }
+  ],
+  "revision": {
+   "una_frase": "Sí: un corte de papel parece nada, pero es una sierra de 65 micras que se para justo donde acaban los nervios del sitio con más nervios del cuerpo; por eso duele tanto, dos veces y días, y por eso se cura antes tapado.",
+   "donde_se_iria": "En el 0:40-1:20 (contexto de la creencia) y en la transición al capítulo 2 (estudio). Ahí pasan cosas: a los 36 s se adelanta el giro («si fuera más hondo, dolería menos»), y el capítulo 1 acaba con la pregunta de por qué unas veces corta y otras se dobla, que contesta la gelatina. Cada capítulo acaba con un re-gancho («lo más brutal no es dónde corta: es hasta dónde», «llega dos», «lo peor son los días siguientes», «casi todo el mundo hace lo que más lo retrasa»). Reescrito: quitadas frases de relleno (papel sucio, «cada dedo con su trozo de cerebro», «basta con el ángulo justo»).",
+   "giro_sorprende": "Sí: el titular dice «muchos nervios en la yema»; el giro es que duele porque el corte es poco profundo (sin sangre ni coágulo, nervios enteros) y que uno más hondo podría doler menos.",
+   "final": "Sí: vuelve al primer plano en bucle y deja dos discusiones vivas (costra al aire frente a tapado; revista frente a folio, con el periódico arriba) para comentar."
+  }
+ },
+ "investigacion": {
+  "fuentes": 38,
+  "primarias": 7,
+  "datazos": [
+   "El peor grosor para cortar: unas 65 micras (como un pelo, el papel de revista) a unos 20 grados; más fino se dobla, más grueso solo aprieta (Arnbjerg-Nielsen, Biviano y Jensen, Phys Rev E 2024)",
+   "El papermachete: un bisturí con filo de papel corta manzana, pepino y pollo; el papel es unas 100 veces más débil que el acero (DTU 2024, Physics World)",
+   "241 unidades táctiles por cm² en la yema frente a 58 en la palma (Johansson y Vallbo, J Physiol 1979); más del doble de fibras en la dermis de la yema que en la palma (Kelly et al. 2005)",
+   "La profundidad exacta: las terminaciones del dolor acaban en la capa granulosa; el corte de papel las deja encendidas y uno más hondo puede apagarlas (PGP 9.5; Neal, Texas A&M)",
+   "La costra retrasa la curación; tapada y húmeda la piel se cierra hasta el doble de rápido (Winter, Nature 1962; Hinman y Maibach 1963; AAD)",
+   "El dolor llega dos veces: fibras A-delta mielinizadas hasta 40 m/s y fibras C desnudas a menos de 2 m/s"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Corte de papel: sierra hasta los nervios.",
+   "clave": "sierra",
+   "capitulo": 0,
+   "imagen": "Macro de la yema del dedo con sus crestas brillantes; el borde de una hoja de revista apoyado encima, a punto de deslizarse.",
+   "hook": true,
+   "titulo_capitulo": "Sierra hasta los nervios",
+   "dicho": "Corte de papel sierra hasta los nervios."
+  },
+  {
+   "texto": "Sí, parece un rasguño de nada y casi ni sangra… pero el dedo late durante días.",
+   "clave": "late",
+   "capitulo": 0,
+   "imagen": "La hoja se desliza por la yema y deja una línea finísima, casi sin sangre; la cámara se acerca sin cortar y la piel alrededor palpita roja."
+  },
+  {
+   "texto": "Y una hoja de revista tiene el grosor exacto para hacer más daño.",
+   "clave": "exacto",
+   "capitulo": 0,
+   "imagen": "La cámara sigue el canto brillante de la hoja de revista que se aleja de la yema, de perfil, finísima."
+  },
+  {
+   "texto": "De cerca, ese filo ya no es una línea: son dientes.",
+   "clave": "dientes",
+   "capitulo": 0,
+   "imagen": "La cámara baja hasta el canto: el borde se resuelve en fibras como palillos apilados que asoman como dientes de sierra."
+  },
+  {
+   "texto": "Y esos dientes entran en la yema justo hasta donde acaban los nervios.",
+   "clave": "nervios",
+   "capitulo": 0,
+   "imagen": "La cámara sigue un diente hasta el corte de la yema y entra: piel en sección, terminaciones nerviosas como raíces finas que suben hasta el borde de la herida."
+  },
+  {
+   "texto": "Al acabar sabrás por qué duele tanto, por qué avisa dos veces y por qué no se calla en días.",
+   "clave": "dos",
+   "capitulo": 0,
+   "imagen": "Dentro de la sección de piel, dos fibras nerviosas se encienden una tras otra y corren hacia fuera del plano."
+  },
+  {
+   "texto": "Y por qué el consejo de toda la vida, dejarla al aire, la cura más despacio.",
+   "clave": "aire",
+   "capitulo": 0,
+   "imagen": "Dos yemas juntas: una con costra seca y agrietada, otra tapada con una tirita húmeda y brillante."
+  },
+  {
+   "texto": "Y algo peor: si el corte fuera más hondo, dolería menos.",
+   "clave": "hondo",
+   "capitulo": 0,
+   "imagen": "Sección de piel: un corte que baja más y las raíces nerviosas que toca se apagan, pasando de amarillo a gris."
+  },
+  {
+   "texto": "Porque casi todo el mundo piensa lo mismo de un corte de papel.",
+   "clave": "mismo",
+   "capitulo": 0,
+   "imagen": "La cámara sale del corte: una yema con una línea roja finísima sobre una mesa con folios desordenados."
+  },
+  {
+   "texto": "Que es una herida mínima y que, si duele tanto, es porque somos unos quejicas.",
+   "clave": "quejicas",
+   "capitulo": 0,
+   "imagen": "El dedo cortado al lado de una regla: la herida apenas ocupa un par de rayitas."
+  },
+  {
+   "texto": "Y casi todos lo resuelven igual: al aire, que haga costra, y a otra cosa.",
+   "clave": "costra",
+   "capitulo": 0,
+   "imagen": "El corte se seca a la vista y se oscurece en una costra fina y agrietada."
+  },
+  {
+   "texto": "Pero mira el tamaño del corte y mira lo que duele.",
+   "clave": "tamaño",
+   "capitulo": 0,
+   "imagen": "La regla junto al corte diminuto; al lado, una barra de dolor de luz roja que sube hasta arriba."
+  },
+  {
+   "texto": "El dolor no mide el tamaño de la herida: depende de dónde cae y de qué nervios toca.",
+   "clave": "nervios",
+   "capitulo": 0,
+   "imagen": "La yema en sección se vuelve translúcida y deja ver una maraña densa de nervios justo bajo el corte."
+  },
+  {
+   "texto": "Y para entenderlo hay que empezar por lo que nadie mira: el filo.",
+   "clave": "filo",
+   "capitulo": 0,
+   "imagen": "La cámara gira hasta el canto de la hoja de papel, que ocupa todo el plano contra el fondo oscuro."
+  },
+  {
+   "texto": "¿Cómo puede cortar algo tan blando como una hoja?",
+   "clave": "blando",
+   "capitulo": 1,
+   "imagen": "Una hoja de folio se dobla blanda entre la yema del pulgar y la del índice.",
+   "titulo_capitulo": "El papel es una sierra"
+  },
+  {
+   "texto": "Porque el papel no es una lámina: es un amasijo de fibras de madera, secas y prensadas.",
+   "clave": "fibras",
+   "capitulo": 1,
+   "imagen": "Zoom a la superficie del papel: aparece una red de fibras de madera, aplastadas unas sobre otras."
+  },
+  {
+   "texto": "Cada fibra mide 1 o 2 milímetros de largo y es varias veces más fina que un pelo.",
+   "clave": "pelo",
+   "capitulo": 1,
+   "imagen": "Una sola fibra de papel tumbada al lado de un pelo humano, mucho más grueso, con una etiqueta: 1-2 mm.",
+   "dicho": "Cada fibra mide uno o dos milímetros de largo y es varias veces más fina que un pelo."
+  },
+  {
+   "texto": "Apiladas así, parecen un mikado aplastado: palillos cruzados en todas direcciones.",
+   "clave": "mikado",
+   "capitulo": 1,
+   "imagen": "Las fibras se ven como palillos de mikado cruzados y aplastados, en relieve, con luz cálida rasante."
+  },
+  {
+   "texto": "Y al cortar la hoja, el borde no queda liso: asoman las puntas de esos palillos.",
+   "clave": "puntas",
+   "capitulo": 1,
+   "imagen": "Las fibras se parten en el canto y sus puntas sobresalen hacia la cámara."
+  },
+  {
+   "texto": "Al microscopio, el filo de un folio es una fila de dientes.",
+   "clave": "dientes",
+   "capitulo": 1,
+   "imagen": "El canto del folio al microscopio, de perfil: una fila irregular de dientes de fibra."
+  },
+  {
+   "texto": "Una sierra.",
+   "clave": "sierra",
+   "capitulo": 1,
+   "imagen": "La fila de dientes de fibra se recorta contra el fondo negro como la hoja de una sierra."
+  },
+  {
+   "texto": "Por eso no hace un corte: hace muchos a la vez, uno por diente.",
+   "clave": "muchos",
+   "capitulo": 1,
+   "imagen": "La sierra de fibras pasa sobre las crestas de la yema y cada diente abre su propia rayita."
+  },
+  {
+   "texto": "Y por eso deja la herida desgarrada, con fibras y restos dentro.",
+   "clave": "desgarrada",
+   "capitulo": 1,
+   "imagen": "Sección del corte: bordes rasgados, con trocitos de fibra de papel clavados en la piel."
+  },
+  {
+   "texto": "En las revistas, encima, el papel va cubierto de arcilla, caolín, para que brille.",
+   "clave": "arcilla",
+   "capitulo": 1,
+   "imagen": "Sección de una hoja de revista: capa de fibras en el centro y una capa blanca y lisa de arcilla por cada cara."
+  },
+  {
+   "texto": "Arcilla en el filo de una sierra.",
+   "clave": "arcilla",
+   "capitulo": 1,
+   "imagen": "El canto de la hoja de revista: los dientes de fibra rebozados de granos blancos de arcilla."
+  },
+  {
+   "texto": "Pero eso no explica lo raro: que unas veces el papel te raja el dedo y otras se dobla sin hacer nada.",
+   "clave": "raro",
+   "capitulo": 1,
+   "imagen": "Dos hojas iguales contra dos yemas: una entra en la piel, la otra se comba y resbala."
+  },
+  {
+   "texto": "Eso lo resolvieron hace muy poco, en Dinamarca, con gelatina.",
+   "clave": "gelatina",
+   "capitulo": 1,
+   "imagen": "Un bloque de gelatina translúcida, ámbar, temblando bajo la luz, con una tira de papel encima."
+  },
+  {
+   "texto": "En 2024, tres físicos de la Universidad Técnica de Dinamarca se pusieron a cortar gelatina con papel.",
+   "clave": "físicos",
+   "capitulo": 2,
+   "imagen": "Una tira de papel sujeta en una pinza baja hacia el bloque de gelatina; etiqueta: DTU, 2024.",
+   "dicho": "En dos mil veinticuatro, tres físicos de la Universidad Técnica de Dinamarca se pusieron a cortar gelatina con papel.",
+   "titulo_capitulo": "65 micras y 20 grados"
+  },
+  {
+   "texto": "Gelatina balística, la que se usa para imitar la piel: como un flan firme.",
+   "clave": "flan",
+   "capitulo": 2,
+   "imagen": "El bloque de gelatina se hunde un poco al presionarlo y vuelve, como un flan firme."
+  },
+  {
+   "texto": "Hicieron más de 50 experimentos, cambiando el grosor de la hoja y el ángulo del golpe.",
+   "clave": "ángulo",
+   "capitulo": 2,
+   "imagen": "Varias tiras de papel de distinto grosor, cada una inclinada en un ángulo distinto sobre la gelatina; un contador sube hasta 50.",
+   "dicho": "Hicieron más de cincuenta experimentos, cambiando el grosor de la hoja y el ángulo del golpe."
+  },
+  {
+   "texto": "Y salió una carrera: o el papel corta, o el papel se dobla.",
+   "clave": "carrera",
+   "capitulo": 2,
+   "imagen": "Dos tiras a la vez: una entra en la gelatina, la otra empieza a combarse."
+  },
+  {
+   "texto": "Si la hoja es muy fina, unas 30 micras, se dobla como una pajita blanda y no entra.",
+   "clave": "dobla",
+   "capitulo": 2,
+   "imagen": "Una tira finísima se comba en arco contra la gelatina sin hundirse; etiqueta: 30 µm.",
+   "dicho": "Si la hoja es muy fina, unas treinta micras, se dobla como una pajita blanda y no entra."
+  },
+  {
+   "texto": "Si es muy gruesa, más de 200 micras, reparte la fuerza y solo aprieta, como un cuchillo sin filo.",
+   "clave": "aprieta",
+   "capitulo": 2,
+   "imagen": "Una tira gruesa hunde la gelatina sin romperla, dejando un valle; etiqueta: 200 µm.",
+   "dicho": "Si es muy gruesa, más de doscientas micras, reparte la fuerza y solo aprieta, como un cuchillo sin filo."
+  },
+  {
+   "texto": "Y en medio está el punto peor: unas 65 micras, entrando a unos 20 grados.",
+   "clave": "peor",
+   "capitulo": 2,
+   "imagen": "Una tira media, inclinada a 20° casi tumbada, se mete limpia en la gelatina; etiquetas: 65 µm y 20°.",
+   "dicho": "Y en medio está el punto peor: unas sesenta y cinco micras, entrando a unos veinte grados."
+  },
+  {
+   "texto": "65 micras es el grosor de un pelo.",
+   "clave": "pelo",
+   "capitulo": 2,
+   "imagen": "El canto de esa tira junto a un pelo humano: del mismo grosor.",
+   "dicho": "Sesenta y cinco micras es el grosor de un pelo."
+  },
+  {
+   "texto": "Y es, casi exacto, el grosor del papel de las revistas.",
+   "clave": "revistas",
+   "capitulo": 2,
+   "imagen": "El canto de una hoja de revista, brillante, encaja al lado del pelo con el mismo grosor."
+  },
+  {
+   "texto": "Y 20 grados es la hoja casi tumbada sobre la piel, justo como roza el dedo al pasar una página.",
+   "clave": "página",
+   "capitulo": 2,
+   "imagen": "La hoja de revista casi tumbada sobre la yema, a 20°, deslizándose como al pasar página.",
+   "dicho": "Y veinte grados es la hoja casi tumbada sobre la piel, justo como roza el dedo al pasar una página."
+  },
+  {
+   "texto": "Para demostrarlo hicieron un bisturí con filo de papel: lo llamaron papermachete.",
+   "clave": "papermachete",
+   "capitulo": 2,
+   "imagen": "Un mango de bisturí con una hoja de papel sujeta como filo, girando despacio bajo la luz."
+  },
+  {
+   "texto": "Cortó manzana, piel de plátano, pepino y hasta pollo.",
+   "clave": "pollo",
+   "capitulo": 2,
+   "imagen": "El filo de papel abre una manzana, luego una piel de plátano, un pepino y una pechuga de pollo cruda."
+  },
+  {
+   "texto": "Y eso que el papel es unas 100 veces más débil que el acero.",
+   "clave": "acero",
+   "capitulo": 2,
+   "imagen": "El filo de papel junto a una cuchilla de acero; etiqueta: ×100 más débil.",
+   "dicho": "Y eso que el papel es unas cien veces más débil que el acero."
+  },
+  {
+   "texto": "Pero el papel no corta en cualquier sitio: casi siempre muerde en el peor.",
+   "clave": "peor",
+   "capitulo": 2,
+   "imagen": "La cámara sale de la gelatina y vuelve a la mano con la hoja de revista entre los dedos."
+  },
+  {
+   "texto": "Y el peor es la yema del dedo.",
+   "clave": "yema",
+   "capitulo": 2,
+   "imagen": "Macro de la yema con sus crestas ocupando todo el plano."
+  },
+  {
+   "texto": "El papel corta donde lo tocamos: los dedos, y a veces los labios o la lengua al cerrar un sobre.",
+   "clave": "sobre",
+   "capitulo": 3,
+   "imagen": "Un sobre abierto con su solapa engomada brillante y el canto de papel afilado de perfil.",
+   "titulo_capitulo": "Justo en la yema"
+  },
+  {
+   "texto": "Y la yema es el peor sitio del cuerpo para recibir una sierra.",
+   "clave": "sierra",
+   "capitulo": 3,
+   "imagen": "La yema de cerca; bajo la piel translúcida se intuye una maraña de puntos de luz."
+  },
+  {
+   "texto": "En 1979, dos neurofisiólogos, Johansson y Vallbo, contaron los sensores de la piel de la mano.",
+   "clave": "sensores",
+   "capitulo": 3,
+   "imagen": "Una mano abierta en relieve; sobre la piel aparecen puntos de luz, uno por sensor; etiqueta: 1979.",
+   "dicho": "En mil novecientos setenta y nueve, dos neurofisiólogos, Johansson y Vallbo, contaron los sensores de la piel de la mano."
+  },
+  {
+   "texto": "En la palma, unos 58 por centímetro cuadrado.",
+   "clave": "palma",
+   "capitulo": 3,
+   "imagen": "Un cuadradito de un centímetro sobre la palma, con puntos de luz espaciados; etiqueta: 58/cm².",
+   "dicho": "En la palma, unos cincuenta y ocho por centímetro cuadrado."
+  },
+  {
+   "texto": "En la yema, 241.",
+   "clave": "241",
+   "capitulo": 3,
+   "imagen": "El mismo cuadradito sobre la yema se llena de puntos de luz apretados; el número sube hasta 241.",
+   "dicho": "En la yema, doscientos cuarenta y uno."
+  },
+  {
+   "texto": "Más de cuatro veces más, en un cuadradito del tamaño de una uña.",
+   "clave": "cuatro",
+   "capitulo": 3,
+   "imagen": "Los dos cuadraditos lado a lado: el de la yema, cuatro veces más lleno; una uña al lado para la escala."
+  },
+  {
+   "texto": "Un médico de Ohio lo compara con Manhattan.",
+   "clave": "Manhattan",
+   "capitulo": 3,
+   "imagen": "Piel de la espalda con unos pocos nervios sueltos frente a la yema con una red densa de nervios como calles iluminadas."
+  },
+  {
+   "texto": "Cables cruzados por todas partes, para una población enorme metida en muy poco sitio.",
+   "clave": "cables",
+   "capitulo": 3,
+   "imagen": "Las fibras nerviosas de la yema se cruzan en relieve como cables de una ciudad de noche."
+  },
+  {
+   "texto": "En 2005, unas biopsias de la mano encontraron en la yema más del doble de fibras nerviosas que en la palma.",
+   "clave": "doble",
+   "capitulo": 3,
+   "imagen": "Dos cortes de piel en sección: palma con pocas fibras, yema con más del doble subiendo en la dermis.",
+   "dicho": "En dos mil cinco, unas biopsias de la mano encontraron en la yema más del doble de fibras nerviosas que en la palma."
+  },
+  {
+   "texto": "Por eso, en el cerebro, la mano ocupa un territorio desproporcionado.",
+   "clave": "cerebro",
+   "capitulo": 3,
+   "imagen": "Dos fibras nerviosas corren del dedo hasta el cerebro; en su superficie se enciende una franja ancha."
+  },
+  {
+   "texto": "Penfield lo dibujó en 1937 tras operar a 126 pacientes: un mapa del cuerpo con la mano gigante.",
+   "clave": "mapa",
+   "capitulo": 3,
+   "imagen": "El mapa del cerebro en relieve: la franja de la corteza con la mano enorme y el resto del cuerpo diminuto.",
+   "dicho": "Penfield lo dibujó en mil novecientos treinta y siete tras operar a ciento veintiséis pacientes: un mapa del cuerpo con la mano gigante."
+  },
+  {
+   "texto": "Así que el corte cae en uno de los sitios con más nervios del cuerpo.",
+   "clave": "más",
+   "capitulo": 3,
+   "imagen": "Vuelta a la yema: el corte fino justo encima de la red más densa de nervios."
+  },
+  {
+   "texto": "Pero lo más brutal no es dónde corta: es hasta dónde.",
+   "clave": "dónde",
+   "capitulo": 3,
+   "imagen": "La cámara empieza a hundirse en el corte, hacia abajo."
+  },
+  {
+   "texto": "Mira la piel cortada de lado, como una tarta por capas.",
+   "clave": "capas",
+   "capitulo": 4,
+   "imagen": "Piel en sección, de lado: capas apiladas como una tarta, la epidermis arriba, la dermis rosa abajo.",
+   "titulo_capitulo": "La profundidad exacta"
+  },
+  {
+   "texto": "Arriba, la epidermis: capas de células, sin un solo vaso sanguíneo.",
+   "clave": "epidermis",
+   "capitulo": 4,
+   "imagen": "Se ilumina la epidermis: filas de células como baldosas, sin ningún vaso."
+  },
+  {
+   "texto": "Abajo, la dermis, donde van los capilares, como las tuberías en el sótano de un edificio.",
+   "clave": "tuberías",
+   "capitulo": 4,
+   "imagen": "En la dermis aparecen capilares rojos en lazo, como tuberías bajo el suelo."
+  },
+  {
+   "texto": "Y desde abajo suben los nervios del dolor, como raíces finísimas.",
+   "clave": "raíces",
+   "capitulo": 4,
+   "imagen": "Terminaciones nerviosas amarillas crecen hacia arriba desde la dermis como raíces finas."
+  },
+  {
+   "texto": "Suben casi hasta arriba, hasta la capa granulosa, y ahí acaban, sueltas.",
+   "clave": "sueltas",
+   "capitulo": 4,
+   "imagen": "Las raíces atraviesan casi toda la epidermis y se detienen justo bajo la superficie, con las puntas libres."
+  },
+  {
+   "texto": "Son las alarmas de la piel.",
+   "clave": "alarmas",
+   "capitulo": 4,
+   "imagen": "Las puntas de las terminaciones parpadean como pilotos de alarma."
+  },
+  {
+   "texto": "Y ahora mira dónde se queda el corte de papel.",
+   "clave": "corte",
+   "capitulo": 4,
+   "imagen": "Desde arriba baja la hoja de papel, de canto, hacia la sección de piel."
+  },
+  {
+   "texto": "Atraviesa la epidermis, roza la dermis y se para.",
+   "clave": "para",
+   "capitulo": 4,
+   "imagen": "El canto dentado abre la epidermis, toca apenas la dermis y se detiene."
+  },
+  {
+   "texto": "Justo a la altura donde acaban las alarmas.",
+   "clave": "altura",
+   "capitulo": 4,
+   "imagen": "Una línea de luz marca el fondo del corte, exactamente al nivel de las puntas nerviosas."
+  },
+  {
+   "texto": "No llega a las tuberías gordas, así que casi no sangra.",
+   "clave": "sangra",
+   "capitulo": 4,
+   "imagen": "Los capilares quedan por debajo del corte, intactos; solo asoma una gota diminuta."
+  },
+  {
+   "texto": "Y sin sangre no hay coágulo: no hay tapón que cubra los nervios.",
+   "clave": "tapón",
+   "capitulo": 4,
+   "imagen": "El fondo del corte, vacío y abierto: las puntas nerviosas al descubierto, sin nada encima."
+  },
+  {
+   "texto": "Las alarmas quedan al aire, rozadas pero enteras.",
+   "clave": "enteras",
+   "capitulo": 4,
+   "imagen": "Las terminaciones al borde de la herida brillan intensas, todas encendidas."
+  },
+  {
+   "texto": "Y aquí viene lo que nadie espera.",
+   "clave": "espera",
+   "capitulo": 4,
+   "imagen": "La cámara retrocede un poco y deja ver un segundo corte al lado, todavía sin hacer."
+  },
+  {
+   "texto": "Un corte más hondo, como el de un cuchillo, puede romper esas fibras y apagar la señal.",
+   "clave": "apagar",
+   "capitulo": 4,
+   "imagen": "Una cuchilla abre un corte profundo hasta la dermis: las raíces nerviosas que corta se apagan a gris."
+  },
+  {
+   "texto": "Un médico de Texas lo dice así: con un corte de papel, los nervios están encendidos y funcionando del todo.",
+   "clave": "encendidos",
+   "capitulo": 4,
+   "imagen": "Los dos cortes lado a lado: el hondo con nervios grises, el de papel con nervios amarillos encendidos."
+  },
+  {
+   "texto": "O sea: el papel duele tanto porque se queda corto.",
+   "clave": "corto",
+   "capitulo": 4,
+   "imagen": "Zoom al corte de papel, poco profundo, rodeado de puntas nerviosas brillando."
+  },
+  {
+   "texto": "Ni tan hondo como para apagar las alarmas, ni tan poco como para no tocarlas.",
+   "clave": "alarmas",
+   "capitulo": 4,
+   "imagen": "Tres cortes en la sección: uno superficial que no llega, uno hondo con nervios apagados y el de papel, justo en medio."
+  },
+  {
+   "texto": "La profundidad perfecta para hacer daño.",
+   "clave": "perfecta",
+   "capitulo": 4,
+   "imagen": "El corte de papel solo, con una etiqueta de profundidad que marca justo el nivel de los nervios."
+  },
+  {
+   "texto": "Y cuando esas alarmas disparan, el dolor no llega una vez.",
+   "clave": "vez",
+   "capitulo": 4,
+   "imagen": "Desde las puntas nerviosas sale un destello que entra en una fibra hacia abajo."
+  },
+  {
+   "texto": "Llega dos.",
+   "clave": "dos",
+   "capitulo": 4,
+   "imagen": "Dos destellos, uno detrás de otro, salen por dos fibras distintas."
+  },
+  {
+   "texto": "Primero, el pinchazo: agudo, preciso, sabes exactamente dónde.",
+   "clave": "pinchazo",
+   "capitulo": 5,
+   "imagen": "La yema cortada con un chispazo blanco justo sobre la línea del corte.",
+   "titulo_capitulo": "El dolor llega dos veces"
+  },
+  {
+   "texto": "Y casi un segundo después, otra cosa: un quemazón sordo que se queda.",
+   "clave": "quemazón",
+   "capitulo": 5,
+   "imagen": "Alrededor del corte se extiende una mancha de calor rojo anaranjado que late."
+  },
+  {
+   "texto": "Es el rayo y el trueno.",
+   "clave": "trueno",
+   "capitulo": 5,
+   "imagen": "El chispazo blanco y, detrás, una onda roja más lenta que se expande desde el corte."
+  },
+  {
+   "texto": "Porque del dedo al cerebro van dos tipos de cable.",
+   "clave": "cable",
+   "capitulo": 5,
+   "imagen": "Dos fibras nerviosas corren en paralelo desde la yema hasta el cerebro, al fondo del plano."
+  },
+  {
+   "texto": "Las fibras rápidas llevan una funda de grasa, la mielina, como el plástico de un cable eléctrico.",
+   "clave": "mielina",
+   "capitulo": 5,
+   "imagen": "Una fibra forrada de cuentas blancas de mielina, como un cable con su funda de plástico."
+  },
+  {
+   "texto": "Corren hasta a 40 metros por segundo: más que un coche por la autopista.",
+   "clave": "autopista",
+   "capitulo": 5,
+   "imagen": "Un pulso de luz vuela por la fibra forrada; etiqueta: 40 m/s.",
+   "dicho": "Corren hasta a cuarenta metros por segundo: más que un coche por la autopista."
+  },
+  {
+   "texto": "Las lentas van desnudas, a menos de 2 metros por segundo: a paso de persona.",
+   "clave": "lentas",
+   "capitulo": 5,
+   "imagen": "Una fibra fina y desnuda al lado; su pulso rojo avanza despacio; etiqueta: 0,5-2 m/s.",
+   "dicho": "Las lentas van desnudas, a menos de dos metros por segundo: a paso de persona."
+  },
+  {
+   "texto": "Por eso el primer aviso llega en centésimas, y el segundo se arrastra detrás.",
+   "clave": "arrastra",
+   "capitulo": 5,
+   "imagen": "El pulso rápido ya llega al cerebro mientras el lento va todavía a mitad de camino."
+  },
+  {
+   "texto": "Y entonces viene el gesto de todo el mundo: apretar el dedo, o sacudirlo.",
+   "clave": "apretar",
+   "capitulo": 5,
+   "imagen": "La yema cortada apretada con fuerza por el pulgar, la piel blanqueando alrededor."
+  },
+  {
+   "texto": "Parece un tic, pero funciona.",
+   "clave": "funciona",
+   "capitulo": 5,
+   "imagen": "La mancha roja de dolor alrededor del corte se encoge un poco al apretar."
+  },
+  {
+   "texto": "En 1965, Melzack y Wall lo explicaron con una idea: una compuerta en la médula.",
+   "clave": "compuerta",
+   "capitulo": 5,
+   "imagen": "Las dos fibras llegan a una compuerta de relieve en la médula espinal; etiqueta: 1965.",
+   "dicho": "En mil novecientos sesenta y cinco, Melzack y Wall lo explicaron con una idea: una compuerta en la médula."
+  },
+  {
+   "texto": "Por esa puerta tienen que pasar el tacto y el dolor.",
+   "clave": "puerta",
+   "capitulo": 5,
+   "imagen": "Pulsos blancos de tacto y pulsos rojos de dolor se acercan a la compuerta por fibras distintas."
+  },
+  {
+   "texto": "Y al apretar, las fibras gruesas del tacto llegan en tropel y la cierran.",
+   "clave": "cierran",
+   "capitulo": 5,
+   "imagen": "Una avalancha de pulsos blancos por la fibra gruesa cierra la compuerta de golpe."
+  },
+  {
+   "texto": "Como una puerta giratoria atascada de gente: el dolor se queda fuera.",
+   "clave": "fuera",
+   "capitulo": 5,
+   "imagen": "Los pulsos rojos se amontonan contra la compuerta cerrada sin poder pasar."
+  },
+  {
+   "texto": "Por eso alivia. Un rato.",
+   "clave": "rato",
+   "capitulo": 5,
+   "imagen": "La compuerta se entreabre de nuevo y algún pulso rojo vuelve a colarse."
+  },
+  {
+   "texto": "Porque lo peor de un corte de papel no es el primer minuto: son los días siguientes.",
+   "clave": "días",
+   "capitulo": 5,
+   "imagen": "La yema con el corte, ya enrojecido en los bordes, vista con luz de mañana."
+  },
+  {
+   "texto": "Al cortar, las células rotas sueltan un cóctel químico en la herida.",
+   "clave": "cóctel",
+   "capitulo": 6,
+   "imagen": "Sección del corte: de las células rotas salen gotitas de colores que se esparcen.",
+   "titulo_capitulo": "Por qué sigue doliendo días"
+  },
+  {
+   "texto": "Bradicinina, prostaglandinas, histamina, serotonina.",
+   "clave": "histamina",
+   "capitulo": 6,
+   "imagen": "Cuatro tipos de gotitas de colores distintos rodean las puntas nerviosas."
+  },
+  {
+   "texto": "Y ese cóctel baja el umbral de las alarmas.",
+   "clave": "umbral",
+   "capitulo": 6,
+   "imagen": "Junto a cada punta nerviosa, una aguja de sensibilidad baja de la zona verde a la roja."
+  },
+  {
+   "texto": "Es como subir al máximo la sensibilidad de una alarma de coche: ahora salta con una hoja que cae.",
+   "clave": "alarma",
+   "capitulo": 6,
+   "imagen": "Una hoja seca cae sobre la piel alrededor del corte y las terminaciones se encienden todas a la vez."
+  },
+  {
+   "texto": "Lo que antes era un roce, ahora duele.",
+   "clave": "roce",
+   "capitulo": 6,
+   "imagen": "Una yema sana roza el borde del corte y la mancha roja de dolor se dispara."
+  },
+  {
+   "texto": "Los médicos lo llaman sensibilización.",
+   "clave": "sensibilización",
+   "capitulo": 6,
+   "imagen": "La sección de piel con todas las terminaciones en rojo vivo alrededor del corte."
+  },
+  {
+   "texto": "Y encima, el corte está en el peor sitio para quedarse quieto.",
+   "clave": "quieto",
+   "capitulo": 6,
+   "imagen": "La mano entera en relieve, con el dedo cortado en primer plano."
+  },
+  {
+   "texto": "Las manos no paran: abrir una puerta, escribir un mensaje, coger el móvil.",
+   "clave": "manos",
+   "capitulo": 6,
+   "imagen": "El dedo cortado empuja un picaporte, luego toca la pantalla de un móvil."
+  },
+  {
+   "texto": "Y cada vez que se dobla el dedo, el corte se estira y se vuelve a abrir.",
+   "clave": "abrir",
+   "capitulo": 6,
+   "imagen": "Macro de la yema doblándose: los bordes del corte se separan y la línea se abre."
+  },
+  {
+   "texto": "Y joder, cada vez escuece como el primer día.",
+   "clave": "escuece",
+   "capitulo": 6,
+   "imagen": "Al abrirse el corte, las puntas nerviosas del fondo vuelven a brillar de golpe."
+  },
+  {
+   "texto": "Aun así, ese dolor tiene un sentido.",
+   "clave": "sentido",
+   "capitulo": 6,
+   "imagen": "La yema quieta, el corte cerrándose un poco; la mancha roja baja de intensidad."
+  },
+  {
+   "texto": "Obliga a cuidar ese dedo un día o dos, mientras se cierra.",
+   "clave": "cuidar",
+   "capitulo": 6,
+   "imagen": "El dedo cortado se queda recogido, separado de los demás, mientras los bordes se juntan."
+  },
+  {
+   "texto": "Las heridas pequeñas se curan en una semana; un corte de papel, en pocos días si está limpio.",
+   "clave": "semana",
+   "capitulo": 6,
+   "imagen": "Un calendario de siete casillas; el corte se va cerrando casilla a casilla y desaparece antes del final.",
+   "dicho": "Las heridas pequeñas se curan en una semana; un corte de papel, en pocos días si está limpio."
+  },
+  {
+   "texto": "Pero aquí casi todo el mundo hace justo lo que más lo retrasa.",
+   "clave": "retrasa",
+   "capitulo": 6,
+   "imagen": "El corte al aire empieza a secarse y a oscurecerse en el borde."
+  },
+  {
+   "texto": "Al aire, que respire y haga costra: la costra protege, ¿no?",
+   "clave": "costra",
+   "capitulo": 7,
+   "imagen": "El corte se seca en una costra marrón y agrietada, en relieve.",
+   "titulo_capitulo": "¿Al aire o tapado?"
+  },
+  {
+   "texto": "Pero en 1962, George Winter lo puso a prueba en cerdos.",
+   "clave": "Winter",
+   "capitulo": 7,
+   "imagen": "Piel rosada de cerdo de cerca con dos heridas iguales; etiqueta: Winter, 1962.",
+   "dicho": "Pero en mil novecientos sesenta y dos, George Winter lo puso a prueba en cerdos."
+  },
+  {
+   "texto": "Comparó heridas que hacían costra con heridas a las que se la impedía.",
+   "clave": "Comparó",
+   "capitulo": 7,
+   "imagen": "Las dos heridas lado a lado: una con costra seca, otra tapada y húmeda y brillante."
+  },
+  {
+   "texto": "Y la costra perdió.",
+   "clave": "perdió",
+   "capitulo": 7,
+   "imagen": "La herida húmeda ya está cubierta de piel nueva; la de la costra sigue abierta debajo."
+  },
+  {
+   "texto": "Bajo una costra seca, la piel nueva tiene que excavar por debajo, como bajo una tapa de alcantarilla.",
+   "clave": "alcantarilla",
+   "capitulo": 7,
+   "imagen": "Sección de la costra seca: las células nuevas se abren paso por debajo, despacio, como bajo una tapa pesada."
+  },
+  {
+   "texto": "Tapada y húmeda, se desliza por encima, como en un tobogán mojado.",
+   "clave": "tobogán",
+   "capitulo": 7,
+   "imagen": "Sección de la herida tapada y húmeda: las células nuevas resbalan rápidas por la superficie brillante."
+  },
+  {
+   "texto": "Un año después, otro estudio lo midió: tapada, la piel se cierra hasta el doble de rápido.",
+   "clave": "doble",
+   "capitulo": 7,
+   "imagen": "Dos barras de cierre de la herida: la tapada llega al final cuando la de la costra va por la mitad; etiqueta: ×2."
+  },
+  {
+   "texto": "Hoy la Academia Americana de Dermatología lo dice claro: las heridas con costra tardan más en curarse.",
+   "clave": "tardan",
+   "capitulo": 7,
+   "imagen": "La costra seca y la herida tapada, una junto a otra, con un reloj encima de la costra que sigue corriendo."
+  },
+  {
+   "texto": "Y queda la otra pelea: qué corta más, la revista o el folio.",
+   "clave": "pelea",
+   "capitulo": 7,
+   "imagen": "Una hoja de revista brillante y un folio blanco, de canto, enfrentados contra el fondo oscuro."
+  },
+  {
+   "texto": "Mucha gente jura que el folio.",
+   "clave": "folio",
+   "capitulo": 7,
+   "imagen": "El folio en primer plano, de canto, con su borde blanco."
+  },
+  {
+   "texto": "Pero un folio normal de 80 gramos ronda las 100 micras, y el punto peor estaba en 65: el de la revista.",
+   "clave": "revista",
+   "capitulo": 7,
+   "imagen": "Los dos cantos al microscopio con etiquetas: folio 100 µm, revista 65 µm; la revista se ilumina.",
+   "dicho": "Pero un folio normal de ochenta gramos ronda las cien micras, y el punto peor estaba en sesenta y cinco: el de la revista."
+  },
+  {
+   "texto": "Ojo: en el estudio, el papel de periódico cortaba todavía más.",
+   "clave": "periódico",
+   "capitulo": 7,
+   "imagen": "Al lado aparecen una hoja de periódico y una tira de papel de impresora con agujeritos en los bordes."
+  },
+  {
+   "texto": "Sea cual sea la hoja, cuando muerda, esto es lo que funciona.",
+   "clave": "funciona",
+   "capitulo": 7,
+   "imagen": "Un grifo abierto con un chorro de agua clara bajo una luz cálida."
+  },
+  {
+   "texto": "Lavarlo con agua, una capa fina de vaselina y una tirita que se cambia cada día.",
+   "clave": "vaselina",
+   "capitulo": 7,
+   "imagen": "El dedo bajo el chorro del grifo, luego una capa brillante de vaselina sobre el corte y una tirita que lo envuelve.",
+   "solucion": true
+  },
+  {
+   "texto": "La vaselina evita la costra, y la tirita impide que se abra cada vez que se dobla el dedo.",
+   "clave": "tirita",
+   "capitulo": 7,
+   "imagen": "Sección bajo la tirita: la herida húmeda y brillante, con los bordes juntos aunque el dedo se doble."
+  },
+  {
+   "texto": "Y si la rojez se extiende, sale pus o el dolor va a más, al médico.",
+   "clave": "médico",
+   "capitulo": 7,
+   "imagen": "La yema con una rojez que se extiende alrededor del corte, marcada con un contorno de aviso."
+  },
+  {
+   "texto": "Fibras como dientes, en el ángulo justo, parando donde acaban los nervios, sin sangre que los tape.",
+   "clave": "dientes",
+   "capitulo": 7,
+   "imagen": "En un solo movimiento: los dientes de fibra, la hoja a 20°, el fondo del corte con las raíces nerviosas encendidas."
+  },
+  {
+   "texto": "No es una herida de nada: es una sierra de 65 micras que se para justo donde acaban los nervios.",
+   "clave": "sierra",
+   "capitulo": 7,
+   "imagen": "La cámara sale del corte y abre a la yema con sus crestas, la línea fina y roja.",
+   "dicho": "No es una herida de nada: es una sierra de sesenta y cinco micras que se para justo donde acaban los nervios."
+  },
+  {
+   "texto": "Y esa hoja de revista sigue ahí, en tu mesa, esperando la siguiente yema.",
+   "clave": "yema",
+   "capitulo": 7,
+   "imagen": "Macro de la yema con sus crestas y el canto de la hoja de revista apoyado encima, a punto de deslizarse: el primer plano del vídeo."
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Corte de papel: sierra hasta los nervios.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.5,
+    "nota": "7 palabras, ~12 sílabas (~2,4 s, 0,5 s de margen). Tesis entera: sierra + profundidad exacta (nervios). Nombra lo que todo el mundo ha sufrido, así que se reconoce sin «tú». «Corte de papel» funciona como un solo sustantivo doliente; el «de» no es arranque flojo. Es literalmente el guion del plano continuo 0-20 s (corte, filo-sierra, entra hasta los nervios)."
+   },
+   {
+    "texto": "Duele, quema, escuece: el papel es una sierra.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "El actual. 8 palabras, 2,96 s medidos: pasa por 0,04 s, cualquier cambio de voz o de pausa lo tumba. Tres verbos muy fuertes, pero solo media tesis (la sierra; falta la profundidad/nervios) y tres pausas que gastan tiempo."
+   },
+   {
+    "texto": "Papel de revista: sierra hasta los nervios.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_imagen": 5
+    },
+    "media": 4.0,
+    "nota": "7 palabras, ~13 sílabas. Muy concreto y encaja con la imagen, pero «revista» estrecha la identificación (no todo el mundo se corta con revistas) y adelanta el hueco del folio."
+   },
+   {
+    "texto": "Quejica, no: ese papel es una sierra.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "7 palabras, ~12 sílabas. Choque directo con la creencia «exageramos» e identificación fuerte, pero sin nervios ni profundidad y «Quejica, no» se puede malinterpretar sin sonido."
+   },
+   {
+    "texto": "Rasguño mínimo, dolor máximo: el papel sierra.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.83,
+    "nota": "7 palabras pero ~15 sílabas: roza los 3 s, mismo riesgo que el actual. Buen contraste; «el papel sierra» se oye ambiguo."
+   },
+   {
+    "texto": "Duele, quema, escuece: es una sierra.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.5,
+    "nota": "6 palabras, ~2,3 s. Arreglaría el tiempo del actual, pero sin la palabra «papel» el subtítulo no se entiende sin la imagen, y sigue sin nervios."
+   },
+   {
+    "texto": "Sierra, no papel: corta hasta los nervios.",
+    "puntos": {
+     "parar_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_imagen": 4
+    },
+    "media": 3.67,
+    "nota": "7 palabras, ~12 sílabas. Tesis entera, pero el arranque «Sierra, no papel» confunde en el primer segundo."
+   },
+   {
+    "texto": "Duele dos veces: el papel es una sierra.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 5,
+     "encaje_imagen": 3
+    },
+    "media": 3.5,
+    "nota": "7 palabras, ~13 sílabas. Promesa muy buena (el doble aviso), pero son dos tesis a la vez y la imagen del 0-1 s no enseña «dos veces»."
+   },
+   {
+    "texto": "Duele, quema, sierra: así corta el papel.",
+    "puntos": {
+     "parar_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_imagen": 4
+    },
+    "media": 3.5,
+    "nota": "7 palabras, ~13 sílabas. Tres primeras palabras fuertes, pero la tesis se queda en metáfora (sin profundidad) y «así» promete poco."
+   },
+   {
+    "texto": "No es un rasguño: es una sierra.",
+    "puntos": {},
+    "media": null,
+    "nota": "DESCARTADO: «No es un» es arranque flojo (§2, tres primeras palabras). El «No es X: es Y» ya está en el remate."
+   },
+   {
+    "texto": "Nervios rajados: el papel es una sierra.",
+    "puntos": {},
+    "media": null,
+    "nota": "DESCARTADO: miente. El corte de papel deja las terminaciones rozadas pero enteras (frase 66): eso es justo lo que explica el vídeo."
+   },
+   {
+    "texto": "Un corte de papel duele más que un cuchillo.",
+    "puntos": {},
+    "media": null,
+    "nota": "DESCARTADO: empieza con artículo, no lleva la tesis y exagera (el guion solo dice que un corte más hondo PUEDE apagar la señal)."
+   },
+   {
+    "texto": "Sierra de 65 micras: así corta el papel.",
+    "puntos": {},
+    "media": null,
+    "nota": "DESCARTADO: «sesenta y cinco micras» en voz alta lo lleva a más de 3 s."
+   },
+   {
+    "texto": "¿Sabías que el papel es una sierra?",
+    "puntos": {},
+    "media": null,
+    "nota": "DESCARTADO: «¿Sabías que…?» está prohibido."
+   }
+  ],
+  "elegido": "Corte de papel: sierra hasta los nervios.",
+  "motivo": "Es el único que lleva la tesis entera del vídeo (sierra + profundidad exacta del dolor) en menos de 2,5 s, con medio segundo de margen que el actual no tiene (2,96 s). Nombra lo que todo el mundo ha sufrido, así que el espectador se reconoce sin forzar el «tú», y en un largo de YouTube confirma el clic del título desde la primera sílaba. Y es el guion literal del plano continuo: corte (0-1 s), filo que se vuelve sierra (1-10 s), entrada hasta los nervios (10-20 s). Gana al actual («Duele, quema, escuece…») en claridad, concreción, choque con la creencia y encaje; el actual solo gana en golpe emocional y no cabe con seguridad. Cambia también el titulo_capitulo de la frase 0 (ahora «Duele, quema, escuece») por «Sierra hasta los nervios».",
+  "segunda_frase": "Sí, parece un rasguño de nada y casi ni sangra… pero el dedo late durante días.",
+  "remate": [
+   "No es una herida de nada: es una sierra de 65 micras que se para justo donde acaban los nervios.",
+   "Y esa hoja de revista sigue ahí, en tu mesa, esperando la siguiente yema."
+  ],
+  "notas_guion": "Segunda frase: «es» pasa a «parece», porque el vídeo defiende que NO es un rasguño de nada (si no, se contradice con el remate). Penúltima: repite «hasta donde acaban los nervios» para cerrar el gancho palabra a palabra; el «dicho» pasa a «…una sierra de sesenta y cinco micras que se para justo donde acaban los nervios». Última: «en tu mesa» la hace suya sin forzar, y enlaza con «Corte de papel…» en la vuelta del bucle. Frase 1 (imagen): con la composición elegida el corte ya ocurre en el gancho; en la frase 1 la hoja se aleja y la línea queda, casi sin sangre, y la piel alrededor palpita roja.",
+  "composiciones": [
+   {
+    "texto": "A · El filo ya dentro. F0: la yema vista de frente llena el ancho de la pantalla, crestas de la huella brillantes en ámbar sobre fondo casi negro; el filo blanco y brillante de la hoja de revista entra en diagonal (~20°) desde arriba a la izquierda y ya está hundido en la piel, en el tercio inferior (bajo el subtítulo). 0-1 s: la hoja se desliza hacia la derecha y detrás se abre la raja roja, fina, cruzando las crestas, casi sin sangre («Corte de papel»). 1-3 s: la cámara avanza despacio y sube siguiendo el filo, que queda grande en el tercio inferior derecho y empieza a verse dentado («sierra»); al fondo de la raja asoma un brillo amarillo («hasta los nervios»).",
+    "puntos": {
+     "sin_sonido_1s": 5,
+     "reaccion": 5,
+     "un_solo_foco": 4,
+     "contraste_color": 5,
+     "encaje_frase": 5,
+     "lleva_al_resto": 5
+    },
+    "media": 4.83
+   },
+   {
+    "texto": "B · A punto de cortar. F0: la misma yema de frente y la hoja de revista suspendida encima, rozando la piel sin cortar. 0-1 s: la hoja baja y corta hacia el 0,6 s. 1-3 s: la cámara se acerca a la raja.",
+    "puntos": {
+     "sin_sonido_1s": 4,
+     "reaccion": 3,
+     "un_solo_foco": 5,
+     "contraste_color": 4,
+     "encaje_frase": 3,
+     "lleva_al_resto": 4
+    },
+    "media": 3.83
+   },
+   {
+    "texto": "C · La raja en macro. F0: plano cerrado de dos o tres crestas de la huella que cruzan toda la pantalla; la raja roja ya se está abriendo entre ellas en el tercio inferior y el filo blanco sale por la derecha. 0-1 s: la raja termina de abrirse de izquierda a derecha detrás del filo. 1-3 s: la cámara gira y sigue el filo hacia la derecha hasta que ocupa el plano y se ven los dientes.",
+    "puntos": {
+     "sin_sonido_1s": 3,
+     "reaccion": 4,
+     "un_solo_foco": 4,
+     "contraste_color": 5,
+     "encaje_frase": 4,
+     "lleva_al_resto": 5
+    },
+    "media": 4.17
+   },
+   {
+    "texto": "D · La página que se pasa. F0: dedo índice entero de tres cuartos pasando la esquina de una página de revista, sobre fondo oscuro. 0-1 s: el canto resbala por la yema y deja la raja. 1-3 s: la cámara se mete hacia la yema.",
+    "puntos": {
+     "sin_sonido_1s": 4,
+     "reaccion": 4,
+     "un_solo_foco": 3,
+     "contraste_color": 4,
+     "encaje_frase": 4,
+     "lleva_al_resto": 3
+    },
+    "media": 3.67
+   }
+  ],
+  "composicion": "Fotograma 0: la yema vista de frente llena el ancho de la pantalla, crestas de la huella brillantes en ámbar sobre fondo casi negro; el filo blanco de la hoja de revista entra en diagonal (~20°) desde arriba a la izquierda y ya está hundido en la piel, en el tercio inferior, por debajo del subtítulo.\n0-1 s: la hoja se desliza hacia la derecha y detrás se abre la raja roja, fina, cruzando las crestas, casi sin sangre («Corte de papel»).\nHasta 3 s: la cámara avanza despacio y sube siguiendo el filo, que queda grande en el tercio inferior derecho y empieza a verse dentado («sierra»); al fondo de la raja asoma un brillo amarillo («hasta los nervios»), y el plano sigue sin corte hacia los dientes.",
+  "motivo_composicion": "La acción (el corte) ocurre desde el fotograma 0, así que se entiende sin sonido en medio segundo y da la reacción física de quien se ha cortado alguna vez; cada palabra del gancho tiene su imagen en el momento en que suena (corte, sierra, nervios) y la cámara ya va camino del filo y de la entrada en la piel, que es el resto del plano continuo. B pierde porque el corte llega tarde (la frase dice «corte» antes de que se vea); C es tan cercana que no se reconoce el dedo en el primer segundo; D obliga a dibujar la mano y la página enteras y el foco se reparte. Ojo con el subtítulo en el centro: la raja y el filo, en el tercio inferior; las crestas pueden pasar por detrás.",
+  "solucion_ok": "Sí. Frases 117-120 (solucion: true en la 118), justo antes del resumen y el remate. Concreta, real y práctica: lavar con agua, capa fina de vaselina, tirita que se cambia cada día y cuándo ir al médico; sin medicamentos ni dosis. Coincide con la AAD y la Mayo Clinic (vaselina para mantenerla húmeda, tapar y cambiar el apósito a diario), y queda respaldada por Winter 1962 / Hinman y Maibach 1963 en el capítulo 7. Revisar solo que la URL de la AAD (…/injured-skin/burns/treat-minor-cuts) abre la página correcta. No hace falta cambiarla.",
+  "titulos": [
+   {
+    "texto": "Por qué un corte de papel duele tanto (no lo dejes al aire)",
+    "puntos": {
+     "clic": 5,
+     "claridad": 5,
+     "choque_creencia": 5,
+     "concrecion": 4,
+     "promesa_nuevo": 5,
+     "cumple_30s": 5
+    },
+    "media": 4.83,
+    "nota": "La tesis exacta del Short (búsqueda y continuidad) + lo nuevo y práctico que choca con la creencia; se cumple en la frase 6 (~25 s)."
+   },
+   {
+    "texto": "Por qué un corte de papel duele tanto, visto por dentro",
+    "puntos": {
+     "clic": 4,
+     "claridad": 5,
+     "choque_creencia": 2,
+     "concrecion": 4,
+     "promesa_nuevo": 4,
+     "cumple_30s": 5
+    },
+    "media": 4.0,
+    "nota": "Se cumple en el plano continuo, pero «visto por dentro» es una promesa blanda."
+   },
+   {
+    "texto": "Por qué un corte de papel duele tanto: es una sierra",
+    "puntos": {
+     "clic": 4,
+     "claridad": 5,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa_nuevo": 3,
+     "cumple_30s": 5
+    },
+    "media": 4.0,
+    "nota": "Contesta en el título y quita curiosidad; además es lo que ya contaba el Short."
+   },
+   {
+    "texto": "Un corte de papel duele tanto porque se queda corto",
+    "puntos": {
+     "clic": 5,
+     "claridad": 3,
+     "choque_creencia": 5,
+     "concrecion": 3,
+     "promesa_nuevo": 4,
+     "cumple_30s": 4
+    },
+    "media": 4.0,
+    "nota": "El giro más sorprendente, pero confuso a primera vista; se cumple en la frase 7, justo en el límite de 30 s."
+   },
+   {
+    "texto": "Corte de papel: una sierra que llega justo a los nervios",
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 5,
+     "promesa_nuevo": 4,
+     "cumple_30s": 5
+    },
+    "media": 4.17,
+    "nota": "Calca el gancho; flojo para buscar."
+   },
+   {
+    "texto": "Por qué un corte de papel duele tanto y durante días",
+    "puntos": {
+     "clic": 4,
+     "claridad": 5,
+     "choque_creencia": 3,
+     "concrecion": 3,
+     "promesa_nuevo": 4,
+     "cumple_30s": 5
+    },
+    "media": 4.0,
+    "nota": "Promesa correcta pero poco chocante."
+   },
+   {
+    "texto": "Por qué un corte de papel duele más que una herida grande",
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa_nuevo": 3,
+     "cumple_30s": 3
+    },
+    "media": 3.5,
+    "nota": "Defendible, pero el «más que una herida grande» no se demuestra en los primeros 30 s."
+   },
+   {
+    "texto": "Por qué un corte de papel duele más que un cuchillo",
+    "puntos": {
+     "clic": 5,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 4,
+     "promesa_nuevo": 3,
+     "cumple_30s": 1
+    },
+    "media": 3.5,
+    "nota": "DESCARTADO: exagera; el guion solo dice que un corte hondo PUEDE apagar la señal (frase 68)."
+   },
+   {
+    "texto": "Lo que hace un corte de papel dentro de tu dedo",
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 2,
+     "concrecion": 4,
+     "promesa_nuevo": 3,
+     "cumple_30s": 5
+    },
+    "media": 3.67,
+    "nota": "Curiosidad visual, pero sin tesis y lejos de la búsqueda del Short."
+   },
+   {
+    "texto": "El papel es una sierra: por qué un corte duele tanto",
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 3,
+     "concrecion": 4,
+     "promesa_nuevo": 3,
+     "cumple_30s": 5
+    },
+    "media": 3.83,
+    "nota": "Bien, pero el «Por qué… duele tanto» pierde fuerza al ir detrás."
+   },
+   {
+    "texto": "Corte de papel: por qué duele tanto y por qué no al aire",
+    "puntos": {
+     "clic": 4,
+     "claridad": 4,
+     "choque_creencia": 4,
+     "concrecion": 3,
+     "promesa_nuevo": 4,
+     "cumple_30s": 5
+    },
+    "media": 4.0,
+    "nota": "La misma idea que el ganador, peor dicha."
+   }
+  ],
+  "titulo": "Por qué un corte de papel duele tanto (no lo dejes al aire)",
+  "miniaturas": [
+   {
+    "texto": "Cara del creador con gesto de dolor sujetándose el dedo; a su lado, la yema gigante en 3D con la raja roja y el filo de la revista como dientes de sierra; texto corto «ES UNA SIERRA».",
+    "puntos": {
+     "clic": 5,
+     "se_lee_en_movil": 4,
+     "encaje_titulo": 4,
+     "contraste": 5
+    },
+    "media": 4.5
+   },
+   {
+    "texto": "Dos yemas enfrentadas: una con costra seca y una X roja, otra con tirita brillante y un tick verde; la cara del creador sorprendida; texto «NO AL AIRE».",
+    "puntos": {
+     "clic": 4,
+     "se_lee_en_movil": 5,
+     "encaje_titulo": 5,
+     "contraste": 4
+    },
+    "media": 4.5
+   },
+   {
+    "texto": "El filo de papel al microscopio, dientes de fibra enormes de fondo, y la cara del creador mirándolo de reojo; sin texto.",
+    "puntos": {
+     "clic": 4,
+     "se_lee_en_movil": 3,
+     "encaje_titulo": 3,
+     "contraste": 4
+    },
+    "media": 3.5
+   }
+  ],
+  "miniatura": "La 1 (cara con gesto de dolor + yema gigante con la raja y el filo dentado) es la que mejor encaja, aunque solo queda como registro: la miniatura real la genera vidIQ/Higgsfield con el título y la cara del creador (guia/video-largo.md §3)."
+ }
+}
