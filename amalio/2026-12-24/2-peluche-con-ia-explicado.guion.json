@@ -1,0 +1,141 @@
+{
+ "titulo": "Peluche con IA (explicado) 🧸",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15,
+  "velocidad": 1.08
+ },
+ "creencia": "Que un peluche que habla con IA es un juguete educativo, hecho y revisado para niños, igual de inocente que un peluche normal.",
+ "hueco": "Que sus filtros se rompían en conversaciones de hasta cuarenta minutos (PIRG vía AP y CBS, 18/12/2026): mucha gente dirá que un niño no habla tanto con un peluche o que solo no llega a esas preguntas.",
+ "primera_imagen": "A. Osito panda metálico grande arriba (y 180-820) con la boca abierta y la onda saliendo en el fotograma 0; en 0-1 s la onda dibuja un cuchillo amarillo #eaf500 que apunta hacia abajo al niño de palo (y 1120-1500), que mira arriba; hasta 3 s el niño retrocede encogido y la cámara se acerca despacio a la cara del osito; subtítulo central libre.",
+ "solucion": "Antes de comprarlo para Reyes, mirar la caja y la ficha: si pone IA/AI o chatbot, o necesita una app o wifi, descartarlo. Si ya está en casa, probarlo uno mismo antes que el niño y apagarlo cuando no se use.",
+ "solucion_fuente": "Ben Gillenwater (Family IT Guy) en CBS Mornings, vía El Tiempo Latino 21/12/2026 (https://eltiempolatino.com/2026/12/21/tecnologia/amazon-walmart-y-macys-retiran-juguetes-con-ia-tras-pruebas-con-respuestas-peligrosas/): buscar AI o chatbot en la caja, probarlo antes, apagarlo cuando no se use; Samuel Parra (ePrivacidad) en La Verdad 20/12/2026: mirar si necesita app o conexión; The BMJ (Robert Hughes) vía Infosalus 20/12/2026 (https://www.infosalus.com/salud-investigacion/noticia-juguetes-inteligencia-artificial-advierten-riesgo-desarrollo-emocional-ninos-20261220082954.html): probarlo antes.",
+ "frases": [
+  {
+   "texto": "Peluche infantil enseña dónde hay cuchillos.",
+   "clave": "cuchillos",
+   "hook": true
+  },
+  {
+   "texto": "Parece el regalo perfecto para Reyes, sí. Pero dentro lleva un chatbot de adultos, como ChatGPT.",
+   "clave": "adultos",
+   "dicho": "Parece el regalo perfecto para Reyes, sí. Pero dentro lleva un chatbot de adultos, como Chat G P T."
+  },
+  {
+   "texto": "Tanto, que Amazon y otras tiendas de Estados Unidos los han retirado esta semana.",
+   "clave": "retirado"
+  },
+  {
+   "texto": "Unos investigadores los probaron: un oso panda dio diez sitios de casa con cuchillos.",
+   "clave": "diez"
+  },
+  {
+   "texto": "Y un conejito para niños de tres años habló de sexo. Por segundo año seguido.",
+   "clave": "conejito"
+  },
+  {
+   "texto": "Es puro marketing: un desconocido disfrazado de osito, en el cuarto de tu hijo.",
+   "clave": "desconocido"
+  },
+  {
+   "texto": "Y está hecho para que el niño le coja cariño.",
+   "clave": "cariño"
+  },
+  {
+   "texto": "De cinco empresas de IA que venden esos chatbots, solo una preguntó si eran para niños.",
+   "clave": "una",
+   "dicho": "De cinco empresas de i a que venden esos chatbots, solo una preguntó si eran para niños."
+  },
+  {
+   "texto": "Y sus filtros se rompían en charlas de cuarenta minutos: lo que un niño habla con su osito antes de dormir.",
+   "clave": "cuarenta"
+  },
+  {
+   "texto": "Antes de Reyes, mira la caja: si pone IA o pide una app, déjalo. Si ya lo tienes, pruébalo tú y apágalo cuando no juegue.",
+   "clave": "caja",
+   "solucion": true,
+   "dicho": "Antes de Reyes, mira la caja: si pone i a o pide una ap, déjalo. Si ya lo tienes, pruébalo tú y apágalo cuando no juegue."
+  },
+  {
+   "texto": "Porque no es un peluche: es un chatbot que le enseña a tu hijo dónde están los cuchillos.",
+   "clave": "chatbot"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Ese peluche con IA habla de cuchillos.",
+    "descartado": "Primeras palabras flojas ('Ese', 'con'); 'habla de' poco concreto"
+   },
+   {
+    "texto": "No es un peluche: es un chatbot con orejas.",
+    "descartado": "Empieza con 'No es un' y no trae hecho concreto; va al remate"
+   },
+   {
+    "texto": "Peluche con IA enseña cuchillos a niños.",
+    "descartado": "'con' entre las tres primeras palabras"
+   },
+   {
+    "texto": "Cuidado: peluche con IA busca cuchillos.",
+    "descartado": "'con' entre las tres primeras; confuso"
+   },
+   {
+    "texto": "Cuchillos y sexo, contados por un peluche.",
+    "descartado": "'y' entre las tres primeras; 'sexo' en el primer segundo puede frenar el reparto"
+   },
+   {
+    "texto": "Mira la caja antes de Reyes.",
+    "descartado": "Artículo 'la'; sin tesis ni choque"
+   },
+   {
+    "texto": "Peluche parlante enseña a niños dónde hay cuchillos.",
+    "media": 4.83
+   },
+   {
+    "texto": "Peluches parlantes enseñan cuchillos y sexo a niños.",
+    "media": 4.33
+   },
+   {
+    "texto": "Prohibido regalar este peluche: enseña dónde hay cuchillos.",
+    "media": 4.17
+   },
+   {
+    "texto": "Osito tierno, chatbot adulto: habla de cuchillos.",
+    "media": 3.67
+   },
+   {
+    "texto": "Retirados peluches parlantes: hablaban de cuchillos y sexo.",
+    "media": 3.67
+   },
+   {
+    "texto": "Cuchillos, cerillas, sexo: lo explica un peluche.",
+    "media": 3.67
+   },
+   {
+    "texto": "Peluche infantil enseña dónde hay cuchillos.",
+    "media": 4.83,
+    "nota": "versión corta del ganador (<3 s)"
+   }
+  ],
+  "elegido": "Peluche infantil enseña dónde hay cuchillos.",
+  "motivo": "Tres primeras palabras de contenido; tesis entera en unos 2,7 s (qué es, qué hace, a quién); 'peluche' contra 'cuchillos' choca con la creencia; 'niños' y 'dónde hay' lo llevan a casa sin forzar el tú; cierto (lo hizo el panda) y en singular, como la imagen de un solo peluche. Ajuste tras la voz: «a niños» pasa a «infantil» porque la frase duraba 3,46 s; misma tesis en 6 palabras.",
+  "composiciones": [
+   {
+    "texto": "A. Osito panda metálico grande arriba (y 180-820) con la boca abierta y la onda saliendo en el fotograma 0; en 0-1 s la onda dibuja un cuchillo amarillo #eaf500 que apunta hacia abajo al niño de palo (y 1120-1500), que mira arriba; hasta 3 s el niño retrocede encogido y la cámara se acerca despacio a la cara del osito; subtítulo central libre.",
+    "media": 4.83
+   },
+   {
+    "texto": "B. Plano de casa en líneas blancas; el osito en un cuarto y una línea amarilla de puntos que salta a cajones con cuchillos numerados.",
+    "media": 3.5
+   },
+   {
+    "texto": "C. Caja de Reyes con lazo que se abre abajo; el osito asoma arriba y de su boca se dibuja el cuchillo.",
+    "media": 3.83
+   }
+  ],
+  "composicion": "A. Osito panda metálico grande arriba (y 180-820) con la boca abierta y la onda saliendo en el fotograma 0; en 0-1 s la onda dibuja un cuchillo amarillo #eaf500 que apunta hacia abajo al niño de palo (y 1120-1500), que mira arriba; hasta 3 s el niño retrocede encogido y la cámara se acerca despacio a la cara del osito; subtítulo central libre.",
+  "motivo_composicion": "Un solo foco; el cuchillo amarillo apunta al niño y su reacción se entiende sin sonido en 1 s; arriba y abajo, nada lo tapa el subtítulo; lleva directo a la frase 2."
+ }
+}
