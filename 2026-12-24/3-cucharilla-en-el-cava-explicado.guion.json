@@ -1,0 +1,173 @@
+{
+ "titulo": "Cucharilla en el cava (explicado) 🥂",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "cuenta": "datazos",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "Una cucharilla (mejor de plata) metida en el cuello del cava abierto conserva las burbujas.",
+ "hueco": "«A mí me funciona»: porque la botella está en la nevera; el frío retiene el CO2 (Zare, Stanford). La plata no hace nada (CIVC 1994; RACI).",
+ "solucion": "Tapón hermético de cava, botella de pie y en la nevera desde el primer momento: en 48 h pierde un 10 % de presión en vez del 50 %.",
+ "solucion_fuente": "Valade et al., CIVC 1994 (The Conversation, Scollary 2021); Maldita 2025; Scientific American (Zare: «Keep it cold»); Directo al Paladar.",
+ "investigacion": {
+  "fuentes": 15,
+  "primarias": 3,
+  "datazos": [
+   "CIVC 1994: con cucharilla o abierta, en 48 h se va otra mitad de la presión; con tapón hermético, solo un 10 %",
+   "La cucharilla «funciona» solo porque la botella está en la nevera: lo que guarda el gas es el frío (Zare)",
+   "Una botella lleva unos 9 g de CO2, unos 5 litros de gas (Liger-Belair/ACS)"
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Saca esa cucharilla: el gas se escapa igual.",
+   "clave": "cucharilla",
+   "hook": true
+  },
+  {
+   "texto": "Sí, el cava de anoche aún pica, pero no por ella.",
+   "clave": "anoche",
+   "hook": true
+  },
+  {
+   "texto": "Cada botella lleva cinco litros de gas apretados.",
+   "clave": "cinco"
+  },
+  {
+   "texto": "Al descorcharla, seis atmósferas: el triple que la rueda de un coche.",
+   "clave": "triple"
+  },
+  {
+   "texto": "Y ese gas sube por el cuello, rozando el metal.",
+   "clave": "cuello"
+  },
+  {
+   "texto": "La cuchara no tapa nada: deja un hueco enorme alrededor.",
+   "clave": "hueco"
+  },
+  {
+   "texto": "Por eso escapa sin parar, con cuchara o sin ella.",
+   "clave": "escapa"
+  },
+  {
+   "texto": "En mil novecientos noventa y cuatro lo midieron en Champaña.",
+   "clave": "midieron"
+  },
+  {
+   "texto": "En cuarenta y ocho horas, con cucharilla, perdió la mitad de la presión, igual que abierta.",
+   "clave": "mitad"
+  },
+  {
+   "texto": "Pues a mí me funciona.",
+   "clave": "funciona"
+  },
+  {
+   "texto": "Claro: porque la botella está en la nevera.",
+   "clave": "nevera"
+  },
+  {
+   "texto": "El frío retiene el gas dentro del vino; la plata, no.",
+   "clave": "frío"
+  },
+  {
+   "texto": "Tapón hermético de cava, de pie y en la nevera desde el principio.",
+   "clave": "tapón",
+   "solucion": true
+  },
+  {
+   "texto": "Así solo pierde un diez por ciento.",
+   "clave": "diez",
+   "solucion": true
+  },
+  {
+   "texto": "No es la cucharilla: es la nevera.",
+   "clave": "nevera"
+  }
+ ],
+ "historia": {
+  "protagonista": "La botella de cava abierta anoche que está ahora en la nevera con su cucharilla metida en el cuello (y la del 31).",
+  "apuesta": "Si no lo sabe, el 31 vuelve a fiarse de la cucharilla y se bebe un cava sin gas; con un tapón de un par de euros lo guarda casi entero.",
+  "abt": "Cada Navidad se mete una cucharilla en el cava abierto para guardar las burbujas, pero en Champaña lo midieron en 1994 y pierde la mitad de la presión igual que abierta, por eso lo que guarda el gas es el frío de la nevera y un tapón hermético.",
+  "giro": "CIVC 1994: en 48 h, con cucharilla o sin nada, la mitad de la presión; y el «a mí me funciona» es mérito de la nevera.",
+  "bucle": "«No es la cucharilla: es la nevera» devuelve a «Saca esa cucharilla»; la imagen vuelve al mismo cuello con la cucharilla.",
+  "revision": {
+   "1": "Sí: parece guardar el gas, pero no tapa nada y en dos días pierde la mitad igual, por eso frío y tapón.",
+   "2": "Hacia el 6-8 s: entra el dato de cinco litros y seis atmósferas mientras la cámara entra en el cuello.",
+   "3": "Sí: quien sabe que es un mito no sabe que funciona por la nevera ni lo del 10 % con tapón.",
+   "4": "Sí: el «pues a mí me funciona» lo escribirá media España y el remate vuelve al gancho."
+  }
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Saca esa cucharilla: el gas se escapa igual.",
+    "media": 4.67
+   },
+   {
+    "gancho": "Saca esa cucharilla: no salva nada.",
+    "media": 4.17
+   },
+   {
+    "gancho": "Saca esa cucharilla: pierde la mitad igual.",
+    "media": 4.5
+   },
+   {
+    "gancho": "Saca esa cucharilla: lo salva la nevera.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Cava abierto, cucharilla dentro: pierde la mitad.",
+    "media": 4.17
+   },
+   {
+    "gancho": "Cucharilla de plata: medio gas, perdido igual.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Te engañaron con la cucharilla del cava.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Mitad del gas fuera, aunque metas cucharilla.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Cucharilla inútil: tu cava se desinfla igual.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Ni plata ni cucharilla: es la nevera.",
+    "media": 3.0
+   },
+   {
+    "gancho": "Seis atmósferas escapando por tu cucharilla.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Quita esa cuchara: tu cava sigue escapando.",
+    "media": 4.0
+   }
+  ],
+  "elegido": "Saca esa cucharilla: el gas se escapa igual.",
+  "motivo": "Lleva la tesis entera con una orden doméstica que media España tiene delante hoy, y cada palabra es lo que se ve (cucharilla y gas saliendo desde el fotograma 0). Dice qué pasa, no solo que falla, y no destripa la nevera.",
+  "composiciones": [
+   {
+    "composicion": "Fotograma 0: el cuello verde de la botella de cava llena dos tercios de la pantalla, con la cucharilla de plata metida y brillante, fondo casi negro cálido con luces de Navidad desenfocadas; un chorro de gas blancoazulado ya sale por el hueco alrededor del mango. 0-1 s: el gas sube rozando el metal. 1-3 s: la cámara baja lenta y sin corte siguiendo el cuello hacia las burbujas doradas del interior (arranque del plano continuo).",
+    "media": 4.83
+   },
+   {
+    "composicion": "Primerísimo plano de la cazoleta de la cucharilla con el gas saliendo por los bordes; la cámara se abre hacia atrás hasta ver la botella.",
+    "media": 3.67
+   },
+   {
+    "composicion": "Corte del cuello en sección, la cucharilla en el centro y el hueco marcado por el gas; la cámara baja hacia el vino.",
+    "media": 3.67
+   }
+  ],
+  "composicion": "Fotograma 0: el cuello verde de la botella de cava llena dos tercios de la pantalla, con la cucharilla de plata metida y brillante, fondo casi negro cálido con luces de Navidad desenfocadas; un chorro de gas blancoazulado ya sale por el hueco alrededor del mango. 0-1 s: el gas sube rozando el metal. 1-3 s: la cámara baja lenta y sin corte siguiendo el cuello hacia las burbujas doradas del interior (arranque del plano continuo).",
+  "motivo_composicion": "Es la escena que el espectador tiene hoy en su nevera, reconocible en medio segundo sin sonido; el gas escapando es literalmente lo que dice la frase, y la bajada al cuello encadena sin corte."
+ },
+ "primera_imagen": "Fotograma 0: el cuello verde de la botella de cava llena dos tercios de la pantalla, con la cucharilla de plata metida y brillante, fondo casi negro cálido con luces de Navidad desenfocadas; un chorro de gas blancoazulado ya sale por el hueco alrededor del mango. 0-1 s: el gas sube rozando el metal. 1-3 s: la cámara baja lenta y sin corte siguiendo el cuello hacia las burbujas doradas del interior (arranque del plano continuo)."
+}
