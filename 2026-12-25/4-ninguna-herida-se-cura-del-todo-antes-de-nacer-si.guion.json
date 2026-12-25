@@ -1,0 +1,1077 @@
+{
+ "titulo": "Ninguna herida se cura del todo. Antes de nacer, sí",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.3
+ },
+ "creencia": "Una herida se cura sola y la piel vuelve a quedar como estaba: con los años la cicatriz se va, y la huella del dedo siempre vuelve a salir.",
+ "hueco": "La huella dactilar: vuelve igual si el corte se queda en la epidermis, pero si llega al molde de la dermis (las papilas, a ~1 mm) queda una raya lisa que parte la huella para siempre y pasa a ser parte de ella. Los que dicen «a mí me volvió» tienen razón... a medias.",
+ "primera_imagen": "fotograma 0: macro lateral de una rodilla, piel melocotón cálida con poros y vello en relieve y luz cálida; la rodilla ya se arrastra de izquierda a derecha sobre un asfalto casi negro, marrón cálido, en la franja de abajo; el raspón rojo húmedo ya asoma en la parte alta de la rodilla, por encima del subtítulo / 0-1 s: sigue el arrastre, la piel se levanta en una franja roja brillante con puntitos de sangre y la rodilla se despega del asfalto; la cámara la acompaña y el asfalto sale por abajo / hasta 3 s: dolly lento hacia dentro con tilt suave; en un time-lapse continuo los bordes avanzan, el rojo pasa a rosa y queda una franja lisa y brillante sin poros ni vello, rodeada de poros y vello intactos",
+ "solucion": "Lavar la herida con agua y jabón suave, mantenerla húmeda con vaselina y tapada con una tirita cambiada cada día; no arrancar ni rascar la costra; cuando esté cerrada, protector solar 30 o más sobre la cicatriz durante meses; al médico si es honda, se queda abierta, se pone roja y caliente, sale pus o la cicatriz crece fuera de su borde.",
+ "solucion_fuente": "AAD https://www.aad.org/public/everyday-care/injured-skin/burns/wound-care-minimize-scars · Cleveland Clinic https://health.clevelandclinic.org/how-to-prevent-scarring",
+ "historia": {
+  "protagonista": "La piel de quien mira, esa rodilla de aquella caída o esa raya en el dedo: una piel que se cierra sola pero que, por dentro, queda remendada para siempre.",
+  "apuesta": "Si no sabe qué hace el cuerpo con una herida, seguirá creyendo que la cicatriz se va sola y curándola al aire, que es justo lo que deja un parche más grande.",
+  "abt": "Toda herida se cierra sola y parece que la piel vuelve a ser la misma, pero por dentro el cuerpo la remienda a toda prisa con un parche de fibras en fila que nunca pasa del 80 % de la fuerza, sin pelo ni sudor; y lo hace aposta, porque antes de nacer sabía curar sin cicatriz y lo cambió por cerrar rápido; por eso hoy se sabe qué interruptores lo frenan y qué se puede hacer para que el parche quede lo más fino posible.",
+  "giro": "La piel sí sabe curar sin cicatriz: lo hacía antes de nacer (hasta la semana 24) y en ratones lo pierde en solo 8 días porque, al nacer, los fibroblastos llenan la herida de nervios de más (Cxcl12) que no dejan sitio a las células del pelo y las glándulas; quitándolos, vuelve a regenerar. Y la cara cicatriza menos porque sus fibroblastos vienen de otro sitio del embrión. No es que no pueda: es que algo la frena.",
+  "bucle": "La última frase deja el parche «ahí, brillante y sin poros, en la rodilla de aquella caída» y el último plano es el primero (la rodilla con la franja lisa), así que al volver a empezar suena «Cicatriz: ninguna herida se cura del todo» sin costura.",
+  "capitulos": [
+   {
+    "n": 0,
+    "titulo": "Ninguna se cura del todo",
+    "pregunta": "¿Por qué una herida que se cierra no vuelve a ser piel?",
+    "abt": "Todo el mundo cree que la herida se cura y la cicatriz se va, pero la piel cicatrizada nunca pasa del 80 % de su fuerza; por eso hay que mirar qué pasa dentro desde el primer segundo."
+   },
+   {
+    "n": 1,
+    "titulo": "Cuatro equipos en la herida",
+    "pregunta": "¿Qué pasa dentro de un corte desde el primer segundo?",
+    "abt": "Plaquetas, fibrina, neutrófilos en enjambre, macrófagos y fibroblastos cierran el hueco en días, pero al reordenar el colágeno durante un año no lo dejan como estaba; por eso la pregunta es por qué el cuerpo no teje la cesta otra vez."
+   },
+   {
+    "n": 2,
+    "titulo": "Un parche hecho aposta",
+    "pregunta": "¿Por qué el cuerpo no vuelve a tejer la piel como estaba?",
+    "abt": "Tejer la cesta lleva tiempo, pero las fibras en fila cierran rápido, sin pelo ni sudor, y la tensión enciende el modo cicatriz (en ratones, bloquearlo curó más lento pero sin marca); por eso el parche es una elección... y no es lo único que la decide: también la hora."
+   },
+   {
+    "n": 3,
+    "titulo": "De día o de noche",
+    "pregunta": "¿Da igual cortarse de día que de madrugada?",
+    "abt": "La hora, el estrés y la edad cambian mucho la velocidad (60 % más rápido de día, 9 días más con estrés, 72 % frente a 86 %), pero ninguna evita el parche; por eso lo raro es que hubo un tiempo en que la piel no dejaba parche."
+   },
+   {
+    "n": 4,
+    "titulo": "Antes de nacer, sí sabía",
+    "pregunta": "¿Y si la piel sí supiera curar sin cicatriz y lo hubiera olvidado?",
+    "abt": "Antes de nacer curaba sin rastro, pero en 8 días alrededor del nacimiento los nervios de más (Cxcl12) le quitan el sitio a las células del pelo, y la cara cicatriza menos por el origen de sus fibroblastos; por eso no es que no pueda: algo la frena... y hay pieles que ya lo hacen hoy."
+   },
+   {
+    "n": 5,
+    "titulo": "Los que sí saben",
+    "pregunta": "¿Hay alguna piel que lo consiga hoy, sin experimentos?",
+    "abt": "La boca cierra rápido y casi sin marca, y el ratón espinoso suelta la piel y la rehace con pelo, pero en los queloides el parche no sabe parar; por eso cada cicatriz es un punto entre los dos extremos... y la que más se discute es la del dedo."
+   },
+   {
+    "n": 6,
+    "titulo": "La huella",
+    "pregunta": "¿La huella dactilar vuelve siempre a salir?",
+    "abt": "Mucha gente jura que su huella volvió igual, pero el molde de las crestas está a un milímetro, en la dermis; por eso las dos cosas son verdad: depende de lo hondo del corte."
+   },
+   {
+    "n": 7,
+    "titulo": "Un parche más fino",
+    "pregunta": "¿Qué se puede hacer para que el parche quede lo más fino posible?",
+    "abt": "La herida va a cerrar con parche sí o sí, pero húmeda, tapada, sin arrancar la costra y con protector solar queda más fina; por eso el remate vuelve a la rodilla: no te arregla la piel, le pone un parche."
+   }
+  ],
+  "revision": {
+   "1": "Sí: toda herida se cierra sola, pero el cuerpo la remienda con un parche de fibras en fila que nunca pasa del 80 %, sin pelo ni sudor; y lo hace aposta, porque antes de nacer sabía curar sin cicatriz; por eso hoy se sabe qué lo frena y cómo dejar el parche más fino.",
+   "2": "En el 0:30-1:30 (contexto) y en las transiciones entre capítulos. A los 22-28 s se promete el giro («antes de nacer sabía curar sin dejar marca» y «qué lo apagó, este mismo año»); el contexto acaba con el pantalón del parche y la pregunta del primer segundo; cada capítulo cierra con un re-gancho («el trabajo de verdad acaba de empezar», «ahí está la trampa», «también cuenta la hora», «hubo un tiempo en que la piel no dejaba parche», «y aquí viene lo gordo», «alguien tiene que estar haciéndolo ya», «la cicatriz que más discusiones provoca»). Reescrito: quitados los microbios y la aspiradora (sin fuente en el dosier) y las líneas de Langer en cadáveres.",
+   "3": "Sí: el titular dice «la herida nunca se cura del todo»; el giro es que la piel sí sabía hacerlo, que lo pierde en 8 días por culpa de nervios de más y que la cara lo hace mejor porque sus fibroblastos vienen de otro sitio. Del Short no lo sabía nadie.",
+   "4": "Sí: vuelve al primer plano (la rodilla con la franja lisa) en bucle y deja viva la discusión de la huella («a mí me volvió») y las cicatrices propias para comentar."
+  }
+ },
+ "investigacion": {
+  "fuentes": 38,
+  "primarias": 9,
+  "datazos": [
+   "La piel sabía curar sin cicatriz hasta la mitad del embarazo (~semana 24); en ratones esa capacidad cae en solo 8 días alrededor del nacimiento (Tam, Hsu et al., Cell, 20-mar-2026)",
+   "Tras nacer, los fibroblastos encienden Cxcl12 y llenan la herida de nervios; quitándolos (incluso con toxina botulínica) la piel de ratón vuelve a regenerarse (Cell 2026)",
+   "La cara cicatriza menos porque sus fibroblastos vienen de la cresta neural; cambiar el 10-15 % de los fibroblastos de la espalda la hizo curar como la cara (Griffin, Longaker et al., Cell, 22-ene-2026)",
+   "Quemaduras de día, ~60 % más rápido que las de noche en 118 pacientes (Hoyle et al., Sci Transl Med 2017)",
+   "El estrés añade ~9 días a la misma biopsia de 3,5 mm: 48,7 frente a 39,3 días (Kiecolt-Glaser et al., Lancet 1995)",
+   "El ratón espinoso africano suelta la piel (20 veces más débil) y la regenera con pelo (Seifert et al., Nature 2012)",
+   "La saliva tiene histatinas que cierran heridas en cultivo (Oudhoff et al. 2008)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Ningún raspón se cura del todo.",
+    "media": 4.7,
+    "nota": "Variante corta del ganador para bajar de 3 s."
+   },
+   {
+    "texto": "Rodillas raspadas: ninguna se cura del todo.",
+    "media": 4.83
+   },
+   {
+    "texto": "Tu rodilla nunca se curó del todo.",
+    "media": 4.67
+   },
+   {
+    "texto": "Cicatriz: ninguna herida se cura del todo.",
+    "media": 4.17
+   },
+   {
+    "texto": "Ninguna herida, ninguna, se cura del todo.",
+    "media": 4.17
+   },
+   {
+    "texto": "Ninguna herida vuelve a ser piel.",
+    "media": 4.0
+   },
+   {
+    "texto": "Costras, puntos, raspones: ninguna piel vuelve igual.",
+    "media": 3.83
+   },
+   {
+    "texto": "Herida cerrada no es herida curada.",
+    "media": 3.83
+   },
+   {
+    "texto": "Raspón de niño: tu piel nunca volvió igual.",
+    "media": 3.83
+   },
+   {
+    "texto": "Ochenta por ciento: eso aguanta una cicatriz.",
+    "media": 3.5
+   },
+   {
+    "texto": "Remendada para siempre: así queda cualquier herida.",
+    "media": 3.33
+   }
+  ],
+  "descartados": [
+   "¿Sabías que una herida nunca se cura del todo?",
+   "Te han mentido: las heridas no se curan.",
+   "Hoy te explico por qué las cicatrices no se van.",
+   "Tu cuerpo te pone un parche cada vez que te cortas.",
+   "Cada cicatriz es un parche, nunca piel.",
+   "Antes de nacer curabas sin cicatriz.",
+   "La piel de una cicatriz no suda ni tiene pelo."
+  ],
+  "elegido": "Ningún raspón se cura del todo.",
+  "motivo": "La misma tesis del Short de 7 M, dicha mejor: parte del cuerpo y dolor que todo el mundo ha vivido, identificación sin «tú» forzado, se dibuja literal en el fotograma 0, deja intacta la segunda frase probada y cierra el bucle con la última frase («en la rodilla de aquella caída»). Ajuste tras la voz: la versión «Rodillas raspadas: ninguna se cura del todo.» duró 3,54 s en la voz del creador (pausa tras los dos puntos); se dice la misma tesis con el mismo objeto (el raspón de la rodilla que se ve en el fotograma 0) en 6 palabras para bajar de 3 s.",
+  "composiciones": [
+   {
+    "texto": "A: rodilla arrastrándose sobre asfalto, raspón que se cierra en franja lisa",
+    "media": 4.67
+   },
+   {
+    "texto": "B: rodilla de frente con raspón ya cerrándose",
+    "media": 4.33
+   },
+   {
+    "texto": "C: tirita que se arranca y descubre la franja",
+    "media": 4.0
+   },
+   {
+    "texto": "D: rodilla que se dobla y la cicatriz se queda tiesa",
+    "media": 3.5
+   }
+  ],
+  "composicion": "fotograma 0: macro lateral de una rodilla, piel melocotón cálida con poros y vello en relieve y luz cálida; la rodilla ya se arrastra de izquierda a derecha sobre un asfalto casi negro, marrón cálido, en la franja de abajo; el raspón rojo húmedo ya asoma en la parte alta de la rodilla, por encima del subtítulo / 0-1 s: sigue el arrastre, la piel se levanta en una franja roja brillante con puntitos de sangre y la rodilla se despega del asfalto; la cámara la acompaña y el asfalto sale por abajo / hasta 3 s: dolly lento hacia dentro con tilt suave; en un time-lapse continuo los bordes avanzan, el rojo pasa a rosa y queda una franja lisa y brillante sin poros ni vello, rodeada de poros y vello intactos",
+  "motivo_composicion": "Lo que se ve es lo que se dice palabra a palabra; reacción física inmediata; la acción empieza en el fotograma 0 y acaba en el macro de la franja que necesitan las frases 1-3, sin corte; lo importante en el tercio superior, fuera del subtítulo.",
+  "titulos": [
+   {
+    "texto": "Ninguna herida se cura del todo. Antes de nacer, sí",
+    "media": 4.67
+   },
+   {
+    "texto": "Ninguna herida se cura del todo (y tu cuerpo lo hace aposta)",
+    "media": 4.5
+   },
+   {
+    "texto": "Tu piel sabía curar sin cicatriz y lo perdió al nacer",
+    "media": 4.17
+   },
+   {
+    "texto": "Ninguna herida se cura del todo: el parche del 80 %",
+    "media": 4.17
+   },
+   {
+    "texto": "Las cicatrices no se van: tu cuerpo las deja aposta",
+    "media": 4.0
+   },
+   {
+    "texto": "Ninguna herida se cura del todo: la piel lleva un parche",
+    "media": 3.83
+   },
+   {
+    "texto": "Tu cicatriz nunca se va: el parche que elige tu cuerpo",
+    "media": 3.83
+   },
+   {
+    "texto": "Antes de nacer curabas sin cicatriz. ¿Qué pasó?",
+    "media": 3.83
+   },
+   {
+    "texto": "Tu rodilla nunca se curó del todo (y hay una razón)",
+    "media": 3.67
+   },
+   {
+    "texto": "Por qué ninguna herida se cura del todo",
+    "media": 3.67
+   },
+   {
+    "texto": "Cicatrices: por qué tu piel nunca vuelve a ser la misma",
+    "media": 3.5
+   },
+   {
+    "texto": "Por qué tu cuerpo prefiere dejarte cicatriz",
+    "media": 3.33
+   }
+  ],
+  "titulo": "Ninguna herida se cura del todo. Antes de nacer, sí",
+  "motivo_titulo": "Abre con la frase del Short de 7 M y añade la promesa nueva (la piel fetal curaba sin marca, ~semana 24); 51 caracteres; se cumple en los primeros 30 s.",
+  "miniaturas": [
+   {
+    "texto": "Rodilla con la franja lisa junto a la piel con vello y la cara del creador mirándola",
+    "media": 4.33
+   },
+   {
+    "texto": "Huella partida por una raya lisa con la cara del creador",
+    "media": 4.0
+   },
+   {
+    "texto": "Cesta de mimbre frente a espaguetis en fila con la cara del creador",
+    "media": 3.33
+   }
+  ],
+  "miniatura": {
+   "herramienta": "Higgsfield (vidIQ sin créditos: 2)",
+   "modelo": "nano_banana_3",
+   "job": "2fe988cf-0895-47aa-9961-c0a0a9570e3c",
+   "prompt": "Miniatura de YouTube para el vídeo «Ninguna herida se cura del todo. Antes de nacer, sí», con la cara de la persona de la referencia."
+  }
+ },
+ "frases": [
+  {
+   "texto": "Ningún raspón se cura del todo.",
+   "clave": "raspón",
+   "capitulo": 0,
+   "titulo_capitulo": "Ninguna se cura del todo",
+   "imagen": "Macro lateral de una rodilla arrastrándose sobre asfalto casi negro y cálido: el raspón rojo aparece en el tercio superior y, en un time-lapse continuo, se cierra en una franja lisa y brillante sin poros ni vello.",
+   "hook": true
+  },
+  {
+   "texto": "Se cierra sola, sí, pero tu piel ya no vuelve a ser la misma.",
+   "clave": "misma",
+   "capitulo": 0,
+   "imagen": "La cámara se acerca sin cortar a la franja: alrededor, poros y vello; encima, piel lisa como plástico."
+  },
+  {
+   "texto": "Ahí no vuelve a salir un pelo, ni una gota de sudor.",
+   "clave": "sudor",
+   "capitulo": 0,
+   "imagen": "Gotitas de sudor brillan en los poros de alrededor; la franja de la cicatriz se queda seca y pelada."
+  },
+  {
+   "texto": "Y por dentro es todavía más raro.",
+   "clave": "dentro",
+   "capitulo": 0,
+   "imagen": "La cámara baja hacia la franja y atraviesa la superficie: la piel se abre en sección, con sus capas."
+  },
+  {
+   "texto": "La piel sana está tejida como una cesta de mimbre, en todas direcciones.",
+   "clave": "mimbre",
+   "capitulo": 0,
+   "imagen": "En la dermis, fibras rosas cruzadas en todas direcciones como mimbre; la cámara avanza entre ellas."
+  },
+  {
+   "texto": "Pero bajo la cicatriz, las fibras van todas en fila, como espaguetis crudos.",
+   "clave": "espaguetis",
+   "capitulo": 0,
+   "imagen": "La cámara llega bajo la cicatriz: el mimbre se convierte en un manojo de hebras paralelas y tiesas, como espaguetis crudos."
+  },
+  {
+   "texto": "Un remiendo hecho a toda prisa que nunca pasa del 80 % de la fuerza.",
+   "dicho": "Un remiendo hecho a toda prisa que nunca pasa del ochenta por ciento de la fuerza.",
+   "clave": "remiendo",
+   "capitulo": 0,
+   "imagen": "El manojo de espaguetis se tensa y aparece la etiqueta 80 %, mientras la cesta de alrededor aguanta."
+  },
+  {
+   "texto": "Al acabar sabrás por qué el cuerpo elige ese parche aposta.",
+   "clave": "aposta",
+   "capitulo": 0,
+   "imagen": "La cámara se retira: el manojo de espaguetis cosido en medio de la cesta de mimbre, como un zurcido."
+  },
+  {
+   "texto": "Que antes de nacer sabía curar sin dejar marca.",
+   "clave": "nacer",
+   "capitulo": 0,
+   "imagen": "Al lado, un trozo de piel suave y rosada: un corte se cierra y no queda ni rastro."
+  },
+  {
+   "texto": "Y qué lo apagó, algo que se ha sabido este mismo año.",
+   "clave": "apagó",
+   "capitulo": 0,
+   "imagen": "En la sección de piel, un nudo de hilos amarillos finos, como cables, se enreda dentro de la herida."
+  },
+  {
+   "texto": "Porque casi todo el mundo cree lo mismo de una herida.",
+   "clave": "cree",
+   "capitulo": 0,
+   "imagen": "La cámara sale: una rodilla raspada sobre fondo oscuro, con la piel roja levantada."
+  },
+  {
+   "texto": "Que se cura sola y que, con los años, la cicatriz se va.",
+   "clave": "años",
+   "capitulo": 0,
+   "imagen": "El raspón se cierra en una costra y luego en una marca rosa que se va aclarando."
+  },
+  {
+   "texto": "Y que la huella del dedo siempre vuelve a salir.",
+   "clave": "huella",
+   "capitulo": 0,
+   "imagen": "La yema de un dedo con su huella en espiral; una rayita la cruza y se borra."
+  },
+  {
+   "texto": "Así lo cuentan casi todos: cuatro fases y la piel como nueva.",
+   "clave": "fases",
+   "capitulo": 0,
+   "imagen": "Cuatro casillas en fila sobre la piel se encienden una tras otra."
+  },
+  {
+   "texto": "Pero los números dicen otra cosa.",
+   "clave": "números",
+   "capitulo": 0,
+   "imagen": "La marca rosa deja de aclararse y se queda quieta."
+  },
+  {
+   "texto": "Una cicatriz puede tardar un año entero en madurar.",
+   "clave": "año",
+   "capitulo": 0,
+   "imagen": "Las doce hojas de un calendario pasan sobre la cicatriz, que cambia de rojo a blanco."
+  },
+  {
+   "texto": "Y cuando termina, sigue siendo más débil que la piel de al lado.",
+   "clave": "débil",
+   "capitulo": 0,
+   "imagen": "Dos tiras de piel estiradas: la sana cede elástica, la de la cicatriz se tensa mucho antes."
+  },
+  {
+   "texto": "En 1965 estiraron piel cicatrizada de rata hasta romperla.",
+   "dicho": "En mil novecientos sesenta y cinco estiraron piel cicatrizada de rata hasta romperla.",
+   "clave": "romperla",
+   "capitulo": 0,
+   "imagen": "Una tira de piel con una cicatriz en medio, sujeta por dos pinzas que tiran hasta que se raja por la marca."
+  },
+  {
+   "texto": "Como mucho, aguantaba el 80 % de lo que aguanta la piel sana.",
+   "dicho": "Como mucho, aguantaba el ochenta por ciento de lo que aguanta la piel sana.",
+   "clave": "aguantaba",
+   "capitulo": 0,
+   "imagen": "Una barra de fuerza sube junto a la tira y se para en 80 %."
+  },
+  {
+   "texto": "Es un pantalón con un parche en la rodilla: cierra, pero por ahí se vuelve a romper.",
+   "clave": "pantalón",
+   "capitulo": 0,
+   "imagen": "Un vaquero con un parche cosido en la rodilla; al doblarse, la costura del parche se tensa y salta un hilo."
+  },
+  {
+   "texto": "¿Qué pasa dentro de un corte desde el primer segundo?",
+   "clave": "segundo",
+   "capitulo": 1,
+   "titulo_capitulo": "Cuatro equipos en la herida",
+   "imagen": "Piel en sección con un tajo en V recién hecho y la sangre subiendo desde un vaso roto."
+  },
+  {
+   "texto": "Primero llegan las plaquetas y se pegan al vaso roto como un tapón de corcho.",
+   "clave": "corcho",
+   "capitulo": 1,
+   "imagen": "Bolitas claras se amontonan en la boca del vaso roto y lo tapan como un corcho."
+  },
+  {
+   "texto": "Encima tejen hilos de fibrina: una telaraña que atrapa glóbulos rojos.",
+   "clave": "telaraña",
+   "capitulo": 1,
+   "imagen": "Hilos finos se tienden de lado a lado del tajo y atrapan bolitas rojas: el coágulo."
+  },
+  {
+   "texto": "Y en menos de quince minutos llega el enjambre.",
+   "clave": "enjambre",
+   "capitulo": 1,
+   "imagen": "Bolitas blancas salen en tropel de los vasos hacia el coágulo."
+  },
+  {
+   "texto": "Son neutrófilos, y se avisan unos a otros con una señal química, como abejas.",
+   "clave": "abejas",
+   "capitulo": 1,
+   "imagen": "Una bolita blanca suelta un destello y las demás giran y acuden como abejas a la colmena."
+  },
+  {
+   "texto": "Rodean la herida y la sellan.",
+   "clave": "sellan",
+   "capitulo": 1,
+   "imagen": "Las bolitas blancas forman un anillo apretado que cierra el borde del tajo."
+  },
+  {
+   "texto": "Detrás vienen los macrófagos, el camión de la basura.",
+   "clave": "basura",
+   "capitulo": 1,
+   "imagen": "Blobs grandes y lentos avanzan por la herida engullendo restos, como un camión que recoge."
+  },
+  {
+   "texto": "Durante días se comen todo lo que sobra.",
+   "clave": "sobra",
+   "capitulo": 1,
+   "imagen": "Los blobs se hinchan al tragar restos y la herida va quedando limpia."
+  },
+  {
+   "texto": "Luego el hueco se rellena de una masilla rosa con granitos rojos.",
+   "clave": "masilla",
+   "capitulo": 1,
+   "imagen": "El fondo del tajo se llena de una pasta rosa salpicada de granitos rojos brillantes."
+  },
+  {
+   "texto": "Esos granitos son vasos nuevos: por eso se llama tejido de granulación.",
+   "clave": "granulación",
+   "capitulo": 1,
+   "imagen": "Zoom a los granitos: cada uno es un bucle de vaso diminuto con sangre dentro."
+  },
+  {
+   "texto": "Y en esa masilla, unas células llamadas fibroblastos empiezan a fabricar colágeno.",
+   "clave": "colágeno",
+   "capitulo": 1,
+   "imagen": "Blobs alargados escupen hebras rosas que se van amontonando en la masilla."
+  },
+  {
+   "texto": "Primero un colágeno provisional, que luego van cambiando por otro definitivo.",
+   "clave": "provisional",
+   "capitulo": 1,
+   "imagen": "Hebras finas y flojas se sustituyen una a una por hebras gruesas y tiesas."
+  },
+  {
+   "texto": "Algunas de esas células se agarran a los bordes y tiran.",
+   "clave": "tiran",
+   "capitulo": 1,
+   "imagen": "Blobs con brazos se enganchan a los dos bordes del tajo y tiran hacia el centro."
+  },
+  {
+   "texto": "Como el cordón de una bolsa de tela: la herida se encoge.",
+   "clave": "cordón",
+   "capitulo": 1,
+   "imagen": "Una bolsa de tela cuyo cordón se aprieta; al lado, los bordes de la herida se acercan igual."
+  },
+  {
+   "texto": "Arriba, la piel de los bordes avanza y cubre el hueco.",
+   "clave": "cubre",
+   "capitulo": 1,
+   "imagen": "La capa de arriba se desliza desde los dos lados y se junta en el centro."
+  },
+  {
+   "texto": "La herida ya está cerrada, pero el trabajo de verdad acaba de empezar.",
+   "clave": "empezar",
+   "capitulo": 1,
+   "imagen": "La superficie, cerrada y rosada; debajo, la masilla llena de fibras desordenadas."
+  },
+  {
+   "texto": "Desde la tercera semana y hasta un año, el colágeno se reordena.",
+   "clave": "reordena",
+   "capitulo": 1,
+   "imagen": "Las hebras giran despacio y se alinean mientras pasan las hojas de un calendario."
+  },
+  {
+   "texto": "Y ahí está la trampa: no se reordena como estaba.",
+   "clave": "trampa",
+   "capitulo": 1,
+   "imagen": "Las hebras acaban todas paralelas, en fila, frente a la cesta de mimbre de alrededor."
+  },
+  {
+   "texto": "¿Por qué el cuerpo no vuelve a tejer la cesta como estaba?",
+   "clave": "tejer",
+   "capitulo": 2,
+   "titulo_capitulo": "Un parche hecho aposta",
+   "imagen": "Una cesta de mimbre con un agujero; al lado, un manojo de espaguetis crudos listo para taparlo."
+  },
+  {
+   "texto": "Porque tejerla bien lleva tiempo, y el cuerpo prefiere cerrar rápido.",
+   "clave": "rápido",
+   "capitulo": 2,
+   "imagen": "Hebras paralelas se tienden de borde a borde del agujero en un instante."
+  },
+  {
+   "texto": "Así que elige lo urgente: fibras en fila, tiesas, todas a una.",
+   "clave": "urgente",
+   "capitulo": 2,
+   "imagen": "El manojo de hebras tiesas tapa el hueco de la cesta, todas en la misma dirección."
+  },
+  {
+   "texto": "Es un zurcido en un calcetín: tapa el agujero, pero no es tela.",
+   "clave": "zurcido",
+   "capitulo": 2,
+   "imagen": "Un calcetín de lana con un zurcido de hilo tieso, en líneas paralelas, sobre el talón."
+  },
+  {
+   "texto": "Aguanta si se tira a lo largo; de lado, se abre.",
+   "clave": "lado",
+   "capitulo": 2,
+   "imagen": "El zurcido estirado a lo largo aguanta; estirado de lado, los hilos se separan."
+  },
+  {
+   "texto": "Y en ese parche no caben ni folículos de pelo ni glándulas del sudor.",
+   "clave": "glándulas",
+   "capitulo": 2,
+   "imagen": "Piel en sección: alrededor, folículos con su pelo y glándulas enrolladas; en la cicatriz, solo fibras."
+  },
+  {
+   "texto": "Por eso la cicatriz no suda, no tiene pelo y brilla.",
+   "clave": "brilla",
+   "capitulo": 2,
+   "imagen": "La cámara sube a la superficie: la franja lisa refleja la luz como barniz entre la piel con poros."
+  },
+  {
+   "texto": "Y no todas las heridas cierran igual: depende de cuánto se estiren.",
+   "clave": "estiren",
+   "capitulo": 2,
+   "imagen": "Dos costuras con puntos: una sobre una rodilla, otra sobre la piel quieta de una mejilla."
+  },
+  {
+   "texto": "Una costura en la rodilla se estira cada vez que se dobla.",
+   "clave": "rodilla",
+   "capitulo": 2,
+   "imagen": "La rodilla se dobla y la costura se abre y tira de sus puntos."
+  },
+  {
+   "texto": "Por eso los cirujanos cortan a favor de las líneas de tensión de la piel: la cicatriz sale más fina.",
+   "clave": "tensión",
+   "capitulo": 2,
+   "imagen": "Un antebrazo con líneas finas dibujadas sobre la piel; un corte sigue una de ellas y cierra en una línea finísima."
+  },
+  {
+   "texto": "Y en 2021, en Stanford, vieron el interruptor que lo decide.",
+   "dicho": "Y en dos mil veintiuno, en Stanford, vieron el interruptor que lo decide.",
+   "clave": "interruptor",
+   "capitulo": 2,
+   "imagen": "Dentro de un fibroblasto, un blob alargado, un pequeño interruptor apagado."
+  },
+  {
+   "texto": "Cuando la herida tira, los fibroblastos lo notan y encienden el modo cicatriz.",
+   "clave": "encienden",
+   "capitulo": 2,
+   "imagen": "La herida se estira; el interruptor del fibroblasto salta a rojo y escupe hebras en fila."
+  },
+  {
+   "texto": "En ratones bloquearon esa señal con un fármaco, la verteporfina.",
+   "clave": "verteporfina",
+   "capitulo": 2,
+   "imagen": "Silueta peluda de un ratón visto de lado con una herida en el lomo; unas gotitas azules caen sobre ella."
+  },
+  {
+   "texto": "Y la piel volvió en un mes con pelo y glándulas, sin cicatriz.",
+   "clave": "pelo",
+   "capitulo": 2,
+   "imagen": "La herida del lomo se cierra y le crece pelo encima, igual que alrededor."
+  },
+  {
+   "texto": "Curó algo más despacio, pero bien: justo el cambio que el cuerpo no hace.",
+   "clave": "despacio",
+   "capitulo": 2,
+   "imagen": "Dos relojes de arena: uno se vacía rápido junto a un parche; otro, más lento, junto a piel con pelo."
+  },
+  {
+   "texto": "Ojo: es un experimento en ratones, no un tratamiento para personas.",
+   "clave": "ratones",
+   "capitulo": 2,
+   "imagen": "La silueta del ratón de perfil con una etiqueta: solo en ratones."
+  },
+  {
+   "texto": "Y la tensión no es lo único que decide. También cuenta la hora del corte.",
+   "clave": "hora",
+   "capitulo": 2,
+   "imagen": "Sobre la piel aparece la esfera de un reloj; sus agujas empiezan a girar."
+  },
+  {
+   "texto": "¿Da igual cortarse a mediodía que a las tres de la madrugada?",
+   "clave": "madrugada",
+   "capitulo": 3,
+   "titulo_capitulo": "De día o de noche",
+   "imagen": "Un reloj sobre la piel; detrás, un sol que se pone y una luna que sale."
+  },
+  {
+   "texto": "No da igual. En 2017 revisaron a 118 personas quemadas en Inglaterra y Gales.",
+   "dicho": "No da igual. En dos mil diecisiete revisaron a ciento dieciocho personas quemadas en Inglaterra y Gales.",
+   "clave": "quemadas",
+   "capitulo": 3,
+   "imagen": "Piel enrojecida de una quemadura, con un pequeño sol a un lado y una luna al otro."
+  },
+  {
+   "texto": "Las quemaduras de día curaron bastante antes: un 60 % más rápido.",
+   "dicho": "Las quemaduras de día curaron bastante antes: un sesenta por ciento más rápido.",
+   "clave": "día",
+   "capitulo": 3,
+   "imagen": "Dos quemaduras lado a lado: la del sol se cierra antes, la de la luna sigue roja."
+  },
+  {
+   "texto": "Porque los fibroblastos llevan un reloj dentro.",
+   "clave": "reloj",
+   "capitulo": 3,
+   "imagen": "Un fibroblasto translúcido con un relojito dentro que late."
+  },
+  {
+   "texto": "Ese reloj controla las piezas con las que se mueven, y de día llegan antes a la herida.",
+   "clave": "antes",
+   "capitulo": 3,
+   "imagen": "Bajo el sol, los fibroblastos estiran brazos y se deslizan hacia el tajo; bajo la luna, se quedan quietos."
+  },
+  {
+   "texto": "Es un estudio que mira lo que pasó, no un experimento, pero la diferencia es enorme.",
+   "clave": "enorme",
+   "capitulo": 3,
+   "imagen": "Dos barras: la del sol mucho más alta que la de la luna."
+  },
+  {
+   "texto": "Y hay algo que la frena todavía más: el estrés.",
+   "clave": "estrés",
+   "capitulo": 3,
+   "imagen": "La herida de la luna se queda abierta mientras una sombra tensa la rodea."
+  },
+  {
+   "texto": "En 1995 hicieron la misma herida pequeña, de tres milímetros y medio, en dos grupos de personas.",
+   "dicho": "En mil novecientos noventa y cinco hicieron la misma herida pequeña, de tres milímetros y medio, en dos grupos de personas.",
+   "clave": "misma",
+   "capitulo": 3,
+   "imagen": "Dos antebrazos uno junto a otro, cada uno con el mismo agujerito redondo."
+  },
+  {
+   "texto": "En uno, cuidadoras de un familiar con alzhéimer.",
+   "clave": "alzhéimer",
+   "capitulo": 3,
+   "imagen": "Una mano joven sujeta con cuidado una mano arrugada sobre una manta."
+  },
+  {
+   "texto": "Su herida tardó casi 49 días en cerrar; la de los demás, 39.",
+   "dicho": "Su herida tardó casi cuarenta y nueve días en cerrar; la de los demás, treinta y nueve.",
+   "clave": "días",
+   "capitulo": 3,
+   "imagen": "Dos calendarios pasan hojas: uno se para antes y el otro sigue nueve hojas más."
+  },
+  {
+   "texto": "Nueve días más para la misma herida, solo por el estrés.",
+   "clave": "Nueve",
+   "capitulo": 3,
+   "imagen": "El agujerito del antebrazo cansado sigue abierto mientras el otro ya está cerrado."
+  },
+  {
+   "texto": "Y con la edad, todo va más lento.",
+   "clave": "edad",
+   "capitulo": 3,
+   "imagen": "Dos trozos de piel: uno terso; otro más fino y arrugado, cada uno con una herida igual."
+  },
+  {
+   "texto": "A la semana, la piel de más de 70 años tiene cubierta un 72 % de la herida; la de menos de 40, un 86 %.",
+   "dicho": "A la semana, la piel de más de setenta años tiene cubierta un setenta y dos por ciento de la herida; la de menos de cuarenta, un ochenta y seis por ciento.",
+   "clave": "semana",
+   "capitulo": 3,
+   "imagen": "Las dos heridas se van cubriendo con barras al lado: una se para en 72 %, la otra llega a 86 %."
+  },
+  {
+   "texto": "Hora, estrés, edad: todo cambia la velocidad.",
+   "clave": "velocidad",
+   "capitulo": 3,
+   "imagen": "Un sol, una sombra y una piel arrugada giran alrededor de un cuentakilómetros que sube y baja."
+  },
+  {
+   "texto": "Pero ninguna de esas cosas evita el parche.",
+   "clave": "parche",
+   "capitulo": 3,
+   "imagen": "Las tres heridas acaban igual: una franja lisa de fibras en fila."
+  },
+  {
+   "texto": "Y eso es lo más raro, porque hubo un tiempo en que la piel no dejaba parche.",
+   "clave": "tiempo",
+   "capitulo": 3,
+   "imagen": "La franja lisa se desvanece y en su sitio aparece piel suave y rosada, entera."
+  },
+  {
+   "texto": "¿Y si la piel sí supiera curar sin cicatriz, y lo hubiera olvidado?",
+   "clave": "olvidado",
+   "capitulo": 4,
+   "titulo_capitulo": "Antes de nacer, sí sabía",
+   "imagen": "Piel lisa y tersa, muy rosada; una rayita aparece y se borra sola."
+  },
+  {
+   "texto": "Antes de nacer, lo hacía.",
+   "clave": "nacer",
+   "capitulo": 4,
+   "imagen": "Piel translúcida y suave; un corte se cierra y no queda nada."
+  },
+  {
+   "texto": "Hasta mitad del embarazo, más o menos la semana 24, las heridas curan sin dejar rastro.",
+   "dicho": "Hasta mitad del embarazo, más o menos la semana veinticuatro, las heridas curan sin dejar rastro.",
+   "clave": "rastro",
+   "capitulo": 4,
+   "imagen": "En sección, la cesta de fibras se vuelve a tejer en todas direcciones, como si no hubiera pasado nada."
+  },
+  {
+   "texto": "En marzo de 2026, en Harvard, midieron lo rápido que se apaga en ratones.",
+   "dicho": "En marzo de dos mil veintiséis, en Harvard, midieron lo rápido que se apaga en ratones.",
+   "clave": "rápido",
+   "capitulo": 4,
+   "imagen": "La luz cálida de la piel se apaga del todo; en su lugar, la silueta de un ratón recién nacido, pequeño y rosado, visto de lado."
+  },
+  {
+   "texto": "Solo ocho días: de tres días antes de nacer a cinco días después.",
+   "clave": "ocho",
+   "capitulo": 4,
+   "imagen": "Una fila de ocho casillas que se van poniendo grises una a una."
+  },
+  {
+   "texto": "Las heridas de los embriones curaban tan bien que tuvieron que marcarlas con henna para encontrarlas.",
+   "clave": "henna",
+   "capitulo": 4,
+   "imagen": "Piel rosada y lisa con un puntito de henna marrón y bolitas brillantes señalando dónde estuvo el corte."
+  },
+  {
+   "texto": "Lo que cambia al nacer es algo que nadie esperaba: nervios.",
+   "clave": "nervios",
+   "capitulo": 4,
+   "imagen": "Un hilo amarillo finísimo asoma en el borde de una herida."
+  },
+  {
+   "texto": "Tras nacer, los fibroblastos encienden una señal llamada Cxcl12.",
+   "dicho": "Tras nacer, los fibroblastos encienden una señal llamada ce equis ce ele doce.",
+   "clave": "señal",
+   "capitulo": 4,
+   "imagen": "Un fibroblasto se ilumina de amarillo y suelta ondas a su alrededor."
+  },
+  {
+   "texto": "Y esa señal llena la herida de nervios, muchos más de los normales.",
+   "clave": "llena",
+   "capitulo": 4,
+   "imagen": "Hilos amarillos crecen y se ramifican dentro de la herida hasta llenarla."
+  },
+  {
+   "texto": "Es como un enchufe con tantos cables metidos que ya no cabe nada más.",
+   "clave": "enchufe",
+   "capitulo": 4,
+   "imagen": "Un enchufe de pared con un amasijo de cables; un último cable no encuentra sitio."
+  },
+  {
+   "texto": "Las células que traerían el pelo y las glándulas se quedan fuera.",
+   "clave": "fuera",
+   "capitulo": 4,
+   "imagen": "Bolitas de colores chocan contra la maraña amarilla y no consiguen entrar."
+  },
+  {
+   "texto": "Y el hueco se llena con lo único que cabe: el parche.",
+   "clave": "parche",
+   "capitulo": 4,
+   "imagen": "Entre los cables amarillos se tienden hebras en fila, como espaguetis."
+  },
+  {
+   "texto": "Quitando esa señal, o bloqueando los nervios con toxina botulínica, la piel de los ratones volvió a regenerarse.",
+   "clave": "regenerarse",
+   "capitulo": 4,
+   "imagen": "La maraña amarilla se apaga; las bolitas de colores entran y la herida del ratón se cierra con pelo."
+  },
+  {
+   "texto": "Otra vez: en ratones y en un experimento, no en personas.",
+   "clave": "experimento",
+   "capitulo": 4,
+   "imagen": "La silueta del ratón con su etiqueta: solo en ratones."
+  },
+  {
+   "texto": "Pero la jefa del estudio lo resumió así.",
+   "clave": "resumió",
+   "capitulo": 4,
+   "imagen": "Una cesta de mimbre atada fuerte con un cordón."
+  },
+  {
+   "texto": "La regeneración quizá no hay que construirla. Solo hay que liberarla.",
+   "clave": "liberarla",
+   "capitulo": 4,
+   "imagen": "El cordón se suelta y la cesta de mimbre se abre entera."
+  },
+  {
+   "texto": "No es que la piel no sepa: es que algo la frena.",
+   "clave": "frena",
+   "capitulo": 4,
+   "imagen": "Piel en sección con un nudo de cables encima; al quitarlo, las fibras se tejen solas en todas direcciones."
+  },
+  {
+   "texto": "Y hay un sitio del cuerpo que lo demuestra: la cara, que cicatriza mucho menos que la espalda.",
+   "clave": "cara",
+   "capitulo": 4,
+   "imagen": "Dos trozos de piel: el de la mejilla con un corte de afeitar que es una línea finísima, el de la espalda con una cicatriz ancha."
+  },
+  {
+   "texto": "En enero de 2026, en Stanford, vieron por qué: los fibroblastos de la cara y del cuero cabelludo vienen de otro sitio del embrión.",
+   "dicho": "En enero de dos mil veintiséis, en Stanford, vieron por qué: los fibroblastos de la cara y del cuero cabelludo vienen de otro sitio del embrión.",
+   "clave": "embrión",
+   "capitulo": 4,
+   "imagen": "Dos grupos de blobs, azules los de la cara y naranjas los de la espalda, saliendo de dos sitios distintos."
+  },
+  {
+   "texto": "Y llevan de serie un freno que apaga el modo cicatriz.",
+   "clave": "freno",
+   "capitulo": 4,
+   "imagen": "Los blobs azules con un freno echado sobre su interruptor, que no se enciende."
+  },
+  {
+   "texto": "Al echar ese freno en ratones, las heridas de la espalda curaron como las de la cara.",
+   "clave": "freno",
+   "capitulo": 4,
+   "imagen": "La cicatriz ancha de la espalda de un ratón se estrecha hasta una línea finísima."
+  },
+  {
+   "texto": "Bastó con cambiar entre el 10 y el 15 % de sus fibroblastos.",
+   "dicho": "Bastó con cambiar entre el diez y el quince por ciento de sus fibroblastos.",
+   "clave": "Bastó",
+   "capitulo": 4,
+   "imagen": "Un montón de blobs naranjas; solo uno de cada ocho se vuelve azul y la herida cambia."
+  },
+  {
+   "texto": "Y si la piel sabe hacerlo, alguien tiene que estar haciéndolo ya.",
+   "clave": "ya",
+   "capitulo": 4,
+   "imagen": "La cámara se aleja de la sección de piel hacia la oscuridad."
+  },
+  {
+   "texto": "¿Hay alguna piel que lo consiga hoy, sin experimentos?",
+   "clave": "hoy",
+   "capitulo": 5,
+   "titulo_capitulo": "Los que sí saben",
+   "imagen": "Interior húmedo y rosado de una mejilla, de muy cerca, brillando."
+  },
+  {
+   "texto": "La más cercana está dentro de la boca.",
+   "clave": "boca",
+   "capitulo": 5,
+   "imagen": "La mucosa húmeda y brillante, con la saliva resbalando."
+  },
+  {
+   "texto": "Un mordisco en la mejilla cierra rápido y casi nunca deja marca.",
+   "clave": "mordisco",
+   "capitulo": 5,
+   "imagen": "Una pequeña herida en la cara interna de la mejilla se cierra sin dejar rastro."
+  },
+  {
+   "texto": "Ayuda la saliva: lleva unas proteínas, las histatinas, que cierran heridas en cultivo.",
+   "clave": "histatinas",
+   "capitulo": 5,
+   "imagen": "Gotas de saliva caen sobre la herida; bolitas diminutas tiran de los bordes y los juntan."
+  },
+  {
+   "texto": "Como una herida que viviera siempre húmeda y tapada.",
+   "clave": "húmeda",
+   "capitulo": 5,
+   "imagen": "La herida brillante bajo una película de saliva, como bajo una tirita."
+  },
+  {
+   "texto": "Y luego está el campeón: el ratón espinoso africano.",
+   "clave": "campeón",
+   "capitulo": 5,
+   "imagen": "Silueta peluda de un ratón con el lomo erizado, visto de lado."
+  },
+  {
+   "texto": "Cuando lo atrapan, suelta la piel del lomo y escapa.",
+   "clave": "suelta",
+   "capitulo": 5,
+   "imagen": "El ratón se escurre y deja atrás un trozo de piel peluda, como un calcetín que se sale."
+  },
+  {
+   "texto": "Su piel es veinte veces más débil que la de un ratón normal: está hecha para romperse.",
+   "clave": "romperse",
+   "capitulo": 5,
+   "imagen": "Dos tiras de piel peluda estiradas: la del ratón espinoso se rasga enseguida."
+  },
+  {
+   "texto": "Y la vuelve a fabricar entera, con pelo.",
+   "clave": "entera",
+   "capitulo": 5,
+   "imagen": "El lomo pelado se cubre de piel nueva y vuelve a salir pelo."
+  },
+  {
+   "texto": "Un agujero en la oreja lo cierra con cartílago, glándulas y folículos.",
+   "clave": "oreja",
+   "capitulo": 5,
+   "imagen": "La oreja redonda del ratón con un agujerito que se rellena por completo."
+  },
+  {
+   "texto": "Y en el otro extremo, hay pieles que hacen parche de más: los queloides.",
+   "clave": "queloides",
+   "capitulo": 5,
+   "imagen": "Una cicatriz abultada y brillante que sigue creciendo sobre la piel."
+  },
+  {
+   "texto": "El parche no sabe parar y crece por fuera del borde de la herida.",
+   "clave": "borde",
+   "capitulo": 5,
+   "imagen": "El contorno de la herida original con línea discontinua; el bulto lo desborda."
+  },
+  {
+   "texto": "Un agujero de pendiente en el lóbulo puede acabar en un bulto.",
+   "clave": "pendiente",
+   "capitulo": 5,
+   "imagen": "Un lóbulo con un pendiente y un bulto redondo y brillante creciendo detrás."
+  },
+  {
+   "texto": "Y son de 15 a 20 veces más frecuentes en la piel oscura.",
+   "dicho": "Y son de quince a veinte veces más frecuentes en la piel oscura.",
+   "clave": "oscura",
+   "capitulo": 5,
+   "imagen": "Un lóbulo de piel oscura con el bulto, y una etiqueta: 15-20 veces."
+  },
+  {
+   "texto": "Una cicatriz abultada normal, en cambio, se queda dentro de su borde.",
+   "clave": "dentro",
+   "capitulo": 5,
+   "imagen": "Una cicatriz gruesa que llega justo hasta la línea discontinua y se para."
+  },
+  {
+   "texto": "Y luego está la cicatriz que más discusiones provoca: la del dedo.",
+   "clave": "discusiones",
+   "capitulo": 5,
+   "imagen": "La cámara se acerca a la yema de un dedo con sus crestas."
+  },
+  {
+   "texto": "¿La huella dactilar vuelve siempre a salir?",
+   "clave": "huella",
+   "capitulo": 6,
+   "titulo_capitulo": "La huella",
+   "imagen": "La yema de un dedo con su huella en espiral, crestas brillantes en relieve."
+  },
+  {
+   "texto": "Mucha gente jura que sí: que se cortó y su huella volvió igual.",
+   "clave": "jura",
+   "capitulo": 6,
+   "imagen": "Una rayita cruza la yema, se borra y las crestas vuelven como estaban."
+  },
+  {
+   "texto": "Y tienen razón... a medias.",
+   "clave": "medias",
+   "capitulo": 6,
+   "imagen": "La yema partida por la mitad: un lado con crestas, el otro con un signo de interrogación."
+  },
+  {
+   "texto": "Las crestas de la huella tienen un molde, a un milímetro de profundidad.",
+   "clave": "molde",
+   "capitulo": 6,
+   "imagen": "Sección de la yema: las crestas de arriba encajan en unas ondas de la capa de abajo, como en un molde."
+  },
+  {
+   "texto": "Ese molde está en la dermis, en unas ondas que se llaman papilas.",
+   "clave": "papilas",
+   "capitulo": 6,
+   "imagen": "Zoom a las ondas de la dermis, rosas y redondeadas, en fila."
+  },
+  {
+   "texto": "Si el corte se queda en la capa de arriba, el molde sigue entero.",
+   "clave": "entero",
+   "capitulo": 6,
+   "imagen": "Un corte poco hondo en la capa de arriba; las ondas de abajo, intactas."
+  },
+  {
+   "texto": "Y la piel nueva sale con las mismas crestas, como galletas del mismo molde.",
+   "clave": "galletas",
+   "capitulo": 6,
+   "imagen": "Un molde de galletas ondulado; a su lado, la piel nueva sale con las crestas idénticas."
+  },
+  {
+   "texto": "Pero si el corte baja hasta el molde, lo rompe.",
+   "clave": "rompe",
+   "capitulo": 6,
+   "imagen": "Un corte hondo parte las ondas; en su lugar se tienden fibras en fila, lisas."
+  },
+  {
+   "texto": "Y ahí no vuelven las crestas: queda una raya lisa que parte la huella para siempre.",
+   "clave": "raya",
+   "capitulo": 6,
+   "imagen": "La huella en espiral partida por una línea lisa y brillante."
+  },
+  {
+   "texto": "Esa raya pasa a ser parte de la huella.",
+   "clave": "parte",
+   "capitulo": 6,
+   "imagen": "La huella con su raya, impresa en tinta azul sobre un papel."
+  },
+  {
+   "texto": "Así que las dos cosas son verdad: lo que solo roza la superficie se borra; lo que llega a la dermis, se queda.",
+   "clave": "dermis",
+   "capitulo": 6,
+   "imagen": "Las dos secciones lado a lado: el corte que no llega al molde y el que lo rompe."
+  },
+  {
+   "texto": "¿Qué se puede hacer para que el parche quede lo más fino posible?",
+   "clave": "fino",
+   "capitulo": 7,
+   "titulo_capitulo": "Un parche más fino",
+   "imagen": "Una rodilla con un raspón fresco junto a un grifo, un bote de vaselina y una tirita."
+  },
+  {
+   "texto": "Lava la herida con agua y jabón suave, ponle vaselina y tápala con una tirita que cambias cada día.",
+   "clave": "vaselina",
+   "capitulo": 7,
+   "imagen": "El raspón bajo el chorro del grifo, luego una capa brillante de vaselina y una tirita que lo tapa.",
+   "solucion": true
+  },
+  {
+   "texto": "Húmeda y tapada no hace costra, y la costra retrasa la curación y agranda la cicatriz.",
+   "clave": "costra",
+   "capitulo": 7,
+   "imagen": "Sección: bajo la tirita, la herida brillante con los bordes avanzando; al lado, una costra seca y agrietada que los frena."
+  },
+  {
+   "texto": "Ya en 1962 se vio en cerdos: sin costra, la piel cubre la herida mucho antes.",
+   "dicho": "Ya en mil novecientos sesenta y dos se vio en cerdos: sin costra, la piel cubre la herida mucho antes.",
+   "clave": "cerdos",
+   "capitulo": 7,
+   "imagen": "Dos heridas: la húmeda se cubre deprisa de piel nueva; la de la costra, despacio."
+  },
+  {
+   "texto": "La costra que salga, ni se arranca ni se rasca.",
+   "clave": "arranca",
+   "capitulo": 7,
+   "imagen": "Una uña se acerca a una costra y se aparta sin tocarla."
+  },
+  {
+   "texto": "Y cuando ya esté cerrada, protector solar de 30 o más sobre la cicatriz, durante meses, para que no se oscurezca.",
+   "dicho": "Y cuando ya esté cerrada, protector solar de treinta o más sobre la cicatriz, durante meses, para que no se oscurezca.",
+   "clave": "protector",
+   "capitulo": 7,
+   "imagen": "La cicatriz rosa nueva bajo un sol fuerte; una capa blanca de crema la cubre y el sol rebota."
+  },
+  {
+   "texto": "Al médico si la herida es honda, se queda abierta, se pone roja y caliente o sale pus.",
+   "clave": "médico",
+   "capitulo": 7,
+   "imagen": "La rodilla con una rojez caliente que se extiende alrededor del raspón, marcada con un contorno de aviso."
+  },
+  {
+   "texto": "Y también si la cicatriz empieza a crecer fuera de su borde.",
+   "clave": "crecer",
+   "capitulo": 7,
+   "imagen": "Una cicatriz que desborda su línea discontinua, con el mismo contorno de aviso."
+  },
+  {
+   "texto": "Porque esa herida va a cerrar, eso seguro.",
+   "clave": "cerrar",
+   "capitulo": 7,
+   "imagen": "El raspón de la rodilla se cierra bajo la tirita."
+  },
+  {
+   "texto": "Con fibras en fila, sin pelo, sin sudor y con el 80 % de la fuerza.",
+   "dicho": "Con fibras en fila, sin pelo, sin sudor y con el ochenta por ciento de la fuerza.",
+   "clave": "fila",
+   "capitulo": 7,
+   "imagen": "En un solo movimiento: bajo la piel, el manojo de espaguetis sin folículos ni glándulas, y la etiqueta 80 %."
+  },
+  {
+   "texto": "Remendada a toda prisa por una piel que antes de nacer sabía hacerlo perfecto.",
+   "clave": "perfecto",
+   "capitulo": 7,
+   "imagen": "Junto al manojo de espaguetis, la cesta de mimbre entera, tejida en todas direcciones."
+  },
+  {
+   "texto": "No es piel nueva: tu cuerpo no te arregla la piel, le pone un parche.",
+   "clave": "parche",
+   "capitulo": 7,
+   "imagen": "La cámara sube desde las fibras en fila hasta la superficie: la franja lisa cosida como un parche en un pantalón."
+  },
+  {
+   "texto": "Y ese parche sigue ahí, brillante y sin poros, en la rodilla de aquella caída.",
+   "clave": "rodilla",
+   "capitulo": 7,
+   "imagen": "Macro de la rodilla con poros y vello y la franja lisa y brillante sin poros ni pelo: el primer plano del vídeo."
+  }
+ ]
+}
