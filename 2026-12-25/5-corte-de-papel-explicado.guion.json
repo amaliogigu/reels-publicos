@@ -1,0 +1,150 @@
+{
+ "titulo": "Corte de papel (explicado) 😖",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "frases": [
+  {
+   "texto": "Nervios al aire: eso es un corte de papel.",
+   "clave": "Nervios",
+   "hook": true
+  },
+  {
+   "texto": "Casi ni sangra, sí, pero duele una barbaridad.",
+   "clave": "barbaridad"
+  },
+  {
+   "texto": "De cerca, el filo son fibras de madera: dientes de sierra.",
+   "clave": "sierra"
+  },
+  {
+   "texto": "Y muerden la yema, con cuatro veces más sensores táctiles que la palma.",
+   "clave": "yema"
+  },
+  {
+   "texto": "Rajan la capa de arriba, donde no hay ni gota de sangre.",
+   "clave": "sangre"
+  },
+  {
+   "texto": "Pero ahí acaban los nervios del dolor: sueltos, como cables pelados.",
+   "clave": "cables"
+  },
+  {
+   "texto": "Y justo entre ellos se queda el corte.",
+   "clave": "corte"
+  },
+  {
+   "texto": "La sangre va más abajo: apenas sale, y sin tapón siguen al aire.",
+   "clave": "tapón"
+  },
+  {
+   "texto": "¿La peor hoja en el laboratorio? La de revista: sesenta y cinco micras, como un pelo.",
+   "clave": "revista"
+  },
+  {
+   "texto": "Y lo raro: duele dos veces. Primero pincha y, casi un segundo después, quema.",
+   "clave": "dos"
+  },
+  {
+   "texto": "¿Dejarlo al aire? Hace costra y cura más despacio: agua, vaselina fina y tirita nueva cada día.",
+   "clave": "vaselina",
+   "solucion": true
+  },
+  {
+   "texto": "No es un rasguño: es una sierra que deja los nervios al aire.",
+   "clave": "rasguño"
+  }
+ ],
+ "creencia": "Un corte de papel es un rasguño de nada; si duele tanto es que exageramos, y lo mejor es dejarlo al aire para que haga costra.",
+ "hueco": "La hoja que peor corta en el laboratorio no es el folio (unas 100 micras): es la de unas 65, el grosor de una revista (DTU 2024).",
+ "primera_imagen": "Fotograma 0: la yema gigante llena el cuadro, piel cálida sobre fondo oscuro, con la hoja blanca ya hundida. 0-1 s: la hoja recorre la yema en diagonal y la piel se abre detrás del filo. 1-3 s: la cámara se acerca suave por la raja y empieza a subir hacia el filo, sin corte.",
+ "solucion": "Lavar con agua, capa fina de vaselina para que no haga costra y tirita nueva cada día.",
+ "solucion_fuente": "AAD https://aad.org/public/everyday-care/skin-care-secrets/routine/petroleum-jelly · https://www.news-medical.net/news/20180710/Simple-tips-to-treat-minor-cuts.aspx · Mayo Clinic https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711",
+ "historia": {
+  "protagonista": "La yema del dedo de cualquiera que se haya cortado con una hoja.",
+  "apuesta": "Si se toma por un rasguño y se deja al aire, hace costra y cura más despacio.",
+  "abt": "Un corte de papel parece un rasguño y casi ni sangra, pero raja justo donde acaban los nervios del dolor y no hay sangre que los tape; por eso duele tanto y conviene cubrirlo.",
+  "giro": "Que casi no sangre no es buena señal para el dolor: sin tapón, los nervios siguen al aire.",
+  "bucle": "El remate acaba en «los nervios al aire» y el gancho empieza en «Nervios al aire», con el mismo dedo.",
+  "revision": "Se cuenta con pero y por eso; el riesgo de fuga (8-15 s) lo cubre la entrada por la raja; queda abierto por qué duele dos veces, que contesta el largo."
+ },
+ "investigacion": {
+  "fuentes": 13,
+  "primarias": 2,
+  "datazos": [
+   "El peor grosor en el laboratorio son unas 65 micras, a unos 20 grados (Phys. Rev. E 110, 025003, 2024)",
+   "La yema tiene unas 241 unidades táctiles por cm² y la palma 58 (Johansson y Vallbo, J Physiol 1979)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Nervios al aire: eso es un corte de papel.",
+    "puntos": 4.6
+   },
+   {
+    "gancho": "Corte de papel: no es un rasguño, es una sierra.",
+    "puntos": 4.2
+   },
+   {
+    "gancho": "Una sierra en la yema: eso es un folio.",
+    "puntos": 4.0
+   },
+   {
+    "gancho": "Dientes de sierra: eso esconde una hoja de papel.",
+    "puntos": 4.0
+   },
+   {
+    "gancho": "Raja, pincha y quema: un simple papel.",
+    "puntos": 3.9
+   },
+   {
+    "gancho": "Cables pelados: así deja el papel tu dedo.",
+    "puntos": 3.8
+   },
+   {
+    "gancho": "Duele, quema y casi ni sangra: corte de papel.",
+    "puntos": 3.7
+   },
+   {
+    "gancho": "Tapa ese corte de papel: tiene nervios al aire.",
+    "puntos": 3.7
+   },
+   {
+    "gancho": "Quejarse por un corte de papel no es exagerar.",
+    "puntos": 3.0
+   },
+   {
+    "gancho": "Sesenta y cinco micras bastan para rajar un dedo.",
+    "puntos": 3.0
+   },
+   {
+    "gancho": "Mentira: un corte de papel no se cura al aire.",
+    "puntos": 2.9
+   }
+  ],
+  "elegido": "Nervios al aire: eso es un corte de papel.",
+  "motivo": "Abre con una palabra que ya duele, lleva la tesis entera y cabe en menos de 3 s; explica el dolor y no solo el corte, choca con el consejo de dejarlo al aire y permite el bucle.",
+  "composiciones": [
+   {
+    "texto": "La yema gigante llena el cuadro y la hoja, ya hundida, la recorre en diagonal: la piel se abre detrás del filo.",
+    "puntos": 4.7
+   },
+   {
+    "texto": "La hoja apenas toca la yema; la piel se hunde bajo el filo y cede.",
+    "puntos": 4.2
+   },
+   {
+    "texto": "El filo en primerísimo plano entra en la piel y la cámara retrocede.",
+    "puntos": 3.7
+   }
+  ],
+  "composicion": "Fotograma 0: la yema gigante llena el cuadro, piel cálida sobre fondo oscuro, con la hoja blanca ya hundida. 0-1 s: la hoja recorre la yema en diagonal y la piel se abre detrás del filo. 1-3 s: la cámara se acerca suave por la raja y empieza a subir hacia el filo, sin corte.",
+  "motivo_composicion": "El corte ya está pasando en el fotograma 0: se entiende sin sonido y da grima al instante.",
+  "paso_2": "APROBADO, 4/5: el papel ya corta en el fotograma 0, se entiende sin sonido y el subtítulo no tapa la herida."
+ },
+ "enlace_largo": "https://youtu.be/WI5ypKEddlA"
+}
