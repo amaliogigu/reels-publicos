@@ -1,0 +1,129 @@
+{
+ "titulo": "Abrazo del cielo (explicado) 🕊️",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que esos vídeos de Navidad en los que tu abuelo o tu madre que ya murieron te abrazan junto al árbol son un homenaje bonito y gratis, un recuerdo tuyo.",
+ "hueco": "Que la Universidad de Cambridge avisa de que las empresas podrían usar la cara de tus muertos para venderte cosas (Hollanek y Nowaczyk-Basińska, 2024). Muchos dirán que a ellos les ayudó a llorar y que es solo un homenaje.",
+ "primera_imagen": "A (supervisor): en F0 el abrazo ya está hecho: muñeco metálico gris sentado de espaldas junto a un árbol de líneas blancas con luces amarillas, y detrás un muñeco amarillo fosforito con halo que lo abraza (muñecos abajo, franja del subtítulo libre). 0-1 s el halo late y los brazos aprietan; la cámara se acerca despacio; en «anuncio» se aleja sin corte: un marco de móvil rodea la escena y entra arriba una etiqueta de precio amarilla balanceándose.",
+ "solucion": "Antes de subir la foto de tu familiar, busca en la web en cuántos días la borran; si no lo pone, no la subas. Si ya la subiste, la familia puede pedir que la borren (art. 3 LOPDGDD).",
+ "solucion_fuente": "AEPD (blog sobre servicios que convierten fotos con IA: desconfiar de los que no explican qué hacen con las imágenes ni cuánto las guardan) https://www.aepd.es/prensa-y-comunicacion/blog/riesgos-utilizar-servicios-convierten-fotografias-formato-ghibli ; INCIBE-OSI, privacidad en herramientas de IA https://www.incibe.es/ciudadania/blog/configuraciones-de-privacidad-y-recomendaciones-en-herramientas-de-ia-como-proteger ; Ley Orgánica 3/2018 (LOPDGDD), art. 3, datos de las personas fallecidas: los familiares pueden pedir su supresión https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673 ; AEPD, derechos sobre datos de personas fallecidas https://www.aepd.es/derechos-y-deberes/conoce-tus-derechos",
+ "frases": [
+  {
+   "texto": "Abuelo muerto abrazándote: es un anuncio.",
+   "clave": "anuncio",
+   "hook": true
+  },
+  {
+   "texto": "Y emociona, claro: verle otra vez junto al árbol. Pero alguien ha cobrado por ese abrazo.",
+   "clave": "cobrado"
+  },
+  {
+   "texto": "Es una plantilla de internet.",
+   "clave": "plantilla"
+  },
+  {
+   "texto": "Subes una foto tuya y otra de quien ya no está. Y la IA se inventa el abrazo.",
+   "clave": "inventa",
+   "dicho": "Subes una foto tuya y otra de quien ya no está. Y la i a se inventa el abrazo."
+  },
+  {
+   "texto": "Es como el fotomatón de la feria: echas la moneda y sale la foto. Solo que aquí la moneda es tu pena.",
+   "clave": "pena"
+  },
+  {
+   "texto": "Cada vídeo cuesta de dos a nueve dólares.",
+   "clave": "nueve"
+  },
+  {
+   "texto": "Y cuando lo subes y alguien llora, esa persona quiere el suyo. Tu pena es su anuncio gratis.",
+   "clave": "gratis"
+  },
+  {
+   "texto": "En Cambridge ya avisaron: las empresas podrían usar la cara de tus muertos para venderte cosas.",
+   "clave": "venderte"
+  },
+  {
+   "texto": "Haz esto: antes de subir su foto, busca en cuántos días la borran. Si no lo pone, no la subas. Y si ya la subiste, la ley deja a la familia pedir que la borren.",
+   "clave": "borran",
+   "solucion": true
+  },
+  {
+   "texto": "No era un abrazo del cielo: era un anuncio. Con la cara de tu abuelo muerto.",
+   "clave": "muerto"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Lloraste con un abrazo que se vende.",
+    "descartado": "«con un» entre las 3 primeras palabras"
+   },
+   {
+    "texto": "Abuelo muerto abrazándote: no es recuerdo, es anuncio.",
+    "media": 4.83
+   },
+   {
+    "texto": "Abuelo muerto, abrazo cobrado: tu pena es negocio.",
+    "media": 4.5
+   },
+   {
+    "texto": "Lloraste, pagaste, compartiste: ese abrazo del cielo vende.",
+    "media": 4.0
+   },
+   {
+    "texto": "Abrazo muerto, negocio vivo: tu pena es anuncio.",
+    "media": 3.67
+   },
+   {
+    "texto": "Abrazo celestial pagado: no es recuerdo, es anuncio.",
+    "media": 3.67
+   },
+   {
+    "texto": "Ese abrazo del cielo no es recuerdo: es anuncio.",
+    "descartado": "arranque flojo"
+   },
+   {
+    "texto": "Venden abrazos de muertos. Y tú lloraste.",
+    "descartado": "«de» entre las 3 primeras"
+   },
+   {
+    "texto": "Dos a nueve dólares por abrazar muertos.",
+    "descartado": "sin tesis"
+   },
+   {
+    "texto": "Haz esto antes de subir a tu abuelo.",
+    "descartado": "sin tesis"
+   },
+   {
+    "texto": "Te han vendido el abrazo de tu abuelo.",
+    "descartado": "arranque flojo"
+   },
+   {
+    "texto": "Fotomatón de muertos: echas pena, sale abrazo.",
+    "descartado": "no dice anuncio"
+   }
+  ],
+  "elegido": "Abuelo muerto abrazándote: es un anuncio.",
+  "motivo": "Tres palabras fuertes que coinciden con la primera imagen; «No es X: es Y» contra la creencia exacta (recuerdo); «anuncio» es más fuerte que «cobrado». Recortado tras la voz (la versión con «no es recuerdo» duraba 3,46 s); el «No es X: es Y» queda en el remate.",
+  "composiciones": [
+   {
+    "texto": "A: abrazo ya hecho en F0, halo que late, cámara se acerca y en «anuncio» se aleja a un marco de móvil con etiqueta de precio",
+    "media": 4.67
+   },
+   {
+    "texto": "B: muñeco solo en F0, el amarillo aparece y abraza",
+    "media": 3.83
+   },
+   {
+    "texto": "C: primer plano de brazos amarillos, se aleja al árbol y al móvil",
+    "media": 4.33
+   }
+  ],
+  "composicion": "A",
+  "motivo_composicion": "Se lee «muerto abrazándote» sin sonido en el primer segundo y la vuelta al móvil con precio cae en «anuncio»."
+ }
+}
