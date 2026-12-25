@@ -1,0 +1,145 @@
+{
+ "titulo": "Navidad de escaparate (explicado) 🎄",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que mirar Instagram y TikTok en la sobremesa de Navidad es desconectar un rato, y que las Navidades que salen ahí (mesas de revista, montañas de regalos) son de verdad mejores que la tuya.",
+ "hueco": "Que la gente se arrepiente más del rato en Instagram o TikTok (29 %) que del rato apostando (21 %): encuesta de Verasight en EE. UU. Muchos dirán que apostar es mucho peor (defendible con la tabla de Verasight).",
+ "primera_imagen": "A: F0 móvil vertical grande arriba (y 280-820) con una mesa navideña perfecta en líneas blancas y luces amarillas con halo; abajo (y 1080-1440) la cabeza de un muñeco metálico iluminada por la pantalla, cabizbajo; el pulgar ya hace scroll y entra otra mesa perfecta; en «foto» un flash amarillo; 1-3 s la cámara se aleja sin corte y la mesa resulta estar en un plató: trípode, foco y un muñeco recolocando un regalo vacío; alrededor, cajas tiradas en gris.",
+ "solucion": "Hoy mismo, poner un límite de unos 10 minutos al día a cada red en los ajustes del móvil (límite de tiempo de apps).",
+ "solucion_fuente": "Hunt, Marx, Lipson y Young (Universidad de Pensilvania, 2018, Journal of Social and Clinical Psychology): 10 minutos al día por red durante 3 semanas bajaron la soledad y la depresión. https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness ; https://techcrunch.com/2018/11/09/limiting-social-media-use-reduced-loneliness-and-depression-in-new-experiment/",
+ "frases": [
+  {
+   "texto": "Envidias Navidades montadas solo para la foto.",
+   "clave": "foto",
+   "hook": true
+  },
+  {
+   "texto": "Abres el móvil para desconectar, sí. Pero vuelves a la mesa peor.",
+   "clave": "peor"
+  },
+  {
+   "texto": "Porque no es su Navidad: es un escaparate.",
+   "clave": "escaparate"
+  },
+  {
+   "texto": "Y la gente se arrepiente más de ese rato que de apostar.",
+   "clave": "apostar"
+  },
+  {
+   "texto": "Es como poner tu salón al lado del de una tienda de muebles: el tuyo siempre pierde.",
+   "clave": "muebles"
+  },
+  {
+   "texto": "Y mientras, el listón sube: la OCU calcula ochocientos dieciocho euros por persona, y la mitad cree que gastará más de lo previsto.",
+   "clave": "ochocientos"
+  },
+  {
+   "texto": "A Instagram le viene genial: cada minuto que miras es un anuncio más.",
+   "clave": "anuncio"
+  },
+  {
+   "texto": "En una encuesta publicada este diciembre, casi tres de cada diez se arrepienten a menudo del rato en Instagram y TikTok. De apostar, solo dos.",
+   "clave": "tres",
+   "dicho": "En una encuesta publicada este diciembre, casi tres de cada diez se arrepienten a menudo del rato en Instagram y Tik Tok. De apostar, solo dos."
+  },
+  {
+   "texto": "Haz esto hoy: en los ajustes del móvil, ponle diez minutos al día a cada red. En la Universidad de Pensilvania, así bajaron la soledad y la tristeza en tres semanas.",
+   "clave": "diez",
+   "solucion": true
+  },
+  {
+   "texto": "Esa Navidad que envidias no es una Navidad: es una foto. La de verdad está en tu mesa.",
+   "clave": "mesa"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "g": "Envidias Navidades montadas solo para la foto.",
+    "nota": 4.67
+   },
+   {
+    "g": "Envidias Navidades que no existen.",
+    "nota": 3.5
+   },
+   {
+    "g": "Mentira: esas Navidades perfectas son un escaparate.",
+    "nota": 4.0
+   },
+   {
+    "g": "Te están vendiendo una Navidad falsa.",
+    "nota": 3.33
+   },
+   {
+    "g": "Deja de envidiar Navidades que no existen.",
+    "nota": 3.0
+   },
+   {
+    "g": "Mirar Navidades perfectas te deja peor.",
+    "nota": 3.0
+   },
+   {
+    "g": "Esa Navidad perfecta del móvil es un escaparate.",
+    "nota": 3.5
+   },
+   {
+    "g": "Navidades perfectas, montadas solo para la foto.",
+    "nota": 4.0
+   },
+   {
+    "g": "Envidiamos mesas que solo existen en la foto.",
+    "nota": 3.83
+   },
+   {
+    "g": "Escaparates, no Navidades: lo que miras hoy.",
+    "nota": 3.17
+   },
+   {
+    "g": "Envidias una Navidad que no existe.",
+    "nota": "descartado: artículo en las 3 primeras palabras"
+   },
+   {
+    "g": "No es su Navidad: es un escaparate.",
+    "nota": "descartado: arranque flojo (pasa a 3.ª frase)"
+   },
+   {
+    "g": "Suelta el móvil: esa Navidad es mentira.",
+    "nota": "descartado"
+   },
+   {
+    "g": "Arrepentidos: más por Instagram que por apostar.",
+    "nota": "descartado: sin tesis, quema el hueco"
+   },
+   {
+    "g": "Navidad falsa: mesas para la foto, regalos para la cámara.",
+    "nota": "descartado: más de 3 s"
+   }
+  ],
+  "elegido": "Envidias Navidades montadas solo para la foto.",
+  "motivo": "La primera palabra es una emoción que todos reconocen hoy, con el tú dentro del verbo; lleva la tesis entera (lo que envidias es un montaje) y es concreta y dibujable palabra a palabra (cara, mesa, montaje, flash).",
+  "composiciones": [
+   {
+    "c": "A. El plató detrás de la foto: móvil grande arriba con la mesa perfecta, cara del muñeco abajo iluminada; scroll en F0, flash en «foto»; la cámara se aleja y descubre el plató (trípode, foco, regalo vacío)",
+    "nota": 4.67
+   },
+   {
+    "c": "B. La foto de frente y luego quien la mira",
+    "nota": 3.67
+   },
+   {
+    "c": "C. La cara iluminada y entrar en la pantalla",
+    "nota": 3.67
+   },
+   {
+    "c": "D. El encuadre amarillo que se desliza al desorden",
+    "nota": 3.83
+   }
+  ],
+  "composicion": "A: F0 móvil vertical grande arriba (y 280-820) con una mesa navideña perfecta en líneas blancas y luces amarillas con halo; abajo (y 1080-1440) la cabeza de un muñeco metálico iluminada por la pantalla, cabizbajo; el pulgar ya hace scroll y entra otra mesa perfecta; en «foto» un flash amarillo; 1-3 s la cámara se aleja sin corte y la mesa resulta estar en un plató: trípode, foco y un muñeco recolocando un regalo vacío; alrededor, cajas tiradas en gris.",
+  "motivo_composicion": "Cuenta la frase en orden, un solo foco con el subtítulo libre en el centro, acción desde el F0 y el alejamiento sigue sin corte hasta «vuelves a la mesa peor»."
+ }
+}
