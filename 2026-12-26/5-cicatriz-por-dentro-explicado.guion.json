@@ -1,0 +1,150 @@
+{
+ "titulo": "Cicatriz por dentro (explicado) 😯",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.125
+ },
+ "frases": [
+  {
+   "texto": "Remendada, no curada: así está tu cicatriz.",
+   "clave": "Remendada",
+   "hook": true
+  },
+  {
+   "texto": "La herida se cierra, sí, pero la piel de antes no vuelve.",
+   "clave": "vuelve"
+  },
+  {
+   "texto": "Por eso ahí no sale ni un pelo, ni una gota de sudor.",
+   "clave": "pelo"
+  },
+  {
+   "texto": "Y por dentro, peor: la piel sana está tejida como una cesta de mimbre.",
+   "clave": "mimbre"
+  },
+  {
+   "texto": "En la cicatriz, las fibras van en fila, como espaguetis crudos.",
+   "clave": "espaguetis"
+  },
+  {
+   "texto": "Por eso el parche aguanta, como mucho, el ochenta por ciento de la fuerza.",
+   "clave": "ochenta"
+  },
+  {
+   "texto": "¿Y si el corte solo roza la capa de arriba? Ese sí se borra.",
+   "clave": "borra"
+  },
+  {
+   "texto": "Pero lo más raro: esta piel ya supo curarse sin dejar marca.",
+   "clave": "marca"
+  },
+  {
+   "texto": "Fue antes de nacer, más o menos hasta la semana veinticuatro.",
+   "clave": "nacer"
+  },
+  {
+   "texto": "Pero algo apaga ese poder: en ratones, en solo ocho días.",
+   "clave": "ocho"
+  },
+  {
+   "texto": "¿Que se note menos? Agua y jabón, vaselina, tirita nueva cada día y, ya cerrada, crema solar.",
+   "clave": "tirita",
+   "solucion": true
+  },
+  {
+   "texto": "Y aun así, no es piel nueva: es un remiendo.",
+   "clave": "remiendo"
+  }
+ ],
+ "creencia": "La herida se cura y, con los años, la piel vuelve a quedar como estaba.",
+ "hueco": "«A mí no me quedó marca»: si el corte solo roza la epidermis, se borra; si llega a la dermis, queda parche para siempre.",
+ "primera_imagen": "Fotograma 0: bloque de piel en macro que llena el cuadro, cálido, con poros y vello, sobre fondo casi negro; una herida roja y húmeda cruza por encima del centro y ya se está cerrando. 0-1 s: los bordes se juntan como una cremallera y detrás queda una franja lisa, brillante y sin vello. 1-3 s: la cámara se acerca despacio y rasante a la franja, y sigue sin corte hacia el frente del bloque.",
+ "solucion": "Vaselina, tirita nueva cada día y, con la herida ya cerrada, protector solar de 30 o más para que la cicatriz se note menos.",
+ "solucion_fuente": "AAD https://www.aad.org/public/everyday-care/injured-skin/burns/wound-care-minimize-scars · Cleveland Clinic https://health.clevelandclinic.org/how-to-prevent-scarring",
+ "historia": {
+  "protagonista": "La piel de cualquiera que tenga una cicatriz: quiere volver a ser la de antes y no puede.",
+  "apuesta": "Creer que con los años queda como estaba, cuando ese trozo no se recupera y solo se puede cuidar la herida para que se note menos.",
+  "abt": "La herida se cierra y parece curada, pero lo que queda es un parche sin pelo ni sudor y más débil; antes de nacer la piel sabía curarse sin marca, pero algo apagó ese poder, y por eso hoy toca cuidar la herida.",
+  "giro": "Esta misma piel ya supo curarse sin dejar marca, antes de nacer.",
+  "bucle": "«Es un remiendo» enlaza con «Remendada, no curada» sobre la misma franja lisa.",
+  "revision": "Se cuenta con pero y por eso; el riesgo de fuga (12-16 s) lo cubre la bajada al corte y las fibras que se rompen; queda abierto qué apagó ese poder, que contesta el largo."
+ },
+ "investigacion": {
+  "fuentes": 14,
+  "primarias": 4,
+  "datazos": [
+   "Antes de nacer la piel cura sin cicatriz, más o menos hasta la semana 24",
+   "En ratones ese poder se pierde en una ventana de ocho días: de tres antes de nacer a cinco después (Tam y Hsu, Cell, marzo de 2026)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Remendada, no curada: así está tu cicatriz.",
+    "puntos": 4.5
+   },
+   {
+    "gancho": "Piel remendada: eso es una cicatriz.",
+    "puntos": 4.2
+   },
+   {
+    "gancho": "Tu cicatriz no es piel: es un parche.",
+    "puntos": 4.2
+   },
+   {
+    "gancho": "Corte cerrado, piel perdida: mira tu cicatriz.",
+    "puntos": 4.2
+   },
+   {
+    "gancho": "Córtate hondo y tu piel no vuelve.",
+    "puntos": 0
+   },
+   {
+    "gancho": "Parche de por vida: eso es tu cicatriz.",
+    "puntos": 4.0
+   },
+   {
+    "gancho": "Toca tu cicatriz: ahí ya no hay piel.",
+    "puntos": 4.0
+   },
+   {
+    "gancho": "Calva y sin sudor: así es tu cicatriz.",
+    "puntos": 3.8
+   },
+   {
+    "gancho": "Piel rota, parche eterno: eso te queda.",
+    "puntos": 3.7
+   },
+   {
+    "gancho": "Te han mentido: tu cicatriz no está curada.",
+    "puntos": 3.7
+   },
+   {
+    "gancho": "Veinte por ciento menos fuerte: así queda.",
+    "puntos": 2.8
+   }
+  ],
+  "elegido": "Remendada, no curada: así está tu cicatriz.",
+  "motivo": "Las tres primeras palabras ya son la tesis, «remendada» se ve mientras se oye y al decir «cicatriz» es veraz (los raspones que se borran no dejan cicatriz).",
+  "composiciones": [
+   {
+    "texto": "Fotograma 0: bloque de piel en macro que llena el cuadro, cálido, con poros y vello, sobre fondo casi negro; una herida roja y húmeda cruza por encima del centro y ya se está cerrando. 0-1 s: los bordes se juntan como una cremallera y detrás queda una franja lisa, brillante y sin vello. 1-3 s: la cámara se acerca despacio y rasante a la franja, y sigue sin corte hacia el frente del bloque.",
+    "puntos": 5
+   },
+   {
+    "texto": "Bloque en tres cuartos con el corte ya visible y fibras que saltan de lado a lado como puntadas.",
+    "puntos": 3.8
+   },
+   {
+    "texto": "A ras de piel, bosque de vello y la herida como un barranco que se rellena.",
+    "puntos": 4
+   }
+  ],
+  "composicion": "Fotograma 0: bloque de piel en macro que llena el cuadro, cálido, con poros y vello, sobre fondo casi negro; una herida roja y húmeda cruza por encima del centro y ya se está cerrando. 0-1 s: los bordes se juntan como una cremallera y detrás queda una franja lisa, brillante y sin vello. 1-3 s: la cámara se acerca despacio y rasante a la franja, y sigue sin corte hacia el frente del bloque.",
+  "paso_2": "APROBADO, 4/5. Primeros 96 fotogramas vistos con subtítulos: sin cambios imprescindibles.",
+  "motivo_composicion": "Se entiende en un segundo: herida roja, se cierra, queda un parche calvo, con un solo foco por encima del subtítulo."
+ },
+ "enlace_largo": "https://youtu.be/YQdc3zyyURs"
+}
