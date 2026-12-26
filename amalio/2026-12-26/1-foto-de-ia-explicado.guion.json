@@ -1,0 +1,149 @@
+{
+ "titulo": "Foto de IA (explicado) 📸",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que la foto de un anuncio puede estar retocada, pero lo que sale en ella existe: si ves un mercadillo lleno de luces en la foto, al llegar habrá un mercadillo con luces.",
+ "hueco": "Que la foto de la hamburguesa del cartel tampoco fue nunca real, así que una foto de IA «es lo mismo de siempre»; y que el vendedor de Mánchester defienda que «en persona se ve aún mejor». Mucha gente dirá que no pasa nada, que todo el mundo usa IA (el puesto de Nueva York: «Es barato. Es rápido.»).",
+ "primera_imagen": "Móvil contra realidad: el muñeco metálico grande abajo (y 1150-1900) sostiene en alto un móvil enorme (y 230-800) con un mercadillo de luces amarillas con halo; desde el fotograma 0 el pulgar desliza y las luces titilan; en «vacío» baja el móvil y detrás aparece el almacén de hormigón en líneas grises con cinco puestos y una bombilla; respingo y brazos caídos; en «IA» la pantalla se deshace en píxeles.",
+ "solucion": "Antes de pagar o ir, no fiarse de los ojos (ya no se nota a simple vista): mantener el dedo sobre la foto del anuncio y pulsar «Buscar con Google» (búsqueda inversa, Google Lens), y mirar las fotos que ha subido la gente que ya fue.",
+ "solucion_fuente": "OCU (búsqueda inversa con Google Imágenes/Lens para detectar imágenes falsas): https://www.ocu.org/tecnologia/inteligencia-artificial/informes/detectar-videos-audios-falsos ; Malwarebytes (07/2026, ya no se distinguen a simple vista; Google Lens y TinEye): https://www.malwarebytes.com/es/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+ "frases": [
+  {
+   "texto": "Foto preciosa, mercadillo vacío: era IA.",
+   "clave": "vacío",
+   "hook": true,
+   "dicho": "Foto preciosa mercadillo vacío: era i a."
+  },
+  {
+   "texto": "Ya, la hamburguesa del cartel siempre sale más gorda. Pero existe. Este mercadillo, no.",
+   "clave": "hamburguesa"
+  },
+  {
+   "texto": "En Inglaterra, un mercadillo navideño se anunció con fotos de IA.",
+   "clave": "Inglaterra",
+   "dicho": "En Inglaterra, un mercadillo navideño se anunció con fotos de i a."
+  },
+  {
+   "texto": "Prometían más de cincuenta puestos. La gente encontró unos cinco, en un almacén de hormigón.",
+   "clave": "cinco"
+  },
+  {
+   "texto": "Lo cancelaron y devolvieron el dinero.",
+   "clave": "dinero"
+  },
+  {
+   "texto": "Y no es un caso suelto: esta Navidad la gente se rebela contra los anuncios con IA.",
+   "clave": "rebela",
+   "dicho": "Y no es un caso suelto: esta Navidad la gente se rebela contra los anuncios con i a."
+  },
+  {
+   "texto": "¿Por qué? Porque antes una foto bonita costaba un fotógrafo. Ahora, una frase.",
+   "clave": "frase"
+  },
+  {
+   "texto": "En Estados Unidos, casi siete de cada diez pequeños negocios iban a usar IA esta Navidad.",
+   "clave": "siete",
+   "dicho": "En Estados Unidos, casi siete de cada diez pequeños negocios iban a usar i a esta Navidad."
+  },
+  {
+   "texto": "Antes de pagar, no te fíes de tus ojos: ya no se nota. Mantén el dedo sobre la foto, «Buscar con Google», y mira las fotos de la gente que ya fue.",
+   "clave": "Google",
+   "solucion": true
+  },
+  {
+   "texto": "Porque esa foto preciosa no es un mercadillo: es lo que una máquina se imaginó.",
+   "clave": "imaginó"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Foto preciosa, mercadillo vacío: era IA.",
+    "media": 4.67
+   },
+   {
+    "gancho": "Foto preciosa, almacén de hormigón: era IA.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Ese mercadillo navideño tan bonito no existe.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Fotos de IA: cincuenta puestos prometidos, cinco reales.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Luces, árboles, gente… todo inventado por una máquina.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Esa foto preciosa del anuncio no existe.",
+    "media": 3.5
+   },
+   {
+    "gancho": "Mira bien esa foto: el mercadillo no existe.",
+    "media": 3.5
+   },
+   {
+    "gancho": "Te han timado con una foto de IA.",
+    "media": 3.33
+   },
+   {
+    "gancho": "Pagaste entrada por una foto que no existe.",
+    "media": 3.17
+   },
+   {
+    "gancho": "Cincuenta puestos en la foto. Cinco de verdad.",
+    "media": 0,
+    "descartado": "no dice que era IA"
+   },
+   {
+    "gancho": "No es un mercadillo: es una foto inventada.",
+    "media": 0,
+    "descartado": "tres primeras palabras flojas"
+   },
+   {
+    "gancho": "Haz esto antes de ir a un mercadillo.",
+    "media": 0,
+    "descartado": "sin tesis"
+   },
+   {
+    "gancho": "La hamburguesa del cartel, ahora ni existe.",
+    "media": 0,
+    "descartado": "artículo y sin contexto"
+   },
+   {
+    "gancho": "Mentira navideña: la foto del mercadillo no existe.",
+    "media": 0,
+    "descartado": "tercera palabra floja"
+   }
+  ],
+  "elegido": "Foto preciosa, mercadillo vacío: era IA.",
+  "motivo": "6 palabras, tres primeras fuertes, tesis entera (lo que viste, lo que había y la causa), todo el mundo ha visto la foto bonita de un mercadillo en el móvil y encaja palabra a palabra con la imagen. «Vacío»: una vendedora lo describió como «un espacio vacío» (Dexterto/BBC).",
+  "composiciones": [
+   {
+    "texto": "Móvil contra realidad (muñeco grande con móvil enorme; en «vacío» baja el móvil y aparece el almacén con cinco puestos; en «IA» la pantalla se deshace en píxeles)",
+    "media": 4.67
+   },
+   {
+    "texto": "Marco que cae",
+    "media": 4.17
+   },
+   {
+    "texto": "Pegatina que se despega",
+    "media": 4.17
+   },
+   {
+    "texto": "Decorado de cartón",
+    "media": 3.83
+   }
+  ],
+  "composicion": "Móvil contra realidad",
+  "motivo_composicion": "El anuncio se ve en el móvil (identifica), foto y realidad en el mismo plano, subtítulo en el hueco entre móvil y cabeza, movimiento desde el fotograma 0, amarillo solo en las luces de la mentira."
+ }
+}
