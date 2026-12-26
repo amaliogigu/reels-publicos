@@ -1,0 +1,184 @@
+{
+ "titulo": "Ardor de estómago (explicado) 🔥",
+ "idioma": "es",
+ "cuenta": "datazos",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "frases": [
+  {
+   "texto": "Arde tu esófago, no tu estómago.",
+   "clave": "esófago",
+   "hook": true
+  },
+  {
+   "texto": "Sí, el ácido sale del estómago, pero allí no quema.",
+   "clave": "ácido"
+  },
+  {
+   "texto": "Este tubo es piel desnuda, como el interior de la mejilla.",
+   "clave": "mejilla"
+  },
+  {
+   "texto": "Al fondo, una válvula lo cierra como una goma de pelo.",
+   "clave": "válvula"
+  },
+  {
+   "texto": "Debajo, el estómago va blindado con moco y bicarbonato.",
+   "clave": "blindado"
+  },
+  {
+   "texto": "Pero anoche la cena lo estiró como un globo.",
+   "clave": "globo"
+  },
+  {
+   "texto": "Y al estirarse, la válvula se abre sola.",
+   "clave": "abre"
+  },
+  {
+   "texto": "Pero el ácido no se mezcla con la cena.",
+   "clave": "mezcla"
+  },
+  {
+   "texto": "Flota encima, en una bolsa justo bajo la válvula.",
+   "clave": "bolsa"
+  },
+  {
+   "texto": "pH uno coma seis: más ácido que el zumo de limón.",
+   "clave": "limón"
+  },
+  {
+   "texto": "Y aquí importa de qué lado duermes.",
+   "clave": "lado"
+  },
+  {
+   "texto": "Sobre el derecho, la válvula queda sumergida en esa bolsa.",
+   "clave": "sumergida"
+  },
+  {
+   "texto": "El ácido tarda noventa segundos en irse del esófago.",
+   "clave": "noventa"
+  },
+  {
+   "texto": "Sobre el izquierdo, solo treinta y cinco.",
+   "clave": "izquierdo"
+  },
+  {
+   "texto": "Esta Nochevieja, tres horas entre cena y cama, y a dormir del lado izquierdo.",
+   "clave": "horas",
+   "solucion": true
+  },
+  {
+   "texto": "Si arde más de dos veces por semana, al médico.",
+   "clave": "médico"
+  },
+  {
+   "texto": "No es exceso de ácido: es una válvula abierta, y arde tu esófago.",
+   "clave": "abierta"
+  }
+ ],
+ "creencia": "Lo que arde después de cenar es el estómago, por exceso de ácido o por la comida pesada (de ahí lo de «ardor de estómago»).",
+ "hueco": "El lado de la cama: sobre el derecho el ácido tarda noventa segundos en irse del esófago y sobre el izquierdo treinta y cinco (Schuitenmaker 2022; metaanálisis 2023 PMC10078437): sobre el derecho la válvula queda sumergida. Objeción esperada: «del derecho, que el estómago vacía mejor».",
+ "primera_imagen": "Fotograma 0: esófago y estómago cortados por la mitad llenando la pantalla vertical, rosados y húmedos sobre fondo casi negro con luz cálida lateral; el tubo arriba, la válvula (anillo de músculo) abierta, la cúpula del estómago con la cena y el ácido amarillo verdoso abajo; una lengua de ácido ya sube por el tubo y la pared que toca está roja e incandescente en el tercio superior. 0-1 s: el ácido sube y el rojo se extiende con brillo de calor, mientras en el estómago el ácido reposa sobre la mucosa brillante sin dañarla. 1-3 s: la cámara baja suave siguiendo el ácido de vuelta por la válvula hasta el estómago (relevo) y arranca el plano continuo hasta el 20.",
+ "solucion": "Dejar tres horas entre la cena y la cama y, ya tumbado, sobre el lado izquierdo; al médico si arde más de dos veces por semana.",
+ "solucion_fuente": "Guía ACG 2022 (Katz et al., PubMed 34807007); Fujiwara et al. Am J Gastroenterol 2005 (OR 7,45 con menos de 3 h); Schuitenmaker et al. Am J Gastroenterol 2022; metaanálisis 2023 PMC10078437; Cleveland Clinic.",
+ "investigacion": {
+  "fuentes": 21,
+  "primarias": 6,
+  "datazos": [
+   "Después de comer el ácido no se mezcla: flota una bolsa de ácido sin tamponar, pH 1,6, justo en la unión con el esófago (Fletcher et al., Gastroenterology 2001)",
+   "Sobre el lado izquierdo el ácido se limpia del esófago en 35 s frente a 90 s sobre el derecho (Schuitenmaker et al., Am J Gastroenterol 2022)",
+   "El esófago no tiene capa de moco ni segrega bicarbonato, a diferencia del estómago (PMC2995989)"
+  ]
+ },
+ "historia": {
+  "protagonista": "El esófago del espectador la noche después de la cena de Navidad: un tubo de piel desnuda que sufre el ácido que el estómago aguanta sin problema.",
+  "apuesta": "Si no sabe qué es lo que arde ni por qué, en Nochevieja repetirá lo mismo (cenar tarde, acostarse enseguida, tumbarse del lado que no toca) y pasará otra noche con el pecho quemando.",
+  "abt": "El estómago está lleno de ácido y no le pasa nada porque va blindado con moco y bicarbonato, pero la cena grande lo estira, la válvula se abre sola y encima de la comida flota una bolsa de ácido puro justo debajo; por eso lo que arde es el esófago, y por eso importan las horas entre la cena y la cama y el lado sobre el que te tumbas.",
+  "giro": "Después de comer el ácido no se mezcla con la cena: flota encima, como una bolsa de ácido puro (pH 1,6, más ácido que el limón) justo debajo de la válvula (Fletcher 2001).",
+  "bucle": "El remate «No es exceso de ácido: es una válvula abierta, y arde tu esófago» vuelve al encuadre del fotograma 0 (el corte con el tubo rojo arriba) y la primera frase parece su continuación.",
+  "revision": "1) Sí: el estómago aguanta el ácido, pero la cena lo estira, la válvula se abre y deja una bolsa de ácido puro justo debajo; por eso arde el esófago y por eso tres horas y el lado izquierdo. 2) Riesgo en el 6-10 s (anatomía): la cámara viaja sin parar y a los 8-10 s llega «el estómago va blindado», que choca con la creencia; hacia el 75 % tira la pregunta del lado. 3) Sí: nadie sabe que el ácido flota en una bolsa más ácida que el limón ni que sobre el derecho la válvula queda sumergida. 4) Sí: derecho o izquierdo abre la discusión y Nochevieja da razón para enviarlo."
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Arde tu esófago, no tu estómago.",
+    "media": 4.83
+   },
+   {
+    "gancho": "Abrasa tu esófago, no tu estómago.",
+    "media": 4.67
+   },
+   {
+    "gancho": "Anoche ardía tu esófago, no tu estómago.",
+    "media": 4.5
+   },
+   {
+    "gancho": "Ácido puro quemando tu esófago tras cenar.",
+    "media": 4.17
+   },
+   {
+    "gancho": "Te han mentido: no te arde el estómago.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Quemaduras de ácido en tu esófago, cada cena.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Ese ardor de anoche no es tu estómago.",
+    "media": 0,
+    "descartado": "3 primeras palabras flojas"
+   },
+   {
+    "gancho": "No te arde el estómago: te arde el esófago.",
+    "media": 0,
+    "descartado": "artículo entre las 3 primeras, 9 palabras"
+   },
+   {
+    "gancho": "Duerme del lado derecho y arderás más.",
+    "media": 0,
+    "descartado": "no lleva la tesis"
+   },
+   {
+    "gancho": "Noventa segundos de ácido dentro de tu garganta.",
+    "media": 0,
+    "descartado": "sin tesis, inexacto"
+   },
+   {
+    "gancho": "¿Sabías que el ardor no es del estómago?",
+    "media": 0,
+    "descartado": "arranque prohibido"
+   },
+   {
+    "gancho": "Tu estómago no arde: arde tu esófago.",
+    "media": 0,
+    "descartado": "arranque flojo"
+   }
+  ],
+  "elegido": "Arde tu esófago, no tu estómago.",
+  "motivo": "Seis palabras, unos 2 s; abre con el verbo del dolor que todos asocian a «ardor» y mete la tesis entera (No es X: es Y); coincide palabra a palabra con la imagen: tubo rojo arriba, estómago intacto abajo.",
+  "composiciones": [
+   {
+    "composicion": "A: corte vertical de esófago y estómago con el ácido subiendo y la pared roja arriba; la cámara baja siguiendo el ácido.",
+    "media": 4.83
+   },
+   {
+    "composicion": "B: dentro del tubo, túnel rosado con el ácido entrando hacia cámara.",
+    "media": 4.0
+   },
+   {
+    "composicion": "C: macro de la pared quemándose y dolly atrás.",
+    "media": 4.0
+   },
+   {
+    "composicion": "D: de abajo arriba, del estómago al tubo.",
+    "media": 3.67
+   }
+  ],
+  "composicion": "Fotograma 0: esófago y estómago cortados por la mitad llenando la pantalla vertical, rosados y húmedos sobre fondo casi negro con luz cálida lateral; el tubo arriba, la válvula (anillo de músculo) abierta, la cúpula del estómago con la cena y el ácido amarillo verdoso abajo; una lengua de ácido ya sube por el tubo y la pared que toca está roja e incandescente en el tercio superior. 0-1 s: el ácido sube y el rojo se extiende con brillo de calor, mientras en el estómago el ácido reposa sobre la mucosa brillante sin dañarla. 1-3 s: la cámara baja suave siguiendo el ácido de vuelta por la válvula hasta el estómago (relevo) y arranca el plano continuo hasta el 20.",
+  "motivo_composicion": "La única que se entiende sin sonido en 1 s: el corte enseña a la vez el tubo que quema y el estómago que no, que es la tesis; el rojo en el tercio superior no lo tapa el subtítulo; monta el viaje del ácido hacia abajo y el último plano vuelve a este encuadre para el bucle."
+ }
+}
