@@ -1,0 +1,1306 @@
+{
+ "titulo": "Lo más sano de fumar no es el de liar ni la cachimba",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "formato": "horizontal",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.3
+ },
+ "creencia": "Hay formas de fumar menos malas: el de liar es más natural, el light más suave, la cachimba se filtra en el agua, el puro no se traga y uno al día casi no cuenta; y lo ya fumado no tiene arreglo, así que para qué dejarlo.",
+ "hueco": "El vaper: la revisión Cochrane 2025 (más de 100 estudios, certeza alta) dice que el vaper con nicotina ayuda a dejar el tabaco a más gente que los parches (unas 9 de cada 100 frente a 6), pero lleva la misma nicotina, nadie sabe qué hace en 30 años, Sanidad no lo recomienda y lo regula como tabaco, y lo usan sobre todo jóvenes que nunca fumaron. El vídeo da las dos posturas y no recomienda nada: «menos malo» no es «sano».",
+ "primera_imagen": "Fotograma 0: macro sobre madera oscura barnizada, luz cálida lateral; en el tercio de abajo, llenando el ancho, la picadura (papel arrugado, hebras doradas), el light (corona de agujeritos en el filtro) y la cazoleta de la cachimba con el carbón al rojo, YA encendidos; en el aire de arriba flotan burbujas azules brillantes de oxígeno. 0-1 s: las tres brasas se avivan a la vez (naranja vivo) y suben tres hilos de humo gris. 1-3 s: travelling lento a la derecha que pasa por cada objeto al ritmo de «picadura, light, cachimba»; en «roban oxígeno» los hilos de humo se tragan las burbujas azules una a una (se apagan en gris) y la cámara sigue hacia el hueco limpio de la madera donde quedan burbujas: la frase 1.",
+ "solucion": "Cuando llegan las ganas de fumar, duran unos minutos (3-5) y se van aunque no se fume: tener a mano qué hacer esos minutos (andar, beber agua, mascar chicle sin azúcar, llamar a alguien). Y pedir ayuda en el centro de salud (médico o enfermera), que dobla las probabilidades de dejarlo y en España es gratis. Si la tos de las primeras semanas dura más de un mes o hay sangre, al médico. Sin medicamentos ni dosis.",
+ "solucion_fuente": "NHS https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/understand-your-smoking-triggers-and-cravings/ · OMS https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation (también HSE https://www2.hse.ie/living-well/quit-smoking/get-help-to-quit/cravings-withdrawal/ y Mayo Clinic https://www.mayoclinic.org/healthy-lifestyle/quit-smoking/in-depth/nicotine-craving/art-20045454) · NHS (las ganas duran unos minutos) https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/understand-your-smoking-triggers-and-cravings/ · OMS (con ayuda se doblan las posibilidades) https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation",
+ "historia": {
+  "protagonista": "El pulmón y la sangre de quien mira: los del cigarro de la terraza, la cachimba con amigos o el de liar del colega; un pulmón que cree que alguna forma de fumar le sale más barata y que guarda, sin saberlo, células escondidas para reconstruirse.",
+  "apuesta": "Si se cree el ranking de la terraza, se sigue fumando «lo menos malo» pensando que no cuenta, y se tira la toalla con el «ya para qué», justo cuando dejarlo devuelve casi todo.",
+  "abt": "Todo el mundo tiene su ranking de lo menos malo de fumar (de liar, light, cachimba, puro, uno al día) y cree que lo fumado ya no tiene arreglo, pero cada forma le roba oxígeno a la sangre y deja erratas en el ADN del pulmón (una cada ~15 cigarrillos), y aun así el pulmón guarda células escondidas que se libraron del humo y lo repueblan al dejarlo; por eso dejarlo devuelve casi todo y el puesto uno del ranking sigue siendo el mismo: el oxígeno.",
+  "giro": "Cuando todo parece perdido (1 de cada 4 células del bronquio con erratas peligrosas, 5.300 mutaciones de más), el mismo estudio (Yoshida, Nature 2020) encuentra en los exfumadores muchas células casi como las de quien nunca fumó, con telómeros más largos: células quietas y escondidas que se libraron del humo y repueblan el bronquio. Y dejarlo devuelve casi todo (Jha: antes de los 40, ~90 % del riesgo extra; en unos 10 años, cerca de quien nunca fumó, la mitad en 3). Va en el 61-64 % del vídeo.",
+  "bucle": "La última frase («No es una forma de fumar: es el oxígeno que cada calada le quita a la sangre») vuelve a la madera oscura del primer plano con la fila de objetos y el hueco del oxígeno; la brasa del de liar se aviva y suben los tres hilos de humo, que es el fotograma 0, así que «Picadura, cachimba, light: ningún tabaco es sano» empieza otra vez sin costura.",
+  "capitulos": [
+   {
+    "n": 0,
+    "titulo": "Lo más sano de fumar",
+    "pregunta": "¿Qué es lo menos malo de fumar?",
+    "abt": "Todo el mundo tiene su ranking de lo menos malo de fumar (de liar, light, cachimba, poquito), pero lo único sano es el oxígeno y cada calada mete un gas que le quita el sitio en la sangre; por eso hay que seguir una sola calada para ver si algún puesto del ranking se salva."
+   },
+   {
+    "n": 1,
+    "titulo": "Diez segundos hasta el cerebro",
+    "pregunta": "¿Por qué una sola calada engancha tanto?",
+    "abt": "Una calada lleva nicotina al cerebro en unos diez segundos y engancha, pero la nicotina es el insecticida que la planta fabrica contra los bichos y viaja con más de 7.000 sustancias, 70 que causan cáncer; por eso la pregunta es si alguna forma de fumar se libra de eso."
+   },
+   {
+    "n": 2,
+    "titulo": "El de liar y el light",
+    "pregunta": "¿De verdad el de liar es más natural?",
+    "abt": "El de liar parece más casero y el light más suave, pero en Alicante 11 marcas de picadura no salieron menos peligrosas (más nicotina, igual de monóxido) y los agujeritos del light hacen dar caladas más hondas que llevan el humo al fondo del pulmón; por eso la UE prohibió la palabra light, y queda el puesto que todo el mundo cree que filtra: la cachimba."
+   },
+   {
+    "n": 3,
+    "titulo": "La cachimba y el puro",
+    "pregunta": "¿El agua de la cachimba limpia el humo?",
+    "abt": "El agua de la cachimba parece lavar el humo y el puro ni se traga, pero el monóxido es un gas que atraviesa el agua, una hora de cachimba es el humo de hasta 100 cigarrillos y el puro lleva el cáncer a la boca, la laringe y el esófago; por eso queda el último puesto, el más defendido: fumar poquito."
+   },
+   {
+    "n": 4,
+    "titulo": "Solo uno al día",
+    "pregunta": "¿Un cigarrillo al día es casi como no fumar?",
+    "abt": "Parece lógico que uno al día sea la vigésima parte del riesgo, pero 141 estudios dicen que ya da casi la mitad del riesgo extra de infarto de una cajetilla y cada cigarrillo quita unos 20 minutos de vida; por eso lo peor no está en el reloj, sino escrito dentro del pulmón."
+   },
+   {
+    "n": 5,
+    "titulo": "Una errata cada 15 cigarrillos",
+    "pregunta": "¿Qué deja escrito el humo dentro del pulmón?",
+    "abt": "Cada célula del bronquio guarda su ADN, pero el humo le mete una errata de media cada 15 cigarrillos, hasta que 1 de cada 4 células lleva una peligrosa, y deja quietos los cilios que barren; por eso parece que lo fumado ya no tiene arreglo y que dejarlo no sirve."
+   },
+   {
+    "n": 6,
+    "titulo": "Las células escondidas",
+    "pregunta": "¿Puede un pulmón lleno de erratas volver atrás?",
+    "abt": "Parecía que el pulmón dañado no tenía vuelta, pero en los exfumadores el bronquio se repuebla con células escondidas que se libraron del humo, los cilios vuelven a barrer y el monóxido se va en un día; por eso dejarlo devuelve casi todo, a cualquier edad, y salta la gran pregunta: ¿y el vaper?"
+   },
+   {
+    "n": 7,
+    "titulo": "¿Y el vaper?",
+    "pregunta": "¿El vaper es la salida o la misma trampa con otra forma?",
+    "abt": "El vaper con nicotina ayuda a dejar el tabaco a más gente que los parches (9 de cada 100 frente a 6), pero lleva la misma nicotina, nadie sabe qué hace en 30 años y lo usan sobre todo jóvenes que nunca fumaron; por eso la discusión sigue abierta, y lo único seguro es qué hacer cuando aprietan las ganas."
+   },
+   {
+    "n": 8,
+    "titulo": "Cinco minutos",
+    "pregunta": "¿Qué se puede hacer cuando llegan las ganas de fumar?",
+    "abt": "Las ganas parecen eternas, pero duran de 3 a 5 minutos y se van solas, y con ayuda del centro de salud (gratis) dejarlo es el doble de probable; por eso el puesto uno del ranking sigue siendo el mismo: no es una forma de fumar, es el oxígeno."
+   }
+  ],
+  "revision": {
+   "1": "Sí: todo el mundo tiene su ranking de lo menos malo de fumar y cree que lo fumado no tiene arreglo, pero cada forma roba oxígeno y deja erratas en el pulmón, y aun así el pulmón guarda células escondidas que lo repueblan; por eso dejarlo devuelve casi todo y el puesto uno sigue siendo el oxígeno.",
+   "2": "En el 0:06-0:18 se iría quien ya vio el Short: ahí entra el monóxido «más de 200 veces más fuerte» que se sienta en el asiento del oxígeno, y a los 22-29 s la promesa («qué esconde el pulmón para reconstruirse»). En las transiciones siempre hay re-gancho: «cada puesto tiene un estudio que lo tumba», «¿se libra alguno del ranking?», «lo suave estaba en el nombre», «queda el último puesto, el más defendido», «lo más raro no se ve en ningún reloj: se queda escrito», «apareció algo que nadie esperaba», «la pregunta que divide a todo el mundo», «lo que sí se sabe». El tramo más flojo era el de los minutos de vida: se acortó (fuera la jornada laboral y el ictus) y se ató al estadio de 50.000 vidas. Reescrito: quitados el ritual del de liar, el pan de horno, la subida del de liar en España y la cifra de 1 de cada 4 fumadores, para no pasar de 1.650 palabras.",
+   "3": "Sí: el titular y el Short dicen «no hay forma sana de fumar»; el giro es que el pulmón de un exfumador se repuebla con células escondidas que el humo no tocó, y que la nicotina es el insecticida de la planta. Del Short no salía nada de eso.",
+   "4": "Sí: vuelve al primer plano y al «puesto uno» del Short en bucle, y deja viva la discusión del vaper (puerta de salida o de entrada), además de los mitos del de liar y la cachimba que cada uno tiene en su grupo de amigos."
+  }
+ },
+ "frases": [
+  {
+   "texto": "Picadura, light y cachimba te roban oxígeno.",
+   "clave": "oxígeno",
+   "capitulo": 0,
+   "titulo_capitulo": "Lo más sano de fumar",
+   "imagen": "Fotograma 0: macro sobre madera oscura barnizada, luz cálida lateral; en el tercio de abajo, llenando el ancho, la picadura (papel arrugado, hebras doradas), el light (corona de agujeritos en el filtro) y la cazoleta de la cachimba con el carbón al rojo, YA encendidos; en el aire de arriba flotan burbujas azules brillantes de oxígeno. 0-1 s: las tres brasas se avivan a la vez (naranja vivo) y suben tres hilos de humo gris. 1-3 s: travelling lento a la derecha que pasa por cada objeto al ritmo de «picadura, light, cachimba»; en «roban oxígeno» los hilos de humo se tragan las burbujas azules una a una (se apagan en gris) y la cámara sigue hacia el hueco limpio de la madera donde quedan burbujas: la frase 1.",
+   "hook": true,
+   "dicho": "Picadura light y cachimba te roban oxígeno."
+  },
+  {
+   "texto": "Hay un ranking de lo menos malo, sí: su número uno es respirar.",
+   "clave": "respirar",
+   "capitulo": 0,
+   "imagen": "Sin cortar, la cámara deja atrás la fila y llega a un hueco limpio de la madera donde flotan burbujas azules brillantes de oxígeno, con una etiqueta pequeña «n.º 1»."
+  },
+  {
+   "texto": "Y las tres lo roban con el mismo truco.",
+   "clave": "truco",
+   "capitulo": 0,
+   "imagen": "La brasa del de liar entra por la izquierda y se pone al rojo vivo con una calada; el hilo de humo se traga las burbujas azules y la cámara lo sigue hasta unos labios en macro, con sus pliegues y su brillo húmedo."
+  },
+  {
+   "texto": "Porque el humo trae monóxido de carbono.",
+   "clave": "monóxido",
+   "capitulo": 0,
+   "imagen": "Sin cortar, la cámara entra con el humo por los labios y baja por un bronquio rosado y húmedo con anillos de cartílago; entre el humo gris viajan bolitas negras mate: el monóxido."
+  },
+  {
+   "texto": "Y se agarra a la sangre más de 200 veces más fuerte que el oxígeno.",
+   "clave": "fuerte",
+   "capitulo": 0,
+   "imagen": "Al fondo del bronquio, la pared fina de un alvéolo y detrás un capilar con glóbulos rojos en fila, discos rojos brillantes; una bolita negra cruza la pared, se encaja en un glóbulo y echa fuera la burbuja azul. Etiqueta «×200».",
+   "dicho": "Y se agarra a la sangre más de doscientas veces más fuerte que el oxígeno."
+  },
+  {
+   "texto": "Se sienta en su asiento y tarda horas en levantarse.",
+   "clave": "asiento",
+   "capitulo": 0,
+   "imagen": "La cámara sigue pegada al glóbulo: la bolita negra se queda encajada en el hueco del oxígeno mientras la burbuja azul rebota alrededor sin poder entrar."
+  },
+  {
+   "texto": "Al acabar sabrás por qué ninguna forma de fumar se libra.",
+   "clave": "libra",
+   "capitulo": 0,
+   "imagen": "La cámara se retira despacio sobre la fila de glóbulos que avanza por el capilar; algunos llevan su bolita negra."
+  },
+  {
+   "texto": "Y qué esconde el pulmón para reconstruirse cuando lo dejas.",
+   "clave": "reconstruirse",
+   "capitulo": 0,
+   "imagen": "En la pared del bronquio, en un pliegue en penumbra, brilla un grupito de células rosadas y lisas, intactas, entre células grises y moteadas."
+  },
+  {
+   "texto": "En quien fuma, hasta 1 de cada 10 plazas de oxígeno de la sangre va ocupada así.",
+   "clave": "ocupada",
+   "capitulo": 0,
+   "imagen": "Vuelta al capilar: en la fila de glóbulos, uno de cada diez lleva la bolita negra; contador «1/10».",
+   "dicho": "En quien fuma, hasta una de cada diez plazas de oxígeno de la sangre va ocupada así."
+  },
+  {
+   "texto": "Es como subir a la montaña sin moverte del sofá.",
+   "clave": "montaña",
+   "capitulo": 0,
+   "imagen": "El cojín de un sofá en macro, terciopelo granate con sus fibras; detrás, desenfocada, una cumbre nevada, y muy pocas burbujas azules flotando en el aire."
+  },
+  {
+   "texto": "Y aun así, casi todo el mundo tiene su ranking.",
+   "clave": "ranking",
+   "capitulo": 0,
+   "imagen": "Vuelve la madera oscura: el de liar, el light, la cachimba y un cigarrillo solo se colocan en escalones de un podio de madera."
+  },
+  {
+   "texto": "El de liar, más natural: solo tabaco y papel.",
+   "clave": "natural",
+   "capitulo": 0,
+   "imagen": "Macro de un papel de fumar fino y translúcido que se abre; dentro, hebras de picadura doradas y rizadas."
+  },
+  {
+   "texto": "Los light, más suaves, con su filtro lleno de agujeritos.",
+   "clave": "suaves",
+   "capitulo": 0,
+   "imagen": "El filtro blanco de un light en macro, con su corona de agujeritos por donde entran hilos de aire azul."
+  },
+  {
+   "texto": "La cachimba, más limpia, porque el agua filtra.",
+   "clave": "agua",
+   "capitulo": 0,
+   "imagen": "El vaso de cristal de la cachimba: burbujas grandes suben por el agua con humo blanco dentro."
+  },
+  {
+   "texto": "Fumar poco, uno o dos al día, casi no cuenta.",
+   "clave": "poco",
+   "capitulo": 0,
+   "imagen": "Una cajetilla abierta sobre la madera, con solo uno o dos cigarrillos dentro."
+  },
+  {
+   "texto": "Y lo fumado, fumado está: para qué dejarlo ya.",
+   "clave": "dejarlo",
+   "capitulo": 0,
+   "imagen": "Ceniza que se desprende y cae a cámara lenta en un cenicero de cristal lleno de colillas."
+  },
+  {
+   "texto": "Pero cada puesto tiene un estudio que lo tumba.",
+   "clave": "estudio",
+   "capitulo": 0,
+   "imagen": "En el podio de madera, los cuatro aspirantes caen uno detrás de otro como fichas de dominó."
+  },
+  {
+   "texto": "Y para verlo hay que seguir una sola calada.",
+   "clave": "sola",
+   "capitulo": 0,
+   "imagen": "La cámara se acerca a la brasa de un cigarrillo que se aviva: la ceniza se curva y el papel se arruga en negro."
+  },
+  {
+   "texto": "¿Por qué una sola calada engancha tanto?",
+   "clave": "engancha",
+   "capitulo": 1,
+   "titulo_capitulo": "Diez segundos hasta el cerebro",
+   "imagen": "Macro de la brasa: el papel se enciende en un anillo naranja y el humo sale en espiral."
+  },
+  {
+   "texto": "Por la nicotina, que baja con el humo al pulmón.",
+   "clave": "nicotina",
+   "capitulo": 1,
+   "imagen": "Gotitas color ámbar viajan dentro del humo gris por un bronquio rosado, cada vez más fino."
+  },
+  {
+   "texto": "Ahí cruza a la sangre y sube directa a la cabeza.",
+   "clave": "sangre",
+   "capitulo": 1,
+   "imagen": "Las gotitas ámbar atraviesan la pared del alvéolo, entran en el capilar y la corriente roja las arrastra hacia arriba."
+  },
+  {
+   "texto": "Llega al cerebro en unos 10 segundos.",
+   "clave": "cerebro",
+   "capitulo": 1,
+   "imagen": "Un cerebro en sección, rosado y brillante, con sus pliegues; por un vaso llegan las gotitas ámbar y se reparten. Contador «10 s» que baja a cero.",
+   "dicho": "Llega al cerebro en unos diez segundos."
+  },
+  {
+   "texto": "Y engancha tanto que el cerebro pronto pide la siguiente.",
+   "clave": "siguiente",
+   "capitulo": 1,
+   "imagen": "En el cerebro en sección, las zonas donde cayó la nicotina se encienden en ámbar y se van apagando; al apagarse, laten pidiendo más."
+  },
+  {
+   "texto": "Pero lo alucinante es para qué la fabrica la planta.",
+   "clave": "planta",
+   "capitulo": 1,
+   "imagen": "Una hoja viva de tabaco en macro, verde intensa, con nervios en relieve, pelillos y gotitas de rocío."
+  },
+  {
+   "texto": "No la hace para nosotros: la hace como insecticida.",
+   "clave": "insecticida",
+   "capitulo": 1,
+   "imagen": "Dentro de la hoja, las gotitas ámbar de nicotina brillan en los nervios como si fueran savia."
+  },
+  {
+   "texto": "Un veneno para que los bichos no se la coman.",
+   "clave": "veneno",
+   "capitulo": 1,
+   "imagen": "Una oruga verde muerde el borde de la hoja, se para y se retira."
+  },
+  {
+   "texto": "Se ha probado en el campo, con plantas de tabaco sin nicotina.",
+   "clave": "campo",
+   "capitulo": 1,
+   "imagen": "Una hilera de plantas de tabaco en tierra oscura; a la mitad se les apagan las gotitas ámbar."
+  },
+  {
+   "texto": "Los bichos se comieron más del doble de hoja.",
+   "clave": "doble",
+   "capitulo": 1,
+   "imagen": "Dos hojas lado a lado: la que tiene nicotina, casi entera; la que no, agujereada como un colador. Etiqueta «×2»."
+  },
+  {
+   "texto": "Cada calada lleva el arma de una planta contra los bichos.",
+   "clave": "arma",
+   "capitulo": 1,
+   "imagen": "La hoja agujereada se seca, se enrolla y se convierte en hebras de picadura dentro de un papel de fumar."
+  },
+  {
+   "texto": "Y no viaja sola: en el humo de un cigarrillo hay más de 7.000 sustancias.",
+   "clave": "sustancias",
+   "capitulo": 1,
+   "imagen": "La cámara vuelve a la brasa: el humo se abre en miles de puntitos de colores que flotan como polvo en un rayo de luz. Contador que sube a «7.000».",
+   "dicho": "Y no viaja sola: en el humo de un cigarrillo hay más de siete mil sustancias."
+  },
+  {
+   "texto": "Y unas 70 de ellas causan cáncer.",
+   "clave": "cáncer",
+   "capitulo": 1,
+   "imagen": "Entre los miles de puntitos, setenta se encienden en rojo intenso.",
+   "dicho": "Y unas setenta de ellas causan cáncer."
+  },
+  {
+   "texto": "¿Se libra alguno del ranking? Empecemos por el más defendido: el de liar.",
+   "clave": "liar",
+   "capitulo": 1,
+   "imagen": "Vuelve el podio de madera oscura con los aspirantes de pie; la cámara baja hasta el primer escalón: el cigarro de liar, con el papel arrugado y las hebras doradas."
+  },
+  {
+   "texto": "¿De verdad el de liar es más natural?",
+   "clave": "natural",
+   "capitulo": 2,
+   "titulo_capitulo": "El de liar y el light",
+   "imagen": "Papel de fumar sobre la madera; la picadura dorada cae en una línea y el papel se enrolla solo."
+  },
+  {
+   "texto": "En la Universidad de Alicante lo pusieron a prueba.",
+   "clave": "Alicante",
+   "capitulo": 2,
+   "imagen": "Una máquina de fumar de laboratorio: tubos de cristal brillantes conectados a una fila de cigarros de liar."
+  },
+  {
+   "texto": "Fumaron con una máquina 11 marcas de picadura que se venden en España.",
+   "clave": "marcas",
+   "capitulo": 2,
+   "imagen": "Once cigarros de liar con picaduras de distintos tonos de dorado se encienden en fila; un émbolo tira y el humo entra en los tubos de cristal a pulsos.",
+   "dicho": "Fumaron con una máquina once marcas de picadura que se venden en España."
+  },
+  {
+   "texto": "Resultado: no son menos peligrosas que un cigarrillo de los de siempre.",
+   "clave": "peligrosas",
+   "capitulo": 2,
+   "imagen": "Al lado, un cigarrillo de paquete en su tubo: los dos tubos se llenan del mismo humo gris oscuro."
+  },
+  {
+   "texto": "La mayoría soltaba todavía más nicotina.",
+   "clave": "nicotina",
+   "capitulo": 2,
+   "imagen": "En la mayoría de los tubos, las gotitas ámbar se acumulan más que en el del cigarrillo de paquete."
+  },
+  {
+   "texto": "Y cada uno echaba entre 15 y 20 miligramos de monóxido.",
+   "clave": "miligramos",
+   "capitulo": 2,
+   "imagen": "Bolitas negras se amontonan en el fondo de cada tubo. Etiqueta «15-20 mg».",
+   "dicho": "Y cada uno echaba entre quince y veinte miligramos de monóxido."
+  },
+  {
+   "texto": "Y en la orina, los mismos tóxicos que con tabaco de paquete.",
+   "clave": "orina",
+   "capitulo": 2,
+   "imagen": "Dos vasos de laboratorio con líquido amarillo a contraluz; dentro de los dos flotan las mismas partículas oscuras."
+  },
+  {
+   "texto": "Cambia el papel, pero el humo es el mismo.",
+   "clave": "papel",
+   "capitulo": 2,
+   "imagen": "Un papel de fumar y el papel de un cigarrillo de paquete arden lado a lado y sueltan un humo idéntico."
+  },
+  {
+   "texto": "Vale, ¿y el light?",
+   "clave": "light",
+   "capitulo": 2,
+   "imagen": "La cámara pasa al segundo escalón del podio: el cigarrillo light."
+  },
+  {
+   "texto": "El que se vendía como suave, con el filtro lleno de agujeritos.",
+   "clave": "agujeritos",
+   "capitulo": 2,
+   "imagen": "Macro del filtro: la corona de agujeritos diminutos, con hilos de aire azul entrando por ellos."
+  },
+  {
+   "texto": "Esos agujeros meten aire, y el humo sale más aguado.",
+   "clave": "aguado",
+   "capitulo": 2,
+   "imagen": "Dentro del filtro, el humo gris se mezcla con el aire azul y se aclara."
+  },
+  {
+   "texto": "Pero el cuerpo busca su nicotina, así que se dan caladas más hondas sin darse cuenta.",
+   "clave": "hondas",
+   "capitulo": 2,
+   "imagen": "La brasa del light se pone al rojo más tiempo y con más fuerza; el humo entra a borbotones."
+  },
+  {
+   "texto": "Como beber por una pajita con agujeros: hay que chupar más fuerte.",
+   "clave": "pajita",
+   "capitulo": 2,
+   "imagen": "Una pajita de rayas metida en un vaso de zumo, con agujeritos en un lado por donde entra aire; el zumo sube a tirones."
+  },
+  {
+   "texto": "Y el humo llega más adentro, a la parte más profunda del pulmón.",
+   "clave": "profunda",
+   "capitulo": 2,
+   "imagen": "El humo baja por bronquios cada vez más finos hasta los últimos racimos de alvéolos, al fondo."
+  },
+  {
+   "texto": "Esos filtros se asocian a la subida del adenocarcinoma, el cáncer de esa parte del pulmón.",
+   "clave": "adenocarcinoma",
+   "capitulo": 2,
+   "imagen": "En el fondo del pulmón, entre los racimos rosados, una mancha grisácea y dura que crece."
+  },
+  {
+   "texto": "Por eso la Unión Europea prohibió poner «light» en el paquete.",
+   "clave": "prohibió",
+   "capitulo": 2,
+   "imagen": "El cartón de una cajetilla en macro: una franja raspada deja las fibras del cartón levantadas."
+  },
+  {
+   "texto": "Lo suave estaba en el nombre, no en el pulmón.",
+   "clave": "nombre",
+   "capitulo": 2,
+   "imagen": "El filtro agujereado se apaga sobre la madera; el humo sigue bajando en el pulmón."
+  },
+  {
+   "texto": "Queda el puesto que casi todo el mundo cree que filtra: la cachimba.",
+   "clave": "cachimba",
+   "capitulo": 2,
+   "imagen": "La cámara sube al tercer escalón: la cachimba, con su vaso de cristal y el carbón al rojo arriba."
+  },
+  {
+   "texto": "¿El agua de la cachimba limpia el humo?",
+   "clave": "limpia",
+   "capitulo": 3,
+   "titulo_capitulo": "La cachimba y el puro",
+   "imagen": "El vaso de cristal de la cachimba en macro: el agua burbujea y cada burbuja sube cargada de humo blanco."
+  },
+  {
+   "texto": "Parece que sí, pero el monóxido es un gas, y un gas no se queda en el agua.",
+   "clave": "gas",
+   "capitulo": 3,
+   "imagen": "Las bolitas negras atraviesan el agua dentro de las burbujas sin frenarse y salen por arriba."
+  },
+  {
+   "texto": "Pasa como las burbujas de un refresco: sube y sale.",
+   "clave": "refresco",
+   "capitulo": 3,
+   "imagen": "Un vaso de refresco oscuro con hielo, en macro: las burbujas suben por el cristal y salen por arriba."
+  },
+  {
+   "texto": "Y una sesión de cachimba no es un cigarrillo: es una hora entera de caladas.",
+   "clave": "hora",
+   "capitulo": 3,
+   "imagen": "El carbón de la cazoleta se pone rojo, se apaga y se vuelve a avivar una y otra vez, mientras la aguja de un reloj de cocina da la vuelta."
+  },
+  {
+   "texto": "En esa hora puede entrar el humo de hasta 100 cigarrillos.",
+   "clave": "cigarrillos",
+   "capitulo": 3,
+   "imagen": "La nube de la cachimba crece; a su lado aparecen cigarrillos en fila hasta contar cien.",
+   "dicho": "En esa hora puede entrar el humo de hasta cien cigarrillos."
+  },
+  {
+   "texto": "Una tarde de cachimba con los amigos: el humo de cinco cajetillas.",
+   "clave": "cajetillas",
+   "capitulo": 3,
+   "imagen": "Una mesa baja con cojines bordados; junto al vaso de la cachimba, cinco cajetillas de cartón apiladas."
+  },
+  {
+   "texto": "Con 31 personas probando las dos cosas, el pico de monóxido en sangre fue unas 3 veces el de un cigarrillo.",
+   "clave": "sangre",
+   "capitulo": 3,
+   "imagen": "Dos vasos de sangre en macro, uno al lado de otro: en el de la cachimba, el triple de bolitas negras pegadas a los glóbulos. Etiqueta «×3».",
+   "dicho": "Con treinta y una personas probando las dos cosas, el pico de monóxido en sangre fue unas tres veces el de un cigarrillo."
+  },
+  {
+   "texto": "¿Y el puro de las bodas, que ni siquiera se traga?",
+   "clave": "puro",
+   "capitulo": 3,
+   "imagen": "Un puro grueso en macro sobre un mantel blanco: la hoja enrollada con sus nervios y una ceniza larga y blanca."
+  },
+  {
+   "texto": "Ahí hay algo de verdad: quien no traga el humo tiene menos cáncer de pulmón que quien fuma cigarrillos.",
+   "clave": "verdad",
+   "capitulo": 3,
+   "imagen": "El humo del puro se queda en una nube densa arriba y apenas baja por el bronquio."
+  },
+  {
+   "texto": "Pero más que quien no fuma.",
+   "clave": "fuma",
+   "capitulo": 3,
+   "imagen": "Al lado, un bronquio limpio y rosado, sin una mota."
+  },
+  {
+   "texto": "Y el humo que no baja se queda arriba: en la boca y la garganta.",
+   "clave": "garganta",
+   "capitulo": 3,
+   "imagen": "Una lengua rosada en macro con sus papilas; el humo espeso remolinea encima y resbala por la garganta."
+  },
+  {
+   "texto": "Por eso el puro causa cáncer de boca, de laringe y de esófago.",
+   "clave": "laringe",
+   "capitulo": 3,
+   "imagen": "Sección de la garganta: la laringe y el esófago, rosados y húmedos, con manchas grises donde se posa el humo."
+  },
+  {
+   "texto": "No se salva: cambia de sitio el daño.",
+   "clave": "sitio",
+   "capitulo": 3,
+   "imagen": "La ceniza larga del puro se rompe y cae sobre el mantel blanco."
+  },
+  {
+   "texto": "Así que queda el último puesto, el más defendido de todos: fumar poquito.",
+   "clave": "poquito",
+   "capitulo": 3,
+   "imagen": "La cámara sube al último escalón del podio: un solo cigarrillo, solo."
+  },
+  {
+   "texto": "¿Un cigarrillo al día es casi como no fumar?",
+   "clave": "día",
+   "capitulo": 4,
+   "titulo_capitulo": "Solo uno al día",
+   "imagen": "Un solo cigarrillo sobre una mesa de terraza, junto a una taza de café con la espuma en macro."
+  },
+  {
+   "texto": "Parece lógico: si 20 dan un riesgo, uno daría la vigésima parte.",
+   "clave": "lógico",
+   "capitulo": 4,
+   "imagen": "Una cajetilla abierta con 20 cigarrillos en fila; diecinueve se retiran y queda uno.",
+   "dicho": "Parece lógico: si veinte dan un riesgo, uno daría la vigésima parte."
+  },
+  {
+   "texto": "Un 5 % del riesgo, casi nada.",
+   "clave": "nada",
+   "capitulo": 4,
+   "imagen": "Una barra de cristal se llena apenas un poquito de rojo. Etiqueta «5 %».",
+   "dicho": "Un cinco por ciento del riesgo, casi nada."
+  },
+  {
+   "texto": "Eso se esperaba al juntar 141 estudios.",
+   "clave": "estudios",
+   "capitulo": 4,
+   "imagen": "Pilas de papel en macro, con la textura de las fibras, que se juntan en un solo montón.",
+   "dicho": "Eso se esperaba al juntar ciento cuarenta y un estudios."
+  },
+  {
+   "texto": "Y salió otra cosa.",
+   "clave": "otra",
+   "capitulo": 4,
+   "imagen": "La barra de cristal empieza a llenarse de rojo, más y más."
+  },
+  {
+   "texto": "En los hombres, uno al día ya daba casi la mitad del riesgo extra de infarto de quien fuma una cajetilla.",
+   "clave": "infarto",
+   "capitulo": 4,
+   "imagen": "Un corazón en macro, rojo oscuro y brillante, latiendo; a su lado la barra se llena hasta casi la mitad. Etiqueta «46 %»."
+  },
+  {
+   "texto": "En las mujeres, casi un tercio.",
+   "clave": "tercio",
+   "capitulo": 4,
+   "imagen": "Otra barra junto a la primera se llena hasta casi un tercio. Etiqueta «31 %»."
+  },
+  {
+   "texto": "Como una puerta en invierno: el frío entra en cuanto se abre un poco.",
+   "clave": "puerta",
+   "capitulo": 4,
+   "imagen": "Una puerta de madera entreabierta en macro; por la rendija entra escarcha que se extiende por el suelo."
+  },
+  {
+   "texto": "Y hay otra cuenta: cada cigarrillo le quita a la vida unos 20 minutos.",
+   "clave": "minutos",
+   "capitulo": 4,
+   "imagen": "El cigarrillo arde como una vela; a su lado, un contador avanza hasta «20 min» mientras la ceniza cae.",
+   "dicho": "Y hay otra cuenta: cada cigarrillo le quita a la vida unos veinte minutos."
+  },
+  {
+   "texto": "Antes se decía que 11; la cuenta nueva sale casi el doble.",
+   "clave": "doble",
+   "capitulo": 4,
+   "imagen": "Dos montoncitos de ceniza: uno pequeño, «11», y otro casi el doble, «20».",
+   "dicho": "Antes se decía que once; la cuenta nueva sale casi el doble."
+  },
+  {
+   "texto": "Una cajetilla entera, casi 7 horas.",
+   "clave": "horas",
+   "capitulo": 4,
+   "imagen": "Los 20 cigarrillos se deshacen en arena gris que cae por un reloj de arena de cristal. Etiqueta «7 h».",
+   "dicho": "Una cajetilla entera, casi siete horas."
+  },
+  {
+   "texto": "En España, el tabaco se lleva unas 50.000 vidas al año: un estadio lleno.",
+   "clave": "estadio",
+   "capitulo": 4,
+   "imagen": "Las gradas de un estadio en macro, asientos de plástico de colores que se van quedando vacíos fila a fila.",
+   "dicho": "En España, el tabaco se lleva unas cincuenta mil vidas al año: un estadio lleno."
+  },
+  {
+   "texto": "Pero lo más raro no se ve en ningún reloj: se queda escrito dentro del pulmón.",
+   "clave": "escrito",
+   "capitulo": 4,
+   "imagen": "La cámara vuelve a bajar por el bronquio rosado y se acerca a su pared."
+  },
+  {
+   "texto": "¿Qué deja escrito el humo dentro del pulmón?",
+   "clave": "pulmón",
+   "capitulo": 5,
+   "titulo_capitulo": "Una errata cada 15 cigarrillos",
+   "imagen": "Interior de un bronquio en macro: la pared rosada y brillante, hecha de células apretadas como adoquines húmedos."
+  },
+  {
+   "texto": "Cada célula del bronquio lleva dentro su libro de instrucciones: el ADN.",
+   "clave": "ADN",
+   "capitulo": 5,
+   "imagen": "La cámara entra en una célula: una cinta enroscada con relieves de colores en orden, brillante."
+  },
+  {
+   "texto": "Y el humo le va metiendo erratas.",
+   "clave": "erratas",
+   "capitulo": 5,
+   "imagen": "Un puntito rojo del humo toca la cinta y un relieve cambia de color."
+  },
+  {
+   "texto": "De media, el humo deja una mutación nueva cada 15 cigarrillos.",
+   "clave": "mutación",
+   "capitulo": 5,
+   "imagen": "La cinta se desenrolla larguísima; quince cigarrillos en fila se apagan uno a uno y al apagarse el último, un relieve más cambia de color. Contador «15».",
+   "dicho": "De media, el humo deja una mutación nueva cada quince cigarrillos."
+  },
+  {
+   "texto": "Con una cajetilla diaria, más o menos una errata nueva cada día.",
+   "clave": "diaria",
+   "capitulo": 5,
+   "imagen": "Una cajetilla se vacía cada día en un calendario de papel que pasa hojas; en cada hoja, un relieve cambiado."
+  },
+  {
+   "texto": "Como una fotocopiadora que mete un error de imprenta en cada copia.",
+   "clave": "fotocopiadora",
+   "capitulo": 5,
+   "imagen": "Hojas que salen de una fotocopiadora en macro, cálidas; cada una con una mancha de tinta más que la anterior."
+  },
+  {
+   "texto": "Y algunas caen justo en las páginas que empujan hacia el cáncer.",
+   "clave": "páginas",
+   "capitulo": 5,
+   "imagen": "En la cinta de ADN, un relieve cambiado se pone rojo intenso y late."
+  },
+  {
+   "texto": "En 2020 se miró, célula a célula, el bronquio de 16 personas.",
+   "clave": "célula",
+   "capitulo": 5,
+   "imagen": "Una placa de cultivo con cientos de gotitas, colonias de células brillando bajo una luz cálida.",
+   "dicho": "En dos mil veinte se miró, célula a célula, el bronquio de dieciséis personas."
+  },
+  {
+   "texto": "En quienes fumaban, al menos 1 de cada 4 células ya llevaba una errata peligrosa.",
+   "clave": "peligrosa",
+   "capitulo": 5,
+   "imagen": "En la placa, una de cada cuatro gotitas se enciende en rojo. Etiqueta «1/4».",
+   "dicho": "En quienes fumaban, al menos una de cada cuatro células ya llevaba una errata peligrosa."
+  },
+  {
+   "texto": "Y cada célula cargaba unas 5.300 mutaciones de más.",
+   "clave": "mutaciones",
+   "capitulo": 5,
+   "imagen": "Dentro de una célula, la cinta de ADN llena de relieves cambiados como una pared llena de pintadas. Contador «+5.300».",
+   "dicho": "Y cada célula cargaba unas cinco mil trescientas mutaciones de más."
+  },
+  {
+   "texto": "Y mientras, el bronquio se queda sin escoba.",
+   "clave": "escoba",
+   "capitulo": 5,
+   "imagen": "La cámara sale a la pared del bronquio: está cubierta de una alfombra de pelitos finos."
+  },
+  {
+   "texto": "Está forrado de pelitos, los cilios, que barren el moco hacia arriba como la ola de un estadio.",
+   "clave": "cilios",
+   "capitulo": 5,
+   "imagen": "La alfombra de cilios se mueve en ola, fila tras fila, y el moco brillante viaja encima hacia arriba."
+  },
+  {
+   "texto": "El humo los deja quietos, y la suciedad se queda dentro.",
+   "clave": "quietos",
+   "capitulo": 5,
+   "imagen": "La alfombra se congela; gotas oscuras y pegajosas se acumulan entre los pelitos parados."
+  },
+  {
+   "texto": "Hasta aquí, todo da la razón a la terraza: lo hecho, hecho está.",
+   "clave": "hecho",
+   "capitulo": 5,
+   "imagen": "Una colilla aplastada en el cenicero de cristal de la terraza, en macro."
+  },
+  {
+   "texto": "¿Para qué dejarlo, si el pulmón ya está lleno de erratas?",
+   "clave": "dejarlo",
+   "capitulo": 5,
+   "imagen": "La pared del bronquio gris, moteada, con los cilios parados."
+  },
+  {
+   "texto": "Pero en ese mismo estudio apareció algo que nadie esperaba.",
+   "clave": "esperaba",
+   "capitulo": 5,
+   "imagen": "En un pliegue de la pared, en la penumbra, algo rosado brilla un instante."
+  },
+  {
+   "texto": "¿Puede un pulmón lleno de erratas volver atrás?",
+   "clave": "atrás",
+   "capitulo": 6,
+   "titulo_capitulo": "Las células escondidas",
+   "imagen": "El pliegue del bronquio en penumbra; la cámara se acerca despacio."
+  },
+  {
+   "texto": "Entre esas 16 personas había exfumadores.",
+   "clave": "exfumadores",
+   "capitulo": 6,
+   "imagen": "La placa de cultivo: un grupo de gotitas se separa de las demás.",
+   "dicho": "Entre esas dieciséis personas había exfumadores."
+  },
+  {
+   "texto": "Y en sus bronquios aparecieron muchas células casi como las de alguien que nunca fumó.",
+   "clave": "nunca",
+   "capitulo": 6,
+   "imagen": "En la pared del bronquio, entre células grises y moteadas, brotan células rosadas, lisas y brillantes, iguales que las de un trozo de bronquio sano al lado."
+  },
+  {
+   "texto": "Y con los telómeros más largos: las puntas que protegen el ADN, como el plástico de los cordones.",
+   "clave": "cordones",
+   "capitulo": 6,
+   "imagen": "El extremo de un cordón de zapato en macro, con su funda de plástico; al lado, la punta de un cromosoma con un capuchón brillante igual, más largo en las células nuevas."
+  },
+  {
+   "texto": "¿De dónde salían?",
+   "clave": "salían",
+   "capitulo": 6,
+   "imagen": "La cámara busca en los pliegues profundos de la pared."
+  },
+  {
+   "texto": "De células escondidas que se quedaron quietas, a salvo del humo.",
+   "clave": "escondidas",
+   "capitulo": 6,
+   "imagen": "En el fondo de un pliegue, un grupito de células dormidas, intactas, en penumbra cálida; el humo pasa por encima sin entrar y arriba las células se manchan de gris."
+  },
+  {
+   "texto": "Como las semillas que se guardan en un cajón cuando el huerto se quema.",
+   "clave": "semillas",
+   "capitulo": 6,
+   "imagen": "Un cajón de madera entreabierto con semillas brillantes dentro; fuera, ceniza gris sobre la tierra."
+  },
+  {
+   "texto": "Y cuando el humo para, salen y vuelven a llenar el bronquio.",
+   "clave": "llenar",
+   "capitulo": 6,
+   "imagen": "Las células rosadas se multiplican y van tapando la pared gris, como una marea."
+  },
+  {
+   "texto": "El pulmón se repuebla desde dentro.",
+   "clave": "repuebla",
+   "capitulo": 6,
+   "imagen": "La cámara se aleja: la pared del bronquio, casi toda rosada y brillante otra vez."
+  },
+  {
+   "texto": "Y la escoba también vuelve.",
+   "clave": "escoba",
+   "capitulo": 6,
+   "imagen": "La alfombra de cilios parada, con las gotas oscuras pegadas."
+  },
+  {
+   "texto": "Al dejarlo, los cilios se despiertan y empiezan a barrer.",
+   "clave": "barrer",
+   "capitulo": 6,
+   "imagen": "Los pelitos se mueven primero uno, luego otro, y la ola vuelve a recorrer la alfombra."
+  },
+  {
+   "texto": "Por eso las primeras semanas se tose más, no menos.",
+   "clave": "tose",
+   "capitulo": 6,
+   "imagen": "El moco oscuro sube a empujones por el bronquio hacia la garganta."
+  },
+  {
+   "texto": "Esa tos que asusta es el pulmón sacando la basura.",
+   "clave": "basura",
+   "capitulo": 6,
+   "imagen": "Las gotas oscuras salen del bronquio y la pared queda limpia y brillante."
+  },
+  {
+   "texto": "Al año de dejarlo, la escoba ya iba mejor en más de 8 de cada 10 exfumadores.",
+   "clave": "año",
+   "capitulo": 6,
+   "imagen": "Dos alfombras de cilios: la del mes, con la ola en algo más de la mitad; la del año, casi entera. Etiqueta «85 %».",
+   "dicho": "Al año de dejarlo, la escoba ya iba mejor en más de ocho de cada diez exfumadores."
+  },
+  {
+   "texto": "Y la sangre se arregla antes todavía: en un día, el monóxido vuelve a lo normal.",
+   "clave": "monóxido",
+   "capitulo": 6,
+   "imagen": "En el capilar, los glóbulos rojos sueltan las bolitas negras y vuelven a subir las burbujas azules."
+  },
+  {
+   "texto": "El asiento del oxígeno, libre otra vez.",
+   "clave": "libre",
+   "capitulo": 6,
+   "imagen": "Macro de un glóbulo rojo con su hueco ocupado por una burbuja azul brillante."
+  },
+  {
+   "texto": "¿Y la vida que se iba en minutos?",
+   "clave": "vida",
+   "capitulo": 6,
+   "imagen": "El reloj de arena de la cajetilla, parado."
+  },
+  {
+   "texto": "Quien fuma entre los 40 y los 79 años pierde 12 o 13 años de vida.",
+   "clave": "pierde",
+   "capitulo": 6,
+   "imagen": "Del reloj de arena se escapa una buena parte de la arena por una grieta. Etiqueta «12-13 años».",
+   "dicho": "Quien fuma entre los cuarenta y los setenta y nueve años pierde doce o trece años de vida."
+  },
+  {
+   "texto": "Quien lo deja se acerca a quien nunca fumó en unos 10 años.",
+   "clave": "acerca",
+   "capitulo": 6,
+   "imagen": "La grieta se cierra y la arena vuelve a caer por dentro, llenando el hueco. Contador «10 años».",
+   "dicho": "Quien lo deja se acerca a quien nunca fumó en unos diez años."
+  },
+  {
+   "texto": "Y la mitad de esa vuelta llega en solo 3.",
+   "clave": "mitad",
+   "capitulo": 6,
+   "imagen": "La mitad del hueco se llena de golpe. Contador «3 años».",
+   "dicho": "Y la mitad de esa vuelta llega en solo tres."
+  },
+  {
+   "texto": "Dejarlo antes de los 40 quita alrededor del 90 % del riesgo extra de morir por fumar.",
+   "clave": "riesgo",
+   "capitulo": 6,
+   "imagen": "Una barra roja de cristal se vacía hasta quedar en un dedo. Etiqueta «90 %».",
+   "dicho": "Dejarlo antes de los cuarenta quita alrededor del noventa por ciento del riesgo extra de morir por fumar."
+  },
+  {
+   "texto": "Lo fumado no se borra del todo, pero casi todo vuelve.",
+   "clave": "vuelve",
+   "capitulo": 6,
+   "imagen": "La pared del bronquio rosada, la alfombra de cilios en ola y los glóbulos con su burbuja azul, todo a la vez."
+  },
+  {
+   "texto": "Y aquí salta la pregunta que divide a todo el mundo: ¿y el vaper?",
+   "clave": "vaper",
+   "capitulo": 6,
+   "imagen": "Entra por un lado una nube blanca y densa que tapa la pared del bronquio."
+  },
+  {
+   "texto": "¿El vaper es la salida, o la misma trampa con otra forma?",
+   "clave": "trampa",
+   "capitulo": 7,
+   "titulo_capitulo": "¿Y el vaper?",
+   "imagen": "Un vapeador metálico en macro sobre la madera oscura: suelta una nube blanca, densa y brillante."
+  },
+  {
+   "texto": "Hay dos posturas, y las dos tienen datos.",
+   "clave": "posturas",
+   "capitulo": 7,
+   "imagen": "La nube de vapor se parte en dos mitades, una azul fría y otra ámbar."
+  },
+  {
+   "texto": "La primera: una revisión de más de 100 estudios dice que ayuda a dejar el tabaco.",
+   "clave": "revisión",
+   "capitulo": 7,
+   "imagen": "La mitad azul de la nube envuelve una cajetilla que se va hundiendo en la madera.",
+   "dicho": "La primera: una revisión de más de cien estudios dice que ayuda a dejar el tabaco."
+  },
+  {
+   "texto": "Con el vaper con nicotina lo dejan unas 9 de cada 100 personas.",
+   "clave": "personas",
+   "capitulo": 7,
+   "imagen": "Cien cerillas en fila; nueve se apagan y se quedan apagadas. Etiqueta «9/100».",
+   "dicho": "Con el vaper con nicotina lo dejan unas nueve de cada cien personas."
+  },
+  {
+   "texto": "Con los parches, unas 6.",
+   "clave": "parches",
+   "capitulo": 7,
+   "imagen": "Un parche de nicotina en macro, con su textura de tela; a su lado, seis cerillas apagadas. Etiqueta «6/100».",
+   "dicho": "Con los parches, unas seis."
+  },
+  {
+   "texto": "La segunda: lleva nicotina, el mismo insecticida que engancha.",
+   "clave": "insecticida",
+   "capitulo": 7,
+   "imagen": "Dentro de la nube ámbar brillan las mismas gotitas de nicotina de la hoja de tabaco."
+  },
+  {
+   "texto": "Nadie sabe todavía qué hace en un pulmón durante 30 años.",
+   "clave": "sabe",
+   "capitulo": 7,
+   "imagen": "El vapor baja por un bronquio rosado y se pierde en la oscuridad del fondo.",
+   "dicho": "Nadie sabe todavía qué hace en un pulmón durante treinta años."
+  },
+  {
+   "texto": "En España, Sanidad no lo recomienda para dejar de fumar.",
+   "clave": "Sanidad",
+   "capitulo": 7,
+   "imagen": "El vapeador al lado de una cajetilla, los dos sobre la misma madera y con la misma luz."
+  },
+  {
+   "texto": "Y uno de cada cuatro chavales de 12 y 13 años ya lo ha probado.",
+   "clave": "chavales",
+   "capitulo": 7,
+   "imagen": "Varios vapeadores de colores brillantes en fila sobre una mesa de estudio, junto a una mochila.",
+   "dicho": "Y uno de cada cuatro chavales de doce y trece años ya lo ha probado."
+  },
+  {
+   "texto": "Para quien ya fuma puede ser una puerta de salida; para quien no, una de entrada.",
+   "clave": "puerta",
+   "capitulo": 7,
+   "imagen": "Una puerta de madera que se abre hacia un lado y hacia el otro; por la rendija entra el vapor."
+  },
+  {
+   "texto": "Lo que nadie defiende es que sea sano, y la discusión sigue abierta.",
+   "clave": "sano",
+   "capitulo": 7,
+   "imagen": "La nube de vapor se disipa y deja la madera oscura vacía."
+  },
+  {
+   "texto": "Menos malo que fumar no es lo mismo que respirar aire limpio.",
+   "clave": "limpio",
+   "capitulo": 7,
+   "imagen": "En el hueco limpio de la madera vuelven a flotar unas pocas burbujas azules de oxígeno."
+  },
+  {
+   "texto": "Lo que sí se sabe es qué hacer cuando aprietan las ganas.",
+   "clave": "ganas",
+   "capitulo": 7,
+   "imagen": "Una cajetilla cerrada sobre la mesa de la terraza, junto a un mechero."
+  },
+  {
+   "texto": "¿Qué pasa de verdad cuando llegan las ganas de fumar?",
+   "clave": "ganas",
+   "capitulo": 8,
+   "titulo_capitulo": "Cinco minutos",
+   "imagen": "El cerebro en sección: una ola de luz ámbar empieza a crecer en un rincón."
+  },
+  {
+   "texto": "Parece que no se van a ir nunca.",
+   "clave": "nunca",
+   "capitulo": 8,
+   "imagen": "La ola ámbar se hace grande y lo llena casi todo."
+  },
+  {
+   "texto": "Pero duran unos minutos y se van aunque no se fume.",
+   "clave": "minutos",
+   "capitulo": 8,
+   "imagen": "La ola ámbar llega a su punto más alto y se apaga sola; al lado, un reloj de cocina baja de «5:00» a cero."
+  },
+  {
+   "texto": "Como una ola: sube, rompe y se retira.",
+   "clave": "ola",
+   "capitulo": 8,
+   "imagen": "Una ola de agua en macro sube sobre la arena, rompe en espuma y se retira."
+  },
+  {
+   "texto": "Así que basta con tener a mano qué hacer esos minutos: andar, beber agua, mascar chicle sin azúcar o llamar a alguien.",
+   "clave": "chicle",
+   "capitulo": 8,
+   "imagen": "En la mesa, uno tras otro: unas zapatillas con los cordones, un vaso de agua con gotas frías, un chicle que se dobla y un móvil que se ilumina boca abajo.",
+   "solucion": true
+  },
+  {
+   "texto": "Y lo otro: pedir ayuda en el centro de salud.",
+   "clave": "ayuda",
+   "capitulo": 8,
+   "imagen": "La puerta de madera se abre del todo y entra una luz cálida."
+  },
+  {
+   "texto": "Con la médica o la enfermera, las posibilidades de conseguirlo se doblan.",
+   "clave": "doblan",
+   "capitulo": 8,
+   "imagen": "Dos cerillas apagadas se convierten en cuatro sobre la madera. Etiqueta «×2»."
+  },
+  {
+   "texto": "Y en España es gratis.",
+   "clave": "gratis",
+   "capitulo": 8,
+   "imagen": "Una tarjeta sanitaria de plástico en macro, con su brillo, sobre la madera."
+  },
+  {
+   "texto": "El cuerpo lo nota enseguida: a los 20 minutos, baja el pulso.",
+   "clave": "pulso",
+   "capitulo": 8,
+   "imagen": "El corazón en macro late más despacio. Contador «20 min».",
+   "dicho": "El cuerpo lo nota enseguida: a los veinte minutos, baja el pulso."
+  },
+  {
+   "texto": "En un año, el riesgo de infarto se queda en la mitad.",
+   "clave": "año",
+   "capitulo": 8,
+   "imagen": "La barra de cristal roja del infarto se vacía hasta la mitad. Etiqueta «1 año»."
+  },
+  {
+   "texto": "Y si la tos dura más de un mes o sale sangre, toca ir al médico.",
+   "clave": "médico",
+   "capitulo": 8,
+   "imagen": "El bronquio rosado, con los cilios en ola; un calendario pasa sus hojas."
+  },
+  {
+   "texto": "Así que vuelve la pregunta del principio: ¿qué es lo más sano de fumar?",
+   "clave": "principio",
+   "capitulo": 8,
+   "imagen": "Vuelve la madera oscura barnizada del primer plano, con la fila de objetos."
+  },
+  {
+   "texto": "Ni la picadura, ni el light, ni la cachimba, ni el puro, ni uno al día.",
+   "clave": "picadura",
+   "capitulo": 8,
+   "imagen": "Travelling lento por la fila: el de liar, el light, la cachimba, el puro y un cigarrillo solo; cada brasa se apaga al pasar la cámara."
+  },
+  {
+   "texto": "El puesto uno sigue siendo el mismo.",
+   "clave": "puesto",
+   "capitulo": 8,
+   "imagen": "La cámara llega al hueco limpio del final de la fila, con su etiqueta pequeña «n.º 1»."
+  },
+  {
+   "texto": "No es una forma de fumar: es el oxígeno que cada calada le roba a la sangre.",
+   "clave": "oxígeno",
+   "capitulo": 8,
+   "imagen": "Las burbujas azules de oxígeno brillan en el hueco; por la izquierda, la brasa del de liar vuelve a avivarse y suben otra vez los tres hilos de humo: el primer fotograma."
+  }
+ ],
+ "investigacion": {
+  "fuentes": 42,
+  "primarias": 12,
+  "datazos": [
+   "La nicotina es el insecticida de la planta: sin ella, los bichos se comieron más del doble de hoja (Steppuhn et al., PLoS Biol 2004)",
+   "Una mutación nueva cada ~15 cigarrillos en el genoma de un cáncer de pulmón (Pleasance et al., Nature 2010)",
+   "Exfumadores con muchas células de bronquio casi como las de quien nunca fumó, de células quietas que se libraron del humo (Yoshida et al., Nature 2020)",
+   "Un cigarrillo al día da el 46 % del riesgo extra de infarto de 20 al día en hombres, no el 5 % (Hackshaw et al., BMJ 2018)",
+   "Los agujeritos del filtro light hacen dar caladas más hondas y se asocian al aumento del adenocarcinoma (Song et al., JNCI 2017)",
+   "11 marcas de picadura vendidas en España no son menos peligrosas que el cigarrillo de referencia (Marcilla et al., Universidad de Alicante, Toxicology Reports 2014)",
+   "Cada cigarrillo, unos 20 minutos de vida (Jackson, Jarvis y West, UCL, Addiction 2024-25)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Picadura, light, cachimba: todos te roban oxígeno.",
+    "palabras": 7,
+    "puntos": {
+     "parar": 5,
+     "claridad": 5,
+     "choque": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje": 5
+    },
+    "media": 4.83
+   },
+   {
+    "texto": "Picadura, cachimba, light: ningún tabaco es sano.",
+    "palabras": 7,
+    "puntos": {
+     "parar": 4,
+     "claridad": 5,
+     "choque": 3,
+     "concrecion": 5,
+     "promesa": 3,
+     "encaje": 5
+    },
+    "media": 4.17
+   },
+   {
+    "texto": "Fumar sano existe: se llama respirar oxígeno.",
+    "palabras": 7,
+    "puntos": {
+     "parar": 5,
+     "claridad": 3,
+     "choque": 5,
+     "concrecion": 2,
+     "promesa": 3,
+     "encaje": 2
+    },
+    "media": 3.33
+   },
+   {
+    "texto": "Cada calada le roba oxígeno a tu sangre.",
+    "palabras": 8,
+    "puntos": {
+     "parar": 3,
+     "claridad": 3,
+     "choque": 3,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje": 2
+    },
+    "media": 3.0
+   },
+   {
+    "texto": "Te han mentido: ningún tabaco es menos malo.",
+    "palabras": 8,
+    "puntos": {
+     "parar": 4,
+     "claridad": 3,
+     "choque": 4,
+     "concrecion": 2,
+     "promesa": 4,
+     "encaje": 3
+    },
+    "media": 3.33
+   },
+   {
+    "texto": "Fumar menos malo no existe: solo respirar oxígeno.",
+    "palabras": 8,
+    "puntos": {
+     "parar": 4,
+     "claridad": 3,
+     "choque": 4,
+     "concrecion": 2,
+     "promesa": 3,
+     "encaje": 3
+    },
+    "media": 3.17
+   },
+   {
+    "texto": "Monóxido: doscientas veces más pegajoso que el oxígeno.",
+    "palabras": 8,
+    "puntos": {
+     "parar": 3,
+     "claridad": 2,
+     "choque": 2,
+     "concrecion": 5,
+     "promesa": 3,
+     "encaje": 1
+    },
+    "media": 2.67
+   },
+   {
+    "texto": "Cachimba, peor que cajetilla: triple de monóxido.",
+    "palabras": 7,
+    "puntos": {
+     "parar": 4,
+     "claridad": 4,
+     "choque": 5,
+     "concrecion": 5,
+     "promesa": 3,
+     "encaje": 3
+    },
+    "media": 4.0
+   },
+   {
+    "texto": "Pulmón, sangre, ADN: ningún tabaco se libra.",
+    "palabras": 7,
+    "puntos": {
+     "parar": 3,
+     "claridad": 3,
+     "choque": 3,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje": 2
+    },
+    "media": 3.17
+   },
+   {
+    "texto": "Uno al día: casi media cajetilla de infarto.",
+    "palabras": 8,
+    "puntos": {
+     "parar": 4,
+     "claridad": 3,
+     "choque": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje": 1
+    },
+    "media": 3.5
+   }
+  ],
+  "descartados": [
+   {
+    "texto": "¿Lo más sano de fumar? Respirar oxígeno.",
+    "motivo": "el gancho del Short, pero las 3 primeras palabras llevan artículo («Lo más sano») y arranca en pregunta: falla la regla de las 3 palabras fuertes. Su idea (puesto uno = oxígeno) pasa a la segunda frase."
+   },
+   {
+    "texto": "Ranking de fumar: el número uno es oxígeno.",
+    "motivo": "«de» entre las 3 primeras palabras (floja)."
+   },
+   {
+    "texto": "Ni liar, ni light, ni cachimba: oxígeno.",
+    "motivo": "«ni» repetido en las 3 primeras palabras (flojas) y la tesis queda incompleta (oxígeno ¿qué?)."
+   },
+   {
+    "texto": "No es tabaco suave: es monóxido en sangre.",
+    "motivo": "«No es» abre con dos palabras flojas; el «No es X: es Y» se queda en el remate."
+   },
+   {
+    "texto": "Hoy vemos qué es lo menos malo de fumar.",
+    "motivo": "arranque suave prohibido («Hoy…») y sin tesis."
+   },
+   {
+    "texto": "Liar, light, cachimba: todos te roban oxígeno.",
+    "motivo": "misma idea que la ganadora, pero «Liar» suelto se oye como verbo y en el subtítulo se lee como la palabra inglesa «liar»: confunde sin sonido. Se cambia por «Picadura»."
+   }
+  ],
+  "elegido": "Picadura, light y cachimba te roban oxígeno.",
+  "motivo": "7 palabras (≈2,5 s). Abre con tres objetos que el espectador fuma o ha visto en una terraza y que se ven en el fotograma 0 en el mismo orden (encaje palabra a palabra). «Todos» choca de frente con la creencia de que hay una forma menos mala, y «roban oxígeno» trae la respuesta del Short (lo más sano es respirar oxígeno) convertida en una acusación concreta que obliga a ver cómo. Le gana al actual («ningún tabaco es sano») porque esa frase la ha oído todo el mundo y suena a campaña de Sanidad: choca poco y no promete nada nuevo; «te roban oxígeno» dice qué pasa y deja la pregunta del cómo. El «te» sale natural. Es además verdad para las tres (la cachimba, incluso más monóxido).",
+  "composiciones": [
+   {
+    "texto": "A (elegida). Fotograma 0: macro sobre madera oscura barnizada, luz cálida lateral; en el tercio de abajo, llenando el ancho, la picadura (papel arrugado, hebras doradas), el light (corona de agujeritos en el filtro) y la cazoleta de la cachimba con el carbón al rojo, YA encendidos; en el aire de arriba flotan burbujas azules brillantes de oxígeno. 0-1 s: las tres brasas se avivan a la vez (naranja vivo) y suben tres hilos de humo gris. 1-3 s: travelling lento a la derecha que pasa por cada objeto al ritmo de «picadura, light, cachimba»; en «roban oxígeno» los hilos de humo se tragan las burbujas azules una a una (se apagan en gris) y la cámara sigue hacia el hueco limpio de la madera donde quedan burbujas: la frase 1.",
+    "palabras": 131,
+    "puntos": {
+     "parar": 5,
+     "claridad": 5,
+     "choque": 4,
+     "concrecion": 5,
+     "promesa": 5,
+     "encaje": 5
+    },
+    "media": 4.83
+   },
+   {
+    "texto": "B. Fotograma 0: una sola brasa de picadura llenando la pantalla, papel que se arruga en negro y hebras naranjas, humo subiendo. 0-1 s: la brasa se aviva con una calada. 1-3 s: la cámara retrocede despacio y aparecen a su lado el light y la cachimba en fila.",
+    "palabras": 49,
+    "puntos": {
+     "parar": 5,
+     "claridad": 4,
+     "choque": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje": 3
+    },
+    "media": 4.0
+   },
+   {
+    "texto": "C. Fotograma 0: un glóbulo rojo grande y brillante llena la pantalla, cargado de burbujas azules. 0-1 s: tres hilos de humo con bolitas negras entran por arriba y arrancan las burbujas. 1-3 s: la cámara se aleja y se ve la fila de glóbulos en el capilar.",
+    "palabras": 48,
+    "puntos": {
+     "parar": 3,
+     "claridad": 4,
+     "choque": 5,
+     "concrecion": 5,
+     "promesa": 2,
+     "encaje": 3
+    },
+    "media": 3.67
+   },
+   {
+    "texto": "D. Fotograma 0: labios en macro, húmedos, sujetando un cigarro de picadura; la brasa al rojo. 0-1 s: calada, la brasa se aviva y sale el humo. 1-3 s: la cámara sigue el humo hacia la derecha, donde esperan el light y la cachimba humeando.",
+    "palabras": 45,
+    "puntos": {
+     "parar": 4,
+     "claridad": 4,
+     "choque": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje": 3
+    },
+    "media": 3.67
+   }
+  ],
+  "composicion": "Fotograma 0: macro sobre madera oscura barnizada, luz cálida lateral; en el tercio de abajo, llenando el ancho, la picadura (papel arrugado, hebras doradas), el light (corona de agujeritos en el filtro) y la cazoleta de la cachimba con el carbón al rojo, YA encendidos; en el aire de arriba flotan burbujas azules brillantes de oxígeno. 0-1 s: las tres brasas se avivan a la vez (naranja vivo) y suben tres hilos de humo gris. 1-3 s: travelling lento a la derecha que pasa por cada objeto al ritmo de «picadura, light, cachimba»; en «roban oxígeno» los hilos de humo se tragan las burbujas azules una a una (se apagan en gris) y la cámara sigue hacia el hueco limpio de la madera donde quedan burbujas: la frase 1.",
+  "motivo_composicion": "La acción empieza en el fotograma 0 (brasas ya encendidas avivándose y humo subiendo), se entiende sin sonido (tres formas de fumar en fila, como un ranking, ardiendo) y cuenta la frase entera palabra a palabra: los tres objetos al ritmo de su nombre y el humo comiéndose el oxígeno en «roban oxígeno». Los objetos van en el tercio de abajo y las burbujas arriba, así el subtítulo central no tapa lo importante; naranja de brasa y azul de oxígeno sobre madera casi negra dan el contraste. Y lleva sola a la frase 1 (el hueco limpio con burbujas, «n.º 1») sin corte. B es un buen fogonazo pero no enseña el robo; C se entiende mal sin sonido en 1 s y no encaja con «picadura, light, cachimba»; D solo enseña una de las tres formas al principio.",
+  "titulos": [
+   {
+    "texto": "Lo más sano de fumar no es liar, light ni cachimba",
+    "caracteres": 50,
+    "media": 4.67
+   },
+   {
+    "texto": "Lo más sano de fumar (y lo que esconde tu pulmón)",
+    "caracteres": 49,
+    "media": 4.0
+   },
+   {
+    "texto": "¿Liar, light o cachimba? Ninguno salva tu pulmón",
+    "caracteres": 48,
+    "media": 4.33
+   },
+   {
+    "texto": "Lo más sano de fumar: el ranking que duele",
+    "caracteres": 42,
+    "media": 3.83
+   },
+   {
+    "texto": "Lo menos malo de fumar no existe: lo que roba cada calada",
+    "caracteres": 57,
+    "media": 3.83
+   },
+   {
+    "texto": "El de liar no es más natural: lo que hace en tu sangre",
+    "caracteres": 54,
+    "media": 3.67
+   },
+   {
+    "texto": "Lo más sano de fumar es respirar (y tu pulmón lo sabe)",
+    "caracteres": 54,
+    "media": 3.67
+   },
+   {
+    "texto": "Cachimba, light o de liar: todos roban tu oxígeno",
+    "caracteres": 49,
+    "media": 4.17
+   },
+   {
+    "texto": "Ranking de lo menos malo de fumar (la respuesta duele)",
+    "caracteres": 54,
+    "media": 3.83
+   },
+   {
+    "texto": "Ningún tabaco es sano: qué te quita cada calada",
+    "caracteres": 47,
+    "media": 3.5
+   },
+   {
+    "texto": "Lo que esconde tu pulmón cuando dejas de fumar",
+    "caracteres": 46,
+    "media": 3.17
+   }
+  ],
+  "motivo_titulo": "50 caracteres. Mantiene la frase que hizo viral el Short («lo más sano de fumar», lo que se busca), da la tesis en forma de «No es X» con las tres formas que todo el mundo defiende, y deja la tensión: entonces, ¿qué es? Se cumple en los primeros 6 s (gancho: los tres roban oxígeno; frase 1: el puesto uno es respirar) y coincide con el fotograma 0 (las tres en fila). El actual «(y lo que esconde tu pulmón)» promete lo nuevo, pero no lleva tesis y esa promesa no se cumple hasta el 60 % del vídeo.",
+  "miniaturas": [
+   {
+    "texto": "Su cara con gesto de duda a la derecha; a la izquierda, en fila sobre fondo oscuro, picadura, light y cachimba humeando, cada una con un 1, 2, 3 tachado en rojo; arriba un «n.º 1» con burbujas azules. Texto corto: «¿EL MENOS MALO?»",
+    "media": 4.33
+   },
+   {
+    "texto": "Su cara mirando un pulmón rosado partido en dos: mitad gris con humo, mitad sano brillante. Texto: «SE RECUPERA»",
+    "media": 3.67
+   },
+   {
+    "texto": "Su cara sujetando una cachimba con cara de sorpresa; flecha a un glóbulo rojo con bolitas negras. Texto: «×3 MONÓXIDO»",
+    "media": 3.83
+   }
+  ],
+  "titulo": "Lo más sano de fumar no es el de liar ni la cachimba",
+  "nota_titulo": "El experto eligió «Lo más sano de fumar no es liar, light ni cachimba»; «liar» suelto se lee como verbo (lo dijo él mismo en los ganchos), así que va «el de liar».",
+  "nota_gancho": "El elegido «Picadura, light, cachimba: todos te roban oxígeno.» duró 4,12 s con la voz (las pausas de la lista); se dice sin pausas con «y» para bajar de 3 s, misma idea.",
+  "miniatura": {
+   "herramienta": "Higgsfield (vidIQ sin créditos: 7, hacen falta 22)",
+   "modelo": "nano_banana_3",
+   "job": "455b9740-e829-4402-8f06-8c6ef5126cc9",
+   "prompt": "Miniatura de YouTube para el vídeo «Lo más sano de fumar no es el de liar ni la cachimba», con la cara de la persona de la referencia."
+  }
+ }
+}
