@@ -1,0 +1,167 @@
+{
+  "titulo": "Vale trampa (explicado) 🎁",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que reenviar un sorteo gratis por WhatsApp no cuesta nada: como mucho no te toca, pero tampoco pierdes.",
+  "hueco": "Que el premio sale SIEMPRE en la segunda caja (Maldita, La Voz del Sur, Esdiario), y que lo que pagas es reenviarlo: tú eres su publicidad gratis. Mucha gente dirá «yo lo reenvié y no me pasó nada».",
+  "primera_imagen": "C. Hombre-anuncio: el muñeco celebra con el vale de 200 € latiendo desde el fotograma 0; en «anuncio» el vale se le cuelga del cuello como cartel de hombre-anuncio (200 € arriba, ANUNCIO pequeño abajo, la banda de 860-1060 libre sobre el centro liso), baja los hombros y echa a andar hacia otros muñecos; travelling lateral lento con acercamiento del 100 al 106 %, sin corte.",
+  "solucion": "Si para cobrar un premio te piden reenviarlo, es mentira: borrarlo sin reenviarlo; y si hay dudas, buscar la promoción uno mismo en la web o la app oficial de la marca (Mercadona dice que no hace sorteos así).",
+  "solucion_fuente": "COPE (20/12/2026: ignorar y borrar; comprobar solo en la web o app oficial) https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/esperando-paquetes-vas-realizar-compras-online-navidad-son-estafas-podrias-caer-20261220_3494717.html ; TrendLife/Trend Micro (20/12/2026: comprueba la oferta en la web oficial; no reenvíes el enlace) https://trendlife.com/en-us/blog/christmas-gift-card-giveaway-scam ; Maldita.es (24/11/2026: Mercadona no organiza promociones ni sorteos) https://maldita.es/desinfo/20261124/tarjeta-regalo-de-mercadona-de-200-euros-rellenando-una-encuesta/",
+  "frases": [
+    {
+      "texto": "Doscientos euros gratis: el anuncio eras tú.",
+      "clave": "anuncio",
+      "hook": true,
+      "dicho": "Doscientos euros gratis, el anuncio eras tú."
+    },
+    {
+      "texto": "Ya, pone Mercadona y no cuesta nada. Pero alguien está cobrando, y no eres tú.",
+      "clave": "cobrando"
+    },
+    {
+      "texto": "Te llega del WhatsApp de un amigo: responde unas preguntas y gana doscientos euros.",
+      "clave": "amigo"
+    },
+    {
+      "texto": "Eliges entre nueve cajas de regalo, y el premio sale siempre en la segunda.",
+      "clave": "segunda"
+    },
+    {
+      "texto": "Para cobrarlo, tienes que reenviarlo a tus grupos.",
+      "clave": "reenviarlo"
+    },
+    {
+      "texto": "Ahí está el truco: te fías más de un amigo que de cualquier anuncio.",
+      "clave": "amigo"
+    },
+    {
+      "texto": "Es como si el buzoneo lo hicieras tú, casa por casa, y con tu nombre en el sobre.",
+      "clave": "buzoneo"
+    },
+    {
+      "texto": "Y el regalo nunca llega: te piden bajar una aplicación o dar tu teléfono.",
+      "clave": "teléfono"
+    },
+    {
+      "texto": "Por cada aplicación que instalas, ellos cobran una comisión. Y tus datos, los venden.",
+      "clave": "comisión"
+    },
+    {
+      "texto": "Y esta Navidad, el mismo truco corre con otras marcas por medio mundo.",
+      "clave": "Navidad"
+    },
+    {
+      "texto": "Si para cobrarlo te pide reenviarlo, es mentira: bórralo. Y si dudas, búscalo tú en la web de Mercadona.",
+      "clave": "bórralo",
+      "solucion": true
+    },
+    {
+      "texto": "No es un regalo: es un anuncio, y el que lo reparte eres tú.",
+      "clave": "reparte"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Doscientos euros gratis: el anuncio eras tú.",
+        "media": 4.67
+      },
+      {
+        "texto": "Doscientos euros de Mercadona: el anuncio eres tú.",
+        "media": 4.5
+      },
+      {
+        "texto": "Te han usado de anuncio con doscientos euros.",
+        "media": 3.83
+      },
+      {
+        "texto": "No reenvíes ese vale: el anuncio eres tú.",
+        "media": 3.5
+      },
+      {
+        "texto": "Reenviar ese vale te convierte en su anuncio.",
+        "media": 3.33
+      },
+      {
+        "texto": "Regalo falso: tu WhatsApp es su valla publicitaria.",
+        "media": 3.33
+      },
+      {
+        "texto": "Ese vale de Mercadona no es regalo: es anuncio.",
+        "media": null,
+        "descartado": "más de 8 palabras"
+      },
+      {
+        "texto": "Vale de doscientos euros: no es regalo, es anuncio.",
+        "media": null,
+        "descartado": "largo, sin el tú"
+      },
+      {
+        "texto": "Nueve cajas, premio en la segunda: el anuncio eres tú.",
+        "media": null,
+        "descartado": "largo"
+      },
+      {
+        "texto": "Reenviaste el vale de Mercadona: trabajaste gratis para ellos.",
+        "media": null,
+        "descartado": "largo, sin anuncio"
+      },
+      {
+        "texto": "No reenvíes el vale de Mercadona: es un anuncio.",
+        "media": null,
+        "descartado": "largo, artículo"
+      },
+      {
+        "texto": "¿Sabías que el vale de Mercadona es falso?",
+        "media": null,
+        "descartado": "¿Sabías que? prohibido"
+      },
+      {
+        "texto": "Vale de Mercadona: no es regalo, el anuncio eres tú.",
+        "media": null,
+        "descartado": "largo"
+      },
+      {
+        "texto": "Ese vale de Mercadona te ha convertido en anuncio.",
+        "media": null,
+        "descartado": "largo"
+      },
+      {
+        "texto": "Doscientos euros gratis y el anuncio lo repartes tú.",
+        "media": null,
+        "descartado": "largo"
+      },
+      {
+        "texto": "Gratis no: ese vale te usa de anuncio.",
+        "media": null,
+        "descartado": "arranque flojo"
+      }
+    ],
+    "elegido": "Doscientos euros gratis: el anuncio eras tú.",
+    "motivo": "«Gratis» pone la creencia (regalo) y el giro choca de frente; no acusa a Mercadona, que es la marca suplantada; «eras tú» suena a revelación y rima con el remate (bucle); 3 primeras palabras fuertes y se entiende sin sonido con el vale amarillo.",
+    "composiciones": [
+      {
+        "texto": "A. Marco de cartel alrededor del muñeco con el móvil",
+        "media": 3.83
+      },
+      {
+        "texto": "B. Reenvío en cadena a muchos móviles",
+        "media": 3.67
+      },
+      {
+        "texto": "C. Hombre-anuncio",
+        "media": 4.67
+      },
+      {
+        "texto": "D. Su cara en el vale",
+        "media": 3.5
+      }
+    ],
+    "composicion": "C. Hombre-anuncio: el muñeco celebra con el vale de 200 € latiendo desde el fotograma 0; en «anuncio» el vale se le cuelga del cuello como cartel de hombre-anuncio (200 € arriba, ANUNCIO pequeño abajo, la banda de 860-1060 libre sobre el centro liso), baja los hombros y echa a andar hacia otros muñecos; travelling lateral lento con acercamiento del 100 al 106 %, sin corte.",
+    "motivo_composicion": "Imagen que reconoce cualquiera y vuelve literal «el anuncio eras tú»; el regalo se convierte en un yugo; un solo foco amarillo sobre negro; prepara el remate."
+  }
+}
