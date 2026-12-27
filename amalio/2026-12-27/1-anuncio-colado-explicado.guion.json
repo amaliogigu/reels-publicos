@@ -1,0 +1,160 @@
+{
+ "titulo": "Anuncio colado (explicado) 🍿",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "pausa": 0.15
+ },
+ "creencia": "Que los anuncios van en los cortes: mientras ves la peli, la peli es solo la peli y nadie te está vendiendo nada.",
+ "hueco": "Que hay gente que lo defiende: «mejor una escena que diez minutos de anuncios» (reacciones en X recogidas por CinemaBlend y Grupo Marmor). Y que en Perú la ley solo pide que se reconozca como publicidad: el logo y el bote ya lo dejan claro, dirán unos.",
+ "primera_imagen": "C2: en el fotograma 0 un bote de mayonesa amarillo fosforito con halo ya está saliendo de una tele enorme de línea blanca (arriba, y 260-820) y rompe su marco hacia el sofá; dentro de la tele un muñeco con gorro de Papá Noel muerde un muslo de pollo; abajo (y 1100-1700) el muñeco metálico del sofá ya en pose de susto; de 0 a 1 s el bote atraviesa el marco con líneas de movimiento; de 1 a 3 s la cámara empuja suave, el bote se para delante y el muñeco se echa atrás. Lo único amarillo es el bote; la banda 860-1060 libre para el subtítulo.",
+ "solucion": "En España, si un anuncio se puede confundir con el programa, tiene que llevar escrito «Publicidad» (Ley 13/2022). Si no lo lleva: captura con el canal y la hora, y queja gratis en la web de la CNMC.",
+ "solucion_fuente": "Ley 13/2022 General de Comunicación Audiovisual, arts. 121.3, 122.3 y 136.1 (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2022-11311 ; CNMC, quejas por publicidad encubierta o no identificada: https://cnmc.es/sectores-que-regulamos/audiovisual/quejas-contenidos-audiovisuales",
+ "frases": [
+  {
+   "texto": "Colaron publicidad dentro del Grinch.",
+   "clave": "dentro",
+   "hook": true
+  },
+  {
+   "texto": "Ya, anuncios hay siempre. Pero en los cortes. Este, no.",
+   "clave": "cortes"
+  },
+  {
+   "texto": "Pasó en Perú: en plena peli, el Grinch come pollo con mayonesa de marca.",
+   "clave": "mayonesa"
+  },
+  {
+   "texto": "Esa escena la hizo una inteligencia artificial, imitando la peli.",
+   "clave": "artificial"
+  },
+  {
+   "texto": "La gente no se lo creía: «Os juro que no he editado nada».",
+   "clave": "juro"
+  },
+  {
+   "texto": "Y lo raro: hay quien lo defiende.",
+   "clave": "defiende"
+  },
+  {
+   "texto": "En los cortes cambias de canal. Dentro de la peli, no te escapas.",
+   "clave": "escapas"
+  },
+  {
+   "texto": "Amazon ya mete marcas en series ya rodadas, como Reacher.",
+   "clave": "Reacher",
+   "dicho": "Amazon ya mete marcas en series ya rodadas, como Ríicher."
+  },
+  {
+   "texto": "Hay quien dice: mejor esto que diez minutos de anuncios.",
+   "clave": "diez"
+  },
+  {
+   "texto": "En España, si un anuncio se confunde con la peli, tiene que poner «Publicidad». ¿No lo pone? Captura con el canal y la hora, y queja gratis en la web de la CNMC.",
+   "clave": "Publicidad",
+   "solucion": true,
+   "dicho": "En España, si un anuncio se confunde con la peli, tiene que poner «Publicidad». ¿No lo pone? Captura con el canal y la hora, y queja gratis en la web de la ce ene eme ce."
+  },
+  {
+   "texto": "Porque ese Grinch no era la peli: era un anuncio.",
+   "clave": "anuncio"
+  }
+ ],
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Te colaron un anuncio dentro de El Grinch.",
+    "media": 0,
+    "descartado": "Artículo en 3ª palabra ('un') y 'te' forzado (pasó en Perú)"
+   },
+   {
+    "gancho": "Colaron publicidad dentro del Grinch.",
+    "media": 4.67,
+    "descartado": ""
+   },
+   {
+    "gancho": "Grinch vendiendo mayonesa. Dentro de la peli.",
+    "media": 4.33,
+    "descartado": ""
+   },
+   {
+    "gancho": "Anuncio escondido dentro de la película.",
+    "media": 4.17,
+    "descartado": ""
+   },
+   {
+    "gancho": "Mayonesa dentro del Grinch: era un anuncio.",
+    "media": 4.17,
+    "descartado": ""
+   },
+   {
+    "gancho": "Te colaron publicidad dentro de la peli.",
+    "media": 4,
+    "descartado": ""
+   },
+   {
+    "gancho": "Tu peli navideña ya trae anuncios dentro.",
+    "media": 3.67,
+    "descartado": ""
+   },
+   {
+    "gancho": "Pagan para meter anuncios dentro de pelis.",
+    "media": 3.33,
+    "descartado": ""
+   },
+   {
+    "gancho": "El Grinch comiendo pollo era un anuncio.",
+    "media": 0,
+    "descartado": "Empieza por artículo"
+   },
+   {
+    "gancho": "No era la peli: era un anuncio.",
+    "media": 0,
+    "descartado": "Arranque flojo, nada concreto; mejor como remate"
+   },
+   {
+    "gancho": "¿Sabías que ya meten anuncios dentro de las pelis?",
+    "media": 0,
+    "descartado": "Fórmula prohibida"
+   },
+   {
+    "gancho": "Haz esto si ves un anuncio dentro de la peli.",
+    "media": 0,
+    "descartado": "Orden sin tesis, 'Haz esto' vacío, 9 palabras"
+   },
+   {
+    "gancho": "Millones vieron al Grinch anunciando mayonesa.",
+    "media": 0,
+    "descartado": "Cifra no verificada"
+   },
+   {
+    "gancho": "Ni cortes ni nada: anuncio dentro de la peli.",
+    "media": 0,
+    "descartado": "9 palabras, arranque flojo"
+   }
+  ],
+  "elegido": "Colaron publicidad dentro del Grinch.",
+  "motivo": "6 palabras (<2 s), 3 primeras fuertes, tesis entera, identificación por El Grinch sin forzar el tú, honesto, choca con la creencia y encaja con la imagen",
+  "composiciones": [
+   {
+    "texto": "C1: bote ya dentro de la tele; 0-1 s entra en primer plano con destello; 1-3 s respingo con '!'",
+    "media": 4.17
+   },
+   {
+    "texto": "C2: fotograma 0 con el bote amarillo rompiendo el marco de la tele hacia el sofá y el muñeco ya asustado; 0-1 s atraviesa el marco con líneas de movimiento mientras el Papá Noel sigue mordiendo; 1-3 s empuje de cámara, el bote se para delante y el muñeco se echa atrás",
+    "media": 4.67
+   },
+   {
+    "texto": "C3: solo la tele en primer plano; 0-1 s entra el bote; 1-3 s la cámara se aleja y aparece el respingo",
+    "media": 3.83
+   },
+   {
+    "texto": "C4: a un lado tele con la barra de cortes tachada, al otro el bote",
+    "media": 3
+   }
+  ],
+  "composicion": "C2",
+  "motivo_composicion": "El bote que rompe el marco es 'colado' dibujado: se entiende en 1 s sin sonido, reacción desde el fotograma 0, un solo foco amarillo y el subtítulo libre entre tele y sofá"
+ }
+}
