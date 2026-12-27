@@ -1,0 +1,194 @@
+{
+ "titulo": "Cola lenta (explicado) 🤔",
+ "idioma": "es",
+ "cuenta": "datazos",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "creencia": "Que si siempre te toca la cola más lenta del súper es por mala suerte o porque eliges mal.",
+ "hueco": "El señor del carro hasta arriba es mejor cola que tres personas con una cesta cada una: cada persona suma unos cuarenta y uno a cuarenta y ocho segundos (saludo, pago, bolsas) y cada producto solo unos tres (Dan Meyer, vía CBC y HuffPost). Objeción esperada: «descargar cincuenta cosas tarda más».",
+ "primera_imagen": "Fotograma 0: macro a la altura de la cinta del centro, que ocupa dos tercios de la pantalla. Uvas y una botella de cava quietas sobre caucho negro, con la luz roja de incidencia ya parpadeando en primer plano y fondo cálido de súper desenfocado. / 0-1 s: la luz roja parpadea al ritmo de «Maldita» y las cintas vecinas corren mientras la nuestra no se mueve. / Hasta 3 s: la cámara se aparta hacia la caja 3, que vuela, y luego sube y descubre las tres cajas con su cartel 1-2-3 y las figuritas de barro de espaldas.",
+ "solucion": "Contar personas, no productos, y si hay duda ponerse en la cola de un extremo (solo una vecina con la que compararse).",
+ "solucion_fuente": "Dan Meyer (datos de cajas: ~41-48 s por persona, ~3 s por producto) vía CBC 2016 y HuffPost; Bill Hammack (Universidad de Illinois, ASEE; Makezine 2010): 50 % en un extremo frente a 67 % en medio.",
+ "investigacion": {
+  "fuentes": 14,
+  "primarias": 3,
+  "datazos": [
+   "Redelmeier y Tibshirani, Nature 401:35 (1999): el 70 % creyó que el carril de al lado iba más rápido cuando en realidad iba un poco más lento",
+   "Lu, Musalem, Olivares y Schilkrut, Management Science 2013: en el súper se juzga la cola por la gente que tiene, sin ajustar por lo rápido que avanza"
+  ]
+ },
+ "historia": {
+  "protagonista": "La persona que espera con el carro en la compra de Nochevieja y ve que la cola de al lado avanza mientras la suya no se mueve",
+  "apuesta": "Seguir eligiendo cola a ojo, perdiendo minutos en los días de más colas del año y creyendo que tiene mala suerte",
+  "abt": "Cada Nochevieja hacemos la compra grande y elegimos cola, pero con tres cajas otra gana dos de cada tres veces y el cerebro solo apunta lo que le adelanta, por eso hay que contar personas, no productos, y ponerse en una cola de un extremo",
+  "giro": "Las cuentas de Meyer: cada persona suma hasta cuarenta y ocho segundos y cada producto solo unos tres, así que el señor del carro hasta arriba es mejor cola que tres personas con una cesta cada una",
+  "bucle": "«Tu cola no es lenta: es que miras la de al lado» enlaza con «Maldita cola lenta»; el plano final vuelve a la cinta parada del principio",
+  "revision": [
+   "Sí: cada Nochevieja elegimos cola, pero otra gana dos de cada tres veces y el cerebro hace trampa, por eso cuenta personas y ponte en un extremo",
+   "Hacia el 6-8, tras la concesión: ahí salta «otra gana dos de cada tres veces» con la cámara subiendo sobre las tres cajas; hacia el 30 entra el «Pero» del carro lleno",
+   "Sí: el carro hasta arriba mejor que tres cestas y el 70 % de Nature con el carril que iba más lento",
+   "Sí: el carro contra las tres cestas va a los comentarios y el remate devuelve a «Maldita cola lenta»"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Maldita cola lenta: son matemáticas.",
+    "media": 4.75
+   },
+   {
+    "gancho": "Maldita cola lenta: no es suerte, son matemáticas.",
+    "media": 4.83
+   },
+   {
+    "gancho": "Maldita cola lenta: no es suerte, es matemática.",
+    "media": 4.83
+   },
+   {
+    "gancho": "Maldita cola lenta: pierdes dos de cada tres.",
+    "media": 4.5
+   },
+   {
+    "gancho": "Cola parada otra vez: no es mala suerte.",
+    "media": 4.33
+   },
+   {
+    "gancho": "Uvas paradas, cola parada: no es mala suerte.",
+    "media": 4.17
+   },
+   {
+    "gancho": "Otra cola gana dos de cada tres veces.",
+    "media": 4.0
+   },
+   {
+    "gancho": "Te han engañado: la cola lenta es matemática.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Dos de cada tres veces pierdes cola.",
+    "media": 3.83
+   },
+   {
+    "gancho": "Ese carro hasta arriba es la cola rápida.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Tu cerebro miente: la cola de al lado no vuela.",
+    "media": 3.67
+   },
+   {
+    "gancho": "Maldita cola de al lado: siempre vuela.",
+    "media": 3.5
+   },
+   {
+    "gancho": "Cuenta personas, no productos: tu cola vuela.",
+    "media": 3.0
+   }
+  ],
+  "elegido": "Maldita cola lenta: son matemáticas.",
+  "motivo": "Lleva la tesis entera con «No es X: es Y»; «Maldita cola lenta» es lo que piensa cualquiera parado en la caja, se identifica sin forzar el «tú»; deja abierta qué matemáticas. 8 palabras, tres primeras fuertes. Recortado a «Maldita cola lenta: son matemáticas.» porque leído duraba 3,56 s (> 3 s); el «No es X: es Y» queda en el remate.",
+  "composiciones": [
+   {
+    "composicion": "Fotograma 0: macro a la altura de la cinta del centro, que ocupa dos tercios de la pantalla. Uvas y una botella de cava quietas sobre caucho negro, con la luz roja de incidencia ya parpadeando en primer plano y fondo cálido de súper desenfocado. / 0-1 s: la luz roja parpadea al ritmo de «Maldita» y las cintas vecinas corren mientras la nuestra no se mueve. / Hasta 3 s: la cámara se aparta hacia la caja 3, que vuela, y luego sube y descubre las tres cajas con su cartel 1-2-3 y las figuritas de barro de espaldas.",
+    "media": 4.83
+   },
+   {
+    "composicion": "Cenital de las tres cajas como tres franjas; la del centro parada con la luz roja; la cámara baja a las uvas.",
+    "media": 4.17
+   },
+   {
+    "composicion": "Figurita de espaldas en primer plano con la caja 2 delante; la vecina la adelanta; travelling por encima del hombro.",
+    "media": 4.0
+   }
+  ],
+  "composicion": "Fotograma 0: macro a la altura de la cinta del centro, que ocupa dos tercios de la pantalla. Uvas y una botella de cava quietas sobre caucho negro, con la luz roja de incidencia ya parpadeando en primer plano y fondo cálido de súper desenfocado. / 0-1 s: la luz roja parpadea al ritmo de «Maldita» y las cintas vecinas corren mientras la nuestra no se mueve. / Hasta 3 s: la cámara se aparta hacia la caja 3, que vuela, y luego sube y descubre las tres cajas con su cartel 1-2-3 y las figuritas de barro de espaldas.",
+  "motivo_composicion": "Se entiende sin sonido en medio segundo por el contraste entre lo que corre y lo quieto; la luz roja da un solo foco; uvas y cava dicen Nochevieja sin texto; el movimiento arranca el plano continuo hacia las tres cajas."
+ },
+ "fuentes": [
+  "https://makezine.com/2010/12/21/why-the-other-line-is-likely-to-mov/",
+  "https://flowingdata.com/2010/12/24/why-the-other-lines-always-seem-to-move-faster-than-yours/",
+  "https://peer.asee.org/why-do-i-always-get-in-the-slow-line",
+  "https://people.brandeis.edu/~moshep/Projects/DoTheyReallyMoveFaster/133.redelmeier.pdf",
+  "https://www.sciencedaily.com/releases/1999/08/990830184718.htm",
+  "https://plus.maths.org/content/cars-next-lane-really-do-go-faster",
+  "https://econpapers.repec.org/RePEc:inm:ormnsc:v:59:y:2013:i:8:p:1743-1763",
+  "https://www.pymnts.com/news/2013/study-queue-lengths-more-important-than-wait-times/",
+  "https://www.cbc.ca/news/business/former-teacher-uses-math-skills-to-find-fastest-checkout-line-1.3765237",
+  "https://www.huffpost.com/entry/fastest-lane-supermarket_n_12098274",
+  "https://phys.org/news/2017-05-mathematical-formula-fastest.pdf",
+  "https://www.elespanol.com/ciencia/investigacion/20170311/199730436_0.amp.html",
+  "https://www.directoalpaladar.com/consumidores/que-cola-supermercado-mejor-elegir-ciencia-tiene-respuesta",
+  "https://www.mentalfloss.com/article/57903/why-does-other-line-always-seem-be-moving-faster"
+ ],
+ "frases": [
+  {
+   "texto": "Maldita cola lenta: son matemáticas.",
+   "clave": "matemáticas",
+   "hook": true
+  },
+  {
+   "texto": "Sí, en Nochevieja la de al lado siempre vuela.",
+   "clave": "vuela"
+  },
+  {
+   "texto": "Pero con tres cajas, otra gana dos de cada tres veces.",
+   "clave": "dos"
+  },
+  {
+   "texto": "La tuya solo es la más rápida una de cada tres.",
+   "clave": "una"
+  },
+  {
+   "texto": "Y el cerebro hace trampa: lo midió Nature.",
+   "clave": "trampa"
+  },
+  {
+   "texto": "El setenta por ciento vio más rápido el carril vecino.",
+   "clave": "setenta"
+  },
+  {
+   "texto": "Y en realidad iba más lento.",
+   "clave": "lento"
+  },
+  {
+   "texto": "Lo que te adelanta se clava; lo que adelantas, se olvida.",
+   "clave": "clava"
+  },
+  {
+   "texto": "Pero el señor del carro hasta arriba es mejor cola.",
+   "clave": "carro"
+  },
+  {
+   "texto": "Mejor que tres personas con una cesta cada una.",
+   "clave": "tres"
+  },
+  {
+   "texto": "Cada persona suma hasta cuarenta y ocho segundos: saludo, pago, bolsas.",
+   "clave": "persona"
+  },
+  {
+   "texto": "Cada producto, solo unos tres segundos.",
+   "clave": "producto"
+  },
+  {
+   "texto": "Así que cuenta personas, no productos.",
+   "clave": "personas",
+   "solucion": true
+  },
+  {
+   "texto": "Y si dudas, la cola de un extremo: solo una vecina.",
+   "clave": "extremo"
+  },
+  {
+   "texto": "Así pierdes la mitad de las veces, no dos de cada tres.",
+   "clave": "mitad"
+  },
+  {
+   "texto": "Tu cola no es lenta: es que miras la de al lado.",
+   "clave": "miras"
+  }
+ ]
+}
