@@ -1,0 +1,150 @@
+{
+  "titulo": "Plazo trampa (explicado) 📅",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "pausa": 0.15
+  },
+  "creencia": "Que si la tienda te da hasta febrero para devolver un regalo es por ser generosa contigo: más plazo, más fácil devolverlo.",
+  "hueco": "Que en una tienda de calle, si el regalo no está roto, no tienen por qué devolverte nada: solo si lo prometen (El Independiente y Estrella Digital, 25/12/2026). Mucha gente dirá «¡claro que sí, es la ley!» (la ley de 14 días es solo para internet).",
+  "primera_imagen": "A. El jersey que vuelve: muñeco amarillo con halo abajo sostiene una caja de la que cuelga la manga de un jersey feo; la empuja hacia DEVOLUCIONES mientras arriba se dibuja la línea 26 DIC → 6 FEB; con cada muesca la caja vuelve hacia él hasta que la abraza; la cámara se acerca despacio, sin corte.",
+  "solucion": "Mirar hoy el plazo en el tique, dejar el regalo en su caja con la etiqueta junto a la puerta y, si en una semana sigue ahí, devolverlo: no dejar que pase el tiempo que crea el apego.",
+  "solucion_fuente": "El Independiente 25/12/2026 (consultar plazo y condiciones; llevarlo sin usar, con etiquetas y embalaje) https://www.elindependiente.com/sociedad/2026/12/25/devolver-regalo-navidad-sin-ticket-compra/ ; Janakiraman, Syrdal y Freling, Journal of Retailing 2016 y nota de UT Dallas (cuanto más tiempo lo tienes, más apego y menos lo devuelves) https://news.utdallas.edu/?p=11491",
+  "frases": [
+    {
+      "texto": "¿Regalo feo? Hasta febrero para que te lo quedes.",
+      "clave": "febrero",
+      "hook": true
+    },
+    {
+      "texto": "Ya, parece un detalle de la tienda. Y lo es: para la tienda.",
+      "clave": "tienda"
+    },
+    {
+      "texto": "Estos días, más de la mitad de los españoles devuelve algún regalo.",
+      "clave": "mitad"
+    },
+    {
+      "texto": "Y Amazon te deja hacerlo hasta el seis de febrero.",
+      "clave": "febrero"
+    },
+    {
+      "texto": "¿Por qué? Cuanto más tiempo tienes algo en casa, más tuyo lo sientes.",
+      "clave": "tuyo"
+    },
+    {
+      "texto": "Como el jersey feo de tu tía: el primer día lo devuelves; en febrero, ya es tu jersey.",
+      "clave": "jersey"
+    },
+    {
+      "texto": "En un experimento regalaron tazas: los que la tenían pedían siete dólares por venderla.",
+      "clave": "siete"
+    },
+    {
+      "texto": "Los demás solo pagaban tres. La misma taza.",
+      "clave": "tres"
+    },
+    {
+      "texto": "Y juntando veintiún estudios sale lo mismo: cuanto más plazo te dan, menos devuelves.",
+      "clave": "menos"
+    },
+    {
+      "texto": "Encima, devolver fácil te hace comprar más. A la tienda le sale a cuenta.",
+      "clave": "comprar"
+    },
+    {
+      "texto": "Y ojo: en una tienda de calle, si no está roto, no tienen por qué devolverte nada.",
+      "clave": "nada"
+    },
+    {
+      "texto": "Hoy mira el plazo y deja el regalo en su caja, junto a la puerta. Si en una semana sigue ahí, devuélvelo.",
+      "clave": "devuélvelo",
+      "solucion": true
+    },
+    {
+      "texto": "Ese plazo no es un regalo: es tiempo para que el regalo feo sea tuyo.",
+      "clave": "tuyo"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Te dan hasta febrero para que no lo devuelvas.",
+        "media": null,
+        "descartado": "tres primeras palabras flojas (Te dan hasta)"
+      },
+      {
+        "texto": "Te han mentido: el plazo largo no es generosidad.",
+        "media": null,
+        "descartado": "9 palabras, acusación gastada, abstracto"
+      },
+      {
+        "texto": "Ese plazo de febrero es para que no devuelvas.",
+        "media": null,
+        "descartado": "tres primeras palabras flojas"
+      },
+      {
+        "texto": "El 64 % devuelve regalos… pero no a tiempo.",
+        "media": null,
+        "descartado": "dato sin fuente y sin tesis"
+      },
+      {
+        "texto": "Ese jersey feo ya no lo devuelves.",
+        "media": null,
+        "descartado": "sin tesis (no sale el plazo)"
+      },
+      {
+        "texto": "Devuélvelo esta semana o te lo quedas para siempre.",
+        "media": null,
+        "descartado": "9 palabras; es la solución, no la tesis"
+      },
+      {
+        "texto": "¿Regalo feo? Hasta febrero para que te lo quedes.",
+        "media": 4.5
+      },
+      {
+        "texto": "Plazo hasta febrero: no es regalo, es trampa.",
+        "media": 4.0
+      },
+      {
+        "texto": "Regalo feo hasta febrero: acabarás quedándotelo.",
+        "media": 4.0
+      },
+      {
+        "texto": "Trampa: hasta febrero para que no lo devuelvas.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tu regalo feo tiene trampa: el plazo.",
+        "media": 3.83
+      },
+      {
+        "texto": "Trampa de febrero: cuanto más esperas, menos devuelves.",
+        "media": 3.67
+      },
+      {
+        "texto": "Más plazo para devolver, menos devuelves. A propósito.",
+        "media": 3.5
+      }
+    ],
+    "elegido": "¿Regalo feo? Hasta febrero para que te lo quedes.",
+    "motivo": "Identificación inmediata (todos tenemos un regalo feo), se dibuja en 1 s, tesis entera en 8 palabras y bucle con el jersey y el remate; el segundo (Plazo hasta febrero: no es regalo, es trampa) es abstracto y suena a informe.",
+    "composiciones": [
+      {
+        "texto": "A. El jersey que vuelve: muñeco amarillo con halo abajo sostiene una caja de la que cuelga la manga de un jersey feo; la empuja hacia DEVOLUCIONES mientras arriba se dibuja la línea 26 DIC → 6 FEB; con cada muesca la caja vuelve hacia él hasta que la abraza; la cámara se acerca despacio, sin corte.",
+        "media": 4.83
+      },
+      {
+        "texto": "B. Cinta de correr: camina hacia DEVOLUCIONES sobre la línea del calendario que corre hacia atrás; acaba abrazando la caja.",
+        "media": 4.17
+      },
+      {
+        "texto": "C. Manos y caja en primer plano; se abre el plano poco a poco.",
+        "media": 3.5
+      }
+    ],
+    "composicion": "A",
+    "motivo_composicion": "Se entiende sin sonido en 1 s (asco, empujón, vuelta, abrazo), el giro emocional se ve, un solo foco amarillo fuera de la franja del subtítulo y deja puesto el jersey de la frase 6."
+  }
+}
