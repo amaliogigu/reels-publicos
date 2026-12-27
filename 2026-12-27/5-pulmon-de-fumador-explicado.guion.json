@@ -1,0 +1,154 @@
+{
+ "titulo": "Pulmón de fumador (explicado) 😮",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.165
+ },
+ "frases": [
+  {
+   "texto": "Pulmones negros esconden células intactas.",
+   "clave": "intactas",
+   "hook": true
+  },
+  {
+   "texto": "El humo los machaca, sí, pero no llega a todas.",
+   "clave": "todas"
+  },
+  {
+   "texto": "Por dentro, una escoba de pelitos barre la suciedad.",
+   "clave": "escoba"
+  },
+  {
+   "texto": "Pero entra el humo y la escoba se para en seco.",
+   "clave": "seco"
+  },
+  {
+   "texto": "Y debajo, cada quince cigarrillos, de media, una errata nueva en el ADN.",
+   "clave": "errata"
+  },
+  {
+   "texto": "En quien fuma, al menos una de cada cuatro células lleva alguna peligrosa.",
+   "clave": "peligrosa"
+  },
+  {
+   "texto": "Lo fumado, fumado está, ¿no?",
+   "clave": "fumado"
+  },
+  {
+   "texto": "Pues en exfumadores, hasta cuatro de cada diez se parecen a las de quien nunca fumó.",
+   "clave": "nunca"
+  },
+  {
+   "texto": "Estaban escondidas, a salvo del humo, y al dejarlo repueblan el bronquio.",
+   "clave": "escondidas"
+  },
+  {
+   "texto": "Por eso al principio se puede toser más: la escoba vuelve.",
+   "clave": "vuelve"
+  },
+  {
+   "texto": "No todo se borra, pero el riesgo baja.",
+   "clave": "baja"
+  },
+  {
+   "texto": "¿Ganas de fumar? Duran minutos: agua, andar, y ayuda gratis en el centro de salud.",
+   "clave": "minutos",
+   "solucion": true
+  },
+  {
+   "texto": "No es un pulmón perdido: es un pulmón esperando.",
+   "clave": "esperando"
+  }
+ ],
+ "creencia": "Lo fumado, fumado está: el pulmón ya está perdido, así que para qué dejarlo.",
+ "hueco": "Al dejarlo se puede toser más, y mucha gente cree que va a peor: son los cilios barriendo otra vez.",
+ "primera_imagen": "Fotograma 0: unos pulmones negros y húmedos llenan el cuadro, ya soltando humo, sobre fondo casi negro con contraluz cálido. 0-1 s: se hinchan y sale humo; con «esconde» se encienden dentro puntos rosados, por encima y por debajo del subtítulo. 1-3 s: avance suave hacia la tráquea y entrada, sin corte.",
+ "solucion": "Las ganas duran unos minutos: beber agua, andar, y pedir ayuda en el centro de salud, que es gratis y dobla las posibilidades de dejarlo.",
+ "solucion_fuente": "NHS https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/understand-your-smoking-triggers-and-cravings/ · OMS https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation",
+ "historia": {
+  "protagonista": "Las células intactas escondidas en el bronquio de quien fuma.",
+  "apuesta": "Si «lo fumado, fumado está» fuera verdad, no serviría de nada dejarlo.",
+  "abt": "El pulmón se limpia solo con su escoba, pero el humo la para y deja erratas en el ADN; por eso parece perdido, pero quedan células a salvo que, al dejarlo, repueblan el bronquio.",
+  "giro": "En exfumadores, hasta 4 de cada 10 células son casi como las de quien nunca fumó: estaban escondidas.",
+  "bucle": "«Un pulmón esperando» vuelve al mismo pulmón negro del gancho, con el rosa extendiéndose.",
+  "revision": "Se cuenta con pero y por eso; el riesgo de fuga (8-10 s) lo cubre la escoba que se para en seco; el giro da la cifra y el origen; invita a discutir por la tos."
+ },
+ "investigacion": {
+  "fuentes": 13,
+  "primarias": 4,
+  "datazos": [
+   "En exfumadores, hasta 4 de cada 10 células del bronquio son casi como las de quien nunca fumó (Yoshida et al., Nature 2020)",
+   "Salen de células que estaban quietas y se libraron del humo (Yoshida et al., Nature 2020)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Pulmón negro, destrozado… y esconde células intactas.",
+    "puntos": 4.6
+   },
+   {
+    "gancho": "Pulmones negros esconden células intactas.",
+    "puntos": 4.4
+   },
+   {
+    "gancho": "Pulmón negro, ¿perdido? Esconde células intactas.",
+    "puntos": 4.3
+   },
+   {
+    "gancho": "Pulmones destrozados por fumar esconden células intactas.",
+    "puntos": 4.2
+   },
+   {
+    "gancho": "Fumar destroza pulmones, pero quedan células intactas.",
+    "puntos": 4.1
+   },
+   {
+    "gancho": "Humo, alquitrán… y quedan células intactas.",
+    "puntos": 3.9
+   },
+   {
+    "gancho": "Pulmón fumado no es pulmón perdido.",
+    "puntos": 3.8
+   },
+   {
+    "gancho": "Quince cigarrillos, una errata en el ADN.",
+    "puntos": 3.6
+   },
+   {
+    "gancho": "Dejar de fumar despierta células escondidas.",
+    "puntos": 3.6
+   },
+   {
+    "gancho": "«Fumado está»: mentira, quedan células intactas.",
+    "puntos": 3.5
+   },
+   {
+    "gancho": "Cáncer, humo, alquitrán: y células a salvo.",
+    "puntos": 3.1
+   }
+  ],
+  "elegido": "Pulmones negros esconden células intactas.",
+  "motivo": "El primero (4,6) duraba 3,8 s con la voz: este dice la misma tesis de un tirón en menos de 3 s.",
+  "composiciones": [
+   {
+    "texto": "Fotograma 0: unos pulmones negros y húmedos llenan el cuadro, ya soltando humo, sobre fondo casi negro con contraluz cálido. 0-1 s: se hinchan y sale humo; con «esconde» se encienden dentro puntos rosados, por encima y por debajo del subtítulo. 1-3 s: avance suave hacia la tráquea y entrada, sin corte.",
+    "puntos": 4.7
+   },
+   {
+    "texto": "La boca de la tráquea en primer plano, tragando humo; la cámara lo sigue y aparecen los puntos rosados.",
+    "puntos": 4.0
+   },
+   {
+    "texto": "Macro de tejido negro con una célula rosa encendida; el humo la rodea y la cámara retrocede hasta el pulmón.",
+    "puntos": 3.6
+   }
+  ],
+  "composicion": "Fotograma 0: unos pulmones negros y húmedos llenan el cuadro, ya soltando humo, sobre fondo casi negro con contraluz cálido. 0-1 s: se hinchan y sale humo; con «esconde» se encienden dentro puntos rosados, por encima y por debajo del subtítulo. 1-3 s: avance suave hacia la tráquea y entrada, sin corte.",
+  "paso_2": "APROBADO, 4/5: empieza con movimiento y los puntos rosados salen al decir la frase; se aclaró el primer segundo como pidió.",
+  "motivo_composicion": "Se entiende sin sonido, un solo foco, negro contra rosa cuenta la frase y enlaza con el plano continuo."
+ },
+ "enlace_largo": "https://youtu.be/PEpD-Bwo-8c"
+}
