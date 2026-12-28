@@ -1,0 +1,300 @@
+{
+ "titulo": "El VapoRub no te destapa la nariz: engaña a tu cerebro",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.12,
+  "velocidad": 1.05
+ },
+ "frases": [
+  {
+   "texto": "Sigues taponado: VapoRub engaña tu cerebro.",
+   "clave": "taponado",
+   "hook": true
+  },
+  {
+   "texto": "Notas alivio, sí, pero entra el mismo aire.",
+   "clave": "aire"
+  },
+  {
+   "texto": "Dentro, las paredes se hinchan de sangre: eso tapona más que el moco.",
+   "clave": "sangre"
+  },
+  {
+   "texto": "Llega el vapor y el hueco sigue igual de estrecho.",
+   "clave": "estrecho"
+  },
+  {
+   "texto": "Pero el mentol pulsa el sensor del frío, como un caramelo de menta.",
+   "clave": "frío"
+  },
+  {
+   "texto": "El aviso sube por el nervio y el cerebro entiende: entra más aire.",
+   "clave": "cerebro"
+  },
+  {
+   "texto": "Porque la nariz no mide el aire: nota cuánto se enfría su pared.",
+   "clave": "enfría"
+  },
+  {
+   "texto": "Lo midieron: con el vapor, la mayoría creyó respirar mejor, sin que pasara más aire.",
+   "clave": "creyó"
+  },
+  {
+   "texto": "Y con ejercicio la nariz sí se abrió, pero nadie lo notó.",
+   "clave": "ejercicio"
+  },
+  {
+   "texto": "¿A ti te funciona? El alivio es real; el atasco, también.",
+   "clave": "atasco"
+  },
+  {
+   "texto": "Eso sí: nunca dentro de la nariz, ni en menores de seis años.",
+   "clave": "nunca"
+  },
+  {
+   "texto": "Para el atasco, suero o espray salino. Con el espray, adultos propensos a catarros pasaron casi un quinto menos de días enfermos.",
+   "clave": "salino",
+   "solucion": true
+  },
+  {
+   "texto": "No es más aire: es frío.",
+   "clave": "frío"
+  }
+ ],
+ "creencia": "Que el VapoRub abre la nariz taponada y por eso se respira mejor.",
+ "hueco": "«A mí me funciona»: el alivio es real como sensación, pero al medir la nariz no pasa más aire; con ejercicio sí se abrió y nadie lo notó.",
+ "primera_imagen": "Fotograma 0: cara de perfil en primerísimo plano (de la ceja a la barbilla) sobre fondo casi negro; nariz roja, húmeda e hinchada en el tercio superior, boca entreabierta, y el bote azul sin marca, abierto, asomando abajo con el ungüento brillante. El vapor ya toca la nariz. | 0-1 s: inspira con fuerza, el ala de la nariz se hunde y el vapor frío, azulado, entra de golpe por el orificio; la ceja se relaja de alivio. | 1-3 s: travelling suave pegado al vapor, sin pasar de x2, hasta que el orificio queda grande por encima del subtítulo y dentro se adivina la pared roja casi cerrada. Con la frase 2 la cámara cruza el borde y entra, sin corte.",
+ "solucion": "Suero o espray salino en la nariz; el VapoRub, solo en pecho, cuello y espalda y nunca en menores de 6 años.",
+ "solucion_fuente": "https://pubmed.ncbi.nlm.nih.gov/39004091/ y https://www.mymlc.com/health-information/articles/s/stuffy-nose-try-saline-spray/ (Mayo Clinic)",
+ "historia": {
+  "protagonista": "La nariz taponada de quien abre el bote azul en pleno catarro de Navidad.",
+  "apuesta": "Creer que la nariz se ha abierto cuando sigue igual, y acabar poniéndose la pomada donde no se debe.",
+  "abt": "Hueles el VapoRub y respiras mejor, pero la nariz sigue igual de cerrada; por eso el alivio es frío que el cerebro confunde con aire.",
+  "giro": "En el mismo estudio, el ejercicio sí abrió la nariz y nadie lo notó; con el vapor no pasaba más aire y la mayoría creyó que sí.",
+  "bucle": "«No es más aire: es frío» desemboca en «Sigues taponado: el VapoRub engaña a tu cerebro».",
+  "revision": "1) Sí: notas alivio, pero no entra más aire; por eso es frío y no aire. 2) Riesgo en las frases 5 a 7, las más técnicas: ahí el sensor se enciende en azul, el aviso sube por el nervio y la cámara llega al cerebro. 3) Sí: el titular no avanza que el ejercicio abre la nariz sin que se note. 4) Sí: «a mí me funciona» abre la discusión y el final enlaza con el principio."
+ },
+ "investigacion": {
+  "fuentes": 17,
+  "primarias": 10,
+  "datazos": [
+   "★ Vapor de alcanfor, eucalipto y mentol: ningún cambio en la resistencia de la nariz; el ejercicio sí la bajó y nadie lo notó",
+   "★ La nariz no mide el aire: mide cuánto se enfría su pared"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Sigues taponado: VapoRub engaña tu cerebro.",
+    "nota": {
+     "media": 4.83,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_con_la_imagen": 5
+    }
+   },
+   {
+    "gancho": "Sigues taponado: el VapoRub engaña a tu cerebro.",
+    "nota": {
+     "media": 4.83,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "El del borrador, mismo contenido. Descartado por la regla de las 3 primeras palabras: la tercera es el artículo «el», y con 8 palabras va justo de tiempo."
+   },
+   {
+    "gancho": "VapoRub engaña a tu cerebro: sigues taponado.",
+    "nota": {
+     "media": 4.33,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Tercera palabra floja («a») y retrasa lo que se ve, que es la nariz taponada."
+   },
+   {
+    "gancho": "Nariz taponada, cerebro engañado: eso hace el VapoRub.",
+    "nota": {
+     "media": 4.5,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "Descartado: parece que el VapoRub tapona la nariz, y es falso. Además roza los 3 s."
+   },
+   {
+    "gancho": "Respiro falso: VapoRub no abre tu nariz.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Descartado: «falso» niega un alivio que es real, y suena a «no sirve»."
+   },
+   {
+    "gancho": "Notas frío, no aire: VapoRub engaña al cerebro.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Destripa el remate («No es más aire: es frío»)."
+   },
+   {
+    "gancho": "Hueles VapoRub y tu nariz sigue cerrada.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "Falta el cerebro: tesis a medias."
+   },
+   {
+    "gancho": "Cerebro engañado: VapoRub enfría, no destapa.",
+    "nota": {
+     "media": 3.67,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Adelanta el mecanismo del frío y «no destapa» se acerca a «no sirve»."
+   },
+   {
+    "gancho": "Mismo atasco, menos agobio: así engaña el VapoRub.",
+    "nota": {
+     "media": 3.33,
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 4,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Es el más justo con el alivio, pero golpea poco y cuesta entenderlo a la primera."
+   },
+   {
+    "gancho": "Abres VapoRub, respiras mejor: mentira de tu cerebro.",
+    "nota": {
+     "media": 4.33,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 5,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Situación muy reconocible, pero «mentira» puede entenderse como que el alivio no existe."
+   },
+   {
+    "gancho": "Cero aire extra: VapoRub engaña a tu cerebro.",
+    "nota": {
+     "media": 4.0,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 5,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Descartado: «cero» es una cifra que el estudio no da; midió resistencia, sin cambios."
+   },
+   {
+    "gancho": "Te han mentido: VapoRub no abre la nariz.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Descartado: acusa a alguien sin fuente; la ficha solo habla de alivio del síntoma."
+   }
+  ],
+  "motivo": "Siete palabras. Abre con lo que el espectador siente en su propia nariz, nombra el bote que tiene en casa y acaba en el golpe: el cerebro engañado. No niega el alivio, así que obliga a seguir para saber cómo se puede notar aire sin que entre más. Gana al del borrador por quitar el artículo de las tres primeras palabras y ganar aire en los 3 s, y el remate «es frío» enlaza de vuelta con «Sigues taponado».",
+  "composiciones": [
+   {
+    "descripcion": "Fotograma 0: cara de perfil en primerísimo plano (de la ceja a la barbilla) sobre fondo casi negro; nariz roja, húmeda e hinchada en el tercio superior, boca entreabierta, y el bote azul sin marca, abierto, asomando abajo con el ungüento brillante. El vapor ya toca la nariz. | 0-1 s: inspira con fuerza, el ala de la nariz se hunde y el vapor frío, azulado, entra de golpe por el orificio; la ceja se relaja de alivio. | 1-3 s: travelling suave pegado al vapor, sin pasar de x2, hasta que el orificio queda grande por encima del subtítulo y dentro se adivina la pared roja casi cerrada. Con la frase 2 la cámara cruza el borde y entra, sin corte.",
+    "nota": {
+     "media": 5.0,
+     "se_entiende_sin_sonido": 5,
+     "reaccion_fisica": 5,
+     "un_solo_foco": 5,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 5,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: corte lateral de la cara, con los conductos de la nariz rojos e hinchados llenando la pantalla y el cerebro apagado arriba. | 0-1 s: el vapor azul entra, choca con el hueco estrecho y el cerebro se enciende en azul. | 1-3 s: la cámara avanza por el conducto detrás del vapor.",
+    "nota": {
+     "media": 3.67,
+     "se_entiende_sin_sonido": 3,
+     "reaccion_fisica": 3,
+     "un_solo_foco": 2,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 5,
+     "lleva_al_resto": 4
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: bote azul abierto desde arriba, muy cerca, con un dedo hundido en el ungüento. | 0-1 s: el dedo arranca un pegote brillante y salta el vapor. | 1-3 s: la cámara sube con el vapor hasta la nariz roja, que aparece al final.",
+    "nota": {
+     "media": 3.5,
+     "se_entiende_sin_sonido": 3,
+     "reaccion_fisica": 3,
+     "un_solo_foco": 4,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 2,
+     "lleva_al_resto": 4
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: nariz roja de frente, enorme, con los dos orificios brillantes sobre fondo oscuro. | 0-1 s: intenta inspirar y los orificios se cierran; el vapor sube desde abajo. | 1-3 s: la cámara avanza hacia el orificio izquierdo.",
+    "nota": {
+     "media": 4.0,
+     "se_entiende_sin_sonido": 4,
+     "reaccion_fisica": 4,
+     "un_solo_foco": 4,
+     "contraste_y_color": 4,
+     "encaje_con_la_frase": 3,
+     "lleva_al_resto": 5
+    }
+   }
+  ],
+  "composicion": "Fotograma 0: cara de perfil en primerísimo plano (de la ceja a la barbilla) sobre fondo casi negro; nariz roja, húmeda e hinchada en el tercio superior, boca entreabierta, y el bote azul sin marca, abierto, asomando abajo con el ungüento brillante. El vapor ya toca la nariz. | 0-1 s: inspira con fuerza, el ala de la nariz se hunde y el vapor frío, azulado, entra de golpe por el orificio; la ceja se relaja de alivio. | 1-3 s: travelling suave pegado al vapor, sin pasar de x2, hasta que el orificio queda grande por encima del subtítulo y dentro se adivina la pared roja casi cerrada. Con la frase 2 la cámara cruza el borde y entra, sin corte.",
+  "motivo_composicion": "Nariz roja, bote azul y vapor se entienden sin sonido, y se ven a la vez las dos mitades de la frase: el atasco y la cara de alivio engañado. El vapor hace de guía y mete la cámara en la nariz sin corte. El corte lateral es demasiado técnico para el fotograma 0, el bote solo tarda en enseñar la nariz y la de frente pierde el bote.",
+  "elegido": "Sigues taponado: VapoRub engaña tu cerebro."
+ }
+}
