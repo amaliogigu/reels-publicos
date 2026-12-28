@@ -1,0 +1,303 @@
+{
+ "titulo": "La espalda enganchada no pide sofá: pide paseo",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.12,
+  "velocidad": 1.05
+ },
+ "frases": [
+  {
+   "texto": "Espalda enganchada: tumbarte frena la cura.",
+   "clave": "tumbarte",
+   "hook": true
+  },
+  {
+   "texto": "Apetecen sofá y hielo, claro, pero mira hasta dónde llega ese frío.",
+   "clave": "hielo"
+  },
+  {
+   "texto": "Cruza la piel y choca con la grasa: abriga como un plumas.",
+   "clave": "grasa"
+  },
+  {
+   "texto": "Con mucha grasa, enfriar un músculo puede llevar casi una hora.",
+   "clave": "hora"
+  },
+  {
+   "texto": "Así que los tres segundos de hielo que venden en internet, ni te cuento.",
+   "clave": "internet"
+  },
+  {
+   "texto": "Debajo está el multífido, que agarra tus vértebras como un puño.",
+   "clave": "puño"
+  },
+  {
+   "texto": "En gente sana, un día de cama y medía casi un cinco por ciento menos.",
+   "clave": "cama"
+  },
+  {
+   "texto": "¿Y con dolor? En Helsinki probaron cama, ejercicios o vida normal.",
+   "clave": "Helsinki"
+  },
+  {
+   "texto": "Ganó la vida normal; la cama quedó última.",
+   "clave": "última"
+  },
+  {
+   "texto": "Y ya curados, andando con un plan de fisio, la recaída tardó casi el doble.",
+   "clave": "doble"
+  },
+  {
+   "texto": "¿La pierna pierde fuerza o se te escapa la orina? A urgencias.",
+   "clave": "urgencias"
+  },
+  {
+   "texto": "Si no, calor en la zona y a andar, lo que el dolor te deje.",
+   "clave": "calor",
+   "solucion": true
+  },
+  {
+   "texto": "No es reposo: es paseo.",
+   "clave": "paseo"
+  }
+ ],
+ "creencia": "Que cuando se engancha la espalda lo mejor es tumbarse y ponerse hielo.",
+ "hueco": "«A mí la cama y el hielo me alivian»: el hielo puede calmar un rato, pero en el ensayo de Helsinki la cama fue lo más lento y seguir con la vida normal ganó incluso a los ejercicios.",
+ "primera_imagen": "Fotograma 0: espalda de cerca, de hombros a cadera, cayendo ya hacia el sofá sobre fondo casi negro; la zona lumbar, roja y brillante, en el tercio superior y una bolsa de hielo azul pegada a ella. | 0-1 s: el cuerpo se hunde en el cojín, los músculos lumbares se tensan bajo la piel y la espalda se queda clavada. | 1-3 s: la cámara baja suave hacia la zona roja, sin pasar de x2, hasta que el hielo y la piel llenan la pantalla. Con la frase 2 sigue al frío y cruza la piel, sin corte.",
+ "solucion": "Calor en la zona y seguir andando y con la vida normal lo que el dolor deje; a urgencias si la pierna pierde fuerza o no se controla la orina.",
+ "solucion_fuente": "https://pubmed.ncbi.nlm.nih.gov/28192789/ (guía del ACP, calor), https://pubmed.ncbi.nlm.nih.gov/7823996/ (Helsinki, vida normal), https://pubmed.ncbi.nlm.nih.gov/20556780/ (Cochrane, mantenerse activo) y https://www.nhs.uk/conditions/back-pain/ (señales de alarma)",
+ "historia": {
+  "protagonista": "La espalda que se engancha en plenas sobremesas de Navidad y acaba en el sofá.",
+  "apuesta": "Pasar más días con dolor por hacer lo que parece más prudente.",
+  "abt": "Te engancha la espalda y te tumbas con hielo, pero la cama es lo que más tarda; por eso toca calor y seguir andando.",
+  "giro": "En Helsinki ganó seguir con la vida normal, también frente a los ejercicios, y la cama quedó última.",
+  "bucle": "«No es reposo: es paseo» desemboca en «Espalda enganchada: tumbarte frena la cura».",
+  "revision": "1) Sí: te tumbas con hielo, pero la cama es lo más lento; por eso, calor y andar. 2) Riesgo hacia los segundos 15-20, al nombrar el multífido: ahí el músculo se cierra como un puño sobre las vértebras y enseguida adelgaza a la vista. 3) Sí: el titular avisa de la cama, pero no de que la vida normal ganó a los ejercicios. 4) Sí: «a mí el hielo me alivia» abre la discusión y el remate vuelve al sofá del principio."
+ },
+ "investigacion": {
+  "fuentes": 13,
+  "primarias": 5,
+  "datazos": [
+   "★ Helsinki, 186 trabajadores con lumbago agudo: la cama fue la recuperación más lenta y ganó la vida normal",
+   "★ Enfriar 7 °C el músculo del muslo bajo la grasa más gruesa llevó casi una hora",
+   "★ Primer día en cama, personas sanas: el multífido medía un 4,7 % menos de área",
+   "★★ WalkBack, 701 adultos ya recuperados: recaída a los 208 días con plan de andar y fisio, frente a 112"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Espalda enganchada: tumbarte frena la cura.",
+    "nota": {
+     "media": 4.67,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "Seis palabras. Dolor reconocible y tesis entera."
+   },
+   {
+    "gancho": "Tumbarte frena tu espalda: necesita andar.",
+    "nota": {
+     "media": 4.0,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "El del borrador. La tercera palabra es floja («tu») y destripa el remate."
+   },
+   {
+    "gancho": "Espalda enganchada: tumbarte la retrasa.",
+    "nota": {
+     "media": 4.33,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "Más corto, pero no se entiende qué retrasa."
+   },
+   {
+    "gancho": "Espalda clavada, cama prohibida.",
+    "nota": {
+     "media": 4.5,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Descartado: con mucho dolor se admiten hasta dos días de cama; «prohibida» no es verdad."
+   },
+   {
+    "gancho": "Lumbago: cama y hielo te frenan.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Descartado: que el hielo retrase la curación no lo dice ninguna fuente."
+   },
+   {
+    "gancho": "Levántate: esa espalda no quiere sofá.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Buena orden, pero suena a regañina y puede empujar a quien tiene señales de alarma."
+   },
+   {
+    "gancho": "Latigazo lumbar: el sofá te retrasa.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Buen arranque; «latigazo» se confunde con el cervical y la tercera palabra es buena solo a medias."
+   },
+   {
+    "gancho": "Reposo y hielo: consejo equivocado.",
+    "nota": {
+     "media": 3.5,
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Falta el dolor y mete el hielo en el mismo saco."
+   },
+   {
+    "gancho": "Hielo tres segundos: tu músculo ni se entera.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Deja fuera la cama, que es el hilo; ocho palabras."
+   },
+   {
+    "gancho": "Un día tumbado y tu músculo encoge.",
+    "nota": {
+     "media": 4.33,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 5,
+     "promesa": 5,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Descartado: «encoge» afirma pérdida, y el estudio solo midió menos área; empieza por artículo."
+   },
+   {
+    "gancho": "Dolor lumbar: gana quien sigue andando.",
+    "nota": {
+     "media": 3.17,
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 4,
+     "concrecion": 3,
+     "promesa": 3,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Destripa el final y el ensayo comparó vida normal, no andar."
+   },
+   {
+    "gancho": "Te han mentido: lumbago no es cama.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Descartado: acusa a alguien sin fuente."
+   }
+  ],
+  "elegido": "Espalda enganchada: tumbarte frena la cura.",
+  "motivo": "Empieza por el dolor que cualquiera reconoce y choca con lo primero que hace todo el mundo: tumbarse. Al segundo por nota, «Espalda clavada, cama prohibida», le gana en verdad: hay guías que admiten hasta dos días si el dolor obliga. Tampoco adelanta el paseo del remate.",
+  "composiciones": [
+   {
+    "descripcion": "Fotograma 0: espalda de cerca, de hombros a cadera, cayendo ya hacia el sofá sobre fondo casi negro; la zona lumbar, roja y brillante, en el tercio superior y una bolsa de hielo azul pegada a ella. | 0-1 s: el cuerpo se hunde en el cojín, los músculos lumbares se tensan bajo la piel y la espalda se queda clavada. | 1-3 s: la cámara baja suave hacia la zona roja, sin pasar de x2, hasta que el hielo y la piel llenan la pantalla. Con la frase 2 sigue al frío y cruza la piel, sin corte.",
+    "nota": {
+     "media": 4.83,
+     "se_entiende_sin_sonido": 5,
+     "reaccion_fisica": 5,
+     "un_solo_foco": 4,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 5,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: mano clavada en los riñones de una espalda de pie, piel cálida y zona lumbar roja sobre fondo casi negro. | 0-1 s: el tronco se dobla y los dedos se hunden en la carne. | 1-3 s: la cámara se acerca a la mano; el hielo entra por un lado y ocupa su sitio.",
+    "nota": {
+     "media": 4.0,
+     "se_entiende_sin_sonido": 4,
+     "reaccion_fisica": 5,
+     "un_solo_foco": 5,
+     "contraste_y_color": 4,
+     "encaje_con_la_frase": 3,
+     "lleva_al_resto": 3
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: corte de la espalda con piel, grasa amarilla, músculo rojo y vértebras llenando la pantalla. | 0-1 s: el músculo se aprieta contra las vértebras. | 1-3 s: la cámara avanza por las capas hacia la columna.",
+    "nota": {
+     "media": 3.5,
+     "se_entiende_sin_sonido": 3,
+     "reaccion_fisica": 3,
+     "un_solo_foco": 3,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 2,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "Fotograma 0: bolsa de hielo azul enorme a un palmo de una zona lumbar roja. | 0-1 s: el hielo golpea la piel, que se eriza y suelta vaho. | 1-3 s: la cámara rodea la bolsa hasta el borde donde toca la piel.",
+    "nota": {
+     "media": 4.17,
+     "se_entiende_sin_sonido": 4,
+     "reaccion_fisica": 4,
+     "un_solo_foco": 5,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 2,
+     "lleva_al_resto": 5
+    }
+   }
+  ],
+  "composicion": "Fotograma 0: espalda de cerca, de hombros a cadera, cayendo ya hacia el sofá sobre fondo casi negro; la zona lumbar, roja y brillante, en el tercio superior y una bolsa de hielo azul pegada a ella. | 0-1 s: el cuerpo se hunde en el cojín, los músculos lumbares se tensan bajo la piel y la espalda se queda clavada. | 1-3 s: la cámara baja suave hacia la zona roja, sin pasar de x2, hasta que el hielo y la piel llenan la pantalla. Con la frase 2 sigue al frío y cruza la piel, sin corte.",
+  "motivo_composicion": "Es la única que enseña las dos mitades de la frase: la espalda enganchada y el acto de tumbarse. El hielo ya está en su sitio y lleva la cámara a la piel sin corte. La mano en los riñones no enseña el sofá, el corte anatómico es técnico para el fotograma 0 y el hielo solo cuenta la frase 2."
+ }
+}
