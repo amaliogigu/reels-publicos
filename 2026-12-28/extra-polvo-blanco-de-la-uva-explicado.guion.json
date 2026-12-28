@@ -1,0 +1,199 @@
+{
+ "titulo": "Ese polvo blanco de la uva no es pesticida: es cera",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.12,
+  "velocidad": 1.05
+ },
+ "frases": [
+  {
+   "texto": "Arrancas cera de la uva, no pesticida.",
+   "clave": "cera",
+   "hook": true
+  },
+  {
+   "texto": "Parece veneno, sí, pero ese polvo lo fabrica la propia uva.",
+   "clave": "fabrica"
+  },
+  {
+   "texto": "Son plaquitas que brotan de su piel.",
+   "clave": "plaquitas"
+  },
+  {
+   "texto": "Raspa esa piel y pierde agua siete veces más rápido.",
+   "clave": "siete"
+  },
+  {
+   "texto": "Es como el film de la cocina: guarda el agua dentro.",
+   "clave": "film"
+  },
+  {
+   "texto": "Por eso, velo blanco suele significar pocas manos.",
+   "clave": "manos"
+  },
+  {
+   "texto": "Pero el pesticida, cuando lo hay, no se ve.",
+   "clave": "pesticida"
+  },
+  {
+   "texto": "En Europa, el setenta y ocho por ciento de las muestras de uva de mesa llevaba más de uno.",
+   "clave": "setenta"
+  },
+  {
+   "texto": "Casi todas, eso sí, dentro del límite legal.",
+   "clave": "límite"
+  },
+  {
+   "texto": "Compra velo blanco y tallo verde: suelen ser las más frescas.",
+   "clave": "verde",
+   "solucion": true
+  },
+  {
+   "texto": "¿Que es pelusa? Entonces es moho: fuera.",
+   "clave": "moho"
+  },
+  {
+   "texto": "Guárdalas sin lavar y, justo antes de comer, frótalas bajo el grifo: por lo que no se ve.",
+   "clave": "grifo",
+   "solucion": true
+  },
+  {
+   "texto": "Y a menores de cinco años, peladas y en cuartos: enteras pueden ahogar.",
+   "clave": "cuartos",
+   "solucion": true
+  },
+  {
+   "texto": "Porque ese blanco del dedo no es pesticida: es cera.",
+   "clave": "cera"
+  }
+ ],
+ "creencia": "El polvo blanco de las uvas es pesticida y hay que restregarlo.",
+ "hueco": "El 78 % de las muestras de uva de mesa de la UE llevaba más de un pesticida, casi todas dentro del límite legal; y eso no se ve.",
+ "primera_imagen": "Uva morada gigante con velo blanco, a todo el ancho, sobre fondo casi negro y luz cálida. El pulgar ya está arrastrando en el fotograma 0, con el surco empezado en el tercio superior. En 1 s cruza en diagonal hasta el tercio inferior y deja una franja morada brillante; la cera se le queda en la yema. Hasta el 3 s, el pulgar sale por abajo y la cámara avanza suave, sin corte, hacia el borde del surco.",
+ "solucion": "Compra uvas con velo blanco y tallo verde, guárdalas sin lavar y frótalas bajo el grifo justo antes de comer.",
+ "solucion_fuente": "https://www.cooksillustrated.com/how_tos/6061-storing-grapes, https://www.consumer.es/alimentacion/uvas-de-nochevieja-consejos-para-elegirlas-presentarlas-y-aprovecharlas.html y https://escholarship.org/uc/item/1011n6zh",
+ "historia": {
+  "protagonista": "La uva de Nochevieja que tienes en casa y el velo blanco que fabrica para no secarse.",
+  "apuesta": "Restriegas o descartas las uvas buenas por miedo a lo que se ve, y no piensas en lo que no se ve.",
+  "abt": "La uva trae un polvo blanco y parece pesticida, pero es la cera que la protege y el pesticida no se ve; por eso se elige con velo, se guarda sin lavar y se lava justo antes de comer.",
+  "giro": "El pesticida, cuando lo hay, es invisible: el 78 % de las muestras de uva de mesa de la UE llevaba más de uno, casi todas dentro del límite legal.",
+  "bucle": "El dedo manchado de blanco del final es el que frota la uva en la primera imagen."
+ },
+ "investigacion": {
+  "fuentes": 11,
+  "primarias": 5,
+  "datazos": [
+   "★ Con la piel raspada, la uva pierde agua 7 veces más rápido",
+   "★ 78 % de las muestras de uva de mesa de la UE con más de un pesticida; 4,3 % sobre el límite",
+   "★ El velo son plaquitas de cera que brotan de la piel"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Arrancas cera de la uva, no pesticida",
+    "nota": {
+     "media": 4.67
+    }
+   },
+   {
+    "gancho": "Frotas las uvas: no es pesticida, es cera",
+    "nota": {
+     "media": 4.17
+    }
+   },
+   {
+    "gancho": "Restriegas uvas por un pesticida que es cera",
+    "nota": {
+     "media": 4.17
+    }
+   },
+   {
+    "gancho": "Arrancas cera creyendo que quitas pesticida",
+    "nota": {
+     "media": 4.0
+    }
+   },
+   {
+    "gancho": "Deja de frotar uvas: eso es cera",
+    "nota": {
+     "media": 4.0
+    }
+   },
+   {
+    "gancho": "¿Pesticida en tus uvas? No: es cera",
+    "nota": {
+     "media": 3.83
+    }
+   },
+   {
+    "gancho": "Desnudas la uva creyendo que la limpias",
+    "nota": {
+     "media": 3.83
+    }
+   },
+   {
+    "gancho": "Pelas a la uva su propio impermeable",
+    "nota": {
+     "media": 3.67
+    }
+   },
+   {
+    "gancho": "Veneno falso: tu uva fabrica esa cera",
+    "nota": {
+     "media": 3.67
+    }
+   },
+   {
+    "gancho": "Tiras uvas perfectas por un polvo inocente",
+    "nota": {
+     "media": 3.33
+    }
+   },
+   {
+    "gancho": "Te han mentido: esa uva lleva cera",
+    "nota": {
+     "media": 3.33
+    }
+   },
+   {
+    "gancho": "Raspada, esa uva se seca siete veces antes",
+    "nota": {
+     "media": 2.67
+    }
+   }
+  ],
+  "elegido": "Arrancas cera de la uva, no pesticida.",
+  "motivo": "Corto, sin pausas y se ve tal cual: el pulgar arranca, la cera sale, la uva brilla. Reserva el «no es X: es Y» para el remate.",
+  "composiciones": [
+   {
+    "descripcion": "Uva morada gigante con velo blanco, a todo el ancho, sobre fondo casi negro y luz cálida. El pulgar ya está arrastrando en el fotograma 0, con el surco empezado en el tercio superior. En 1 s cruza en diagonal hasta el tercio inferior y deja una franja morada brillante; la cera se le queda en la yema. Hasta el 3 s, el pulgar sale por abajo y la cámara avanza suave, sin corte, hacia el borde del surco.",
+    "nota": {
+     "media": 4.83
+    }
+   },
+   {
+    "descripcion": "Macro de una uña que levanta una viruta blanca del velo y la cámara sigue la viruta.",
+    "nota": {
+     "media": 4.33
+    }
+   },
+   {
+    "descripcion": "Yema manchada de blanco en primer plano y uva con surco detrás.",
+    "nota": {
+     "media": 3.5
+    }
+   },
+   {
+    "descripcion": "Racimo bajo el grifo restregado por una mano.",
+    "nota": {
+     "media": 3.17
+    }
+   }
+  ],
+  "composicion": "Uva morada gigante con velo blanco, a todo el ancho, sobre fondo casi negro y luz cálida. El pulgar ya está arrastrando en el fotograma 0, con el surco empezado en el tercio superior. En 1 s cruza en diagonal hasta el tercio inferior y deja una franja morada brillante; la cera se le queda en la yema. Hasta el 3 s, el pulgar sale por abajo y la cámara avanza suave, sin corte, hacia el borde del surco.",
+  "motivo_composicion": "Es la frase hecha imagen, un solo foco y un antes y después en el mismo objeto; la yema blanca vuelve en el remate."
+ }
+}
