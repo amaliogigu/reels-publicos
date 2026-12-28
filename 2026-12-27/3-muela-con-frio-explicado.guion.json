@@ -1,0 +1,195 @@
+{
+  "titulo": "Muela con frío (explicado) 🥶",
+  "idioma": "es",
+  "cuenta": "datazos",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15,
+    "velocidad": 1.05
+  },
+  "creencia": "Que el frío llega al nervio de la muela, «lo toca» o «tienes el nervio al aire». No: el frío nunca llega al nervio; encoge el líquido de decenas de miles de tubitos de la dentina, el líquido tira hacia fuera y ese tirón dispara el nervio (teoría hidrodinámica, Brännström).",
+  "hueco": "La pasta para dientes sensibles no funciona al momento: los ensayos la miden a las seis u ocho semanas (Cochrane CD001476; metaanálisis 2015 y 2018) y en los primeros días casi no se nota.",
+  "primera_imagen": "fotograma 0: muela real húmeda en macro, en los dos tercios de abajo (esmalte marfil con brillo, luz cálida lateral, encía rosa oscura abajo, grieta fina en el cuello), fondo casi negro; un cubito de hielo con refracción ya apoyado en la corona, arriba, con escarcha en el contacto / 0-1 s: una gota de deshielo cae del cubito y baja por la muela hacia la grieta, la muela tiembla un pelo y en la grieta late un brillo rojo cálido / hasta 3 s: la cámara baja y avanza suave siguiendo la gota hasta que la grieta ocupa el centro y asoman las bocas de los tubitos con líquido",
+  "solucion": "Pasta para dientes sensibles dos veces al día sin dejarla, escupir sin enjuagar con agua y cepillo suave; si sigue tras unas semanas, al dentista.",
+  "solucion_fuente": "Metaanálisis Bae et al. 2015 (PubMed 25483802) y 2018 (PubMed 29787782); Cochrane CD001476; Oral Health Foundation (dentalhealth.org/sensitive-teeth); British Society of Periodontology; Bupa.",
+  "investigacion": {
+    "fuentes": 23,
+    "primarias": 5,
+    "datazos": [
+      "Absi, Addy y Adams 1987: los dientes sensibles tienen unas ocho veces más tubitos abiertos y el doble de anchos",
+      "Garberoglio y Brännström 1976: unos 45.000 túbulos por mm² junto a la pulpa; el líquido se dilata y encoge unas diez veces más que la pared",
+      "Bernal et al., Science Advances 2021: sensor de frío TRPC5 en los odontoblastos, bloqueado por el eugenol del clavo (en ratones)"
+    ]
+  },
+  "historia": {
+    "protagonista": "La muela del espectador, que da un latigazo cada vez que muerde un helado o bebe agua fría",
+    "apuesta": "Si cree que el frío le toca el nervio, se resigna o deja la pasta a los pocos días, y el latigazo sigue",
+    "abt": "Un helado da un latigazo en la muela y todo el mundo dice que el frío toca el nervio, pero el frío nunca llega: encoge el agua de decenas de miles de tubitos y ese tirón sacude el nervio, por eso lo que funciona es taponarlos con pasta para sensibles, con constancia, aunque no se note al momento",
+    "giro": "En los dientes sensibles hay ocho veces más tubitos abiertos y el doble de anchos (Absi 1987); y la pasta no actúa al momento, sino a las seis u ocho semanas",
+    "bucle": "«Y en el próximo helado, ese latigazo no será el nervio: será agua» engancha con «Helado, latigazo: no es el nervio, es agua»; el plano final vuelve al cubito sobre la muela",
+    "revision": [
+      "Sí: un helado da un latigazo, pero el frío nunca toca el nervio; encoge el agua de los tubitos, por eso hay que taponarlos con pasta para sensibles y aguantar semanas",
+      "Hacia el 3-6, tras la concesión: ahí la cámara entra por la grieta y aparecen las decenas de miles de tubitos",
+      "Sí: quien ya sabía que no es el nervio no sabe lo de las ocho veces más tubitos ni que la pasta tarda semanas",
+      "Sí: el hueco de las semanas da para discutir y el remate vuelve a empezar sin notarse"
+    ]
+  },
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Helado, latigazo: no es el nervio, es agua.",
+        "media": 4.33
+      },
+      {
+        "gancho": "Muerdes helado, latigazo: es agua, no el nervio.",
+        "media": 4.17
+      },
+      {
+        "gancho": "Helado, latigazo, muela: es agua, no el nervio.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Helado, muela, calambrazo: no es el nervio.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Helado, latigazo, muela: el agua sacude el nervio.",
+        "media": 4.0
+      },
+      {
+        "gancho": "Sorbo helado, latigazo: es agua, no el nervio.",
+        "media": 3.83
+      },
+      {
+        "gancho": "Cubito, muela, latigazo: el nervio ni lo toca.",
+        "media": 3.67
+      },
+      {
+        "gancho": "Agua helada, latigazo: no es el nervio, es agua.",
+        "media": 3.67
+      },
+      {
+        "gancho": "Latigazo helado, muela ardiendo: nunca tocó el nervio.",
+        "media": 3.5
+      },
+      {
+        "gancho": "Muela, helado, latigazo: el frío ni entra.",
+        "media": 3.5
+      }
+    ],
+    "descartados": 10,
+    "elegido": "Latigazo helado: no es el nervio, es agua.",
+    "motivo": "Lo vivido en las dos primeras palabras, el «No es X: es Y» exacto contra la creencia, y acaba en «agua», que abre la pregunta. Ajuste final de tiempo: «Helado, latigazo» leído pasaba de 3 s; se une en «Latigazo helado» (mismo gancho, una pausa menos).",
+    "composiciones": [
+      {
+        "composicion": "Muela húmeda en macro con un cubito ya apoyado en la corona, escarcha y gota que baja a la grieta; la cámara sigue la gota hasta los tubitos",
+        "media": 4.33
+      },
+      {
+        "composicion": "Cubito cayendo sobre la muela, golpe y gotas; la cámara sigue una gota a la grieta",
+        "media": 4.0
+      },
+      {
+        "composicion": "Muela cortada en sección con ola azul de frío que se para en la dentina",
+        "media": 3.5
+      },
+      {
+        "composicion": "Ya dentro de la grieta, bocas de tubitos; una gota helada entra",
+        "media": 3.5
+      }
+    ],
+    "composicion": "fotograma 0: muela real húmeda en macro, en los dos tercios de abajo (esmalte marfil con brillo, luz cálida lateral, encía rosa oscura abajo, grieta fina en el cuello), fondo casi negro; un cubito de hielo con refracción ya apoyado en la corona, arriba, con escarcha en el contacto / 0-1 s: una gota de deshielo cae del cubito y baja por la muela hacia la grieta, la muela tiembla un pelo y en la grieta late un brillo rojo cálido / hasta 3 s: la cámara baja y avanza suave siguiendo la gota hasta que la grieta ocupa el centro y asoman las bocas de los tubitos con líquido",
+    "motivo_composicion": "Se entiende sin sonido en medio segundo (hielo contra muela), la acción ya está en el fotograma 0 y la gota lleva el ojo y la cámara al viaje por los tubitos sin corte."
+  },
+  "fuentes": [
+    "https://dentalhealth.org/sensitive-teeth",
+    "https://en.wikipedia.org/wiki/Hydrodynamic_theory_(dentistry",
+    "https://link.springer.com/article/10.1007/s00784-012-0889-8",
+    "https://news.harvard.edu/gazette/story/2021/04/why-ice-cream-hurts-your-teeth-and-how-to-stop-it",
+    "https://orca.cardiff.ac.uk/id/eprint/180917/1/s00784-012-0887-x.pdf",
+    "https://patient.info/news-and-features/how-to-cope-with-sensitive-teeth",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927677",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3988497",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7409672",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7997515",
+    "https://pubmed.ncbi.nlm.nih.gov/23947480/",
+    "https://pubmed.ncbi.nlm.nih.gov/25483802/",
+    "https://pubmed.ncbi.nlm.nih.gov/29787782/",
+    "https://pubmed.ncbi.nlm.nih.gov/30639724/",
+    "https://pubmed.ncbi.nlm.nih.gov/823791/",
+    "https://www.bsperio.org.uk/assets/downloads/Hypersensitivity_leaflet_v3-Final_Vanessa.pdf",
+    "https://www.bupa.co.uk/dental/dental-care/symptoms/sensitive-teeth",
+    "https://www.cochrane.org/CD001476",
+    "https://www.colgate.com/es-gt/oral-health/tooth-sensitivity/what-causes-sensitive-teeth",
+    "https://www.dentalcare.com/en-us/ce-courses/ce200/theories",
+    "https://www.massgeneral.org/news/press-release/researchers-discover-why-cold-induces-tooth-pain-and-hypersensitivity-and-how-to-stop-it",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302520/",
+    "https://www.sensodyne.com/en-gb/oral-health-tips/recognising-sensitive-teeth/what-causes-sensitive-teeth"
+  ],
+  "frases": [
+    {
+      "texto": "Latigazo helado: no es el nervio, es agua.",
+      "clave": "latigazo",
+      "hook": true
+    },
+    {
+      "texto": "Duele justo en el nervio, sí, pero el frío nunca llega a tocarlo.",
+      "clave": "nunca"
+    },
+    {
+      "texto": "Por esta grieta asoman decenas de miles de tubitos en cada milímetro.",
+      "clave": "miles"
+    },
+    {
+      "texto": "Cañitas llenas de agua, cincuenta veces más finas que un pelo.",
+      "clave": "pelo"
+    },
+    {
+      "texto": "Y entonces llega el frío.",
+      "clave": "frío"
+    },
+    {
+      "texto": "El agua se encoge, como un termómetro que baja.",
+      "clave": "encoge"
+    },
+    {
+      "texto": "Al encogerse, tira hacia fuera y sacude el nervio.",
+      "clave": "sacude"
+    },
+    {
+      "texto": "No es el frío: es ese tirón del agua.",
+      "clave": "tirón"
+    },
+    {
+      "texto": "Y lo peor: en los dientes sensibles hay ocho veces más tubitos abiertos.",
+      "clave": "ocho"
+    },
+    {
+      "texto": "Y el doble de anchos: el tirón llega directo.",
+      "clave": "doble"
+    },
+    {
+      "texto": "Pero la pasta para sensibles no funciona al momento.",
+      "clave": "momento"
+    },
+    {
+      "texto": "Los ensayos la miden a las seis u ocho semanas.",
+      "clave": "semanas"
+    },
+    {
+      "texto": "Así que no la dejes: dos veces al día, escupe sin enjuagarte y cepillo suave.",
+      "clave": "escupe",
+      "solucion": true
+    },
+    {
+      "texto": "Si sigue tras unas semanas, al dentista.",
+      "clave": "dentista",
+      "solucion": true
+    },
+    {
+      "texto": "Y en el próximo helado, ese latigazo no será el nervio: será agua.",
+      "clave": "agua"
+    }
+  ]
+}
