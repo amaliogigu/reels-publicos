@@ -1,0 +1,152 @@
+{
+  "titulo": "Inocentada viral (explicado) 🤡",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "Que a mí no me la cuelan: una inocentada o un bulo se notan, y el que los reenvía es un ingenuo.",
+  "hueco": "Hasta la IA de Google se tragó una inocentada: en 2025 dio por real una broma del 1 de abril de 2020 de una web local de Gales (un récord Guinness inventado de rotondas) (Malwarebytes, TechSpot, Silicon). Y el dato de «seis veces más lenta» es de Twitter entre 2006 y 2017: habrá quien diga que hoy es distinto.",
+  "primera_imagen": "F0: amarillo grande en el tercio superior con monigote asomando por el hombro; cinco grises abajo. 0-1 s: pulsa, línea amarilla a los grises, les brotan monigotes. 1-3 s: alejamiento lento, más líneas, cada vez más monigotes; centro libre para el subtítulo.",
+  "solucion": "Antes de reenviar algo que te sorprende, busca el titular en Google con la palabra «bulo» y, si dudas, no lo reenvíes.",
+  "solucion_fuente": "El Diario de Madrid 28/12/2026 (con Maldita, Newtral e INCIBE: «Ante la duda, no compartir»; contrastar con otros medios) y Moncloa.com 28/12/2026 (contrastar en al menos dos medios; verificadores Newtral, Maldita.es, EFE Verifica; «si quedan dudas, no reenviar»).",
+  "frases": [
+    {
+      "texto": "Inocente eres tú: reenvías el bulo del grupo.",
+      "clave": "bulo",
+      "hook": true
+    },
+    {
+      "texto": "Sí, hoy es el Día de los Inocentes. Pero con la IA, la broma ya no se acaba esta noche.",
+      "clave": "noche",
+      "dicho": "Sí, hoy es el Día de los Inocentes. Pero con la i a, la broma ya no se acaba esta noche."
+    },
+    {
+      "texto": "Una foto, una voz, un vídeo: falsos, y hechos en segundos.",
+      "clave": "segundos"
+    },
+    {
+      "texto": "Y lo que más corre no es lo cierto: es lo que sorprende.",
+      "clave": "sorprende"
+    },
+    {
+      "texto": "Como el cotilleo del pueblo: cuanto más gordo, antes llega a la plaza.",
+      "clave": "plaza"
+    },
+    {
+      "texto": "Investigadores del MIT siguieron 126.000 noticias en Twitter durante once años.",
+      "clave": "126.000",
+      "dicho": "Investigadores del emeité siguieron ciento veintiséis mil noticias en Twitter durante once años."
+    },
+    {
+      "texto": "Las falsas se reenviaban un 70 % más.",
+      "clave": "70",
+      "dicho": "Las falsas se reenviaban un setenta por ciento más."
+    },
+    {
+      "texto": "La verdad tardaba seis veces más en llegar a 1.500 personas.",
+      "clave": "seis",
+      "dicho": "La verdad tardaba seis veces más en llegar a mil quinientas personas."
+    },
+    {
+      "texto": "Y no eran robots. Éramos personas.",
+      "clave": "personas"
+    },
+    {
+      "texto": "Y a las redes les viene bien: cuanto más se mueve algo, más anuncios te ponen.",
+      "clave": "anuncios"
+    },
+    {
+      "texto": "Hasta la IA de Google se tragó una inocentada: dio por real una broma de rotondas en Gales.",
+      "clave": "rotondas"
+    },
+    {
+      "texto": "Antes de reenviar, busca el titular en Google con la palabra «bulo». Y si dudas, no lo reenvíes.",
+      "clave": "bulo",
+      "solucion": true
+    },
+    {
+      "texto": "Porque el inocente no es al que se la cuelan: es el que la reenvía.",
+      "clave": "reenvía"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Hoy te la cuelan, y la reenvías tú.",
+        "media": 0,
+        "descartado": "«Hoy te la»: tres primeras palabras flojas (pronombres átonos)"
+      },
+      {
+        "gancho": "Inocente eres tú: reenvías el bulo del grupo.",
+        "media": 4.7,
+        "descartado": ""
+      },
+      {
+        "gancho": "Mentiras llegan seis veces antes, y las mandas tú.",
+        "media": 4.0,
+        "descartado": ""
+      },
+      {
+        "gancho": "No es broma: es bulo, y lo reenvías tú.",
+        "media": 3.7,
+        "descartado": ""
+      },
+      {
+        "gancho": "Bulos hoy: los reenvías tú, no los robots.",
+        "media": 3.7,
+        "descartado": ""
+      },
+      {
+        "gancho": "Reenvías bulos sin saberlo. Hoy, más que nunca.",
+        "media": 3.5,
+        "descartado": ""
+      },
+      {
+        "gancho": "Tragaste anzuelo: hasta Google se comió esta inocentada.",
+        "media": 3.2,
+        "descartado": ""
+      },
+      {
+        "gancho": "Llevas un monigote colgado, y se lo pegas a otros.",
+        "media": 0,
+        "descartado": "artículo en las tres primeras; 10 palabras"
+      },
+      {
+        "gancho": "Mentira: lo falso corre un 70 % más.",
+        "media": 0,
+        "descartado": "artículo en las tres primeras; sin tesis"
+      },
+      {
+        "gancho": "Haz esto antes de reenviar nada hoy.",
+        "media": 0,
+        "descartado": "no lleva la tesis"
+      },
+      {
+        "gancho": "Te han colgado el monigote, y ni lo notas.",
+        "media": 0,
+        "descartado": "auxiliar flojo; no habla de reenviar"
+      }
+    ],
+    "elegido": "Inocente eres tú: reenvías el bulo del grupo.",
+    "motivo": "Da la vuelta a la creencia («el que reenvía es un ingenuo»), se ata al 28 de diciembre, «el bulo del grupo» lo ha vivido todo el mundo y encaja con el monigote en la espalda. Gana a la cifra porque no apoya el gancho en el dato discutible y se entiende sin sonido.",
+    "composiciones": [
+      {
+        "texto": "F0: amarillo grande en el tercio superior con monigote asomando por el hombro; cinco grises abajo. 0-1 s: pulsa, línea amarilla a los grises, les brotan monigotes. 1-3 s: alejamiento lento, más líneas, cada vez más monigotes; centro libre para el subtítulo.",
+        "media": 4.7
+      },
+      {
+        "texto": "F0: primer plano de la espalda amarilla con monigote enorme y una mano gris que lo pega. 0-1 s: se gira y pulsa. 1-3 s: líneas a los grises.",
+        "media": 4.0
+      },
+      {
+        "texto": "F0: dedo amarillo pulsa reenviar en un móvil grande. 0-1 s: salen monigotes volando. 1-3 s: se aleja y el amarillo también lleva uno.",
+        "media": 3.7
+      }
+    ],
+    "composicion": "F0: amarillo grande en el tercio superior con monigote asomando por el hombro; cinco grises abajo. 0-1 s: pulsa, línea amarilla a los grises, les brotan monigotes. 1-3 s: alejamiento lento, más líneas, cada vez más monigotes; centro libre para el subtítulo.",
+    "motivo_composicion": "Se entiende en 1 s, enseña la propagación desde el primer segundo, deja el centro libre para el subtítulo y lleva a la escala del resto."
+  }
+}
