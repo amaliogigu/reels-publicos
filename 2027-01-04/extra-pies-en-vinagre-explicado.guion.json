@@ -1,0 +1,160 @@
+{
+ "titulo": "Tira el vinagre: duermes por los pies",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.15
+ },
+ "frases": [
+  {
+   "texto": "Tira ese vinagre: con pies calientes duermes antes.",
+   "clave": "vinagre",
+   "hook": true
+  },
+  {
+   "texto": "El barreño viral puede ayudar, sí, pero no por lo que te han contado.",
+   "clave": "barreño"
+  },
+  {
+   "texto": "Para dormirte, tu cuerpo tiene que enfriarse unas décimas.",
+   "clave": "enfriarse"
+  },
+  {
+   "texto": "Y en la planta del pie hay miles de atajos entre arterias y venas.",
+   "clave": "atajos"
+  },
+  {
+   "texto": "Con los pies helados, se cierran y el calor se queda dentro.",
+   "clave": "helados"
+  },
+  {
+   "texto": "Con agua caliente se abren y, al sacarlos, sueltan calor como un radiador.",
+   "clave": "radiador"
+  },
+  {
+   "texto": "¿Y el vinagre abre los poros? Imposible: no tienen músculo.",
+   "clave": "poros"
+  },
+  {
+   "texto": "Es más: rebajado, irritó un poco la piel a dieciséis de veintidós personas.",
+   "clave": "irritó"
+  },
+  {
+   "texto": "El calor sí: dieciocho estudios en mayores apuntan a que se duerme mejor.",
+   "clave": "dieciocho"
+  },
+  {
+   "texto": "Aunque un ensayo pequeño, con electrodos, no vio cambios.",
+   "clave": "electrodos"
+  },
+  {
+   "texto": "¿Diabetes? No los remojes: puedes quemarte sin notarlo.",
+   "clave": "quemarte"
+  },
+  {
+   "texto": "Si no, agua a cuarenta grados, diez minutos, una hora antes de acostarte.",
+   "clave": "cuarenta",
+   "solucion": true
+  },
+  {
+   "texto": "No es el vinagre: son tus pies calientes.",
+   "clave": "pies"
+  }
+ ],
+ "creencia": "Que el barreño con vinagre y sal antes de dormir funciona por el vinagre, que abre los poros.",
+ "hueco": "El baño de pies mejora el sueño en 18 estudios, pero un ensayo de 2013 con electrodos (25 personas) no vio cambios.",
+ "primera_imagen": "Chorro ámbar de vinagre que ya cae en el barreño blanco humeante con dos pies dentro; se corta antes del segundo 1, la botella sale de cuadro y la cámara baja hacia los pies, que se encienden en rojo cálido.",
+ "solucion": "Agua a 40 °C, diez minutos, una hora antes de acostarse; con diabetes, no.",
+ "solucion_fuente": "https://pubmed.ncbi.nlm.nih.gov/37855919/ y https://pubmed.ncbi.nlm.nih.gov/31102877/ (y CDC para la diabetes)",
+ "historia": {
+  "protagonista": "Los pies helados de quien se acuesta en una noche de Navidad y no se duerme.",
+  "apuesta": "Seguir echando vinagre, que puede irritar, sin saber qué ayuda de verdad.",
+  "abt": "El barreño puede ayudar a dormir y todos miran el vinagre, pero los poros no se abren; por eso lo que cuenta es calentar los pies.",
+  "giro": "El vinagre no abre nada y encima irritó un poco a dieciséis de veintidós.",
+  "bucle": "«Son tus pies calientes» desemboca en «con pies calientes duermes antes».",
+  "revision": "1) Sí. 2) Riesgo en los atajos: ahí se cierran en azul y se abren en rojo. 3) Sí: poros sin músculo y piel irritada. 4) Sí: el ensayo con electrodos abre la discusión."
+ },
+ "investigacion": {
+  "fuentes": 15,
+  "primarias": 8,
+  "datazos": [
+   "★ Miles de atajos en la planta sueltan el calor del cuerpo",
+   "★ Vinagre rebajado: 16 de 22 con irritación leve"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Tira ese vinagre: con pies calientes duermes antes.",
+    "nota": 4.5
+   },
+   {
+    "gancho": "Pies helados: así cuesta más dormirse.",
+    "nota": 4.2
+   },
+   {
+    "gancho": "Tira ese vinagre y caliéntate los pies.",
+    "nota": 4.1
+   },
+   {
+    "gancho": "Vinagre no: agua caliente para dormir antes.",
+    "nota": 3.8
+   },
+   {
+    "gancho": "No es vinagre: es calor en los pies.",
+    "nota": 3.8
+   },
+   {
+    "gancho": "Te engañaron: el vinagre no da sueño.",
+    "nota": 3.7
+   },
+   {
+    "gancho": "Calienta tus pies y dormirás antes.",
+    "nota": 3.7
+   },
+   {
+    "gancho": "Pies calientes, cuerpo frío: así te duermes.",
+    "nota": 3.6
+   },
+   {
+    "gancho": "Pies helados, ojos como platos.",
+    "nota": 3.5
+   },
+   {
+    "gancho": "Irritas tus pies con vinagre para nada.",
+    "nota": 3.3
+   },
+   {
+    "gancho": "Mete los pies aquí antes de dormir.",
+    "nota": 3.2
+   },
+   {
+    "gancho": "Dieciséis de veintidós acabaron irritados por vinagre.",
+    "nota": 3.0
+   }
+  ],
+  "elegido": "Tira ese vinagre: con pies calientes duermes antes.",
+  "motivo": "Ordena, señala un objeto de casa y lleva la tesis entera.",
+  "composiciones": [
+   {
+    "descripcion": "Chorro ámbar de vinagre que ya cae en el barreño blanco humeante con dos pies dentro; se corta antes del segundo 1, la botella sale de cuadro y la cámara baja hacia los pies, que se encienden en rojo cálido.",
+    "nota": 4.6
+   },
+   {
+    "descripcion": "Pies azulados rompen el agua humeante y salpican; el rojo sube de los dedos al empeine.",
+    "nota": 4.1
+   },
+   {
+    "descripcion": "Botella de vinagre volcándose en macro junto al barreño.",
+    "nota": 3.7
+   },
+   {
+    "descripcion": "Planta translúcida con los vasos latiendo.",
+    "nota": 3.5
+   }
+  ],
+  "composicion": "Chorro ámbar de vinagre que ya cae en el barreño blanco humeante con dos pies dentro; se corta antes del segundo 1, la botella sale de cuadro y la cámara baja hacia los pies, que se encienden en rojo cálido.",
+  "motivo_composicion": "Enseña las dos mitades de la frase en orden: fuera el vinagre, dentro el calor."
+ }
+}
