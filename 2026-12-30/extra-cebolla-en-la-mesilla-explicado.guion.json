@@ -1,0 +1,302 @@
+{
+ "titulo": "La cebolla de la mesilla no te quita la tos",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.12,
+  "velocidad": 1.05
+ },
+ "frases": [
+  {
+   "texto": "Toses hasta reventar: esa cebolla no te salva.",
+   "clave": "cebolla",
+   "hook": true
+  },
+  {
+   "texto": "La abuela la ponía en la mesilla para arrancar el moco, y daño no hace.",
+   "clave": "moco"
+  },
+  {
+   "texto": "Pero sigue ese olor: boca adentro, tráquea abajo.",
+   "clave": "tráquea"
+  },
+  {
+   "texto": "Muchas veces no es moco: es la pared irritada.",
+   "clave": "pared"
+  },
+  {
+   "texto": "Se queda con los nervios en alerta, como un cable pelado.",
+   "clave": "nervios"
+  },
+  {
+   "texto": "Un simple soplo, y salta la tos.",
+   "clave": "soplo"
+  },
+  {
+   "texto": "Creemos que dura nueve días como mucho; de media, casi dieciocho.",
+   "clave": "dieciocho"
+  },
+  {
+   "texto": "Dos mil adultos sin neumonía tomaron antibiótico o placebo: casi iguales.",
+   "clave": "antibiótico"
+  },
+  {
+   "texto": "¿Que tu jarabe de cebolla funciona? Lo probado ahí es la miel.",
+   "clave": "miel"
+  },
+  {
+   "texto": "En trescientos niños, calmó la tos más que otro sirope.",
+   "clave": "niños"
+  },
+  {
+   "texto": "¿Más de tres semanas? Al médico. ¿Ahogo, sangre o dolor en el pecho? A urgencias.",
+   "clave": "urgencias"
+  },
+  {
+   "texto": "Si no, una cucharada de miel antes de dormir; nunca a menores de un año.",
+   "clave": "cucharada",
+   "solucion": true
+  },
+  {
+   "texto": "Y la cebolla no es remedio: es tortilla.",
+   "clave": "tortilla"
+  }
+ ],
+ "creencia": "Que semanas de tos son moco pegado que hay que sacar, y que la cebolla, en la mesilla o en jarabe, lo saca.",
+ "hueco": "«A mí el jarabe de cebolla me funciona»: lleva miel, que es lo que tiene ensayos detrás, y la tos ya se estaba yendo sola.",
+ "primera_imagen": "Fotograma 0: media cebolla mojada, enorme y nítida, en la mitad de abajo; detrás, arriba y desenfocada, una cabeza en la almohada en plena tos, luz cálida y fondo casi negro. | 0-1 s: el golpe de tos hace temblar las gotas y barre el vapor hacia la cámara. | 1-3 s: la cámara frena rozando los anillos; al coger aire, el vapor cambia de sentido hacia la boca y la cámara lo sigue sin corte.",
+ "solucion": "Una cucharada de miel antes de dormir, nunca a menores de un año; al médico si pasa de tres semanas y a urgencias con ahogo, sangre o dolor en el pecho.",
+ "solucion_fuente": "https://pubmed.ncbi.nlm.nih.gov/22869830/ (300 niños), https://pubmed.ncbi.nlm.nih.gov/29633783/ (Cochrane) y https://www.nhs.uk/symptoms/cough/ (cuándo ir al médico)",
+ "historia": {
+  "protagonista": "La garganta de quien lleva semanas tosiendo de noche, con media cebolla en la mesilla.",
+  "apuesta": "Seguir noches sin dormir confiando en la cebolla, o pedir un antibiótico que no acorta esa tos.",
+  "abt": "Llevas semanas tosiendo y pones cebolla para sacar el moco, pero muchas veces lo que queda es una pared irritada que salta con un soplo; por eso toca paciencia y miel antes de dormir.",
+  "giro": "Ni el antibiótico la acorta: 2.061 adultos sin sospecha de neumonía, con amoxicilina o placebo, casi iguales.",
+  "bucle": "«Y la cebolla no es remedio: es tortilla» devuelve la cebolla al platito del fotograma 0.",
+  "revision": "1) Sí. 2) Riesgo en 14-18 s, dentro de la tráquea: ahí se encienden los nervios y el soplo dispara la tos. 3) Sí: el titular no avisa del antibiótico. 4) Sí: «a mí el jarabe me funciona» y la tortilla con cebolla."
+ },
+ "investigacion": {
+  "fuentes": 11,
+  "primarias": 6,
+  "datazos": [
+   "★ La gente espera 7-9 días de tos; de media dura 17,8",
+   "★ 2.061 adultos de 12 países: amoxicilina o placebo, duración casi igual",
+   "★ 300 niños: una dosis de miel antes de dormir ganó a un sirope de dátil"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Toses hasta reventar: esa cebolla no te salva.",
+    "nota": {
+     "media": 4.5,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "Dolor vivido, objeto y tesis; «esa» señala la cebolla en pantalla."
+   },
+   {
+    "gancho": "Toses hasta reventar: la cebolla no te salva.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "«la» habla de cebollas en general."
+   },
+   {
+    "gancho": "Tira esa cebolla: no te quita la tos.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 5,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Orden clarísima; falta el dolor."
+   },
+   {
+    "gancho": "Revientas tosiendo: tira ya esa cebolla.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 5,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 4
+    },
+    "comentario": "Tesis a medias."
+   },
+   {
+    "gancho": "Ahogado en tos: esa cebolla solo huele.",
+    "nota": {
+     "media": 4.17,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 4,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "«ahogado» choca con la frase 11."
+   },
+   {
+    "gancho": "Apesta tu mesilla, y sigues tosiendo igual.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 3,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "No nombra la cebolla."
+   },
+   {
+    "gancho": "Mentira de abuela: cebolla contra la tos.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 5,
+     "concrecion": 3,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Ataca a la abuela."
+   },
+   {
+    "gancho": "Cebolla, jarabe, vahos: sigues tosiendo igual.",
+    "nota": {
+     "media": 3.67,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 4,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Mete vahos."
+   },
+   {
+    "gancho": "Dieciocho días tosiendo: ninguna cebolla los acorta.",
+    "nota": {
+     "media": 3.67,
+     "parar_el_dedo": 3,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 4,
+     "concrecion": 5,
+     "promesa": 4,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Quema el dato de la 7."
+   },
+   {
+    "gancho": "Semanas escupiendo moco: la cebolla no lo arranca.",
+    "nota": {
+     "media": 3.5,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 4,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "Refuerza la creencia."
+   },
+   {
+    "gancho": "Garganta ardiendo, pecho roto: la cebolla no cura.",
+    "nota": {
+     "media": 3.33,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 3,
+     "choque_con_la_creencia": 3,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 3
+    },
+    "comentario": "El pecho es señal de alarma."
+   },
+   {
+    "gancho": "Muerta de tos, con media cebolla al lado.",
+    "nota": {
+     "media": 3.83,
+     "parar_el_dedo": 4,
+     "claridad_sin_sonido": 5,
+     "choque_con_la_creencia": 2,
+     "concrecion": 4,
+     "promesa": 3,
+     "encaje_con_la_imagen": 5
+    },
+    "comentario": "No lleva la tesis."
+   }
+  ],
+  "elegido": "Toses hasta reventar: esa cebolla no te salva.",
+  "motivo": "Arranca en el cuerpo del espectador y lleva dolor, remedio y tesis en ocho palabras; «esa» une voz e imagen. «No te salva» se defiende mejor que «no hace nada».",
+  "composiciones": [
+   {
+    "descripcion": "Fotograma 0: media cebolla mojada, enorme y nítida, en la mitad de abajo; detrás, arriba y desenfocada, una cabeza en la almohada en plena tos, luz cálida y fondo casi negro. | 0-1 s: el golpe de tos hace temblar las gotas y barre el vapor hacia la cámara. | 1-3 s: la cámara frena rozando los anillos; al coger aire, el vapor cambia de sentido hacia la boca y la cámara lo sigue sin corte.",
+    "nota": {
+     "media": 4.67,
+     "se_entiende_sin_sonido": 5,
+     "reaccion_fisica": 4,
+     "un_solo_foco": 4,
+     "contraste_y_color": 5,
+     "encaje_con_la_frase": 5,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "Perfil de la boca tosiendo, grande arriba; cebolla abajo, desenfocada; el foco pasa a la cebolla y vuelve.",
+    "nota": {
+     "media": 4.17,
+     "se_entiende_sin_sonido": 4,
+     "reaccion_fisica": 5,
+     "un_solo_foco": 3,
+     "contraste_y_color": 4,
+     "encaje_con_la_frase": 4,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "A ras de los anillos mojados; el vapor sube y la cámara descubre la boca que tose.",
+    "nota": {
+     "media": 3.67,
+     "se_entiende_sin_sonido": 3,
+     "reaccion_fisica": 3,
+     "un_solo_foco": 4,
+     "contraste_y_color": 4,
+     "encaje_con_la_frase": 3,
+     "lleva_al_resto": 5
+    }
+   },
+   {
+    "descripcion": "Cenital: cabeza en la almohada a un lado, platito y lámpara al otro; la cámara baja en giro.",
+    "nota": {
+     "media": 3.5,
+     "se_entiende_sin_sonido": 4,
+     "reaccion_fisica": 3,
+     "un_solo_foco": 3,
+     "contraste_y_color": 4,
+     "encaje_con_la_frase": 4,
+     "lleva_al_resto": 3
+    }
+   }
+  ],
+  "composicion": "Fotograma 0: media cebolla mojada, enorme y nítida, en la mitad de abajo; detrás, arriba y desenfocada, una cabeza en la almohada en plena tos, luz cálida y fondo casi negro. | 0-1 s: el golpe de tos hace temblar las gotas y barre el vapor hacia la cámara. | 1-3 s: la cámara frena rozando los anillos; al coger aire, el vapor cambia de sentido hacia la boca y la cámara lo sigue sin corte.",
+  "motivo_composicion": "Se entiende sin sonido, tiene un solo foco y el vapor que entra con el aire ya es la frase 3."
+ }
+}
