@@ -1,0 +1,162 @@
+{
+ "titulo": "No sueltas (explicado) 🐒",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.24
+ },
+ "frases": [
+  {
+   "texto": "Suelta, idiota: solo es arroz.",
+   "clave": "idiota",
+   "hook": true
+  },
+  {
+   "texto": "Al mono le bastaría con abrir la mano, sí, pero aprieta.",
+   "clave": "aprieta"
+  },
+  {
+   "texto": "La mano abierta entra; el puño lleno ya no sale.",
+   "clave": "puño"
+  },
+  {
+   "texto": "Eso cuenta la fábula.",
+   "clave": "fábula"
+  },
+  {
+   "texto": "Pero un periodista buscó un caso documentado: ninguno.",
+   "clave": "ninguno"
+  },
+  {
+   "texto": "En un zoo le dijeron que el mono pelea uno o dos minutos… y suelta.",
+   "clave": "suelta"
+  },
+  {
+   "texto": "El idiota no era el mono.",
+   "clave": "mono"
+  },
+  {
+   "texto": "En 2018, ratones, ratas y personas jugaron a esperar por un premio.",
+   "clave": "personas",
+   "dicho": "En dos mil dieciocho, ratones, ratas y personas jugaron a esperar por un premio."
+  },
+  {
+   "texto": "Y los tres hicieron lo mismo: cuanto más llevaban esperando, más se quedaban.",
+   "clave": "quedaban"
+  },
+  {
+   "texto": "Es esa película malísima que aguantamos hasta el final porque ya pagamos la entrada.",
+   "clave": "entrada"
+  },
+  {
+   "texto": "Y duele, claro: perder pesa casi el doble que ganar.",
+   "clave": "doble"
+  },
+  {
+   "texto": "¿Y cómo se abre el puño?",
+   "clave": "abre"
+  },
+  {
+   "texto": "Para empezar, una pregunta: si hoy no hubiera metido nada, ¿empezaría esto?",
+   "clave": "empezaría",
+   "solucion": true
+  },
+  {
+   "texto": "No es el coco: es el puño.",
+   "clave": "puño"
+  }
+ ],
+ "creencia": "El tonto de la trampa es el mono; una persona soltaría el arroz.",
+ "hueco": "Aguantar una película mala no es amortizar la entrada: el dinero ya se fue y encima se pierde la tarde. Y la trampa del mono es una fábula sin un caso documentado, aunque haya quien jure haberla visto.",
+ "primera_imagen": "Fotograma 0: el coco atado llena la mitad de arriba, marrón sobre selva verde desenfocada, con la muñeca peluda ya encajada en el agujero y a mitad de un tirón; caen granos blancos. 0-1 s: el tirón sacude el coco y salta más arroz. Hasta el 3 s: la cámara se acerca despacio y sin corte al borde del agujero, siempre por encima del subtítulo.",
+ "solucion": "La pregunta del día cero: si hoy no hubiera metido nada, ¿empezaría esto? Si la respuesta es no, lo ya gastado no cuenta.",
+ "solucion_fuente": "Arkes y Blumer 1985 https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf · Larrick, Morgan y Nisbett 1990 https://journals.sagepub.com/doi/10.1111/j.1467-9280.1990.tb00243.x",
+ "historia": {
+  "protagonista": "El puño que no se abre: primero el del mono y luego el nuestro, el de quien aguanta una película malísima porque ya pagó la entrada.",
+  "apuesta": "Seguir metiendo tiempo y dinero en algo que hoy no empezaríamos, solo por no perder lo ya metido.",
+  "abt": "El mono aprieta el arroz y se queda atrapado, pero eso es una fábula y en un zoo dicen que acaba soltando; por eso la pregunta es por qué nosotros seguimos apretando y cómo se abre el puño.",
+  "giro": "El mono suelta; ratones, ratas y personas hacen lo mismo: cuanto más llevan esperando, más se quedan.",
+  "bucle": "«No es el coco: es el puño» vuelve al puño atascado del fotograma 0 y enlaza con la orden inicial, «Suelta».",
+  "revision": "Se cuenta con pero y por eso; el punto flojo (9-13 s) lo cubre el periodista que no encuentra ningún caso; el gancho llama idiota al mono y la séptima frase se lo quita; se discute si aguantar la película es amortizar."
+ },
+ "investigacion": {
+  "fuentes": 12,
+  "primarias": 5,
+  "datazos": [
+   "La trampa del mono no tiene un caso documentado y un zoo dice que el mono suelta en uno o dos minutos (Sam Knight)",
+   "Ratones, ratas y personas hacen lo mismo en el mismo juego: cuanto más llevan esperando, más se quedan (Sweis et al., Science 2018)"
+  ]
+ },
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "gancho": "Suelta, idiota: solo es arroz.",
+    "puntos": 28
+   },
+   {
+    "gancho": "Atrapado por no abrir la mano.",
+    "puntos": 25
+   },
+   {
+    "gancho": "Atrapado por un puñado de arroz.",
+    "puntos": 24
+   },
+   {
+    "gancho": "Preso de su propio puño.",
+    "puntos": 24
+   },
+   {
+    "gancho": "Abre el puño, imbécil.",
+    "puntos": 24
+   },
+   {
+    "gancho": "Nadie lo atrapa: aprieta él.",
+    "puntos": 22
+   },
+   {
+    "gancho": "Apretar te atrapa. Soltar te salva.",
+    "puntos": 21
+   },
+   {
+    "gancho": "Perderlo todo por no soltar.",
+    "puntos": 20
+   },
+   {
+    "gancho": "Mono atrapado, puño lleno, salida abierta.",
+    "puntos": 20
+   },
+   {
+    "gancho": "Mentira: el mono sí suelta.",
+    "puntos": 19
+   },
+   {
+    "gancho": "Pagaste, sufres y no te vas.",
+    "puntos": 18
+   },
+   {
+    "gancho": "Pelea, tira, sangra… y no suelta.",
+    "puntos": 17
+   }
+  ],
+  "elegido": "Suelta, idiota: solo es arroz.",
+  "motivo": "Sobre 30. Es lo que cualquiera le gritaría al mono: mete al espectador en la creencia para darle la vuelta en «El idiota no era el mono».",
+  "composiciones": [
+   {
+    "texto": "Fotograma 0: el coco atado llena la mitad de arriba, marrón sobre selva verde desenfocada, con la muñeca peluda ya encajada en el agujero y a mitad de un tirón; caen granos blancos. 0-1 s: el tirón sacude el coco y salta más arroz. Hasta el 3 s: la cámara se acerca despacio y sin corte al borde del agujero, siempre por encima del subtítulo.",
+    "puntos": 28
+   },
+   {
+    "texto": "Primerísimo plano del agujero con los nudillos apretando arroz por dentro; la cámara retrocede hasta el coco entero.",
+    "puntos": 25
+   },
+   {
+    "texto": "Contrapicado desde el suelo con el arroz cayendo hacia la cámara; sube hasta el puño.",
+    "puntos": 23
+   }
+  ],
+  "composicion": "Fotograma 0: el coco atado llena la mitad de arriba, marrón sobre selva verde desenfocada, con la muñeca peluda ya encajada en el agujero y a mitad de un tirón; caen granos blancos. 0-1 s: el tirón sacude el coco y salta más arroz. Hasta el 3 s: la cámara se acerca despacio y sin corte al borde del agujero, siempre por encima del subtítulo.",
+  "motivo_composicion": "Se entiende sin sonido en un segundo: mano, agujero, no sale, y el arroz explica por qué."
+ },
+ "enlace_largo": "https://youtu.be/rJmYkMkl9dI"
+}
