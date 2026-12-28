@@ -1,0 +1,127 @@
+{
+  "titulo": "Robot prohibido (explicado) ☎️",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "velocidad": 1.05
+  },
+  "creencia": "Que cuando llamas a tu compañía de la luz, del móvil o a tu banco no te queda otra que aguantar al robot y la musiquita, porque están saturados. Falso: el robot es un ahorro de la empresa y desde hoy (28/12/2026) es ilegal que te atiendan SOLO con él.",
+  "hueco": "Los 3 minutos son DE MEDIA y para el 95 % de las llamadas, no un máximo: la gente va a comentar «a mí me tienen 20 minutos» y «eso no se lo creen ni ellos». Y que solo obliga a grandes empresas y servicios básicos.",
+  "primera_imagen": "Fondo negro. Arriba, un robot de palo grande con cabeza cuadrada echa ondas blancas de musiquita; abajo, un muñeco gris encogido con el móvil en la oreja y un reloj de líneas girando. En el primer medio segundo una X amarilla tacha al robot, que cae hacia atrás; en su hueco aparece una persona con auricular amarillo y el muñeco de abajo se endereza.",
+  "solucion": "Nada más llamar, di «quiero hablar con una persona»: la ley te deja pedirlo desde el principio y en cualquier momento. Y si te llaman para venderte algo desde un número que no empieza por 400, cuelga.",
+  "solucion_fuente": "Ley 10/2025 (La Moncloa, nota de prensa; Infobae/Europa Press 28/12/2026; elDiario.es 28/12/2026). Prefijo 400: Ministerio para la Transformación Digital (nota 16/10/2026) y Qué.es 17/10/2026.",
+  "frases": [
+    {
+      "texto": "Robot telefónico, prohibido: pide una persona.",
+      "clave": "persona",
+      "hook": true
+    },
+    {
+      "texto": "El robot seguirá ahí, sí, pero ya no puede ser lo único que te atienda.",
+      "clave": "único"
+    },
+    {
+      "texto": "Y no, no es una inocentada.",
+      "clave": "inocentada"
+    },
+    {
+      "texto": "Luz, móvil, agua o banco: tienen que pasarte con alguien de carne y hueso.",
+      "clave": "carne"
+    },
+    {
+      "texto": "¿Y la musiquita eterna? Tres minutos de espera, de media. Y no pueden colgarte por esperar.",
+      "clave": "tres"
+    },
+    {
+      "texto": "Porque el robot es ahorro: no cobra sueldo, y cada cliente que cuelga harto es una queja menos.",
+      "clave": "ahorro"
+    },
+    {
+      "texto": "Y tu queja ya no duerme un mes: quince días, y cinco si te cobran de más.",
+      "clave": "quince"
+    },
+    {
+      "texto": "Así que nada más llamar, di: quiero hablar con una persona. Y si te llaman para venderte algo desde un número que no empieza por 400, cuelga.",
+      "clave": "400",
+      "solucion": true,
+      "dicho": "Así que nada más llamar, di: quiero hablar con una persona. Y si te llaman para venderte algo desde un número que no empieza por cuatrocientos, cuelga."
+    },
+    {
+      "texto": "Al robot, ni caso: una persona no es un favor, es tu derecho.",
+      "clave": "derecho"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Prohibido el robot del teléfono: desde hoy, pide una persona.",
+        "media": 0
+      },
+      {
+        "texto": "Robot telefónico, prohibido: exige una persona.",
+        "media": 4.8
+      },
+      {
+        "texto": "Ilegal atenderte solo con robot: pide persona.",
+        "media": 4.2
+      },
+      {
+        "texto": "Se acabó el robot: exige una persona.",
+        "media": 0
+      },
+      {
+        "texto": "La musiquita del teléfono no es saturación: es ahorro.",
+        "media": 0
+      },
+      {
+        "texto": "Musiquita, robot, «pulse 1»: se acabó. Pide persona.",
+        "media": 4
+      },
+      {
+        "texto": "Te han mentido: el robot no es obligatorio.",
+        "media": 3.3
+      },
+      {
+        "texto": "Cuelga al robot: tienes derecho a una persona.",
+        "media": 3.8
+      },
+      {
+        "texto": "No es una inocentada: el robot ya no basta.",
+        "media": 0
+      },
+      {
+        "texto": "Tres minutos de espera, de media. Es ley.",
+        "media": 0
+      },
+      {
+        "texto": "Basta de robots: exige una persona, es ley.",
+        "media": 3.7
+      },
+      {
+        "texto": "Exige una persona: el robot ya no basta.",
+        "media": 0
+      }
+    ],
+    "elegido": "Robot telefónico, prohibido: pide una persona.",
+    "motivo": "6 palabras (~2 s), tres primeras palabras fuertes, objeto que todos han sufrido, tesis entera y orden clara; encaja con el robot tachado del fotograma 0.",
+    "composiciones": [
+      {
+        "texto": "A: robot grande arriba echando ondas de musiquita, muñeco gris encogido abajo con móvil y reloj de líneas; 0-1 s X amarilla tacha al robot y cae; 1-3 s en su hueco aparece una persona con auricular amarillo y el muñeco se endereza.",
+        "media": 4.8
+      },
+      {
+        "texto": "B: móvil gigante con el robot y botones pulse 1/2; la pantalla se rompe; asoma una persona.",
+        "media": 3.8
+      },
+      {
+        "texto": "C: cable de teléfono une muñeco y robot; tijera amarilla lo corta; el cable se engancha a una persona.",
+        "media": 3.7
+      }
+    ],
+    "composicion": "A: robot grande arriba echando ondas de musiquita, muñeco gris encogido abajo con móvil y reloj de líneas; 0-1 s X amarilla tacha al robot y cae; 1-3 s en su hueco aparece una persona con auricular amarillo y el muñeco se endereza.",
+    "motivo_composicion": "Se entiende sin sonido en medio segundo, acción desde el fotograma 0, reacción visible, un solo foco, franja central libre para el subtítulo y dice lo mismo que la frase.",
+    "nota": "«exige» cambiado por «pide» para bajar de 3 s"
+  }
+}
