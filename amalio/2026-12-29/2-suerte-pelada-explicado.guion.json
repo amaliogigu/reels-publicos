@@ -1,0 +1,235 @@
+{
+  "titulo": "Suerte pelada (explicado) 🍇",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15,
+    "velocidad": 1.08
+  },
+  "creencia": "Que las doce uvas son una superstición de toda la vida, pura tradición que nadie te vende: y que el vasito de uvas peladas cuesta lo mismo que la uva, solo que más cómodo.",
+  "hueco": "El año del origen: la versión más contada dice 1909 (excedente en Alicante), pero en Madrid ya se comían antes (prensa de 1894; hay quien habla de una burla a los ricos de 1882; anuncio de «Las uvas de la suerte» en El Imparcial en 1898). La gente va a corregir el año en comentarios. Y el «casi cuatro veces» es frente a la uva a granel más cara (4,75 €/kg): habrá quien diga que frente a la barata es casi siete.",
+  "primera_imagen": "Fotograma 0: báscula de dos platos de tubos gris-blanco que llena el ancho (platos en y 450-800, por encima del subtítulo) sobre negro; plato izquierdo, vasito de plástico con 12 uvas peladas con brillo; en el derecho ya caen uvas; rótulo «1 €» en Plex Mono sobre cada plato. 0-1 s: llueven uvas amarillas #eaf500 con halo en el derecho, la báscula se inclina a la derecha, aparece «casi ×4». 1-3 s: la cámara baja suave y se acerca al montón amarillo, que pasa a ser la bandeja grande de la frase 2, sin corte.",
+  "solucion": "Compra una bandeja grande de uva (mirando el precio por kilo) y prepara tú los vasitos en casa: pelar doce uvas lleva un minuto y el mismo euro da casi cuatro veces más uva.",
+  "solucion_fuente": "Javier Martínez, distribuidora de uva de Monforte del Cid, en À Punt recogido por Moncloa.com 27/12/2026: «es mucho más económico comprar una bandeja grande y prepararlo en casa»; Revista Mía 26/12/2026 (granel 2,59-4,75 €/kg frente a ~1 € por persona en vasito); comparativa Suppy 23/12/2026 (Ahora León, El Folio): mirar el precio por kilo de cada cadena.",
+  "frases": [
+    {
+      "texto": "Pagas casi cuatro veces más por uvas peladas.",
+      "clave": "cuatro",
+      "hook": true
+    },
+    {
+      "texto": "Sí, te ahorras pelarlas. Pero ese ratito te sale carísimo.",
+      "clave": "carísimo"
+    },
+    {
+      "texto": "Y esa suerte no es solo tradición: es un negocio.",
+      "clave": "negocio"
+    },
+    {
+      "texto": "La versión más contada: en 1909 sobró uva en Alicante.",
+      "clave": "sobró",
+      "dicho": "La versión más contada: en mil novecientos nueve sobró uva en Alicante."
+    },
+    {
+      "texto": "Y los agricultores la vendieron como «uvas de la suerte».",
+      "clave": "suerte"
+    },
+    {
+      "texto": "Hoy, en Alicante, la uva pasa dos meses metida en una bolsa de papel.",
+      "clave": "bolsa"
+    },
+    {
+      "texto": "Así madura tarde y llega justo a esta noche, como un regalo envuelto desde el verano.",
+      "clave": "regalo"
+    },
+    {
+      "texto": "Y la fecha hace el resto: de doce precios de uva comparados, diez han subido desde otoño. Uno, un 72 %.",
+      "clave": "subido",
+      "dicho": "Y la fecha hace el resto: de doce precios de uva comparados, diez han subido desde otoño. Uno, un setenta y dos por ciento."
+    },
+    {
+      "texto": "El último truco, pelártelas: doce uvas en un vasito, un euro.",
+      "clave": "vasito"
+    },
+    {
+      "texto": "Con ese euro, a granel, hasta la uva más cara te da casi cuatro veces más.",
+      "clave": "granel"
+    },
+    {
+      "texto": "Y ojo: en Madrid ya se comían antes de 1909, hay periódicos de 1894.",
+      "clave": "1894",
+      "dicho": "Y ojo: en Madrid ya se comían antes de mil novecientos nueve, hay periódicos de mil ochocientos noventa y cuatro."
+    },
+    {
+      "texto": "Compra una bandeja grande, mira el precio del kilo y pela tú las doce en casa.",
+      "clave": "bandeja",
+      "solucion": true
+    },
+    {
+      "texto": "No te comes la suerte: te comes un negocio, y encima te lo cobran pelado.",
+      "clave": "pelado"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Doce uvas peladas: casi cuatro veces más caras.",
+        "puntos": [
+          4,
+          4,
+          3,
+          5,
+          4,
+          5
+        ],
+        "media": 4.17
+      },
+      {
+        "gancho": "Doce uvas peladas: pagas casi cuatro veces más.",
+        "puntos": [
+          5,
+          4,
+          4,
+          5,
+          4,
+          5
+        ],
+        "media": 4.5
+      },
+      {
+        "gancho": "Uvas peladas: pagas casi cuatro veces más.",
+        "puntos": [
+          4,
+          4,
+          3,
+          5,
+          4,
+          4
+        ],
+        "media": 4.0
+      },
+      {
+        "gancho": "No es suerte: es uva que sobraba.",
+        "puntos": [
+          4,
+          3,
+          5,
+          3,
+          4,
+          3
+        ],
+        "media": 3.67
+      },
+      {
+        "gancho": "Uvas de la suerte: inventadas para vender uva.",
+        "puntos": [
+          3,
+          3,
+          5,
+          2,
+          4,
+          3
+        ],
+        "media": 3.33
+      },
+      {
+        "gancho": "Pela tus uvas: pagarás casi cuatro veces menos.",
+        "puntos": [
+          4,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "media": 3.67
+      },
+      {
+        "gancho": "Uvas embolsadas dos meses para cobrarte esta noche.",
+        "puntos": [
+          4,
+          2,
+          4,
+          4,
+          4,
+          2
+        ],
+        "media": 3.33
+      },
+      {
+        "gancho": "Ese vasito de uvas: casi cuatro veces más caro.",
+        "puntos": [
+          4,
+          4,
+          3,
+          4,
+          4,
+          4
+        ],
+        "media": 3.83
+      },
+      {
+        "gancho": "Suerte embolsada: doce uvas, cuatro veces más caras.",
+        "puntos": [
+          3,
+          2,
+          4,
+          4,
+          3,
+          3
+        ],
+        "media": 3.17
+      },
+      {
+        "gancho": "Doce campanadas, doce uvas: un negocio de 1909.",
+        "puntos": [
+          4,
+          3,
+          4,
+          3,
+          4,
+          3
+        ],
+        "media": 3.5
+      },
+      {
+        "gancho": "Doce uvas peladas, un euro: la suerte cobra.",
+        "puntos": [
+          3,
+          3,
+          3,
+          4,
+          3,
+          4
+        ],
+        "media": 3.33
+      }
+    ],
+    "elegido": "Doce uvas peladas: pagas casi cuatro veces más.",
+    "motivo": "Mantiene «Doce uvas peladas» (Nochevieja al instante) y la cifra con redondeo honesto (3,8x); el «pagas» mete el dinero del espectador sin forzar el tú.",
+    "composiciones": [
+      {
+        "texto": "Fotograma 0: báscula de dos platos de tubos gris-blanco que llena el ancho (platos en y 450-800, por encima del subtítulo) sobre negro; plato izquierdo, vasito de plástico con 12 uvas peladas con brillo; en el derecho ya caen uvas; rótulo «1 €» en Plex Mono sobre cada plato. 0-1 s: llueven uvas amarillas #eaf500 con halo en el derecho, la báscula se inclina a la derecha, aparece «casi ×4». 1-3 s: la cámara baja suave y se acerca al montón amarillo, que pasa a ser la bandeja grande de la frase 2, sin corte.",
+        "media": 4.5
+      },
+      {
+        "texto": "Mano de muñeco pelando una uva que cae en un vasito; moneda amarilla de 1 €.",
+        "media": 3.33
+      },
+      {
+        "texto": "Esfera del reloj con 12 uvas por horas y etiqueta de precio amarilla.",
+        "media": 3.5
+      },
+      {
+        "texto": "Dos muñecos: uno con vasito, otro con bolsa cuatro veces mayor, ambos con 1 €.",
+        "media": 3.83
+      }
+    ],
+    "composicion": "Fotograma 0: báscula de dos platos de tubos gris-blanco que llena el ancho (platos en y 450-800, por encima del subtítulo) sobre negro; plato izquierdo, vasito de plástico con 12 uvas peladas con brillo; en el derecho ya caen uvas; rótulo «1 €» en Plex Mono sobre cada plato. 0-1 s: llueven uvas amarillas #eaf500 con halo en el derecho, la báscula se inclina a la derecha, aparece «casi ×4». 1-3 s: la cámara baja suave y se acerca al montón amarillo, que pasa a ser la bandeja grande de la frase 2, sin corte.",
+    "motivo_composicion": "La frase se ve palabra a palabra, un solo foco amarillo, reacción física (la báscula se inclina) y enlaza con la bandeja de la frase 2 sin cortar.",
+    "cambios_aplicados": "F3 menos absoluta, F8 «doce precios» (no doce uvas), F10 «hasta la uva más cara», F11 con 1894, remate sin 1909, solución con precio del kilo.",
+    "elegido_final": "Pagas casi cuatro veces más por uvas peladas. (mismo gancho elegido, reordenado: con «Uvas peladas:» delante la voz hacía pausa y pasaba de 3 s)"
+  }
+}
