@@ -1,0 +1,134 @@
+{
+  "titulo": "Sorteo trampa (explicado) 🍇",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "Que Antena 3 regala 100.000 euros a un espectador en las Campanadas por ser generosa: un regalo de fin de año que le puede tocar a cualquiera.",
+  "hueco": "El año pasado La 1 ganó las Campanadas (36,3 % frente a 24,1 %) sin sorteo y sin un solo anuncio: habrá quien diga que el sorteo no sirve de nada, o que gana TVE por el vestido de Pedroche. Y el precio del último anuncio del año es de una Nochevieja anterior (94.000-282.000 € en 2015; unos 80.000 € en 2020): habrá quien diga que hoy vale más o menos.",
+  "primera_imagen": "F0: tele arriba a la izquierda y muñeco blanco en el sofá abajo a la derecha apuntando el mando; un sedal fino ya baja desde la pantalla. 0-1 s: un fajo amarillo fosforito de 100.000 € cuelga del sedal delante del mando; el pulgar se congela y la cabeza retrocede. Hasta 3 s: el fajo se balancea, el brazo baja y la cámara se desplaza despacio hacia la tele. Centro (y 860-1060) libre para el subtítulo.",
+  "solucion": "Ve las uvas en la cadena que quieras. Y si te llaman diciendo que has ganado y te piden datos, dinero o un código, cuelga: la llamada buena sale en directo en la tele.",
+  "solucion_fuente": "Moncloa.com 29/12/2026 («Desconfía de cualquiera que te pida un pago, tus claves del banco o un código recibido por SMS… Si nadie está llamando en pantalla y te meten prisa, cuelga») e INCIBE, caso real abril 2026: falsa llamada de El Hormiguero (Antena 3) con premio para sacar el DNI; «comprobar la emisión en directo», «nunca solicitan datos bancarios para gestionar premios».",
+  "frases": [
+    {
+      "texto": "Cien mil euros para que no cambies de canal.",
+      "clave": "canal",
+      "hook": true
+    },
+    {
+      "texto": "Sí, Antena 3 los sortea en las campanadas. Pero no lo hace por ser generosa.",
+      "clave": "generosa",
+      "dicho": "Sí, Antena tres los sortea en las campanadas. Pero no lo hace por ser generosa."
+    },
+    {
+      "texto": "Llaman a un móvil al azar y le preguntan algo que solo se sabe viendo el programa.",
+      "clave": "móvil"
+    },
+    {
+      "texto": "Y no dicen a qué hora. O sea: o te lo tragas entero, anuncios incluidos, o nada.",
+      "clave": "entero"
+    },
+    {
+      "texto": "Es como el bingo del pueblo: nadie se levanta hasta el último número.",
+      "clave": "bingo"
+    },
+    {
+      "texto": "¿Por qué tanto empeño? Porque el año pasado les ganó La 1. Sin sorteo y sin anuncios.",
+      "clave": "ganó",
+      "dicho": "¿Por qué tanto empeño? Porque el año pasado les ganó La uno. Sin sorteo y sin anuncios."
+    },
+    {
+      "texto": "De cada 100 personas con la tele puesta, 36 estaban en La 1. En Antena 3, solo 24.",
+      "clave": "36",
+      "dicho": "De cada cien personas con la tele puesta, treinta y seis estaban en La uno. En Antena tres, solo veinticuatro."
+    },
+    {
+      "texto": "Y cada uno que se queda ve anuncios. En 2015, el último antes de las uvas ya costaba casi cien mil euros. Uno solo.",
+      "clave": "cien",
+      "dicho": "Y cada uno que se queda ve anuncios. En dos mil quince, el último antes de las uvas ya costaba casi cien mil euros. Uno solo."
+    },
+    {
+      "texto": "¿Y tus opciones? Hay más de sesenta millones de móviles en España. Llaman a uno.",
+      "clave": "uno"
+    },
+    {
+      "texto": "Es muchísimo más fácil que te toque el Gordo.",
+      "clave": "Gordo"
+    },
+    {
+      "texto": "Ve las uvas donde quieras. Y si te llaman diciendo que has ganado y te piden datos, dinero o un código, cuelga: la llamada buena sale en directo en la tele.",
+      "clave": "cuelga",
+      "solucion": true
+    },
+    {
+      "texto": "Esos cien mil euros no son un regalo: son el precio de que no cambies de canal.",
+      "clave": "canal"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Cien mil euros por no cambiar de canal.",
+        "media": 4.5
+      },
+      {
+        "g": "Cien mil euros para que no cambies de canal.",
+        "media": 4.8
+      },
+      {
+        "g": "Te pagan cien mil euros por no cambiar.",
+        "descartado": "falso"
+      },
+      {
+        "g": "No es un regalo: es un cebo de cien mil.",
+        "descartado": "3 primeras flojas, largo"
+      },
+      {
+        "g": "Te han mentido: esos cien mil euros no son regalo.",
+        "descartado": ">3 s"
+      },
+      {
+        "g": "Ni se te ocurra cambiar: hay cien mil euros.",
+        "descartado": "flojo y largo"
+      },
+      {
+        "g": "Cien mil euros de cebo para tus uvas.",
+        "media": 3.8
+      },
+      {
+        "g": "Pagan cien mil euros por tu mando.",
+        "media": 3.8
+      },
+      {
+        "g": "Cien mil euros para tenerte atado a Antena 3.",
+        "descartado": "límite de palabras, suena raro"
+      },
+      {
+        "g": "Antena 3 sortea cien mil euros para retenerte.",
+        "media": 3.5
+      },
+      {
+        "g": "Secuestro en Nochevieja: cien mil euros por tu mando.",
+        "descartado": "exagerado"
+      },
+      {
+        "g": "Más fácil el Gordo que estos cien mil euros.",
+        "descartado": "no lleva la tesis"
+      }
+    ],
+    "elegido": "Cien mil euros para que no cambies de canal.",
+    "motivo": "Misma fuerza que el original, pero dice de quién es el interés y rompe la idea del regalo desde el segundo 0; cierra el bucle con el remate.",
+    "composiciones": [
+      "A. Sofá de perfil abajo, tele arriba a la derecha; un fajo amarillo cae, rebota delante del mando y el pulgar se congela; acercamiento lento (4,0).",
+      "B. Primer plano del mando con el pulgar sobre CH+; el fajo cae sobre el botón; la cámara se aleja y aparecen muñeco y tele (4,3).",
+      "C. Tele arriba a la izquierda, muñeco en el sofá abajo a la derecha apuntando el mando; un sedal fino baja de la pantalla con un fajo amarillo de 100.000 € que se planta delante del mando; el pulgar se congela, la cabeza retrocede; el fajo se balancea, el brazo baja y la cámara va despacio hacia la tele (4,8).",
+      "D. Fajo atado al mando con una cadena hasta la tele; el muñeco tira y no puede (3,5)."
+    ],
+    "composicion": "C. Tele arriba a la izquierda, muñeco en el sofá abajo a la derecha apuntando el mando; un sedal fino baja de la pantalla con un fajo amarillo de 100.000 € que se planta delante del mando; el pulgar se congela, la cabeza retrocede; el fajo se balancea, el brazo baja y la cámara va despacio hacia la tele (4,8).",
+    "motivo_composicion": "En 1 s se ve quién pone el cebo (la tele) y para qué (que no cambies), con movimiento constante y la franja del subtítulo libre."
+  },
+  "supervisor_nota": "No se aplicó «seiscientas veces más fácil»: el conjunto de números del sorteo no es público, así que se deja «muchísimo más fácil»."
+}
