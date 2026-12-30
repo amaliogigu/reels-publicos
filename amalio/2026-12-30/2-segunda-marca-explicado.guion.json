@@ -1,0 +1,54 @@
+{
+  "titulo": "Segunda marca (explicado) 🚪",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": { "id": "eNqrhDDH9t4nGNnYiwnk", "pausa": 0.15 },
+  "creencia": "Que irse a la compañía barata es irse a la competencia: si dejas Vodafone por Lowi, Vodafone pierde un cliente.",
+  "hueco": "«La barata es peor»: usa las mismas antenas (Xataka Móvil), pero en foros hay quien dice que en antenas saturadas la segunda marca va con menos prioridad. Y Vodafone sostiene que su subida no es un cambio de contrato, mientras la OCU dice que sí lo es.",
+  "primera_imagen": "C1: muñeco gris metálico grande, a media zancada, sale por una puerta de bar dibujada con línea blanca con «3 €» arriba; la cámara lo sigue y se dibuja la puerta de al lado, «2 €»; entra por ella; la cámara se aleja y un solo edificio abarca las dos puertas con un único grifo amarillo dentro.",
+  "solucion": "Mira el aviso que te han mandado: puedes irte sin penalización antes del día de la subida. El móvil a plazos, eso sí, se sigue pagando.",
+  "solucion_fuente": "OCU (vía Hoy Aragón, 03/12/2026: aviso con un mes de antelación, se puede rescindir sin penalización antes de que entre en vigor; los plazos del móvil financiado se siguen debiendo); Xataka 09/12/2026 («puedes darte de baja sin penalización antes del día en el que entran en vigor los nuevos precios», cuidado con los dispositivos financiados); Moncloa.com 08/12/2026.",
+  "frases": [
+    { "texto": "Huyes de Vodafone y acabas en Vodafone.", "clave": "Vodafone", "hook": true },
+    { "texto": "Sí, en Lowi pagas menos. Pero mira de quién es.", "clave": "quién" },
+    { "texto": "Lowi es de Vodafone. Y Vodafone sube el uno de enero: 1,77 euros al mes de media. Lowi, no.", "clave": "1,77",
+      "dicho": "Lowi es de Vodafone. Y Vodafone sube el uno de enero: uno con setenta y siete euros al mes de media. Lowi, no." },
+    { "texto": "Movistar y Orange suben a mediados de enero. Sus marcas baratas, O2 y Simyo, no.", "clave": "O2",
+      "dicho": "Movistar y Orange suben a mediados de enero. Sus marcas baratas, O dos y Simyo, no." },
+    { "texto": "Se llama segunda marca: la misma empresa, con otro nombre y otro precio.", "clave": "misma" },
+    { "texto": "Es como un bar con dos puertas: por una, la caña cuesta tres euros; por la otra, dos. Y sale del mismo grifo.", "clave": "grifo" },
+    { "texto": "El que no mira paga tres. El que busca barato entra por la otra. Y todo cae en la misma caja.", "clave": "caja" },
+    { "texto": "¿Que la barata es peor? Usa las mismas antenas.", "clave": "antenas" },
+    { "texto": "Mira el aviso que te han mandado: puedes irte sin penalización antes del día de la subida. El móvil a plazos, eso sí, se sigue pagando.", "clave": "aviso", "solucion": true },
+    { "texto": "No te vas de Vodafone: te vas por su otra puerta.", "clave": "puerta" }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      { "g": "Huyes de Vodafone y acabas en Vodafone.", "media": 4.67 },
+      { "g": "Cambias de compañía y pagas al mismo dueño.", "media": 4.17 },
+      { "g": "Lowi no es la competencia: es Vodafone.", "media": 4.0 },
+      { "g": "Vodafone te sube; Lowi, que es suyo, no.", "media": 4.0 },
+      { "g": "1,77 € más al mes por la misma antena.", "media": 3.67 },
+      { "g": "Misma antena, mismo dueño, otro precio.", "media": 3.5 },
+      { "g": "Suben tu móvil. Su marca barata, no.", "media": 3.17 },
+      { "g": "Tu compañía barata es tu misma compañía.", "media": 3.17 },
+      { "g": "Te suben el móvil, y su marca barata no.", "descartado": "artículo entre las 3 primeras palabras; «su» ambiguo" },
+      { "g": "¿Sabías que Lowi es de Vodafone?", "descartado": "fórmula prohibida" },
+      { "g": "Subida de tarifas en enero: lo que no te cuentan.", "descartado": "tono de noticia y fecha" },
+      { "g": "Haz esto antes de que te suban el móvil.", "descartado": "sin tesis" },
+      { "g": "Te están cobrando la misma antena dos veces.", "descartado": "falso" },
+      { "g": "Te cobran caro por no mirar la puerta de al lado.", "descartado": "10 palabras, abstracto" }
+    ],
+    "elegido": "Huyes de Vodafone y acabas en Vodafone.",
+    "motivo": "Arranca con el verbo de lo que hace el propio espectador, desmiente la creencia de frente, se entiende sin sonido por la repetición y cierra en bucle con el remate.",
+    "composiciones": [
+      "C1 travelling de puerta a puerta: muñeco sale por la puerta «3 €», la cámara lo sigue, entra por la de «2 €», se aleja y se ve un solo bar con un grifo amarillo (4,67).",
+      "C2 giro alrededor del bar: muñeco con maleta, la cámara gira 90° y las dos puertas son la misma fachada (4,50).",
+      "C3 huida con «+1,77 €» persiguiéndole (4,33).",
+      "C4 dos puertas, dos muñecos y monedas a la misma caja (3,17)."
+    ],
+    "composicion": "C1: muñeco gris sale por la puerta «3 €», la cámara lo sigue, se dibuja la puerta «2 €» y entra; la cámara se aleja y un solo bar abarca las dos puertas con un único grifo amarillo.",
+    "motivo_composicion": "Un solo personaje y una sola acción que es la frase literal; movimiento desde el fotograma 0 y el alejamiento revela el truco y lleva al bar."
+  }
+}
