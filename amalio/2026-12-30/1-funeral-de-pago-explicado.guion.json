@@ -1,0 +1,133 @@
+{
+  "titulo": "Funeral de pago (explicado) ⚰️",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.15
+  },
+  "creencia": "Que una muerte nadie se la inventa: si alguien publica que ha muerto, es verdad, y a nadie se le ocurre cobrar por eso.",
+  "hueco": "Él dijo que era una broma de Inocentes: habrá quien diga que el que paga por un funeral de broma es tonto y se lo merece, o que no es estafa porque nadie obligaba. Y el 2,3 % es por cada palabra negativa en un titular de longitud media (Robertson et al. 2023), no para cualquier noticia.",
+  "primera_imagen": "C2 lateral: ataúd de perfil abajo, monedas amarillas cayendo; rebotan y el muerto abre un ojo; se incorpora y saca la mano abierta para cobrar.",
+  "solucion": "¿Te llega que alguien ha muerto? No pinches el enlace: busca su nombre en las noticias. Y si para verlo te piden dinero o tu contraseña, es un timo.",
+  "solucion_fuente": "El Mañana 10/03/2026 (verificar en perfiles oficiales o medios antes de compartir una muerte; desconfiar de vídeos sin fuente); ESET vía iProfesional (vídeo falso de la muerte de Arjona que pedía iniciar sesión en Facebook para robar la contraseña: mirar la dirección antes de meterla); Decripto (bulo de Khaby Lame con login clonado de Facebook).",
+  "frases": [
+    {
+      "texto": "Fingió su muerte y cobró entrada al funeral.",
+      "clave": "entrada",
+      "hook": true
+    },
+    {
+      "texto": "Sí, era una broma de Inocentes. Pero la gente pagó de verdad.",
+      "clave": "pagó"
+    },
+    {
+      "texto": "Un tiktoker con casi dos millones de seguidores anunció su propia muerte, con esquela y todo.",
+      "clave": "muerte"
+    },
+    {
+      "texto": "Para entrar a su funeral por internet, había que mandar una propina.",
+      "clave": "propina"
+    },
+    {
+      "texto": "La invitación decía: llorar es opcional, la propina no.",
+      "clave": "opcional"
+    },
+    {
+      "texto": "Al día siguiente apareció vivo: «Dejad de mandar transferencias, que se me bloquea el móvil».",
+      "clave": "vivo"
+    },
+    {
+      "texto": "¿Por qué funcionó? Porque nada nos hace pinchar tanto como una muerte.",
+      "clave": "muerte"
+    },
+    {
+      "texto": "Es como un accidente en la carretera: todos frenan a mirar.",
+      "clave": "frenan"
+    },
+    {
+      "texto": "Lo midieron con más de cien mil titulares: cada palabra mala, un 2,3 % más de gente pincha. Y las tristes, las que más.",
+      "clave": "2,3",
+      "dicho": "Lo midieron con más de cien mil titulares: cada palabra mala, un dos coma tres por ciento más de gente pincha. Y las tristes, las que más."
+    },
+    {
+      "texto": "¿Que el que paga es tonto? Esa misma trampa, en Facebook, te roba la contraseña: pinchas para ver qué pasó y te piden tu clave.",
+      "clave": "contraseña"
+    },
+    {
+      "texto": "¿Te llega que alguien ha muerto? No pinches el enlace: busca su nombre en las noticias. Y si para verlo te piden dinero o tu contraseña, es un timo.",
+      "clave": "noticias",
+      "solucion": true
+    },
+    {
+      "texto": "Ese funeral no era una despedida: era una taquilla.",
+      "clave": "taquilla"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Fingió su muerte y cobró entrada al funeral.",
+        "media": 4.83
+      },
+      {
+        "g": "Fingió su muerte y le pagaron el funeral.",
+        "media": 4.33
+      },
+      {
+        "g": "Cobró propina por su propio funeral. Seguía vivo.",
+        "media": 4.17
+      },
+      {
+        "g": "Muerto que cobra entrada: el timo del funeral.",
+        "media": 4
+      },
+      {
+        "g": "Pagaron por llorarle. Estaba vivo y contando.",
+        "media": 3.83
+      },
+      {
+        "g": "Muerto falso, propinas de verdad.",
+        "media": 3.5
+      },
+      {
+        "g": "Funeral falso, propina obligatoria: llorar era opcional.",
+        "media": 3.5
+      },
+      {
+        "g": "Su funeral no era un adiós: era una taquilla.",
+        "descartado": "3 primeras flojas; gasta el remate"
+      },
+      {
+        "g": "Antes de llorar a un muerto, mira esto.",
+        "descartado": "flojo, sin tesis"
+      },
+      {
+        "g": "Millones lloraron su muerte. Él contaba transferencias.",
+        "descartado": "falso"
+      },
+      {
+        "g": "Muerto, enterrado y cobrando: el funeral más caro de TikTok.",
+        "descartado": ">3 s"
+      },
+      {
+        "g": "Te pidió dinero para llorar en su funeral.",
+        "descartado": "tú forzado y falso"
+      },
+      {
+        "g": "Murió en Inocentes y cobró por su entierro.",
+        "descartado": "falso"
+      }
+    ],
+    "elegido": "Fingió su muerte y cobró entrada al funeral.",
+    "motivo": "«Cobró entrada» es activo, suena a acusación y no admite otra lectura; encaja con las monedas y cierra el bucle con «taquilla».",
+    "composiciones": [
+      "C1 cenital: ataúd desde arriba, monedas caen al pecho, abre un ojo, acercamiento a la cara (4,17).",
+      "C2 lateral: ataúd de perfil abajo (y 1250-1600), monedas amarillas cayendo por arriba; rebotan, abre un ojo y levanta la cabeza; se incorpora y saca la mano abierta, la cámara se acerca y sube (4,83).",
+      "C3 primer plano: cara con ojos cerrados, moneda en la frente, abre los ojos, la cámara retrocede (4,17)."
+    ],
+    "composicion": "C2 lateral: ataúd de perfil abajo, monedas amarillas cayendo; rebotan y el muerto abre un ojo; se incorpora y saca la mano abierta para cobrar.",
+    "motivo_composicion": "Ataúd y dinero se leen en menos de 1 s, el subtítulo no tapa nada y la mano extendida dice «cobró» sin sonido."
+  }
+}
