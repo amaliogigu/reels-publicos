@@ -1,0 +1,107 @@
+{
+ "titulo": "Herida sin curar (explicado) 🩸",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.125
+ },
+ "frases": [
+  {
+   "texto": "¿Sabías que una herida nunca se cura del todo?",
+   "clave": "nunca",
+   "hook": true
+  },
+  {
+   "texto": "Se cierra, sí, pero mira lo que le pasa a la huella.",
+   "clave": "huella"
+  },
+  {
+   "texto": "Si el corte llega hondo, esas líneas ya no vuelven a salir.",
+   "clave": "hondo"
+  },
+  {
+   "texto": "En su lugar crece un parche liso, sin rayas y sin sudor.",
+   "clave": "parche"
+  },
+  {
+   "texto": "¿Que a ti no te quedó marca? Solo rozó la capa de arriba.",
+   "clave": "rozó"
+  },
+  {
+   "texto": "Pero si quedó, te delata: esa cicatriz es única y sirve para identificarte.",
+   "clave": "delata"
+  },
+  {
+   "texto": "Y lo más fuerte: ese parche nunca está terminado.",
+   "clave": "nunca"
+  },
+  {
+   "texto": "El cuerpo tiene que mantenerlo, y para eso necesita vitamina C.",
+   "clave": "mantenerlo"
+  },
+  {
+   "texto": "En mil setecientos cuarenta y uno, a un veterano con escorbuto se le abrieron, en alta mar, heridas de hacía cincuenta años.",
+   "clave": "abrieron"
+  },
+  {
+   "texto": "Como si nunca se hubieran cerrado.",
+   "clave": "nunca"
+  },
+  {
+   "texto": "¿Te cortas? Aprieta diez minutos sin parar, lávala y tápala. Y fruta a diario.",
+   "clave": "Aprieta",
+   "solucion": true
+  },
+  {
+   "texto": "Si no deja de sangrar, a urgencias.",
+   "clave": "urgencias",
+   "solucion": true
+  },
+  {
+   "texto": "Porque una herida no se cura: se mantiene cerrada.",
+   "clave": "mantiene"
+  }
+ ],
+ "creencia": "Cuando una herida se cierra ya está curada y la piel vuelve a ser la de antes.",
+ "hueco": "«A mí la huella me volvió a salir»: vuelve si el corte solo tocó la epidermis; si llegó a la dermis, no.",
+ "primera_imagen": "Fotograma 0: yema gigante con la huella nítida, un filo de acero a medio cruzarla y la raja ya sangrando detrás. 0-1 s: el filo sale y la sangre brota en gotas que se juntan. 1-3 s: baja en hilos que se meten por los surcos de la huella; la cámara se acerca despacio.",
+ "solucion": "Apretar diez minutos con un paño limpio, lavar y tapar; fruta a diario; a urgencias si no deja de sangrar.",
+ "solucion_fuente": "NHS 111 Wales https://111.wales.nhs.uk/cutsandgrazes/ · nidirect https://nidirect.gov.uk/conditions/cuts-and-grazes · NHS https://www.nhs.uk/conditions/cuts-and-grazes",
+ "historia": {
+  "protagonista": "La yema del dedo de cualquiera que se haya cortado en la cocina.",
+  "apuesta": "Creer que cerrada es curada, cuando ese parche no recupera la huella y hay que mantenerlo.",
+  "abt": "La herida se cierra y parece curada, pero la huella no vuelve y el parche necesita mantenimiento; por eso, sin vitamina C, se abrieron heridas de cincuenta años.",
+  "giro": "A un veterano de 1741 se le abrieron heridas curadas hacía más de cincuenta años.",
+  "bucle": "«Se mantiene cerrada» vuelve a la yema con la cicatriz tirante y enlaza con el corte del principio.",
+  "revision": "Se cuenta con pero y por eso; hacia el 8-10 la costra cae y se ve el hueco en la huella; el giro sorprende; el final hace volver al corte."
+ },
+ "investigacion": {
+  "fuentes": 12,
+  "primarias": 4,
+  "datazos": [
+   "Con escorbuto se abrieron heridas curadas hacía más de cincuenta años (Walter, viaje de Anson, 1741)",
+   "Ni las crestas de la huella ni las glándulas del sudor se rehacen en la cicatriz, que es única y sirve para identificar (Fingerprint Sourcebook, NIJ)"
+  ]
+ },
+ "supervisor_gancho": {
+  "elegido": "¿Sabías que una herida nunca se cura del todo?",
+  "motivo": "Lo pidió el creador con estas palabras (30-dic-2026); no se buscaron otros.",
+  "composiciones": [
+   {
+    "texto": "Fotograma 0: yema gigante con la huella nítida, un filo de acero a medio cruzarla y la raja ya sangrando detrás. 0-1 s: el filo sale y la sangre brota en gotas que se juntan. 1-3 s: baja en hilos que se meten por los surcos de la huella; la cámara se acerca despacio.",
+    "puntos": 5
+   },
+   {
+    "texto": "Huella en tinta sobre papel que se raja y sangra.",
+    "puntos": 3.5
+   },
+   {
+    "texto": "Yema apretando un cristal, vista desde abajo, con la sangre extendiéndose.",
+    "puntos": 3.8
+   }
+  ],
+  "composicion": "Fotograma 0: yema gigante con la huella nítida, un filo de acero a medio cruzarla y la raja ya sangrando detrás. 0-1 s: el filo sale y la sangre brota en gotas que se juntan. 1-3 s: baja en hilos que se meten por los surcos de la huella; la cámara se acerca despacio.",
+  "motivo_composicion": "Es la imagen que pidió el creador."
+ }
+}
