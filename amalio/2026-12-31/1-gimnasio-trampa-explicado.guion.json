@@ -1,0 +1,71 @@
+{
+  "titulo": "Gimnasio trampa (explicado) 🏋️",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.12,
+    "velocidad": 1.0
+  },
+  "creencia": "Que la oferta de 1 € de enero es un regalo para que empieces: al gimnasio le interesa que vayas.",
+  "hueco": "«Cada 4 semanas» no es «cada mes»: en un año (52 semanas) son 13 recibos, no 12 (condiciones oficiales de Basic-Fit: 25,99 € cada 4 semanas, contrato mínimo de 52 semanas). Mucha gente dirá que es lo mismo.",
+  "primera_imagen": "C1 del supervisor: el muñeco gris metálico, grande en la mitad de arriba, ya firmando con un boli un papel dibujado en línea blanca; la firma se traza en amarillo y una moneda amarilla de 1 € salta del papel; en «no vas» se deja caer en un sofá que se dibuja debajo, y la puerta del gimnasio con la mancuerna se queda atrás; en «pagas» la moneda rebota y tensa una cadena fina que va a un calendario cuyas hojas caen.",
+  "solucion": "Antes de firmar, haz la cuenta: lo que pagas al año, con matrícula, entre la mitad de las veces que crees que irás. Si sale más caro que pagar por días, paga por días.",
+  "solucion_fuente": "DellaVigna y Malmendier, American Economic Review 2006 (creían que irían 9,5 veces al mes y la media fue 4,17; pagando por visitas habrían ahorrado unos 600 $): https://eml.berkeley.edu/~ulrike/Papers/gym.pdf. OCU (antes de contratar un gimnasio, mirar matrícula, permanencia y cómo se da uno de baja; la baja, por escrito): https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/gimnasiosmalaga280125",
+  "frases": [
+    {
+      "texto": "Pagas sin ir: así gana tu gimnasio.",
+      "clave": "gimnasio",
+      "hook": true
+    },
+    {
+      "texto": "Sí, empezar por un euro parece un regalo. Es el cebo.",
+      "clave": "cebo"
+    },
+    {
+      "texto": "Esta semana Basic-Fit cobra un euro las cuatro primeras semanas. Pero solo si firmas un año.",
+      "clave": "año",
+      "dicho": "Esta semana Básic Fit cobra un euro las cuatro primeras semanas. Pero solo si firmas un año."
+    },
+    {
+      "texto": "¿Por qué tan barato? Porque no ganan con los que van. Ganan con los que pagan y no van.",
+      "clave": "pagan"
+    },
+    {
+      "texto": "Como un bufé libre: gana porque casi todos comen menos de lo que han pagado.",
+      "clave": "bufé"
+    },
+    {
+      "texto": "En Berkeley siguieron a casi 8.000 socios durante tres años.",
+      "clave": "8.000",
+      "dicho": "En Berkeley siguieron a casi ocho mil socios durante tres años."
+    },
+    {
+      "texto": "Creían que irían más de nueve veces al mes. Iban cuatro.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Cada visita les salía a más de 17 dólares. Con un bono de diez entradas, a diez.",
+      "clave": "17",
+      "dicho": "Cada visita les salía a más de diecisiete dólares. Con un bono de diez entradas, a diez."
+    },
+    {
+      "texto": "Y cuando dejaban de ir, seguían pagando más de dos meses antes de darse de baja.",
+      "clave": "meses"
+    },
+    {
+      "texto": "Ojo: pagas cada cuatro semanas, no cada mes. Al año son trece recibos, no doce.",
+      "clave": "trece"
+    },
+    {
+      "texto": "Antes de firmar, haz la cuenta: lo que pagas al año, con matrícula, entre la mitad de las veces que crees que irás. Si sale más caro que pagar por días, paga por días.",
+      "clave": "mitad",
+      "solucion": true
+    },
+    {
+      "texto": "Ese euro no es para que empieces: es una apuesta a que lo dejes.",
+      "clave": "apuesta"
+    }
+  ]
+}
