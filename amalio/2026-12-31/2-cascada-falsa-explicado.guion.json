@@ -1,0 +1,150 @@
+{
+  "titulo": "Cascada falsa (explicado) 💧",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.12,
+    "velocidad": 1.0
+  },
+  "creencia": "Que si un sitio tiene cinco estrellas y muchas reseñas en Google Maps, es que es bueno.",
+  "hueco": "Lo de Mánchester era una broma de los vecinos, no una estafa (la diputada local lo llamó humor británico): habrá quien diga que la culpa es del turista que no comprobó. Pero el viaje lo pagaron otros.",
+  "primera_imagen": "F0: cinco estrellas enormes #eaf500 con halo en fila (y≈420-660), encendiéndose de izquierda a derecha. 0-1 s: en 'mentirosas' se agrietan con línea blanca y cae un hilo de agua de líneas blancas. 1-3 s: la cámara baja sin corte siguiendo el hilo; abajo llegan dos muñecos metálicos con maleta; el hilo acaba en un charco de líneas con el reflejo amarillo de las estrellas; en 'charco' cae una gota y los muñecos bajan la cabeza.",
+  "solucion": "Antes de ir, toca el nombre de quien la escribe. Si casi no tiene más reseñas, no cuenta nada concreto y hay muchas del mismo día, desconfía.",
+  "solucion_fuente": "OCU, cómo detectar opiniones falsas (perfil del autor, comentarios vagos, positivas agrupadas en la misma fecha): https://www.ocu.org/consumo-familia/compras-online/consejos/controlar-opiniones-falsas. Consumer Eroski (perfil con pocas críticas, lenguaje vago, reseñas concentradas en un mismo día): https://www.consumer.es/tecnologia/internet/como-detectar-resenas-falsas-internet-como-denunciar-comentarios.html",
+  "frases": [
+    {
+      "texto": "Estrellas falsas mandaron turistas a un charco.",
+      "clave": "charco",
+      "hook": true
+    },
+    {
+      "texto": "Sí, las estrellas te ayudan a elegir. Justo por eso las falsifican.",
+      "clave": "falsifican"
+    },
+    {
+      "texto": "En Mánchester, reseñas de cinco estrellas comparaban una cascada con las cataratas Victoria, de las más grandes del mundo.",
+      "clave": "Victoria"
+    },
+    {
+      "texto": "Llegaron turistas de Holanda, de España, hasta de Pakistán. Y encontraron esto: un charco.",
+      "clave": "charco"
+    },
+    {
+      "texto": "Una turista que fue con sus hijos escribió: las fotos son falsas, he perdido el día.",
+      "clave": "falsas"
+    },
+    {
+      "texto": "¿Por qué caemos? Por lo mismo que eliges el bar lleno y no el vacío.",
+      "clave": "lleno"
+    },
+    {
+      "texto": "Cada estrella es dinero: según Harvard, una más sube las ventas de un restaurante hasta un nueve por ciento.",
+      "clave": "nueve"
+    },
+    {
+      "texto": "Hay quien las compra: en un solo año, Google borró o frenó más de doscientos noventa millones de reseñas tramposas.",
+      "clave": "millones"
+    },
+    {
+      "texto": "Y ojo: lo del charco era una broma de los vecinos. Pero el viaje lo pagaron los turistas.",
+      "clave": "broma"
+    },
+    {
+      "texto": "Antes de ir, toca el nombre de quien la escribe. Si casi no tiene más reseñas, no cuenta nada concreto y hay muchas del mismo día, desconfía.",
+      "clave": "nombre",
+      "solucion": true
+    },
+    {
+      "texto": "No era una cascada: era un charco con buen marketing.",
+      "clave": "marketing"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "gancho": "Cinco estrellas mentirosas: viajaron para ver un charco.",
+        "total": 28
+      },
+      {
+        "gancho": "Cinco estrellas falsas: viajaron para ver un charco.",
+        "total": 27
+      },
+      {
+        "gancho": "Cinco estrellas falsas mandaron turistas a un charco.",
+        "total": 26
+      },
+      {
+        "gancho": "Cinco estrellas mentirosas: era un charco.",
+        "total": 25
+      },
+      {
+        "gancho": "Cinco estrellas falsas, cataratas Victoria… y un charco.",
+        "total": 24
+      },
+      {
+        "gancho": "Reseñas falsas mandaron turistas a ver un charco.",
+        "total": 22
+      },
+      {
+        "gancho": "Te han mentido las cinco estrellas de Google.",
+        "total": 20
+      },
+      {
+        "gancho": "Viajaron miles de kilómetros para ver un charco.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "No era una cascada: era un charco con cinco estrellas.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "Haz esto antes de fiarte de cinco estrellas.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "Mil reseñas perfectas, y era un charco.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "Engañados por cinco estrellas: cruzaron medio mundo por un charco.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "Fíate menos de las cinco estrellas: era un charco.",
+        "total": "descartado"
+      },
+      {
+        "gancho": "¿Sabías que Google Maps manda turistas a charcos?",
+        "total": "descartado"
+      },
+      {
+        "gancho": "Cinco estrellas en Google Maps: era un charco.",
+        "total": "descartado"
+      }
+    ],
+    "elegido": "Estrellas falsas mandaron turistas a un charco.",
+    "motivo": "Tres primeras palabras agresivas que acusan a algo que todo el mundo consulta; tesis entera (estrellas falsas, viaje, charco) en ~2,7 s. Con «mentirosas» la voz duraba 3,21 s (más de 3): se queda el segundo candidato (27/30), más claro para un niño y con la misma tesis. Con los dos puntos la pausa lo dejaba en 3,19 s: se queda el tercer candidato (26/30), sin pausa interna y con la misma tesis. Aún 3,07 s: se quita «Cinco» (misma tesis, 7 palabras).",
+    "composiciones": [
+      {
+        "texto": "A. Cinco estrellas amarillas enormes que se agrietan y gotean un hilo de agua; la cámara baja siguiéndolo hasta un charco con dos muñecos con maleta.",
+        "total": 29
+      },
+      {
+        "texto": "B. Muñeco con móvil cuya cascada se sale y encoge hasta charco.",
+        "total": 27
+      },
+      {
+        "texto": "C. Pantalla partida cascada/charco.",
+        "total": 19
+      },
+      {
+        "texto": "D. Charco con muñeco y estrellas que caen.",
+        "total": 21
+      }
+    ],
+    "composicion": "F0: cinco estrellas enormes #eaf500 con halo en fila (y≈420-660), encendiéndose de izquierda a derecha. 0-1 s: en 'mentirosas' se agrietan con línea blanca y cae un hilo de agua de líneas blancas. 1-3 s: la cámara baja sin corte siguiendo el hilo; abajo llegan dos muñecos metálicos con maleta; el hilo acaba en un charco de líneas con el reflejo amarillo de las estrellas; en 'charco' cae una gota y los muñecos bajan la cabeza.",
+    "motivo_composicion": "Palabra a palabra con la frase y un solo foco que baja (estrella, gota, charco); el subtítulo no tapa nada y cierra en bucle con el remate."
+  }
+}
