@@ -1,0 +1,150 @@
+{
+  "titulo": "Tres plazos (explicado) 💳",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.12,
+    "velocidad": 1.0
+  },
+  "creencia": "Que «paga en 3 plazos sin intereses» es un favor: pagas lo mismo, solo que más tarde, y no te cuesta nada.",
+  "hueco": "¿Quién paga el «sin intereses»? La tienda: le paga una comisión a la empresa de los plazos, y le sale a cuenta porque vende más (un 20 % más en el experimento de Berg et al.). Muchos dirán en comentarios «yo lo uso bien, pago a tiempo y no compro más».",
+  "primera_imagen": "C1: primer plano medio de un muñeco metálico (cara y brazo y 350-800); en el fotograma 0 el dedo ya baja hacia un botón grande amarillo #eaf500 (y 1150-1450) partido en tres por líneas blancas; cesta en el otro brazo. 0-1 s: pulsa, el botón se hunde y la cesta se hincha (caen abrigo, zapatillas, caja). 1-3 s: la cámara se aleja despacio subiendo un poco; la cesta rebosa, un ticket largo se desenrolla hasta el suelo y el muñeco abre los brazos.",
+  "solucion": "Antes de darle al botón, pregúntate si lo pagarías hoy entero; si dudas, déjalo 24 horas en la cesta.",
+  "solucion_fuente": "Finanzas Para Todos (Banco de España y CNMV): esperar 24 horas antes de una compra no prevista, Finect 29/12/2026 https://www.finect.com/usuario/mariarefojos/articulos/el-banco-de-espana-y-la-cnmv-avisan-pagar-a-credito-las-compras-de-navidad-puede-alargar-la-cuesta-de-enero-hasta-marzo y Moncloa.com 01/01/2027 https://www.moncloa.com/2027/01/01/tarjetas-finanzas-cuesta-enero-3496696 · Banco de España (valorar cómo afecta a tus finanzas; falsa sensación de ahorro) https://clientebancario.bde.es/pcb/es/blog/la-proliferacion-de-la-nueva-tendencia-de-pago-%E2%80%9Cbuy-now--pay-later%E2%80%9D.html",
+  "frases": [
+    {
+      "texto": "«Sin intereses» te hace comprar más.",
+      "clave": "comprar",
+      "hook": true,
+      "dicho": "Sin intereses te hace comprar más."
+    },
+    {
+      "texto": "Sí, pagas el mismo precio. Pero compras lo que ni ibas a comprar.",
+      "clave": "ibas"
+    },
+    {
+      "texto": "Rebajas, cesta llena, y al pagar: tres plazos sin intereses.",
+      "clave": "plazos"
+    },
+    {
+      "texto": "Y ese abrigo de 90 euros ya no duele: parecen tres de 30.",
+      "clave": "30",
+      "dicho": "Y ese abrigo de noventa euros ya no duele: parecen tres de treinta."
+    },
+    {
+      "texto": "Como cortar la pizza en trozos: no comes menos, solo parece menos.",
+      "clave": "pizza"
+    },
+    {
+      "texto": "Y funciona: en un experimento, la tienda que dejaba pagar después vendió un 20 % más.",
+      "clave": "20",
+      "dicho": "Y funciona: en un experimento, la tienda que dejaba pagar después vendió un veinte por ciento más."
+    },
+    {
+      "texto": "Y en Harvard vieron que quien empieza a usarlo gasta más, y así seis meses.",
+      "clave": "meses"
+    },
+    {
+      "texto": "¿Y quién paga ese «sin intereses»? La tienda: le paga un pellizco de cada venta a la empresa de los plazos.",
+      "clave": "tienda"
+    },
+    {
+      "texto": "Como la tapa gratis del bar: la paga el bar, porque así pides otra caña.",
+      "clave": "caña"
+    },
+    {
+      "texto": "El Banco de España lo avisa: parece que ahorras, y te empuja a comprar sin pensarlo.",
+      "clave": "ahorras"
+    },
+    {
+      "texto": "Antes de darle, pregúntate: ¿lo pagaría hoy entero? Si dudas, déjalo 24 horas en la cesta.",
+      "clave": "entero",
+      "solucion": true,
+      "dicho": "Antes de darle, pregúntate: ¿lo pagaría hoy entero? Si dudas, déjalo veinticuatro horas en la cesta."
+    },
+    {
+      "texto": "Ese botón no te ayuda a pagar: te ayuda a comprar.",
+      "clave": "comprar"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "«Sin intereses» no es gratis: pagas comprando más.",
+        "media": 4.17,
+        "puntos": {
+          "parar_dedo": 4,
+          "claridad_sin_sonido": 5,
+          "choque_creencia": 5,
+          "concrecion": 3,
+          "promesa": 4,
+          "encaje_imagen": 4
+        }
+      },
+      {
+        "texto": "Tu cesta engorda con «tres plazos sin intereses».",
+        "media": 4.0
+      },
+      {
+        "texto": "Rebajas, tres plazos, cesta llena: no ahorras, gastas.",
+        "media": 3.83
+      },
+      {
+        "texto": "Tres plazos sin intereses: no es favor, es cebo.",
+        "media": 3.67
+      },
+      {
+        "texto": "Tres cómodos plazos: así te vacían la cartera.",
+        "media": 3.5
+      },
+      {
+        "texto": "«Paga en 3 plazos» te hace comprar más.",
+        "descartado": "«en» flojo entre las 3 primeras; no choca con la creencia"
+      },
+      {
+        "texto": "Te han mentido: tres plazos te hacen gastar más.",
+        "descartado": "flojo y falso"
+      },
+      {
+        "texto": "Botón de tres plazos: gastas un 20 % más.",
+        "descartado": "cifra al principio y mal atribuida"
+      },
+      {
+        "texto": "Ese abrigo a plazos te cuesta más.",
+        "descartado": "falso"
+      },
+      {
+        "texto": "Cuidado con el botón de tres plazos.",
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Haz esto antes de pagar a plazos.",
+        "descartado": "sin tesis"
+      },
+      {
+        "texto": "Abrigo de 90, tres de 30: y compras más.",
+        "descartado": "cifras al principio"
+      }
+    ],
+    "elegido": "«Sin intereses» te hace comprar más.",
+    "motivo": "Ganador del supervisor: ««Sin intereses» no es gratis: pagas comprando más.», recortado porque la voz pasaba de 3 s (3,5 y 3,07 s). Se queda la tesis entera; el «No es X: es Y» va en el remate («no te ayuda a pagar: te ayuda a comprar»).",
+    "composiciones": [
+      {
+        "texto": "C1: primer plano medio de un muñeco metálico (cara y brazo y 350-800); en el fotograma 0 el dedo ya baja hacia un botón grande amarillo #eaf500 (y 1150-1450) partido en tres por líneas blancas; cesta en el otro brazo. 0-1 s: pulsa, el botón se hunde y la cesta se hincha (caen abrigo, zapatillas, caja). 1-3 s: la cámara se aleja despacio subiendo un poco; la cesta rebosa, un ticket largo se desenrolla hasta el suelo y el muñeco abre los brazos.",
+        "media": 4.83
+      },
+      {
+        "texto": "C2: el muñeco avanza hacia la cámara con la cesta; a cada paso cae un objeto nuevo; la cámara retrocede a su ritmo.",
+        "media": 3.83
+      },
+      {
+        "texto": "C3: balanza con tres monedas frente a una cesta que crece y la hace caer; la cámara sube con el platillo.",
+        "media": 3.83
+      }
+    ],
+    "composicion": "C1: primer plano medio de un muñeco metálico (cara y brazo y 350-800); en el fotograma 0 el dedo ya baja hacia un botón grande amarillo #eaf500 (y 1150-1450) partido en tres por líneas blancas; cesta en el otro brazo. 0-1 s: pulsa, el botón se hunde y la cesta se hincha (caen abrigo, zapatillas, caja). 1-3 s: la cámara se aleja despacio subiendo un poco; la cesta rebosa, un ticket largo se desenrolla hasta el suelo y el muñeco abre los brazos.",
+    "motivo_composicion": "Es el gesto que hace todo el mundo, un solo foco, el amarillo solo en lo importante; la franja del subtítulo queda limpia y la cesta lleva a la frase 3."
+  }
+}
