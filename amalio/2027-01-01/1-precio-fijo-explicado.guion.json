@@ -1,0 +1,142 @@
+{
+  "titulo": "Precio fijo (explicado) 💡",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.12,
+    "velocidad": 1.0
+  },
+  "creencia": "Que una tarifa de luz «de precio fijo» tiene el precio fijo: la firmas y no te sube, pase lo que pase.",
+  "hueco": "Naturgy es la única de las cinco grandes que no lleva la cláusula del IPC en la luz; Iberdrola, Endesa y TotalEnergies sí, este enero, y Repsol en febrero (OCU, Qué!, Ecoticias). Los clientes de cada compañía van a discutirlo, y muchos dirán que «es legal porque lo firmaste».",
+  "primera_imagen": "C1 del supervisor: muñeco gris metálico grande a la izquierda con una bombilla encima; arriba a la derecha un recibo en línea fina con «60 €», un candado amarillo cerrado y la etiqueta «PRECIO FIJO»; en «suben» el candado salta abierto y la cifra sube a 64 € en amarillo con una flecha fina y «ENERO»; el muñeco se lleva la mano a la cabeza.",
+  "solucion": "Abre tu contrato y busca IPC. Si sale, entra en el comparador oficial de la CNMC y cámbiate a una fija de verdad: sin permanencia es gratis, y no te cortan la luz.",
+  "solucion_fuente": "Qué! 16/12/2026 (buscar IPC, revisión o actualización en las condiciones económicas): https://www.que.es/2026/12/16/clausula-tarifa-fija-luz-ocu · OCU/Ecoticias (revisar el contrato y la lista de compañías sin la cláusula): https://www.ecoticias.com/medio-ambiente/ocu-calcula-tarifa-fija-luz-costar-38-59-euros-ano-revision · CNMC («El cambio de comercializador es un proceso gratuito»): https://www.cnmc.es/facil-para-ti/herramientas-utiles/energia · Xataka Home («no se cortará la luz en ningún momento»): https://www.xatakahome.com/a-fondo/cambiarse-compania-luz-gas-que-derechos-tenemos-consumidores-que-pueden-pedirnos-al-hacerlo/amp",
+  "frases": [
+    {
+      "texto": "Te suben la luz aunque sea fija.",
+      "clave": "suben",
+      "hook": true
+    },
+    {
+      "texto": "Sí, la firmaste fija. Pero este enero sube igual.",
+      "clave": "enero"
+    },
+    {
+      "texto": "La OCU ha mirado los contratos: tres de cada cuatro casas con tarifa fija tienen letra pequeña.",
+      "clave": "pequeña"
+    },
+    {
+      "texto": "Dice que el precio sube con el IPC: lo que suben de media los precios de todo lo que compras.",
+      "clave": "IPC",
+      "dicho": "Dice que el precio sube con el i pe ce: lo que suben de media los precios de todo lo que compras."
+    },
+    {
+      "texto": "Como el alquiler: el mismo piso, y cada año un poco más caro.",
+      "clave": "alquiler"
+    },
+    {
+      "texto": "En noviembre el IPC fue del 4,1 %. Para una casa normal, entre 38 y 59 euros más al año.",
+      "clave": "59",
+      "dicho": "En noviembre el i pe ce fue del cuatro coma uno por ciento. Para una casa normal, entre treinta y ocho y cincuenta y nueve euros más al año."
+    },
+    {
+      "texto": "Y, según la OCU, sin una carta que te lo avise: va en automático.",
+      "clave": "automático"
+    },
+    {
+      "texto": "Iberdrola, Endesa y TotalEnergies, este enero. Repsol, en febrero. Naturgy, la única grande que no.",
+      "clave": "Naturgy",
+      "dicho": "Iberdrola, Endesa y Total Energies, este enero. Repsol, en febrero. Naturgy, la única grande que no."
+    },
+    {
+      "texto": "¿Por qué la llaman fija? Porque «fijo» suena a tranquilo. Y la letra pequeña te lo cobra.",
+      "clave": "tranquilo"
+    },
+    {
+      "texto": "Abre tu contrato y busca IPC. Si sale, entra en el comparador oficial de la CNMC y cámbiate: sin permanencia es gratis, y no te cortan la luz.",
+      "clave": "contrato",
+      "solucion": true,
+      "dicho": "Abre tu contrato y busca i pe ce. Si sale, entra en el comparador oficial de la ce ene eme ce y cámbiate: sin permanencia es gratis, y no te cortan la luz."
+    },
+    {
+      "texto": "Tu tarifa no es de precio fijo: es de nombre fijo.",
+      "clave": "nombre"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "g": "Te suben la luz aunque sea fija.",
+        "media": 4.5
+      },
+      {
+        "g": "Precio fijo, y tu luz sube este enero.",
+        "media": 4.17
+      },
+      {
+        "g": "Sube tu luz fija, y nadie te avisa.",
+        "media": 4.17
+      },
+      {
+        "g": "Te mienten: tu luz fija sube en enero.",
+        "media": 4.17
+      },
+      {
+        "g": "Hasta 59 € más por tu luz «fija».",
+        "media": 4.0
+      },
+      {
+        "g": "Tu tarifa no es fija: sube en enero.",
+        "media": 4.0
+      },
+      {
+        "g": "Cuidado: tu tarifa fija sube este enero.",
+        "media": 3.83
+      },
+      {
+        "g": "Fijo, dicen. Y tu luz sube en enero.",
+        "media": 3.67
+      },
+      {
+        "g": "Te han colado una subida en tu luz fija.",
+        "media": null,
+        "descartado": "más de 8 palabras"
+      },
+      {
+        "g": "Haz esto antes de que tu luz fija suba.",
+        "media": null,
+        "descartado": "más de 8 palabras, sin tesis"
+      },
+      {
+        "g": "Tu luz de precio fijo sube en enero.",
+        "media": null,
+        "descartado": "tercera palabra floja"
+      },
+      {
+        "g": "Tu recibo de precio fijo sube este enero.",
+        "media": null,
+        "descartado": "tercera palabra floja"
+      }
+    ],
+    "elegido": "Te suben la luz aunque sea fija.",
+    "motivo": "Las tres primeras palabras son una acción contra el espectador; la contradicción entera en 7 palabras con «aunque»; encaja con el candado que se abre en «suben».",
+    "composiciones": [
+      {
+        "c": "C1 recibo con candado que salta en «suben», cifra 60→64 € amarilla, muñeco se lleva la mano a la cabeza",
+        "media": 4.33
+      },
+      {
+        "c": "C2 primer plano del candado sobre «FIJO», una mano «COMPAÑÍA» gira la llave",
+        "media": 4.17
+      },
+      {
+        "c": "C3 aguja de medidor sujeta por candado que rompe y se dispara",
+        "media": 3.67
+      }
+    ],
+    "composicion": "C1 recibo con candado",
+    "motivo_composicion": "Cifra, candado y muñeco se leen en menos de 1 s y nada importante queda bajo el subtítulo."
+  }
+}
