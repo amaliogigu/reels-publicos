@@ -1,0 +1,707 @@
+{
+  "titulo": "Trump ataca Irán, y lo pagas tú",
+  "idioma": "es",
+  "formato": "horizontal",
+  "subtitulos": "arriba",
+  "creencia": "Que esta guerra queda lejos y que Trump ataca solo por la bomba atómica (o solo por el petróleo).",
+  "hueco": "Ataca dos días antes de que los demócratas tomen el Congreso: no está probado que la fecha sea por eso, y el vídeo lo dice.",
+  "primera_imagen": "Un misil cae sobre un mapa de Irán en relieve y la grieta corre hasta una carta del banco.",
+  "solucion": "Mirar hoy en qué mes se revisa la hipoteca variable y comparar una fija antes; y apuntar el 31 de enero, fin de la rebaja de carburantes.",
+  "solucion_fuente": "https://elfolio.es/euribor-diciembre-2026/ y https://elfolio.es/descuento-gasolina-y-diesel-enero-2027/",
+  "historia": {
+    "protagonista": "La carta del banco en la mesa de una cocina española",
+    "apuesta": "Cien euros más al mes, y los que vengan, sin saber por qué",
+    "abt": "Trump dice que ataca por la bomba atómica, y el uranio está perdido de verdad, pero la fecha, el dinero y una victoria sin terminar empujan también; por eso la guerra no se para y la factura llega a casa.",
+    "giro": "Trump ha perdido el Congreso, pero no ha perdido el botón: a sus rivales les faltan 30 y 11 votos para tumbarle un veto",
+    "bucle": "El remate vuelve a la carta del banco del primer plano"
+  },
+  "investigacion": {
+    "fuentes": 25,
+    "primarias": 4,
+    "datazos": [
+      "Faltan 30 diputados y 11 senadores para tumbar un veto",
+      "Irán conservaba más del 70 % de sus misiles un mes después de la tregua",
+      "Récord de gas de EE. UU. y Europa, primer cliente",
+      "La empresa de drones de los hijos de Trump vende contra Irán en el Golfo",
+      "Dos tercios de los interceptores gastados, cinco años para reponerlos"
+    ]
+  },
+  "supervisor_gancho": {
+    "composiciones": [
+      "Misil sobre el mapa de Irán y grieta hasta la carta del banco",
+      "Botón rojo bajo un cristal que se rompe",
+      "Surtidor que gotea sobre una bandera"
+    ],
+    "composicion": "Misil sobre el mapa de Irán y grieta hasta la carta del banco",
+    "gancho": "Aprobado por el creador el 2027-01-02",
+    "miniatura": {
+      "herramienta": "dibujada con el kit",
+      "motivo": "vidIQ con 17 créditos (hacen falta 22) y Higgsfield con 0,72"
+    }
+  },
+  "capitulos": [
+    [
+      "Arranque (0:00)",
+      1
+    ],
+    [
+      "1. Cómo hemos llegado aquí",
+      13
+    ],
+    [
+      "2. Lo que dice Trump",
+      33
+    ],
+    [
+      "3. El reloj del Congreso",
+      53
+    ],
+    [
+      "4. Quién gana dinero",
+      75
+    ],
+    [
+      "5. Lo que se está jugando",
+      100
+    ],
+    [
+      "6. La factura que te llega",
+      124
+    ],
+    [
+      "7. Las dos versiones",
+      137
+    ],
+    [
+      "8. Qué puedes hacer tú",
+      145
+    ],
+    [
+      "Remate",
+      150
+    ]
+  ],
+  "frases": [
+    {
+      "texto": "Trump ataca Irán, y lo pagas tú.",
+      "clave": "Trump",
+      "hook": true
+    },
+    {
+      "texto": "Parece una guerra lejana, sí.",
+      "clave": "Parece"
+    },
+    {
+      "texto": "Pero empieza en Teherán y termina en la cuota de tu hipoteca.",
+      "clave": "hipoteca"
+    },
+    {
+      "texto": "Misiles, aviones y drones, junto a Israel.",
+      "clave": "Misiles"
+    },
+    {
+      "texto": "Explosiones en la capital, en Mashhad, en Isfahán.",
+      "clave": "Explosiones"
+    },
+    {
+      "texto": "Los medios iraníes hablan de al menos trece ciudades.",
+      "clave": "ciudades"
+    },
+    {
+      "texto": "Y hay algo muy raro en la fecha.",
+      "clave": "fecha"
+    },
+    {
+      "texto": "Trump acaba de atacar dos días antes de que sus rivales tomen el control del Congreso.",
+      "clave": "Congreso"
+    },
+    {
+      "texto": "La noche anterior le preguntaron si iba a hacerlo.",
+      "clave": "preguntaron"
+    },
+    {
+      "texto": "Dijo que no había nada inminente.",
+      "clave": "inminente"
+    },
+    {
+      "texto": "Y añadió: «No os lo diría si fuera a hacerlo».",
+      "clave": "hacerlo"
+    },
+    {
+      "texto": "En ocho minutos vas a saber qué gana Trump con esto, qué se está jugando y por dónde te llega a ti la factura.",
+      "clave": "minutos"
+    },
+    {
+      "texto": "Casi todo el mundo cree que esta guerra empieza ahora.",
+      "clave": "empieza"
+    },
+    {
+      "texto": "No empieza: vuelve.",
+      "clave": "empieza"
+    },
+    {
+      "texto": "El 28 de febrero de 2026, Estados Unidos e Israel bombardean Irán.",
+      "clave": "bombardean"
+    },
+    {
+      "texto": "Ese mismo día matan al hombre que mandaba en el país desde hacía más de treinta años: el líder supremo, Alí Jameneí.",
+      "clave": "mandaba"
+    },
+    {
+      "texto": "Trump dijo que aquello duraría unas semanas.",
+      "clave": "aquello"
+    },
+    {
+      "texto": "Pero Irán no se hunde.",
+      "clave": "hunde"
+    },
+    {
+      "texto": "Pone al frente a Mojtaba, el hijo del líder muerto.",
+      "clave": "Mojtaba"
+    },
+    {
+      "texto": "Y aprieta donde más duele: el estrecho de Ormuz.",
+      "clave": "estrecho"
+    },
+    {
+      "texto": "Imagina una autopista con un solo peaje, y que por ahí pasa una quinta parte del petróleo del mundo.",
+      "clave": "autopista"
+    },
+    {
+      "texto": "Ahora imagina que alguien llena el peaje de minas.",
+      "clave": "imagina"
+    },
+    {
+      "texto": "En abril, el barril se dispara por encima de los ciento veinte dólares.",
+      "clave": "dispara"
+    },
+    {
+      "texto": "Pakistán consigue una tregua.",
+      "clave": "Pakistán"
+    },
+    {
+      "texto": "Y el 17 de junio, los dos países firman un acuerdo para acabar la guerra.",
+      "clave": "acuerdo"
+    },
+    {
+      "texto": "Duró tres semanas.",
+      "clave": "semanas"
+    },
+    {
+      "texto": "En julio vuelven los ataques a los barcos, vuelven las bombas, y la paz se queda en un papel.",
+      "clave": "vuelven"
+    },
+    {
+      "texto": "Seis meses de negociación atascada.",
+      "clave": "negociación"
+    },
+    {
+      "texto": "Y ahora, esto.",
+      "clave": "ahora"
+    },
+    {
+      "texto": "La pregunta es por qué.",
+      "clave": "pregunta"
+    },
+    {
+      "texto": "Trump da una respuesta.",
+      "clave": "respuesta"
+    },
+    {
+      "texto": "Pero no es la única.",
+      "clave": "única"
+    },
+    {
+      "texto": "Su primera razón es la bomba atómica.",
+      "clave": "primera"
+    },
+    {
+      "texto": "Dice que Irán ha vuelto a buscarla, y que nunca la tendrá.",
+      "clave": "buscarla"
+    },
+    {
+      "texto": "¿Es verdad?",
+      "clave": "verdad"
+    },
+    {
+      "texto": "Aquí hay un dato que pone los pelos de punta.",
+      "clave": "pelos"
+    },
+    {
+      "texto": "Antes de los bombardeos de 2025, Irán tenía unos 440 kilos de uranio muy enriquecido, a un paso del que usa una bomba.",
+      "clave": "enriquecido"
+    },
+    {
+      "texto": "¿Dónde están hoy?",
+      "clave": "Dónde"
+    },
+    {
+      "texto": "Nadie lo ha podido comprobar.",
+      "clave": "comprobar"
+    },
+    {
+      "texto": "Ni siquiera los inspectores de la ONU: su jefe reconoce que les han perdido la pista.",
+      "clave": "inspectores"
+    },
+    {
+      "texto": "Pero ojo: perder la pista del uranio no es encontrar una bomba.",
+      "clave": "encontrar"
+    },
+    {
+      "texto": "Irán niega que la quiera, y los inspectores no han dicho que la tenga.",
+      "clave": "inspectores"
+    },
+    {
+      "texto": "Trump suma más acusaciones: ataques a barcos, planes para asesinarle y armas químicas.",
+      "clave": "acusaciones"
+    },
+    {
+      "texto": "Son sus palabras.",
+      "clave": "palabras"
+    },
+    {
+      "texto": "Las pruebas, de momento, no las hemos podido comprobar.",
+      "clave": "comprobar"
+    },
+    {
+      "texto": "Y luego está lo que no encaja.",
+      "clave": "encaja"
+    },
+    {
+      "texto": "En abril, su ministro de Defensa aseguró que el programa de misiles iraní estaba prácticamente destruido.",
+      "clave": "prácticamente"
+    },
+    {
+      "texto": "Pues según un informe secreto que ha publicado el Washington Post, un mes después de la tregua Irán conservaba más del setenta por ciento de sus misiles.",
+      "clave": "Washington"
+    },
+    {
+      "texto": "Es como pagar por fumigar la casa, y descubrir que siguen ahí siete de cada diez cucarachas.",
+      "clave": "cucarachas"
+    },
+    {
+      "texto": "Así que esta puede ser la segunda razón: Trump dijo que había ganado.",
+      "clave": "segunda"
+    },
+    {
+      "texto": "Y no había terminado.",
+      "clave": "terminado"
+    },
+    {
+      "texto": "Pero hay una tercera, y esa tiene fecha en el calendario.",
+      "clave": "calendario"
+    },
+    {
+      "texto": "En noviembre, Trump perdió las elecciones legislativas.",
+      "clave": "legislativas"
+    },
+    {
+      "texto": "Las dos cámaras.",
+      "clave": "cámaras"
+    },
+    {
+      "texto": "Los demócratas entran con 260 diputados y 56 senadores.",
+      "clave": "demócratas"
+    },
+    {
+      "texto": "Toman posesión este domingo, 3 de enero.",
+      "clave": "posesión"
+    },
+    {
+      "texto": "El ataque llega el viernes.",
+      "clave": "viernes"
+    },
+    {
+      "texto": "¿Casualidad?",
+      "clave": "Casualidad"
+    },
+    {
+      "texto": "No lo sabemos.",
+      "clave": "sabemos"
+    },
+    {
+      "texto": "Nadie ha demostrado que eligiera el día por eso.",
+      "clave": "demostrado"
+    },
+    {
+      "texto": "Lo que sí se sabe es que los demócratas habían anunciado que intentarían frenarle.",
+      "clave": "intentarían"
+    },
+    {
+      "texto": "Y tienen con qué.",
+      "clave": "tienen"
+    },
+    {
+      "texto": "Una ley de 1973 dice que un presidente no puede mantener una guerra más de sesenta días sin permiso del Congreso.",
+      "clave": "presidente"
+    },
+    {
+      "texto": "Con una prórroga, noventa.",
+      "clave": "prórroga"
+    },
+    {
+      "texto": "Parece un freno de mano, ¿verdad?",
+      "clave": "Parece"
+    },
+    {
+      "texto": "Pues aquí viene el truco.",
+      "clave": "viene"
+    },
+    {
+      "texto": "Si el Congreso vota parar la guerra, Trump puede vetarlo.",
+      "clave": "Congreso"
+    },
+    {
+      "texto": "Y para tumbar ese veto hacen falta dos tercios: 290 diputados y 67 senadores.",
+      "clave": "diputados"
+    },
+    {
+      "texto": "Haz la resta.",
+      "clave": "resta"
+    },
+    {
+      "texto": "Les faltan treinta en una cámara y once en la otra.",
+      "clave": "treinta"
+    },
+    {
+      "texto": "Necesitan a republicanos que le den la espalda.",
+      "clave": "republicanos"
+    },
+    {
+      "texto": "O sea: Trump ha perdido el Congreso, pero no ha perdido el botón.",
+      "clave": "Congreso"
+    },
+    {
+      "texto": "Lo que sí pueden hacer es cerrarle el grifo del dinero e investigarle.",
+      "clave": "investigarle"
+    },
+    {
+      "texto": "Y el dinero es justo la siguiente parada.",
+      "clave": "siguiente"
+    },
+    {
+      "texto": "Mientras a ti te subía la gasolina, las petroleras vivían su mejor momento en años.",
+      "clave": "petroleras"
+    },
+    {
+      "texto": "Entre abril y junio, Exxon ganó 14.500 millones de dólares.",
+      "clave": "millones"
+    },
+    {
+      "texto": "Chevron, unos 12.000.",
+      "clave": "Chevron"
+    },
+    {
+      "texto": "El propio Trump se quejó: dijo que estaban ganando demasiado gracias a la escasez.",
+      "clave": "demasiado"
+    },
+    {
+      "texto": "Y no es solo petróleo.",
+      "clave": "petróleo"
+    },
+    {
+      "texto": "Cuando el gas del Golfo se atasca, alguien tiene que llenar ese hueco.",
+      "clave": "alguien"
+    },
+    {
+      "texto": "Estados Unidos batió su récord de venta de gas por barco en noviembre, y en diciembre iba camino de batirlo otra vez.",
+      "clave": "noviembre"
+    },
+    {
+      "texto": "¿Sabes cuál es su mayor cliente?",
+      "clave": "cliente"
+    },
+    {
+      "texto": "Europa.",
+      "clave": "Europa"
+    },
+    {
+      "texto": "Nosotros.",
+      "clave": "Nosotros"
+    },
+    {
+      "texto": "Y ahora, la parte más incómoda: su familia.",
+      "clave": "incómoda"
+    },
+    {
+      "texto": "La agencia Associated Press publicó que los hijos de Trump tienen parte de una empresa de drones, Powerus.",
+      "clave": "Associated"
+    },
+    {
+      "texto": "Esa empresa intentaba vender sus interceptores a países del Golfo.",
+      "clave": "interceptores"
+    },
+    {
+      "texto": "¿Para defenderse de quién?",
+      "clave": "defenderse"
+    },
+    {
+      "texto": "De Irán.",
+      "clave": "Irán"
+    },
+    {
+      "texto": "Y que la familia vendió casi la mitad de su negocio de criptomonedas a una empresa vinculada a Emiratos.",
+      "clave": "criptomonedas"
+    },
+    {
+      "texto": "Precio: 500 millones de dólares.",
+      "clave": "millones"
+    },
+    {
+      "texto": "La Casa Blanca responde que no hay ningún conflicto de interés.",
+      "clave": "conflicto"
+    },
+    {
+      "texto": "La empresa familiar, que cumple todas las leyes.",
+      "clave": "familiar"
+    },
+    {
+      "texto": "Y hay que decirlo claro: nadie ha probado que Trump ataque Irán para hacerse rico.",
+      "clave": "decirlo"
+    },
+    {
+      "texto": "Una cosa es ganar dinero durante una guerra.",
+      "clave": "durante"
+    },
+    {
+      "texto": "Otra, empezarla por dinero.",
+      "clave": "empezarla"
+    },
+    {
+      "texto": "Lo primero está publicado.",
+      "clave": "publicado"
+    },
+    {
+      "texto": "Lo segundo, no está demostrado.",
+      "clave": "demostrado"
+    },
+    {
+      "texto": "Además, si solo fuera negocio, a Trump le está saliendo carísimo.",
+      "clave": "saliendo"
+    },
+    {
+      "texto": "Han muerto al menos 25 militares estadounidenses.",
+      "clave": "estadounidenses"
+    },
+    {
+      "texto": "Cientos han vuelto heridos.",
+      "clave": "Cientos"
+    },
+    {
+      "texto": "La factura iba ya por 47.000 millones de dólares a mediados de octubre.",
+      "clave": "millones"
+    },
+    {
+      "texto": "Y sin contar los daños en sus propias bases.",
+      "clave": "propias"
+    },
+    {
+      "texto": "Y hay otro agujero.",
+      "clave": "agujero"
+    },
+    {
+      "texto": "Desde junio de 2025, Estados Unidos ha gastado hasta dos tercios de sus interceptores, los misiles que paran otros misiles.",
+      "clave": "interceptores"
+    },
+    {
+      "texto": "Es su paraguas.",
+      "clave": "paraguas"
+    },
+    {
+      "texto": "Y se ha quedado en las varillas.",
+      "clave": "varillas"
+    },
+    {
+      "texto": "Reponerlo llevará al menos cinco años, según la oficina de presupuestos del Congreso.",
+      "clave": "presupuestos"
+    },
+    {
+      "texto": "¿Y los votantes?",
+      "clave": "votantes"
+    },
+    {
+      "texto": "En diciembre le aprobaba el 32 por ciento.",
+      "clave": "diciembre"
+    },
+    {
+      "texto": "En septiembre, solo el 34 apoyaba los ataques.",
+      "clave": "septiembre"
+    },
+    {
+      "texto": "Había prometido que la guerra acabaría nada más pasar las elecciones.",
+      "clave": "elecciones"
+    },
+    {
+      "texto": "Las elecciones pasaron.",
+      "clave": "elecciones"
+    },
+    {
+      "texto": "La guerra, no.",
+      "clave": "guerra"
+    },
+    {
+      "texto": "Entonces, ¿por qué seguir?",
+      "clave": "Entonces"
+    },
+    {
+      "texto": "Porque ahora retirarse también tiene un precio: admitir que Irán sigue en pie, con misiles y con un uranio que nadie encuentra.",
+      "clave": "retirarse"
+    },
+    {
+      "texto": "Y no está solo en la mesa.",
+      "clave": "está"
+    },
+    {
+      "texto": "Israel quiere acabar con el programa nuclear y con los misiles que le apuntan.",
+      "clave": "programa"
+    },
+    {
+      "texto": "Varios medios citan fuentes anónimas que dicen que la cúpula iraní era uno de los objetivos.",
+      "clave": "objetivos"
+    },
+    {
+      "texto": "Oficialmente, Israel solo habla de mandos militares.",
+      "clave": "mandos"
+    },
+    {
+      "texto": "Irán ya ha respondido: misiles contra Israel.",
+      "clave": "respondido"
+    },
+    {
+      "texto": "Y Trump ha avisado: si tocan la energía de la región, arrasará la suya.",
+      "clave": "arrasará"
+    },
+    {
+      "texto": "Ahí es donde esta historia entra en tu casa.",
+      "clave": "historia"
+    },
+    {
+      "texto": "Lo más raro es que España casi no compra petróleo en esa zona.",
+      "clave": "petróleo"
+    },
+    {
+      "texto": "En junio, apenas el cinco por ciento.",
+      "clave": "apenas"
+    },
+    {
+      "texto": "Da igual.",
+      "clave": "igual"
+    },
+    {
+      "texto": "El precio es mundial.",
+      "clave": "mundial"
+    },
+    {
+      "texto": "No pagas el petróleo que falta: pagas el miedo a que falte.",
+      "clave": "petróleo"
+    },
+    {
+      "texto": "Si sube el petróleo, sube moverlo todo: el camión, el pan, el avión.",
+      "clave": "petróleo"
+    },
+    {
+      "texto": "Y cuando todo sube, el Banco Central Europeo sube los tipos.",
+      "clave": "Central"
+    },
+    {
+      "texto": "En 2026 lo hizo tres veces.",
+      "clave": "veces"
+    },
+    {
+      "texto": "Por eso una hipoteca variable de 177.000 euros, que se revise ahora, pasa de 732 a 833 euros al mes.",
+      "clave": "hipoteca"
+    },
+    {
+      "texto": "Cien euros más.",
+      "clave": "euros"
+    },
+    {
+      "texto": "Y eso, antes de este ataque.",
+      "clave": "ataque"
+    },
+    {
+      "texto": "¿Y si la guerra empeora?",
+      "clave": "empeora"
+    },
+    {
+      "texto": "El Banco de España calculó en octubre casi un punto más de inflación.",
+      "clave": "inflación"
+    },
+    {
+      "texto": "Hay quien defiende a Trump, y su argumento es serio.",
+      "clave": "argumento"
+    },
+    {
+      "texto": "Un país que esconde uranio y ataca barcos no se para con un papel.",
+      "clave": "esconde"
+    },
+    {
+      "texto": "Esperar, dicen, sale más caro.",
+      "clave": "Esperar"
+    },
+    {
+      "texto": "Y hay quien responde lo contrario.",
+      "clave": "contrario"
+    },
+    {
+      "texto": "Llevan diez meses de guerra, y siguen los misiles, el uranio sin encontrar y el mismo régimen.",
+      "clave": "encontrar"
+    },
+    {
+      "texto": "¿Por qué iba a funcionar esta vez?",
+      "clave": "funcionar"
+    },
+    {
+      "texto": "Las dos cosas pueden doler a la vez.",
+      "clave": "pueden"
+    },
+    {
+      "texto": "Y por eso esta pregunta parte en dos cualquier cena.",
+      "clave": "cualquier"
+    },
+    {
+      "texto": "No puedes parar una guerra.",
+      "clave": "puedes"
+    },
+    {
+      "texto": "Pero sí puedes adelantarte a su factura.",
+      "clave": "adelantarte"
+    },
+    {
+      "texto": "Mira hoy en qué mes te revisan la hipoteca, y compara una fija antes de ese día.",
+      "clave": "hipoteca",
+      "solucion": true
+    },
+    {
+      "texto": "Y apunta otra fecha: el 31 de enero caduca la rebaja de los carburantes.",
+      "clave": "carburantes"
+    },
+    {
+      "texto": "Si no la prorrogan, llenar un diésel de cincuenta litros cuesta doce euros más.",
+      "clave": "prorrogan"
+    },
+    {
+      "texto": "Así que, ¿por qué ataca Trump?",
+      "clave": "ataca"
+    },
+    {
+      "texto": "No es una razón: son varias empujando a la vez.",
+      "clave": "empujando"
+    },
+    {
+      "texto": "Un uranio perdido, una victoria sin terminar, un Congreso que se le escapa y una retirada que no quiere firmar.",
+      "clave": "victoria"
+    },
+    {
+      "texto": "Y al final de esa cadena hay una cocina, una mesa y una carta del banco.",
+      "clave": "cadena"
+    },
+    {
+      "texto": "No es una guerra lejana: es tu próximo recibo.",
+      "clave": "próximo"
+    }
+  ],
+  "voz": {
+    "pausa": 0.24
+  }
+}
