@@ -1,0 +1,150 @@
+{
+ "titulo": "Multa falsa (explicado) 🚨",
+ "idioma": "es",
+ "cuenta": "amalio",
+ "subtitulos": "arriba",
+ "voz": {
+  "id": "eNqrhDDH9t4nGNnYiwnk",
+  "pausa": 0.12,
+  "velocidad": 1.0
+ },
+ "creencia": "Que las estafas se notan porque asustan o están mal hechas, y que el descuento del 50 % por pagar rápido es señal de que la multa es de verdad (la DGT sí hace ese descuento).",
+ "hueco": "Las multas de Tráfico son cantidades redondas (100, 200, 500 €; tapar un paso de peatones, 200): ninguna acaba en ,99. Habrá quien diga que las de su ayuntamiento llevan céntimos (algunas ordenanzas sí; la DGT no). Ley de Tráfico art. 80 (guía codificada Junta de Andalucía) y Motor.es.",
+ "primera_imagen": "Fotograma 0: mano metálica sosteniendo un móvil enorme (pantalla y 350-800) con el SMS «DGT · Multa 264,99 €» entrando y el sello amarillo «-50 % SI PAGAS YA» cayendo. 0-1 s: el sello golpea y el pulgar baja hacia el botón rojo PAGAR. 1-3 s: acercamiento lento; en «falsa» el pulgar se frena; en «precio» la cámara sube al importe y el ,99 se enciende en amarillo rodeado por una línea fina.",
+ "solucion": "No pulses el enlace y bórralo; si ya metiste la tarjeta, llama hoy a tu banco; y sin prisa: la DGT ha congelado los plazos por el ciberataque y nadie pierde el descuento del 50 %.",
+ "solucion_fuente": "DGT (no cobra multas por SMS ni correo; carta o DEV) vía Infobae 30/12/2026 https://www.infobae.com/espana/2026/12/30/si-te-llega-este-aviso-de-la-dgt-es-una-estafa-pide-26499-euros-por-una-multa-falsa/ y Merca2 01/01/2027 https://www.merca2.es/2027/01/01/multa-falsa-dgt-phishing-264-euros-2597253/ (banco e INCIBE 017 si diste la tarjeta) · plazos congelados y 50 % que se mantiene: DriveSmart 28/12/2026 https://drive-smart.com/es/blog/2026/12/28/estafas-caida-dgt/ y La Manzana Mordida https://lamanzanamordida.net/noticias/recomendaciones/dgt-amplia-plazo-pagar-multas-descuento-ciberataque/",
+ "supervisor_gancho": {
+  "candidatos": [
+   {
+    "texto": "Esa multa es falsa: la delata el precio.",
+    "media": 4.67
+   },
+   {
+    "texto": "Esa multa acaba en 99: es un timo.",
+    "media": 4.33
+   },
+   {
+    "texto": "Esa multa con descuento te vacía la tarjeta.",
+    "media": 4.17
+   },
+   {
+    "texto": "Multa al 50 % si pagas ya: es un timo.",
+    "media": 4.17
+   },
+   {
+    "texto": "Multa falsa: la delata el precio.",
+    "media": 4.0
+   },
+   {
+    "texto": "Esa multa no es una multa: es una oferta.",
+    "media": 3.67
+   },
+   {
+    "texto": "No pagues esa multa de la DGT: es falsa.",
+    "media": 3.67
+   },
+   {
+    "texto": "No es una multa: es una etiqueta del súper.",
+    "media": 3.67
+   },
+   {
+    "texto": "Ninguna multa de Tráfico acaba en 99 céntimos.",
+    "media": 3.5
+   },
+   {
+    "texto": "Te ha llegado una multa por SMS: es mentira.",
+    "media": 3.5
+   },
+   {
+    "texto": "Esa multa con rebaja es el anzuelo.",
+    "media": 3.33
+   }
+  ],
+  "elegido": "Esa multa es falsa: la delata el precio.",
+  "motivo": "7 palabras, tesis entera y una promesa (¿qué tiene el precio?) que guarda el hueco del ,99 para la segunda mitad; encaja palabra a palabra con la imagen (SMS, sello, ,99 encendido).",
+  "composiciones": [
+   {
+    "c": "Pulgar metálico a punto de pulsar el botón rojo PAGAR de un SMS DGT 264,99 € con sello amarillo -50 % que cae; la cámara sube al ,99 que se enciende",
+    "media": 4.83
+   },
+   {
+    "c": "Muñeco de perfil; una tarjeta amarilla vuela hacia el móvil; la cámara la sigue hasta el SMS",
+    "media": 3.17
+   },
+   {
+    "c": "Cara del muñeco con el reflejo amarillo del sello; baja al móvil",
+    "media": 3.17
+   },
+   {
+    "c": "SMS a pantalla completa como ticket; lupa sobre el ,99; se aleja al muñeco",
+    "media": 3.33
+   }
+  ],
+  "composicion": "Fotograma 0: mano metálica sosteniendo un móvil enorme (pantalla y 350-800) con el SMS «DGT · Multa 264,99 €» entrando y el sello amarillo «-50 % SI PAGAS YA» cayendo. 0-1 s: el sello golpea y el pulgar baja hacia el botón rojo PAGAR. 1-3 s: acercamiento lento; en «falsa» el pulgar se frena; en «precio» la cámara sube al importe y el ,99 se enciende en amarillo rodeado por una línea fina.",
+  "motivo_composicion": "Cada palabra tiene su imagen, la acción empieza en el fotograma 0, tensión física (pulgar a punto de pagar), un solo foco y estilo negro+metal+amarillo con un rojo puntual."
+ },
+ "frases": [
+  {
+   "texto": "Esa multa es falsa: la delata el precio.",
+   "clave": "precio",
+   "hook": true
+  },
+  {
+   "texto": "Sí, pone DGT, un paso de peatones y hasta descuento por pagar rápido. Pero mira la cifra.",
+   "clave": "cifra",
+   "dicho": "Sí, pone de ge te, un paso de peatones y hasta descuento por pagar rápido. Pero mira la cifra."
+  },
+  {
+   "texto": "264,99 euros… o 132 si pagas ya.",
+   "clave": "132",
+   "dicho": "Doscientos sesenta y cuatro con noventa y nueve euros... o ciento treinta y dos si pagas ya."
+  },
+  {
+   "texto": "Es el cartel de rebajas de cualquier tienda: mitad de precio, y date prisa.",
+   "clave": "rebajas"
+  },
+  {
+   "texto": "Y ya no piensas en pagar: piensas en ahorrarte 132 euros.",
+   "clave": "ahorrarte",
+   "dicho": "Y ya no piensas en pagar: piensas en ahorrarte ciento treinta y dos euros."
+  },
+  {
+   "texto": "Y llega justo ahora: la web de la DGT lleva caída desde el 21 de diciembre por un ataque informático.",
+   "clave": "caída",
+   "dicho": "Y llega justo ahora: la web de la de ge te lleva caída desde el veintiuno de diciembre por un ataque informático."
+  },
+  {
+   "texto": "No puedes comprobar nada. Es el que vende paraguas justo cuando empieza a llover.",
+   "clave": "paraguas"
+  },
+  {
+   "texto": "Fíjate en los céntimos: las multas de Tráfico son redondas. 100, 200, 500 euros.",
+   "clave": "redondas",
+   "dicho": "Fíjate en los céntimos: las multas de Tráfico son redondas. Cien, doscientos, quinientos euros."
+  },
+  {
+   "texto": "Tapar un paso de peatones: 200. Ninguna acaba en 99: eso es de etiqueta del súper.",
+   "clave": "súper",
+   "dicho": "Tapar un paso de peatones: doscientos. Ninguna acaba en noventa y nueve: eso es de etiqueta del súper."
+  },
+  {
+   "texto": "Y la DGT lo repite: nunca cobra multas por SMS ni por correo. Llegan por carta.",
+   "clave": "carta",
+   "dicho": "Y la de ge te lo repite: nunca cobra multas por ese eme ese ni por correo. Llegan por carta."
+  },
+  {
+   "texto": "No pulses: bórralo. Y si ya metiste la tarjeta, llama hoy a tu banco.",
+   "clave": "banco",
+   "solucion": true
+  },
+  {
+   "texto": "Sin prisa: los plazos están congelados y nadie pierde el descuento.",
+   "clave": "congelados",
+   "solucion": true
+  },
+  {
+   "texto": "Esa multa no te castiga: te vende prisa.",
+   "clave": "prisa"
+  }
+ ]
+}
