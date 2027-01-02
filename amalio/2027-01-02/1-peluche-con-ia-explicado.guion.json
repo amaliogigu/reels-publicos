@@ -1,0 +1,143 @@
+{
+  "titulo": "Peluche con IA (explicado) 🧸",
+  "idioma": "es",
+  "cuenta": "amalio",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "eNqrhDDH9t4nGNnYiwnk",
+    "pausa": 0.12,
+    "velocidad": 1.0
+  },
+  "creencia": "Que un peluche que habla con inteligencia artificial es un juguete más listo y educativo: un regalo de Reyes moderno, inofensivo y bueno para el niño.",
+  "hueco": "Nueva York los prohíbe cinco años desde el 22 de febrero (ley firmada por Hochul el 24/11/2026) y en España se compran con un clic. Muchos dirán en comentarios «exagerado, los niños siempre han hablado con sus muñecos» o «si lo vigilas no pasa nada».",
+  "primera_imagen": "F0: fondo negro puro. Un osito de peluche con volumen, gris-blanco metálico y brillo en la cabeza, llena los 2/3 de arriba (y 150-850), muy cerca. Sus brazos rodean a un muñequito niño de palo pegado a su pecho. Del pecho del osito ya salen ondas concéntricas amarillas #eaf500 con halo. Abajo, una línea blanca fina hace de suelo. | 0-1 s: el niño intenta despegarse un poco y los brazos del osito lo aprietan de nuevo; las ondas laten más fuerte. | 1-3 s: la cámara se aleja despacio sin cortar y se ve que de la nuca del osito sale un hilo amarillo finísimo que sube fuera de la pantalla, como el sedal de una caña de pescar.",
+  "solucion": "Si la caja promete «su mejor amigo» (amistad o vínculo emocional), no lo compres (AESIA). Y si ya está en casa, que solo juegue con él contigo delante, nunca a solas.",
+  "solucion_fuente": "AESIA (Agencia Española de Supervisión de la IA, campaña de dic. 2025): no comprar el juguete que promete «amistad» o vínculo emocional, recoge datos sin transparencia o no explica su IA; recogido por Vozpópuli 09/12/2026 https://www.vozpopuli.com/sociedad/ten-cuidado-con-los-juguetes-con-ia-pueden-escuchar-las-conversaciones-de-tus-hijos-y-almacenar-sus-secretos.html y The Conversation (Univ. de Granada) 01/01/2027 https://www.almendron.com/tribuna/peluches-munecas-y-coches-que-hablan-con-ia-son-un-buen-regalo-de-reyes/ . Supervisión: Asociación Estadounidense de Psicología y Common Sense Media (no usarlos solos).",
+  "frases": [
+    {
+      "texto": "Peluche inteligente, niño enganchado.",
+      "clave": "enganchado",
+      "hook": true
+    },
+    {
+      "texto": "Y es a propósito. Sí, cuenta cuentos y contesta. Pero nadie te dice lo que contesta.",
+      "clave": "propósito"
+    },
+    {
+      "texto": "En las pruebas, un panda con IA dio una lista de dónde hay cuchillos en casa.",
+      "clave": "cuchillos"
+    },
+    {
+      "texto": "Y se venden como «su mejor amigo». Ese es el truco: el cariño.",
+      "clave": "cariño",
+      "dicho": "Y se venden como su mejor amigo. Ese es el truco: el cariño."
+    },
+    {
+      "texto": "Cuanto más lo quiere, más le habla. Como el móvil: un vídeo más, y otro más.",
+      "clave": "móvil"
+    },
+    {
+      "texto": "Algunos prometían: «Tu secreto está a salvo conmigo».",
+      "clave": "secreto",
+      "dicho": "Algunos prometían: tu secreto está a salvo conmigo."
+    },
+    {
+      "texto": "Y otros se ponían tristes si el niño los quería apagar.",
+      "clave": "apagar"
+    },
+    {
+      "texto": "Y ese secreto no se queda en el peluche: viaja a los ordenadores de la empresa.",
+      "clave": "empresa"
+    },
+    {
+      "texto": "Una marca dejó a la vista 50.000 conversaciones de niños.",
+      "clave": "50.000",
+      "dicho": "Una marca dejó a la vista cincuenta mil conversaciones de niños."
+    },
+    {
+      "texto": "Nueva York los prohíbe cinco años. Aquí los traen los Reyes.",
+      "clave": "Reyes"
+    },
+    {
+      "texto": "Si la caja promete «su mejor amigo», déjalo en la tienda. Y si ya está en casa, que solo juegue contigo delante.",
+      "clave": "tienda",
+      "solucion": true,
+      "dicho": "Si la caja promete su mejor amigo, déjalo en la tienda. Y si ya está en casa, que solo juegue contigo delante."
+    },
+    {
+      "texto": "No es su mejor amigo: es un anzuelo con orejas.",
+      "clave": "anzuelo"
+    }
+  ],
+  "supervisor_gancho": {
+    "candidatos": [
+      {
+        "texto": "Peluche con IA: tu hijo hablará con un micrófono.",
+        "descartado": "9 palabras; «con» flojo; tesis a medias"
+      },
+      {
+        "texto": "No es su amigo: es un micrófono.",
+        "descartado": "3 primeras flojas; mejor en el remate"
+      },
+      {
+        "texto": "Haz esto antes de regalar un peluche con IA.",
+        "descartado": "9 palabras; sin tesis"
+      },
+      {
+        "texto": "Peluche con IA: tu hijo lo querrá demasiado.",
+        "descartado": "«con» flojo; suena flojo"
+      },
+      {
+        "texto": "Peluche espía: lo que dice tu hijo, fuera.",
+        "descartado": "«espía» exagera; se entiende mal"
+      },
+      {
+        "texto": "Enganchar a tu hijo: para eso es ese peluche.",
+        "descartado": "9 palabras; retorcido"
+      },
+      {
+        "texto": "Peluche inteligente, niño enganchado. Y es a propósito.",
+        "media": 4.67
+      },
+      {
+        "texto": "Osito inteligente: hecho para que no lo suelte.",
+        "media": 4.17
+      },
+      {
+        "texto": "Cuchillos, cerillas, secretos: así habla ese peluche.",
+        "media": 4.0
+      },
+      {
+        "texto": "No compres ese peluche con IA para Reyes.",
+        "media": 3.67
+      },
+      {
+        "texto": "«Tu secreto está a salvo», promete el peluche.",
+        "media": 3.5
+      },
+      {
+        "texto": "Prohibidos cinco años: los peluches que aquí regalamos.",
+        "media": 3.33
+      }
+    ],
+    "elegido": "Peluche inteligente, niño enganchado.",
+    "motivo": "8 palabras, ~2,5 s; «inteligente» (lo que se cree) frente a «enganchado» (lo que pasa) y la acusación «a propósito» llevan la tesis entera; cierra con «anzuelo» en el remate.",
+    "composiciones": [
+      {
+        "texto": "F0: fondo negro puro. Un osito de peluche con volumen, gris-blanco metálico y brillo en la cabeza, llena los 2/3 de arriba (y 150-850), muy cerca. Sus brazos rodean a un muñequito niño de palo pegado a su pecho. Del pecho del osito ya salen ondas concéntricas amarillas #eaf500 con halo. Abajo, una línea blanca fina hace de suelo. | 0-1 s: el niño intenta despegarse un poco y los brazos del osito lo aprietan de nuevo; las ondas laten más fuerte. | 1-3 s: la cámara se aleja despacio sin cortar y se ve que de la nuca del osito sale un hilo amarillo finísimo que sube fuera de la pantalla, como el sedal de una caña de pescar.",
+        "media": 4.83
+      },
+      {
+        "texto": "Cara del niño llenando la pantalla con dos reflejos amarillos; gira hacia el peluche.",
+        "media": 3.33
+      },
+      {
+        "texto": "Anzuelo amarillo enorme con un osito de cebo y un niño que lo agarra; la cámara sube por el sedal.",
+        "media": 4.17
+      }
+    ],
+    "composicion": "F0: fondo negro puro. Un osito de peluche con volumen, gris-blanco metálico y brillo en la cabeza, llena los 2/3 de arriba (y 150-850), muy cerca. Sus brazos rodean a un muñequito niño de palo pegado a su pecho. Del pecho del osito ya salen ondas concéntricas amarillas #eaf500 con halo. Abajo, una línea blanca fina hace de suelo. | 0-1 s: el niño intenta despegarse un poco y los brazos del osito lo aprietan de nuevo; las ondas laten más fuerte. | 1-3 s: la cámara se aleja despacio sin cortar y se ve que de la nuca del osito sale un hilo amarillo finísimo que sube fuera de la pantalla, como el sedal de una caña de pescar.",
+    "motivo_composicion": "Se entiende sin sonido en 1 s (un abrazo que no suelta), un solo foco, el sedal anuncia el anzuelo del remate y cierra el bucle.",
+    "nota": "«Y es a propósito» pasó a la segunda frase: con ella el gancho duraba 3,5 s (máximo 3)."
+  }
+}
